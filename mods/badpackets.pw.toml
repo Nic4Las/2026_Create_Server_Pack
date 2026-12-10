@@ -1,0 +1,13 @@
+filename = 'badpackets-neo-0.8.2.jar'
+name = 'bad packets'
+side = 'both'
+
+[download]
+hash = '6a29963a30afd7fa8993b97e4f870460b3f51323'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6067146
+project-id = 615134

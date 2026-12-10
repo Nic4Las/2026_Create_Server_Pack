@@ -1,0 +1,13 @@
+name = "Create Server 26"
+author = "Niclas"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "71044f48c23d2c623693ad05e21b25782bc75f600d9c9764ed18116fb7dfe4ed"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

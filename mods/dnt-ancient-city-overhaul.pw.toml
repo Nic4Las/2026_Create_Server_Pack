@@ -1,0 +1,13 @@
+filename = 'DnT-ancient-city-overhaul-v2 [NeoForge].jar'
+name = 'DnT Ancient City Overhaul'
+side = 'both'
+
+[download]
+hash = '85142817ffd180c2867db39d313b2d1f80635bc9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5619465
+project-id = 920418

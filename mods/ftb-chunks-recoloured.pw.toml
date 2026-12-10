@@ -1,0 +1,13 @@
+filename = 'ftb-chunks-modded-1.20+1.1.9.jar'
+name = 'FTB Chunks - Modded Support'
+side = 'client'
+
+[download]
+hash = '1bc2a017122a70b043e22b5f709c9de500262542'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6391470
+project-id = 1160650

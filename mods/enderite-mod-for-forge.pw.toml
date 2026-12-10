@@ -1,0 +1,13 @@
+name = "Enderite Mod (for Forge/NeoForge)"
+filename = "enderitemod-neoforge-1.6.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9d7ab008667d69e9f22a99922c00fbfc0fea5a59"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9139419
+project-id = 401284

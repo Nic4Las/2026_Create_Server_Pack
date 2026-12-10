@@ -1,0 +1,2 @@
+# Keep files byte-exact: packwiz hashes them in index.toml, line-ending conversion would break the hashes
+* -text

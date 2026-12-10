@@ -1,0 +1,13 @@
+filename = 'apothic_materials-1.0.0-neoforge-1.21.1.jar'
+name = 'Apothic Materials'
+side = 'both'
+
+[download]
+hash = 'a5a1eda2fb9e7bec717d568be00838ab558e1f7f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6120381
+project-id = 1186188

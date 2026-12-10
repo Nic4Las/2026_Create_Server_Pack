@@ -1,0 +1,13 @@
+filename = 'shuffle-neoforge-21.1.0.jar'
+name = 'Shuffle'
+side = 'both'
+
+[download]
+hash = '938ed7b2a2a1a160e33bd97b8a2dff0aa3a22fd8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6563700
+project-id = 360916

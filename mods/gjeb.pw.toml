@@ -1,0 +1,13 @@
+filename = 'gjeb-neoforge-1.21.1-1.3.0.40.jar'
+name = 'GJEB (GammaJustExtremeBright)'
+side = 'client'
+
+[download]
+hash = '89d3e4be21dc48d290c1186d37c60acca659b518'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6555865
+project-id = 347604

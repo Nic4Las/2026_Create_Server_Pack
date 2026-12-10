@@ -1,0 +1,13 @@
+filename = 'StorageDrawers-neoforge-1.21.1-13.11.4.jar'
+name = 'Storage Drawers'
+side = 'both'
+
+[download]
+hash = '5347db4d1150b132841bd124d1608f812bf8076f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6995432
+project-id = 223852

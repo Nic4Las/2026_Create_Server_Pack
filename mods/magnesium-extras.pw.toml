@@ -1,0 +1,13 @@
+name = "Sodium/Embeddium Extras"
+filename = "sodium_extras-2.0.0-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fc4e6789cf46d5e4865c107e02bd0a54a08ef1fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10148959
+project-id = 558905

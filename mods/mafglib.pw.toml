@@ -1,0 +1,13 @@
+filename = 'mafglib-0.4.3+mc1.21.1.jar'
+name = 'MaFgLib'
+side = 'client'
+
+[download]
+hash = '9f62df832b1d5c9fe1aead873bd65cb8defacac7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7493644
+project-id = 910766

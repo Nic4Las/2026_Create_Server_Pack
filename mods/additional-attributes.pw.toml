@@ -1,0 +1,13 @@
+name = "Additional Attributes"
+filename = "additional_attributes-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ce0d8497fba2d52281f409e11327a1c0ada76aa6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9687889
+project-id = 986624

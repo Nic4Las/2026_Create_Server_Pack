@@ -1,0 +1,13 @@
+filename = 'DnT-pillager-outpost-overhaul-v2.2 [NeoForge].jar'
+name = 'DnT Pillager Outpost Overhaul'
+side = 'both'
+
+[download]
+hash = 'bba5591cf6a494fa734ce6a21ae00662eb7223b0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5619504
+project-id = 920423
