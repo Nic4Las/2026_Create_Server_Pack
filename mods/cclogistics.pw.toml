@@ -1,0 +1,13 @@
+name = "Create: Colony Logistics"
+filename = "create_colony_logistics-1.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0c9a72abf41f8da9343a59a458ee3bbeec180777"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8878545
+project-id = 1466643
