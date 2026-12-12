@@ -70,4 +70,6 @@ Points are kept between Ages; donations and contributors reset per Age.
 ## Decisions (2026-12-12)
 - Prototype the locks with **History Stages** (global stages, opened by KubeJS): one Age with
   points, a hand-in and a few locks. Final adoption depends on that prototype.
+  The prototype passed the first playtest and is now on `main`. How to build on it:
+  [building-ages.md](building-ages.md).
 - The server host should forward UDP on the game port, so Sable's UDP mode stays on.
