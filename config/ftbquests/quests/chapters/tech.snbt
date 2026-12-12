@@ -1,0 +1,58 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tech"
+	group: ""
+	icon: { id: "create:cogwheel" }
+	id: "06E0000000000011"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["06E0000000000001"]
+			icon: { id: "create:andesite_alloy" }
+			id: "06E100000000010C"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E1000000000108", item: { count: 1, id: "create:andesite_alloy" }, count: 16L, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E100000000010C"]
+			icon: { id: "create:water_wheel" }
+			id: "06E100000000010D"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E1000000000109", item: { count: 1, id: "create:water_wheel" }, type: "item" }
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E100000000010C"]
+			icon: { id: "create:mechanical_press" }
+			id: "06E100000000010E"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E100000000010A", item: { count: 1, id: "create:mechanical_press" }, type: "item" }
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E0000000000002"]
+			icon: { id: "create:mechanical_crafter" }
+			id: "06E100000000010F"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E100000000010B", item: { count: 1, id: "create:mechanical_crafter" }, type: "item" }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+}

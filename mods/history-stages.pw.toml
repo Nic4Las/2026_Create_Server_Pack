@@ -1,0 +1,14 @@
+name = "History Stages"
+filename = "historystages-6.2.0-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/vChjQZEl/versions/ciN7k3Rq/historystages-6.2.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "9ca3cc977916ab445b29ddcdaa02e186748a30570ced1adfba42421eef92932059c5ef7223cab575148009f19993415e5e7b8ab3f376371e9e057c53cfd2548d"
+
+[update]
+[update.modrinth]
+mod-id = "vChjQZEl"
+version = "ciN7k3Rq"

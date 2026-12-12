@@ -1,0 +1,136 @@
+{
+	chapter.06E0000000000010.title: "The Ages"
+	chapter.06E0000000000011.title: "Tech"
+	chapter.06E0000000000012.title: "Settlement"
+	chapter.06E0000000000013.title: "Adventure"
+	file.0000000000000001.title: "Shared Ages (prototype)"
+	quest.06E0000000000001.quest_desc: [
+		"The server moves through the Ages &etogether&r."
+		""
+		"Every quest in the three path chapters gives &bAge Points&r to the whole server. When all goals of the next Age are met, its content opens for &eeveryone&r."
+		""
+		"&aAlways free:&r basic Create, belts, trains and balloons."
+	]
+	quest.06E0000000000001.quest_subtitle: "The journey starts here"
+	quest.06E0000000000001.title: "Age 1"
+	quest.06E0000000000002.quest_desc: [
+		"&lGoal:&r fill every bar below, together with the whole server."
+		""
+		"&lHow to:&r"
+		"1. Finish quests in at least two different paths. A path counts once it has given 20 points."
+		"2. Click a &e[Hand in]&r line to donate that item from your inventory. Everyone's donations are added up."
+		""
+		"&lUnlocks:&r"
+		"- Tech: Mechanical Crafter"
+		"- Settlement: Iron Backpack"
+		"- Adventure: The Nether"
+	]
+	quest.06E0000000000002.quest_subtitle: "Pin this quest to follow it on your screen"
+	quest.06E0000000000002.title: "Age 2"
+	quest.06E100000000010C.quest_desc: [
+		"&lGoal:&r have 16 Andesite Alloy."
+		""
+		"&lHow to:&r craft andesite with iron or zinc nuggets. Click the item to see the recipe."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000010C.title: "&6Start here:&r Andesite Alloy"
+	quest.06E100000000010D.quest_desc: [
+		"&lGoal:&r craft a Water Wheel."
+		""
+		"&lHow to:&r place it next to flowing water to turn shafts and cogwheels."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000010D.title: "First power"
+	quest.06E100000000010E.quest_desc: [
+		"&lGoal:&r craft a Mechanical Press."
+		""
+		"&lHow to:&r power it from the side and put a Depot two blocks below it."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000010E.title: "Pressing matters"
+	quest.06E100000000010F.quest_desc: [
+		"&lGoal:&r craft a Mechanical Crafter."
+		""
+		"&lHow to:&r this machine was locked until Age 2."
+		""
+		"&7Opens in Age 2."
+	]
+	quest.06E100000000010F.title: "Automatic crafting"
+	quest.06E1000000000114.quest_desc: [
+		"&lGoal:&r have 16 Bread."
+		""
+		"&lHow to:&r plant wheat seeds next to water, harvest, and craft three wheat in a row."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E1000000000114.title: "&6Start here:&r Feed the people"
+	quest.06E1000000000115.quest_desc: [
+		"&lGoal:&r craft a Supply Camp."
+		""
+		"&lHow to:&r place it on flat land to get your first colony items."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E1000000000115.title: "Supplies"
+	quest.06E1000000000116.quest_desc: [
+		"&lGoal:&r get a Town Hall block."
+		""
+		"&lHow to:&r it comes with the Supply Camp. Place it where your colony should start."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E1000000000116.title: "Town Hall"
+	quest.06E1000000000117.quest_desc: [
+		"&lGoal:&r craft an Iron Backpack."
+		""
+		"&lHow to:&r upgrade a Backpack with iron. It was locked until Age 2."
+		""
+		"&7Opens in Age 2."
+	]
+	quest.06E1000000000117.title: "Travelling light"
+	quest.06E100000000011C.quest_desc: [
+		"&lGoal:&r have 16 Bones."
+		""
+		"&lHow to:&r defeat skeletons at night or in caves, or look in chests."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000011C.title: "&6Start here:&r Bare bones"
+	quest.06E100000000011D.quest_desc: [
+		"&lGoal:&r visit any village."
+		""
+		"&lHow to:&r walk into a village. Explore plains, deserts, savannas, taigas or snow."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000011D.title: "Other people"
+	quest.06E100000000011E.quest_desc: [
+		"&lGoal:&r defeat 10 zombies."
+		""
+		"&lHow to:&r wait for night, stay near light, and use a shield."
+		""
+		"&bReward: 20 Age Points for the server"
+	]
+	quest.06E100000000011E.title: "Night watch"
+	quest.06E100000000011F.quest_desc: [
+		"&lGoal:&r enter the Nether."
+		""
+		"&lHow to:&r build an obsidian frame and light it. The Nether was closed until Age 2."
+		""
+		"&7Opens in Age 2."
+	]
+	quest.06E100000000011F.title: "Into the Nether"
+	task.06E1000000000101.title: "Age 1 has begun"
+	task.06E1000000000102.title: "Server-wide Age Points"
+	task.06E1000000000103.title: "Paths that contributed 20+ points"
+	task.06E1000000000104.title: "[Hand in] Andesite Alloy"
+	task.06E1000000000105.title: "[Hand in] Bread"
+	task.06E1000000000106.title: "[Hand in] Bones"
+	task.06E1000000000107.title: "Players who donated"
+	task.06E1000000000119.title: "Visit a village"
+	task.06E100000000011A.title: "Defeat 10 zombies"
+	task.06E100000000011B.title: "Enter the Nether"
+}

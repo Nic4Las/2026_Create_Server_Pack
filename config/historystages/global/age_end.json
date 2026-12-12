@@ -1,0 +1,151 @@
+{
+  "display_name": "The End Age",
+  "icon": "minecraft:elytra",
+  "mode": "external",
+  "notify": false,
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+  "items": [
+    {
+      "id": "minecraft:elytra",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "enderitemod:enderite_elytra",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "enderitemod:enderite_elytra_seperated",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "create_sa:andesite_jetpack_chestplate",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "create_sa:copper_jetpack_chestplate",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "create_sa:brass_jetpack_chestplate",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "create_sa:netherite_jetpack_chestplate",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "create_sa:curios_jetpack",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:ritual_flight",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:glyph_glide",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:belt_of_levitation",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:ritual_warping",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:warp_scroll",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_nouveau:stable_warp_scroll",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:glyph_recall",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:nexus_warp_scroll",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:exploration_warp_scroll",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:warp_index",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:stabilized_warp_index",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    },
+    {
+      "id": "ars_additions:warp_nexus",
+      "unlock_actions": [
+        "pickup",
+        "loot"
+      ]
+    }
+  ]
+}

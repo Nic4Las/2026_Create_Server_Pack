@@ -1,6 +1,46 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/adventure.snbt"
+hash = "d92deeeaa065129d337483e8ecddab19a7bd9b124d0ff9a9384db02c7a2724b2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ages.snbt"
+hash = "03b55d7b27d2296c8e008c29f50f621863556c0448570179644d83749b71d628"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/settlement.snbt"
+hash = "bc09253b5fa91e52aa55c919141f5510ec56180a9593e1504b3ed3bb266c38b3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tech.snbt"
+hash = "6a15c1d4fb7ffd5dc271f9a87c1c35ed2853aae9953be79f2470f2a78ffd7dbd"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "dfcdb708458182c4b57ec1154e2d492369803699e48893d87e0a8a0892149f4b"
+
+[[files]]
+file = "config/historystages/global/age_2.json"
+hash = "70c34393f2e175fd506e8e0b7c939ea5bc8f60008474d38be9b69365b7e031f9"
+
+[[files]]
+file = "config/historystages/global/age_end.json"
+hash = "80e96262739d961740552ad6708604811b98461640ef17ba53bdc184f89ceb02"
+
+[[files]]
+file = "kubejs/server_scripts/shared_ages.js"
+hash = "54e0bbefebd80e5764fe2277bafe2d886bddcc7dc4732a73aaed2c07172c4766"
+
+[[files]]
 file = "mods/absolute-kinematics.pw.toml"
 hash = "8c2d4c4611c6a9936af4fb747ae945eb53d024a8b584c415f52bdbf4a49e5119"
 metafile = true
@@ -591,6 +631,11 @@ hash = "6bb2c2ee340c3c55c54b4a10759f2da2ed725998ba70d58176b2e618ba600ee5"
 metafile = true
 
 [[files]]
+file = "mods/history-stages.pw.toml"
+hash = "572624e4fd7f4d2414caf3fe5bd2bd71a0d71bd41da20aa7d9099892b0f523d2"
+metafile = true
+
+[[files]]
 file = "mods/hypertubes.pw.toml"
 hash = "081dd9f977b3403d045085d30ecdd0d7064b0042e6b055636c2f119ce8b86936"
 metafile = true
@@ -1018,11 +1063,6 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "86cc50d0858d32dcc3739a610cdcafd32f3cedd2f89bf81a87df7f3346a25760"
-metafile = true
-
-[[files]]
-file = "mods/worldedit.pw.toml"
-hash = "652bff585f5d89f276ba8ac5a5fb80c0900fce9f9b070146ad5d6c778214a599"
 metafile = true
 
 [[files]]
