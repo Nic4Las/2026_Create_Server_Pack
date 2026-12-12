@@ -484,7 +484,7 @@
           {"id": "apothic_enchanting:draconic_endshelf", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"]}
         ],
-        "recipes": ["apotheosis:gateways/tiered/pinnacle", "apotheosis:fallback/gateways/tiered/pinnacle"]
+        "recipes": ["apotheosis:gateways/tiered/pinnacle"]
       }
     }
   ]

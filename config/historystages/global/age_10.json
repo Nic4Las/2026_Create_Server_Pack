@@ -20,7 +20,6 @@
     { "id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"] }
   ],
   "recipes": [
-    "apotheosis:gateways/tiered/pinnacle",
-    "apotheosis:fallback/gateways/tiered/pinnacle"
+    "apotheosis:gateways/tiered/pinnacle"
   ]
 }

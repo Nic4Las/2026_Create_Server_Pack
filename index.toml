@@ -34,7 +34,7 @@ hash = "c711c80aa4088453f9d9b17bb8402ef051841ae326a5f8443fc0274fd60457f2"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
-hash = "603f4dfb1fbbaa9b04d7677a70c34e9205782e034ee92a315336bd672d5b3491"
+hash = "63903bc2f465b36a2ef6e5d2856f10087a07ead39ec984a033b4fe11def0e6c0"
 
 [[files]]
 file = "config/historystages/global/age_2.json"
@@ -158,7 +158,7 @@ hash = "3062031af2246eb022005608479b591f3ff35b9db26ba71b3e70058ddb230f8f"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "c91c03c04dd1eec3c1def931d67cd8d406065ef44492d5255b47f9c7c187b125"
+hash = "ecc47e84bc2f6852f6bc0af78daaaa1804ef99abc1e0f0e3facd768ae518741a"
 
 [[files]]
 file = "mods/absolute-kinematics.pw.toml"

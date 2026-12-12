@@ -179,7 +179,8 @@ const agesPin = (player, age) => {
   if (!def || !file) return
   try {
     let id = file.getID(def.quest)
-    file.getOrCreateTeamData(player).setQuestPinned(player, id, true)
+    // Name the overload: with a player argument Rhino cannot choose between (UUID) and (Entity).
+    file['getOrCreateTeamData(net.minecraft.world.entity.Entity)'](player).setQuestPinned(player, id, true)
     let l = agesLoad(player.server)
     l.pinned[String(player.uuid)] = age
     agesSave(player.server, l)
@@ -453,7 +454,8 @@ const agesEnsureTeam = (player, quiet) => {
     if (current && current.isPartyTeam()) {
       left = String(current.getName().getString())
       if (String(current.getOwner()) === String(player.uuid) && current.getMembers().size() > 1) current.kickPlayerForcibly(player)
-      else current.leave(player.getUUID())
+      // KubeJS hides Entity.getUUID(); the game profile has the same id as a java.util.UUID.
+      else current.leave(player.getGameProfile().getId())
     }
     if (!team) {
       let Color = Java.loadClass('dev.ftb.mods.ftblibrary.icon.Color4I')

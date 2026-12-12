@@ -1100,8 +1100,7 @@
           }
         ],
         "recipes": [
-          "apotheosis:gateways/tiered/pinnacle",
-          "apotheosis:fallback/gateways/tiered/pinnacle"
+          "apotheosis:gateways/tiered/pinnacle"
         ]
       }
     },
