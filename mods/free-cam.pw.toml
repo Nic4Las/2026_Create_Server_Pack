@@ -6,7 +6,6 @@ side = 'client'
 hash = '428eee42f39e6f4c36a3fed2fc127ee9cbd5fa0c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 5572364

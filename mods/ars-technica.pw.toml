@@ -6,7 +6,6 @@ side = 'both'
 hash = 'adb2641d538375f6eff6a22f0196bb330ab0b171'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 7642730
