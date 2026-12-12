@@ -1,0 +1,92 @@
+{
+  "book": {
+    "title": "Shared Ages (prototype)",
+    "chapter": "The Ages",
+    "icon": "minecraft:clock"
+  },
+  "paths": [
+    { "id": "tech", "title": "Tech", "icon": "create:cogwheel" },
+    { "id": "settlement", "title": "Settlement", "icon": "minecraft:bell" },
+    { "id": "adventure", "title": "Adventure", "icon": "minecraft:map" }
+  ],
+  "flight": {
+    "stage": "age_end",
+    "effects": ["ars_nouveau:flight", "ars_nouveau:glide", "apothic_attributes:flying"]
+  },
+  "stages": [
+    {
+      "stage": "age_end",
+      "name": "The End Age",
+      "icon": "minecraft:elytra",
+      "locks": {
+        "dimensions": ["minecraft:the_end"],
+        "items": [
+          { "id": "minecraft:elytra", "unlock_actions": ["pickup", "loot"] },
+          { "id": "enderitemod:enderite_elytra", "unlock_actions": ["pickup", "loot"] },
+          { "id": "enderitemod:enderite_elytra_seperated", "unlock_actions": ["pickup", "loot"] },
+          { "id": "create_sa:andesite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+          { "id": "create_sa:copper_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+          { "id": "create_sa:brass_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+          { "id": "create_sa:netherite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+          { "id": "create_sa:curios_jetpack", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:ritual_flight", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:glyph_glide", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:belt_of_levitation", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:ritual_warping", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:warp_scroll", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_nouveau:stable_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:glyph_recall", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:nexus_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:warp_index", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:stabilized_warp_index", "unlock_actions": ["pickup", "loot"] },
+          { "id": "ars_additions:warp_nexus", "unlock_actions": ["pickup", "loot"] }
+        ]
+      }
+    }
+  ],
+  "ages": [
+    {
+      "n": 1,
+      "name": "Age 1",
+      "icon": "minecraft:oak_sapling",
+      "subtitle": "The journey starts here",
+      "summary": "The start: basic Create, belts, trains and balloons.",
+      "text": [
+        "The server moves through the Ages &etogether&r.",
+        "",
+        "Every quest in the three path chapters gives &bAge Points&r to the whole server. When all goals of the next Age are met, its content opens for &eeveryone&r.",
+        "",
+        "&aAlways free:&r basic Create, belts, trains and balloons."
+      ]
+    },
+    {
+      "n": 2,
+      "name": "Age 2",
+      "icon": "create:mechanical_crafter",
+      "stage": "age_2",
+      "points": 100,
+      "paths": 2,
+      "minPathPoints": 20,
+      "contributors": 1,
+      "donations": {
+        "alloy": { "item": "create:andesite_alloy", "goal": 32 },
+        "bread": { "item": "minecraft:bread", "goal": 16 },
+        "bone": { "item": "minecraft:bone", "goal": 16, "name": "Bones" }
+      },
+      "summary": "The first step together: machines that craft, bigger backpacks and the Nether.",
+      "unlocks": {
+        "tech": ["Mechanical Crafter"],
+        "settlement": ["Iron Backpack"],
+        "adventure": ["The Nether"]
+      },
+      "locks": {
+        "dimensions": ["minecraft:the_nether"],
+        "items": [
+          { "id": "create:mechanical_crafter", "unlock_actions": ["pickup", "loot"] },
+          { "id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"] }
+        ]
+      }
+    }
+  ]
+}

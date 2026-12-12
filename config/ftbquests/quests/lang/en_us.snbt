@@ -14,6 +14,8 @@
 	quest.06E0000000000001.quest_subtitle: "The journey starts here"
 	quest.06E0000000000001.title: "Age 1"
 	quest.06E0000000000002.quest_desc: [
+		"The first step together: machines that craft, bigger backpacks and the Nether."
+		""
 		"&lGoal:&r fill every bar below, together with the whole server."
 		""
 		"&lHow to:&r"
@@ -56,6 +58,7 @@
 		""
 		"&lHow to:&r this machine was locked until Age 2."
 		""
+		"&bReward: 20 Age Points for the server"
 		"&7Opens in Age 2."
 	]
 	quest.06E100000000010F.title: "Automatic crafting"
@@ -88,6 +91,7 @@
 		""
 		"&lHow to:&r upgrade a Backpack with iron. It was locked until Age 2."
 		""
+		"&bReward: 20 Age Points for the server"
 		"&7Opens in Age 2."
 	]
 	quest.06E1000000000117.title: "Travelling light"
@@ -120,6 +124,7 @@
 		""
 		"&lHow to:&r build an obsidian frame and light it. The Nether was closed until Age 2."
 		""
+		"&bReward: 20 Age Points for the server"
 		"&7Opens in Age 2."
 	]
 	quest.06E100000000011F.title: "Into the Nether"

@@ -1,0 +1,59 @@
+{
+  "path": "adventure",
+  "quests": [
+    {
+      "key": "adventure.bones",
+      "age": 1,
+      "start": true,
+      "size": "big",
+      "title": "Bare bones",
+      "goal": "have 16 Bones.",
+      "howto": "defeat skeletons at night or in caves, or look in chests.",
+      "points": 20,
+      "icon": "minecraft:bone",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "minecraft:bone", "count": 16 }
+      ]
+    },
+    {
+      "key": "adventure.village",
+      "age": 1,
+      "title": "Other people",
+      "goal": "visit any village.",
+      "howto": "walk into a village. Villages from other mods count too.",
+      "points": 20,
+      "icon": "minecraft:emerald",
+      "deps": ["adventure.bones"],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:villages", "title": "Visit a village", "icon": "minecraft:emerald" }
+      ]
+    },
+    {
+      "key": "adventure.zombies",
+      "age": 1,
+      "title": "Night watch",
+      "goal": "defeat 10 zombies.",
+      "howto": "wait for night, stay near light, and use a shield.",
+      "points": 20,
+      "icon": "minecraft:iron_sword",
+      "deps": ["adventure.bones"],
+      "tasks": [
+        { "type": "kill", "entity": "minecraft:zombie", "count": 10, "title": "Defeat 10 zombies", "icon": "minecraft:zombie_head" }
+      ]
+    },
+    {
+      "key": "adventure.nether",
+      "age": 2,
+      "title": "Into the Nether",
+      "goal": "enter the Nether.",
+      "howto": "build an obsidian frame and light it. The Nether was closed until Age 2.",
+      "points": 20,
+      "icon": "minecraft:netherrack",
+      "deps": [],
+      "tasks": [
+        { "type": "dimension", "dimension": "minecraft:the_nether", "title": "Enter the Nether", "icon": "minecraft:netherrack" }
+      ]
+    }
+  ]
+}

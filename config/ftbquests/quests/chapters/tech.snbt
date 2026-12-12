@@ -6,7 +6,10 @@
 	icon: { id: "create:cogwheel" }
 	id: "06E0000000000011"
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{ id: "06E1000000000120", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: -3.0d, y: 0.0d }
+		{ id: "06E1000000000121", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 5.5d }
+	]
 	quests: [
 		{
 			dependencies: ["06E0000000000001"]
@@ -29,7 +32,7 @@
 			tasks: [
 				{ id: "06E1000000000109", item: { count: 1, id: "create:water_wheel" }, type: "item" }
 			]
-			x: 2.5d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -40,8 +43,8 @@
 			tasks: [
 				{ id: "06E100000000010A", item: { count: 1, id: "create:mechanical_press" }, type: "item" }
 			]
-			x: 5.0d
-			y: 0.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E0000000000002"]
@@ -52,7 +55,7 @@
 				{ id: "06E100000000010B", item: { count: 1, id: "create:mechanical_crafter" }, type: "item" }
 			]
 			x: 0.0d
-			y: 3.0d
+			y: 5.5d
 		}
 	]
 }

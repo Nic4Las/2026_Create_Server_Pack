@@ -12,7 +12,7 @@
 			icon: { id: "minecraft:oak_sapling" }
 			id: "06E0000000000001"
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{ id: "06E1000000000101", icon: { id: "minecraft:oak_sapling" }, tags: ["ages_task" "age=1" "kind=start"], type: "custom" }
 			]
@@ -24,7 +24,7 @@
 			icon: { id: "create:mechanical_crafter" }
 			id: "06E0000000000002"
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{ id: "06E1000000000102", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=2" "kind=points"], type: "custom" }
 				{ id: "06E1000000000103", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=2" "kind=paths"], type: "custom" }

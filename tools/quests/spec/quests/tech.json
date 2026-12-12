@@ -1,0 +1,59 @@
+{
+  "path": "tech",
+  "quests": [
+    {
+      "key": "tech.andesite_alloy",
+      "age": 1,
+      "start": true,
+      "size": "big",
+      "title": "Andesite Alloy",
+      "goal": "have 16 Andesite Alloy.",
+      "howto": "craft andesite with iron or zinc nuggets. Click the item to see the recipe.",
+      "points": 20,
+      "icon": "create:andesite_alloy",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "create:andesite_alloy", "count": 16 }
+      ]
+    },
+    {
+      "key": "tech.water_wheel",
+      "age": 1,
+      "title": "First power",
+      "goal": "craft a Water Wheel.",
+      "howto": "place it next to flowing water to turn shafts and cogwheels.",
+      "points": 20,
+      "icon": "create:water_wheel",
+      "deps": ["tech.andesite_alloy"],
+      "tasks": [
+        { "type": "item", "item": "create:water_wheel" }
+      ]
+    },
+    {
+      "key": "tech.mechanical_press",
+      "age": 1,
+      "title": "Pressing matters",
+      "goal": "craft a Mechanical Press.",
+      "howto": "power it from the side and put a Depot two blocks below it.",
+      "points": 20,
+      "icon": "create:mechanical_press",
+      "deps": ["tech.andesite_alloy"],
+      "tasks": [
+        { "type": "item", "item": "create:mechanical_press" }
+      ]
+    },
+    {
+      "key": "tech.mechanical_crafter",
+      "age": 2,
+      "title": "Automatic crafting",
+      "goal": "craft a Mechanical Crafter.",
+      "howto": "this machine was locked until Age 2.",
+      "points": 20,
+      "icon": "create:mechanical_crafter",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "create:mechanical_crafter" }
+      ]
+    }
+  ]
+}

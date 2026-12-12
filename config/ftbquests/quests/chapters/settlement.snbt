@@ -6,7 +6,10 @@
 	icon: { id: "minecraft:bell" }
 	id: "06E0000000000012"
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{ id: "06E1000000000122", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: -3.0d, y: 0.0d }
+		{ id: "06E1000000000123", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 5.5d }
+	]
 	quests: [
 		{
 			dependencies: ["06E0000000000001"]
@@ -29,7 +32,7 @@
 			tasks: [
 				{ id: "06E1000000000111", item: { count: 1, id: "minecolonies:supplycampdeployer" }, type: "item" }
 			]
-			x: 2.5d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -40,8 +43,8 @@
 			tasks: [
 				{ id: "06E1000000000112", item: { count: 1, id: "minecolonies:blockhuttownhall" }, type: "item" }
 			]
-			x: 5.0d
-			y: 0.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E0000000000002"]
@@ -52,7 +55,7 @@
 				{ id: "06E1000000000113", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }, type: "item" }
 			]
 			x: 0.0d
-			y: 3.0d
+			y: 5.5d
 		}
 	]
 }

@@ -3,9 +3,11 @@
   "icon": "create:mechanical_crafter",
   "mode": "external",
   "notify": false,
-  "dimensions": ["minecraft:the_nether"],
   "items": [
     { "id": "create:mechanical_crafter", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"] }
+  ],
+  "dimensions": [
+    "minecraft:the_nether"
   ]
 }

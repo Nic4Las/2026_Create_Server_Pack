@@ -1,0 +1,59 @@
+{
+  "path": "settlement",
+  "quests": [
+    {
+      "key": "settlement.bread",
+      "age": 1,
+      "start": true,
+      "size": "big",
+      "title": "Feed the people",
+      "goal": "have 16 Bread.",
+      "howto": "plant wheat seeds next to water, harvest, and craft three wheat in a row.",
+      "points": 20,
+      "icon": "minecraft:bread",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "minecraft:bread", "count": 16 }
+      ]
+    },
+    {
+      "key": "settlement.supply_camp",
+      "age": 1,
+      "title": "Supplies",
+      "goal": "craft a Supply Camp.",
+      "howto": "place it on flat land to get your first colony items.",
+      "points": 20,
+      "icon": "minecolonies:supplycampdeployer",
+      "deps": ["settlement.bread"],
+      "tasks": [
+        { "type": "item", "item": "minecolonies:supplycampdeployer" }
+      ]
+    },
+    {
+      "key": "settlement.town_hall",
+      "age": 1,
+      "title": "Town Hall",
+      "goal": "get a Town Hall block.",
+      "howto": "it comes with the Supply Camp. Place it where your colony should start.",
+      "points": 20,
+      "icon": "minecolonies:blockhuttownhall",
+      "deps": ["settlement.bread"],
+      "tasks": [
+        { "type": "item", "item": "minecolonies:blockhuttownhall" }
+      ]
+    },
+    {
+      "key": "settlement.iron_backpack",
+      "age": 2,
+      "title": "Travelling light",
+      "goal": "craft an Iron Backpack.",
+      "howto": "upgrade a Backpack with iron. It was locked until Age 2.",
+      "points": 20,
+      "icon": "sophisticatedbackpacks:iron_backpack",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "sophisticatedbackpacks:iron_backpack" }
+      ]
+    }
+  ]
+}

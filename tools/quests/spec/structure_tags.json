@@ -1,0 +1,10 @@
+{
+  "villages": [
+    "#minecraft:village",
+    "nova_structures:village_birch",
+    "nova_structures:village_jungle",
+    "nova_structures:village_swamp",
+    "biomeswevegone:village/swamp",
+    "create_structures_arise:createminiskyvillage"
+  ]
+}
