@@ -52,7 +52,9 @@
     { "id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_controle:scroll_holder", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_controle:warping_spell_prism", "unlock_actions": ["pickup", "loot"] },
-    { "id": "ars_zero:staff_switcheroo", "unlock_actions": ["pickup", "loot"] }
+    { "id": "ars_zero:staff_switcheroo", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:caster_tome", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemental:air_caster_tome", "unlock_actions": ["pickup", "loot"] }
   ],
   "entities": {
     "interactionlock": [

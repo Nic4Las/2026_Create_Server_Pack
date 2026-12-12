@@ -8,9 +8,8 @@
     { "id": "advancedperipherals:chunk_controller", "unlock_actions": ["pickup", "loot"] },
     { "id": "railways:remote_lens", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:entity_launcher", "unlock_actions": ["pickup", "loot"] },
-    { "id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"] },
-    { "id": "productivelib:upgrade_productivity_2", "unlock_actions": ["pickup", "loot"] },
-    { "id": "productivelib:upgrade_productivity_3", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:grapplin_whisk", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:deepshelf", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_additions:source_spawner", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_additions:ritual_chunk_loading", "unlock_actions": ["pickup", "loot"] }
   ],

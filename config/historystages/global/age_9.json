@@ -3,6 +3,10 @@
   "icon": "minecraft:elytra",
   "mode": "external",
   "notify": false,
+  "items": [
+    { "id": "productivelib:upgrade_productivity_2", "unlock_actions": ["pickup", "loot"] },
+    { "id": "productivelib:upgrade_productivity_3", "unlock_actions": ["pickup", "loot"] }
+  ],
   "mods": [
     "enderitemod"
   ]

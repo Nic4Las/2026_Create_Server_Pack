@@ -172,6 +172,10 @@
     "minecraft:mansion",
     "nova_structures:illager_manor"
   ],
+  "witch_huts": [
+    "minecraft:swamp_hut",
+    "nova_structures:mangrove_witch_hut"
+  ],
   "frozen_forts": [
     "nova_structures:lone_citadel",
     "nova_structures:stray_fort",

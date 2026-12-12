@@ -4,6 +4,7 @@
   "mode": "external",
   "notify": false,
   "items": [
+    { "id": "createthrusters:celebration_thruster", "unlock_actions": ["pickup", "loot"] },
     { "id": "createendertransmission:chunk_loader", "unlock_actions": ["pickup", "loot"] },
     { "id": "advancedperipherals:overpowered_weak_automata_core", "unlock_actions": ["pickup", "loot"] },
     { "id": "advancedperipherals:overpowered_end_automata_core", "unlock_actions": ["pickup", "loot"] },

@@ -20,6 +20,7 @@
     { "id": "coloniescreate:blockhutprecisionfactory", "unlock_actions": ["pickup", "loot"] },
     { "id": "cclogistics:logistics_controller", "unlock_actions": ["pickup", "loot"] },
     { "id": "structurecompass:structure_compass", "unlock_actions": ["pickup", "loot"] },
+    { "id": "omnicompass:compass", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_technica:source_motor", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_creo:starbuncle_wheel", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_nouveau:drygmy_charm", "unlock_actions": ["pickup", "loot"] },

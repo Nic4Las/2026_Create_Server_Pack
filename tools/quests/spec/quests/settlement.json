@@ -6,16 +6,15 @@
       "age": 1,
       "start": true,
       "size": "big",
-      "title": "Smoke on the horizon",
-      "goal": "set up a first camp: a Campfire, a Flint Knife and a Sleeping Bag.",
-      "howto": "craft a Campfire from 3 sticks, 3 logs and a piece of coal or charcoal. Craft a Flint Knife from flint and a stick: it cuts grass for straw and harvests more from crops. Shear or kill a sheep for white wool and craft a White Sleeping Bag. Sleep in it to skip the night: it does not move your spawn point. Press R on any item to see its recipe.",
+      "title": "Mark home",
+      "goal": "craft one Campfire.",
+      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs. Place it at the meeting spot and post its coordinates in chat.",
+      "note": "&7Next for the camp: a Flint Knife (flint and a stick) cuts grass for straw, and a White Sleeping Bag skips the night without moving your spawn. Press R on any item to see its recipe in EMI.",
       "points": 20,
       "icon": "minecraft:campfire",
       "deps": [],
       "tasks": [
-        { "type": "item", "item": "minecraft:campfire" },
-        { "type": "item", "item": "farmersdelight:flint_knife" },
-        { "type": "item", "item": "comforts:sleeping_bag_white" }
+        { "type": "item", "item": "minecraft:campfire" }
       ]
     },
     {
@@ -26,7 +25,7 @@
       "howto": "break tall grass to find wheat seeds. Hoe dirt next to water and plant them. Harvest when the wheat is golden and craft three wheat in a row into bread. A colony eats a lot, so make the field big.",
       "points": 20,
       "icon": "minecraft:bread",
-      "deps": ["settlement.first_camp"],
+      "deps": [],
       "tasks": [
         { "type": "item", "item": "minecraft:bread", "count": 16 }
       ]
@@ -37,6 +36,7 @@
       "title": "Pots and boards",
       "goal": "set up a Farmer's Delight kitchen and cook a Vegetable Soup.",
       "howto": "craft a Cutting Board and a Cooking Pot (press R on them for the recipes). Place the pot on top of a Campfire or Stove. Put carrots, potatoes, beetroot or cabbage into the pot with a bowl and wait. Villages and wild crops give you the vegetables.",
+      "note": "&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it.",
       "points": 20,
       "icon": "farmersdelight:cooking_pot",
       "deps": [],
@@ -64,7 +64,7 @@
       "age": 1,
       "title": "Pack the wagon",
       "goal": "craft a Supply Camp.",
-      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand: the whole server builds one colony together.",
+      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand. Pick a plains or forest biome: some colony crops only grow in temperate biomes.",
       "points": 20,
       "icon": "minecolonies:supplycampdeployer",
       "deps": ["settlement.first_camp"],
@@ -77,7 +77,7 @@
       "age": 1,
       "title": "Found a town",
       "goal": "place the Town Hall and found the colony.",
-      "howto": "place the Supply Camp on flat land: right-click to see a preview, move it with the arrows, then confirm. Take the Town Hall from the camp chest, right-click with it, and confirm the spot the same way. Four citizens arrive. The owner then opens the Town Hall block, tab Permissions, and adds every player as Officer, so colony quests count for all.",
+      "howto": "place the Supply Camp on flat land: right-click for a preview, move it with the arrows, then confirm. Take the Town Hall from the camp chest and place it the same way. Four citizens arrive. The owner then adds every player as Officer in the Town Hall, tab Permissions, so colony quests count for all.",
       "points": 20,
       "icon": "minecolonies:blockhuttownhall",
       "deps": ["settlement.supply_camp"],
@@ -117,7 +117,7 @@
       "size": "big",
       "title": "A proper hamlet",
       "goal": "grow the colony to 10 citizens.",
-      "howto": "every citizen needs a bed. Build Residences (one bed per level) and recruit Tavern visitors. Give the new people jobs: a Farm with Field blocks, a Forester's Hut with an axe, a Fisher's Hut by water. Hungry citizens show a request: hand them bread or soup. The Town Hall window shows the count.",
+      "howto": "every citizen needs a bed. Build Residences and recruit Tavern visitors. Give the new people jobs: a Farm, a Forester's Hut, a Fisher's Hut. Hungry citizens show a request: hand them bread or soup. The Town Hall window shows the count.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
       "deps": ["settlement.tavern"],
@@ -210,7 +210,7 @@
       "age": 2,
       "title": "Spin cycle",
       "goal": "craft a Centrifuge and spin 8 Wax out of honeycomb.",
-      "howto": "craft a Centrifuge from seven iron ingots around a grindstone. Put honeycombs from the hive into it: it splits them into wax and honey. Save honeycomb too: Age 3 asks the server for 32.",
+      "howto": "craft a Centrifuge from seven iron ingots around a grindstone. Put honeycombs from the hive into it: it splits them into wax and honey. Save honeycomb too: Age 3 asks the server for 16.",
       "points": 20,
       "icon": "productivebees:centrifuge",
       "deps": ["settlement.bee_hive"],
@@ -278,7 +278,7 @@
       "age": 3,
       "title": "Sweet loaves",
       "goal": "have a Bakery at level 3 and 8 Sugary Bread.",
-      "howto": "build a Bakery and upgrade it to level 3. The baker takes wheat, sugar and other ingredients from the Warehouse. At level 3 he bakes Sugary Bread: take it from his hut. Only the colony can make it. Age 4 asks the server for 16.",
+      "howto": "build a Bakery and upgrade it to level 3. The baker takes wheat, sugar and other ingredients from the Warehouse. At level 3 he bakes Sugary Bread: take it from his hut. Only the colony can make it.",
       "points": 20,
       "icon": "minecolonies:sugary_bread",
       "deps": ["settlement.builder_3"],
@@ -410,33 +410,6 @@
       ]
     },
     {
-      "key": "settlement.open_nether",
-      "age": 4,
-      "title": "Into the red",
-      "goal": "finish the researches More Scrolls and Open the Nether.",
-      "howto": "build an Enchanter's Tower and upgrade it to level 3. Research More Scrolls: 64 paper, 64 lapis and 1 Ancient Tome (raiders that attack the colony drop them). Then research Open the Nether: 3 Gilded Blackstone. Gilded Blackstone is only found in bastions, which are dangerous: go as a group and leave fast.",
-      "points": 20,
-      "icon": "minecraft:gilded_blackstone",
-      "deps": ["settlement.hot_research"],
-      "tasks": [
-        { "type": "colony", "metric": "research", "research": "minecolonies:technology/morescrolls", "title": "Research More Scrolls", "icon": "minecolonies:ancienttome" },
-        { "type": "colony", "metric": "research", "research": "minecolonies:technology/opennether", "title": "Research Open the Nether", "icon": "minecraft:gilded_blackstone" }
-      ]
-    },
-    {
-      "key": "settlement.nether_mine",
-      "age": 4,
-      "title": "Expedition company",
-      "goal": "build a Nether Mine.",
-      "howto": "craft the Nether Mine hut (planks, a Build Tool and obsidian) and build it. Its worker goes on trips to the Nether through the hut and brings back Nether goods. Send food and tools when the hut asks for them.",
-      "points": 20,
-      "icon": "minecolonies:blockhutnetherworker",
-      "deps": ["settlement.open_nether"],
-      "tasks": [
-        { "type": "colony", "metric": "building", "building": "netherworker", "value": 1, "title": "Nether Mine level 1", "icon": "minecolonies:blockhutnetherworker" }
-      ]
-    },
-    {
       "key": "settlement.brass_factory",
       "age": 4,
       "title": "Brass for the town",
@@ -453,13 +426,13 @@
       "key": "settlement.trading_depot",
       "age": 4,
       "title": "Shop by machine",
-      "goal": "trade with a villager and craft a Trading Depot.",
-      "howto": "right-click a villager with a job and pick an offer. Then craft a Trading Depot (press R on it). Place it next to the villager's job block and feed it the items for a trade: the villager trades by himself, and belts or funnels can feed and empty the depot.",
+      "goal": "craft a Trading Depot and set it up at a villager.",
+      "howto": "craft it from a Depot and two electron tubes. Place it next to a villager's job block and feed it the items for a trade: the villager trades by himself. Belts or funnels can feed and empty the depot.",
       "points": 20,
       "icon": "trading_floor:trading_depot",
       "deps": [],
       "tasks": [
-        { "type": "advancement", "advancement": "minecraft:adventure/trade", "title": "Trade with a villager", "icon": "minecraft:emerald" },
+        { "type": "observation", "observe": "block", "target": "trading_floor:trading_depot", "ticks": 20, "title": "Look at a placed Trading Depot", "icon": "trading_floor:trading_depot" },
         { "type": "item", "item": "trading_floor:trading_depot" }
       ]
     },
@@ -479,17 +452,19 @@
       ]
     },
     {
-      "key": "settlement.thirty_five_citizens",
+      "key": "settlement.harbour",
       "age": 4,
       "size": "big",
-      "title": "Market town",
-      "goal": "grow the colony to 35 citizens.",
-      "howto": "Residences at level 4 and the Outpost research give more room. Keep the Chef's Kitchen and Dining Hall stocked, and recruit at the Tavern.",
+      "title": "The harbour",
+      "goal": "build a harbour: a Fisher's Hut at level 3 and 4 boats at the pier.",
+      "howto": "build the Fisher's Hut on the shore and upgrade it to level 3. Build a lit pier next to it and moor the boats there. Divers and the submarine crew start their trips from here.",
+      "note": "&7A public work for Live Wires: the seas open, and the town gets its waterfront.",
       "points": 40,
-      "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.twenty_five_citizens"],
+      "icon": "minecolonies:blockhutfisherman",
+      "deps": ["settlement.builder_3"],
       "tasks": [
-        { "type": "colony", "metric": "citizens", "value": 35, "title": "35 citizens", "icon": "minecolonies:blockhutcitizen" }
+        { "type": "colony", "metric": "building", "building": "fisherman", "value": 3, "title": "Fisher's Hut level 3", "icon": "minecolonies:blockhutfisherman" },
+        { "type": "item", "item": "minecraft:oak_boat", "count": 4 }
       ]
     },
     {
@@ -566,7 +541,7 @@
       "age": 5,
       "title": "Pizza night",
       "goal": "have a Bakery at level 4 and 4 Mushroom Pizzas.",
-      "howto": "upgrade the Bakery to level 4. Press R on the Mushroom Pizza to see its ingredients and stock them in the Warehouse. Take the pizzas from the baker's hut. Age 6 asks the server for 8.",
+      "howto": "upgrade the Bakery to level 4. Press R on the Mushroom Pizza to see its ingredients and stock them in the Warehouse. Take the pizzas from the baker's hut.",
       "points": 20,
       "icon": "minecolonies:mushroom_pizza",
       "deps": ["settlement.sugary_bread"],
@@ -610,7 +585,7 @@
       "howto": "Residences at level 5 and the Village research give more room. More people need more food: upgrade the Farm and add herders. Trains or packages can bring food from other bases to the Freight Depot.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.thirty_five_citizens"],
+      "deps": ["settlement.twenty_five_citizens"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 50, "title": "50 citizens", "icon": "minecolonies:blockhutcitizen" }
       ]
@@ -660,7 +635,7 @@
       "age": 6,
       "title": "Golden crust",
       "goal": "have a Bakery at level 5 and 8 Golden Bread.",
-      "howto": "upgrade the Bakery to level 5. Press R on the Golden Bread to see its ingredients and stock them in the Warehouse. Take the loaves from the baker's hut. Age 7 asks the server for 16.",
+      "howto": "upgrade the Bakery to level 5. Press R on the Golden Bread to see its ingredients and stock them in the Warehouse. Take the loaves from the baker's hut.",
       "points": 20,
       "icon": "minecolonies:golden_bread",
       "deps": ["settlement.mushroom_pizza"],
@@ -743,6 +718,37 @@
       "deps": ["settlement.diamond_storage"],
       "tasks": [
         { "type": "item", "item": "sophisticatedstorage:netherite_barrel" }
+      ]
+    },
+    {
+      "key": "settlement.open_nether",
+      "age": 6,
+      "optional": true,
+      "title": "Into the red",
+      "goal": "finish the researches More Scrolls and Open the Nether.",
+      "howto": "build an Enchanter's Tower at level 3. Research More Scrolls: 64 paper, 64 lapis and an Ancient Tome. Then research Open the Nether: 3 Gilded Blackstone.",
+      "note": "&7Optional: the Ancient Tome drops only from raiders that attack the colony, and Gilded Blackstone comes from bastions. Go as a group and leave fast.",
+      "points": 20,
+      "icon": "minecraft:gilded_blackstone",
+      "deps": ["settlement.hot_research"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:technology/morescrolls", "title": "Research More Scrolls", "icon": "minecolonies:ancienttome" },
+        { "type": "colony", "metric": "research", "research": "minecolonies:technology/opennether", "title": "Research Open the Nether", "icon": "minecraft:gilded_blackstone" }
+      ]
+    },
+    {
+      "key": "settlement.nether_mine",
+      "age": 6,
+      "optional": true,
+      "title": "Expedition company",
+      "goal": "build a Nether Mine.",
+      "howto": "craft the Nether Mine hut (planks, a Build Tool and obsidian) and build it. Its worker goes on trips to the Nether through the hut and brings back Nether goods. Send food and tools when the hut asks for them.",
+      "note": "&7Optional: it needs the Open the Nether research.",
+      "points": 20,
+      "icon": "minecolonies:blockhutnetherworker",
+      "deps": ["settlement.open_nether"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "netherworker", "value": 1, "title": "Nether Mine level 1", "icon": "minecolonies:blockhutnetherworker" }
       ]
     },
     {
@@ -831,7 +837,7 @@
       "size": "big",
       "title": "The bee yard",
       "goal": "craft a Modular Beehive core.",
-      "howto": "craft an Adult upgrade (craft a Child upgrade from a base, flowers and honeycomb blocks, then craft it again). Craft Scented Planks from wax, Honey Jelly and planks. Put the Simulator, the Adult upgrade, iron bars, an Advanced Beehive and Scented Planks together into the core. Build the hive around it as the core's page in JEI shows.",
+      "howto": "craft an Adult upgrade (a Child upgrade from a base, flowers and honeycomb blocks, crafted again). Craft Scented Planks from wax, Honey Jelly and planks. Combine the Simulator, the Adult upgrade, iron bars, an Advanced Beehive and Scented Planks into the core. EMI shows the hive shape.",
       "points": 40,
       "icon": "modularbees:modular_beehive_core",
       "deps": ["settlement.simulator"],
@@ -936,17 +942,19 @@
       ]
     },
     {
-      "key": "settlement.eighty_five_citizens",
+      "key": "settlement.landing_pad",
       "age": 8,
-      "size": "big",
-      "title": "Standing room only",
-      "goal": "grow the colony to 85 citizens.",
-      "howto": "build more Residences at level 5 and keep recruiting. A big town needs more food: add farms, herders and a second Dining Hall.",
-      "points": 40,
-      "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.seventy_five_citizens"],
+      "title": "Landing pad",
+      "goal": "build a landing pad for the End crews: 64 Smooth Stone Slabs, 16 Lanterns and a spare White Bed.",
+      "howto": "build a flat, lit pad near the stronghold portal or the station. Put the bed in a small hut at its edge. Crews sleep there before they jump into the End: if they die, they wake at that bed.",
+      "note": "&7The job for everyone who stays home on dragon night.",
+      "points": 20,
+      "icon": "minecraft:smooth_stone_slab",
+      "deps": [],
       "tasks": [
-        { "type": "colony", "metric": "citizens", "value": 85, "title": "85 citizens", "icon": "minecolonies:blockhutcitizen" }
+        { "type": "item", "item": "minecraft:smooth_stone_slab", "count": 64 },
+        { "type": "item", "item": "minecraft:lantern", "count": 16 },
+        { "type": "item", "item": "minecraft:white_bed" }
       ]
     },
     {
@@ -954,7 +962,7 @@
       "age": 9,
       "title": "Bread from the void",
       "goal": "have 8 Chorus Fruit Bread.",
-      "howto": "stock chorus fruit in the Warehouse. The baker bakes Chorus Bread after the Know the End research. Take it from the Bakery. Age 10 asks the server for 16.",
+      "howto": "stock chorus fruit in the Warehouse. The baker bakes Chorus Bread after the Know the End research. Take it from the Bakery.",
       "points": 20,
       "icon": "minecolonies:chorus_bread",
       "deps": ["settlement.know_the_end"],
@@ -965,9 +973,11 @@
     {
       "key": "settlement.home_scrolls",
       "age": 9,
+      "optional": true,
       "title": "Home by post",
       "goal": "have 4 Colony Teleport Scrolls and 1 Area Teleport Scroll.",
       "howto": "the Enchanter's Tower writes teleport scrolls (the area scroll needs level 2). Order them in the hut's crafting list and supply what its request asks for. Read a scroll to travel to the Town Hall; the area scroll takes friends next to you along.",
+      "note": "&7Optional: the Enchanter's Tower needs the More Scrolls research, which needs raid loot.",
       "points": 20,
       "icon": "minecolonies:scroll_tp",
       "deps": ["settlement.open_nether"],
@@ -981,7 +991,7 @@
       "age": 9,
       "title": "Here be dragons",
       "goal": "craft a Productivity Alpha upgrade.",
-      "howto": "Productivity Alpha needs Draconic Chunks: look up the Draconic Bee and the Draconic Chunk in JEI to see how the End gives them. Craft the upgrade from an Upgrade Base, a Honey Block, honeycomb blocks and 2 Draconic Chunks. Hives with it make more combs.",
+      "howto": "Productivity Alpha needs Draconic Chunks from Draconic Bees. EMI shows how they spawn from an obsidian nest in the End; it needs dragon's breath, found in ancient city chests or at the dragon fight. Craft the upgrade from an Upgrade Base, a Honey Block, honeycomb blocks and 2 Draconic Chunks.",
       "points": 20,
       "icon": "productivelib:upgrade_productivity",
       "deps": ["settlement.busy_bees"],
@@ -1019,13 +1029,15 @@
     {
       "key": "settlement.hundred_citizens",
       "age": 9,
+      "optional": true,
       "size": "big",
       "title": "One hundred voices",
       "goal": "grow the colony to 100 citizens.",
       "howto": "keep building Residences and recruiting. With teleport scrolls and flight, far farms and mines can feed the town. Check happiness in the Town Hall window.",
+      "note": "&7Optional: big towns grow slowly on a server that also runs ships and trains.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.eighty_five_citizens"],
+      "deps": ["settlement.seventy_five_citizens"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 100, "title": "100 citizens", "icon": "minecolonies:blockhutcitizen" }
       ]
@@ -1033,10 +1045,12 @@
     {
       "key": "settlement.station_fair",
       "age": 10,
+      "optional": true,
       "size": "big",
       "title": "The station fair",
       "goal": "lay out the fair: 4 each of six colony dishes and three Farmer's Delight feasts.",
       "howto": "the Bakery and the Chef's Kitchen cook the colony dishes; press R on each to stock the Warehouse with the ingredients. Players cook the feasts in Cooking Pots. Each task is done when one player holds the full amount. Then set up stalls at the station and invite everyone.",
+      "note": "&7Optional: a menu for visitors. The tour of Homecoming does not need it.",
       "points": 40,
       "icon": "minecolonies:golden_bread",
       "deps": ["settlement.server_feast", "settlement.chorus_bread"],
@@ -1087,12 +1101,13 @@
       "key": "settlement.open_house",
       "age": 10,
       "optional": true,
-      "title": "Open house",
-      "goal": "give the whole server a tour of the capital.",
-      "howto": "meet at the station, walk through every district, the bee yard and the factories, and end at the Town Hall. Take a screenshot together, then tick this off.",
+      "title": "Open house: the tour",
+      "goal": "give the whole server a tour of everything you built.",
+      "howto": "meet at the station. Visit every district, the bee yard, the factories, the portal hub and the trophy wall, and end at the Town Hall. Take a screenshot together, then tick this off.",
+      "note": "&7The common ending of the book: every path shows what it built.",
       "points": 10,
       "icon": "minecraft:bell",
-      "deps": ["settlement.station_fair"],
+      "deps": [],
       "tasks": [
         { "type": "checkmark", "title": "We gave the tour" }
       ]
@@ -1100,10 +1115,12 @@
     {
       "key": "settlement.grand_city",
       "age": 10,
+      "optional": true,
       "size": "big",
       "title": "The grand city",
       "goal": "grow the colony to 120 citizens.",
       "howto": "the last stretch: more Residences, more food, more happiness. Everyone on the server pitches in with one house each.",
+      "note": "&7Optional: the last stretch for a server that loves its town.",
       "points": 40,
       "icon": "minecolonies:blockhuttownhall",
       "deps": ["settlement.hundred_citizens"],

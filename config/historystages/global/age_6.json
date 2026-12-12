@@ -9,12 +9,11 @@
     { "id": "createthrusters:propulsion_upgrade_t3", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:propulsion_upgrade_t4", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"] },
-    { "id": "create_sa:grapplin_whisk", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecolonies:blockhutnetherworker", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:brass_affix_template", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:crystal_affix_template", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:apotheotic_affix_template", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:blaze_composer", "unlock_actions": ["pickup", "loot"] },
-    { "id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedbackpacks:netherite_backpack", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedstorage:netherite_chest", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedstorage:netherite_barrel", "unlock_actions": ["pickup", "loot"] },
@@ -36,8 +35,12 @@
     { "id": "ars_elemancy:cinder_focus", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_elemancy:silt_focus", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_elemancy:tempest_focus", "unlock_actions": ["pickup", "loot"] },
-    { "id": "ars_nouveau:caster_tome", "unlock_actions": ["pickup", "loot"] },
-    { "id": "ars_elemental:air_caster_tome", "unlock_actions": ["pickup", "loot"] }
+    { "id": "ars_elemancy:lava_essence", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:vapor_essence", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:mire_essence", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:cinder_essence", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:silt_essence", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:tempest_essence", "unlock_actions": ["pickup", "loot"] }
   ],
   "recipes": [
     "gateways:hellish_fortress",

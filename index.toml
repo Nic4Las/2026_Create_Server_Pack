@@ -6,23 +6,23 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "d06eb504ccf5d939404017df9bb9eb5ca8c3954cef615a07cac6194ea85942e8"
+hash = "6f8ffc9adcd99515a259cb31bbc8d17e62cd957649472f72dbe8a7d121a40efa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
-hash = "595f98bd32fb542dd4e764f930474740b4a39a561d463714b92a6ba7f337548c"
+hash = "6d3776e13ec6f25041143378f9de496c94a0721ae9a169adbbaf6664468b1c6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "cb00d46de0146150988dcacd74793876861056ed48521a68552506d8b37c0f6d"
+hash = "e5f6f4cd224545bbc45684d3ae3c5137ed3a2e2b1ab1d277c4dfeef2b4451936"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
-hash = "15d89938d84b2a4355e91e04ef6bea438b3212e606c32d210b56b5c3a0856756"
+hash = "f1771d4dc1f47b02b3893d23ac420987bcc1ed1a37a43ef40d09c942634e453d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech.snbt"
-hash = "4bad610b266a3cf23e20c80819b5a9d55b964f7b942449678159d992aa240e97"
+hash = "5d7c053d48cb0760dabdb493b1fcf54e974d311636e5b93ce3189e7259acd9ae"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,11 +30,11 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c711c80aa4088453f9d9b17bb8402ef051841ae326a5f8443fc0274fd60457f2"
+hash = "c6431d12760c9382a51cd60ff0fde43c2fe11877055dbba5706948c5accfdf97"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
-hash = "63903bc2f465b36a2ef6e5d2856f10087a07ead39ec984a033b4fe11def0e6c0"
+hash = "d164f9698d20b3e57fc1da194c0f367715de20580bb13f60746f7154fea96a0e"
 
 [[files]]
 file = "config/historystages/global/age_2.json"
@@ -42,39 +42,39 @@ hash = "191b386513dfe3beaba9d4b2976210260da89381ac584e60f41ce21bfd4613f0"
 
 [[files]]
 file = "config/historystages/global/age_3.json"
-hash = "8194d66206eb0d84fb4134f4a24bb7b48b46e2dda6178f7ab6221a4cb44be541"
+hash = "3dcfc1adb6b87d2f7e5eaa81fd1fe03837dbb08dc5b37d33727b2d01d4e575a1"
 
 [[files]]
 file = "config/historystages/global/age_4.json"
-hash = "30c050a3cd7b6ac01206d63d4bfa9a3beef6b90afb04c71f1711f8f9e5689721"
+hash = "fabf62a494ea0efc63736ae9c854dcd655317da09ddcc05c991415a05f06f1a6"
 
 [[files]]
 file = "config/historystages/global/age_5.json"
-hash = "0420cf98c0b957c031c0e9900702467c1178bd1fba1d953436f04f9314589569"
+hash = "b3865fdc052c9b7cafa6fee73dc22f9705cd2428c4b0ab170ca47bc84cf54d62"
 
 [[files]]
 file = "config/historystages/global/age_6.json"
-hash = "0a4c2f554ca749eff09747602033cb13b1b1d3db52c001c4fe68285a3d9df063"
+hash = "b4a7a7869630510dc15a141478297caee80ac8e6f8c099c924f4927d23f5f3ac"
 
 [[files]]
 file = "config/historystages/global/age_7.json"
-hash = "75432d1f56e32d1a468d11edb179fe1ca65f7b59927bb79b297345017d8a3ffd"
+hash = "427661b44d8eac39a462a9e82d6cd687b46706393aadaa9ca7c0b042b99e803a"
 
 [[files]]
 file = "config/historystages/global/age_8.json"
-hash = "b413506da91311683ba0c93dae94ac478744b3ebc7e36fc46cadcacb1bbca12d"
+hash = "dc2c78e891a4adcd510fc32dc25a6dfbd75cb0c955ab9e252cea10680c4d93eb"
 
 [[files]]
 file = "config/historystages/global/age_9.json"
-hash = "094038b26437addc087758df6eb343935218c67598dda1d5e272172fdcabf2a1"
+hash = "26a6ce1290971270100cb6c7d35931485a1c43151f0190352a6df784b2674a61"
 
 [[files]]
 file = "config/historystages/global/age_end.json"
-hash = "2f7a6c2a7efc284ac8abf90527088b4db57f2c73703e8f01f0e0f212cd1335fc"
+hash = "6f24b294dbb1d9b8e59a382c805c065d96be83050df63a1cae11df4fd8228429"
 
 [[files]]
 file = "kubejs/config/shared_ages.json"
-hash = "5543e78d2758dbf62285c56bb71825ef327d9b030f6201593150f545efebeee8"
+hash = "7f06c5d22b838738fbf9e89a7b5a4707d8fc5dfc3c63be8e126698cb9da5c564"
 
 [[files]]
 file = "kubejs/data/shared_ages/tags/worldgen/structure/camps.json"
@@ -155,6 +155,10 @@ hash = "b5ec8e4c274e2ef364b6247a3eefe443321647561cfeef46d5915a0b008067ca"
 [[files]]
 file = "kubejs/data/shared_ages/tags/worldgen/structure/wda_small.json"
 hash = "3062031af2246eb022005608479b591f3ff35b9db26ba71b3e70058ddb230f8f"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/witch_huts.json"
+hash = "a878f167679dd04bc6dc4e96620b715d4550f88397cf8a161d89c68d30065868"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages.js"

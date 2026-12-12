@@ -8,12 +8,12 @@
 	order_index: 4
 	quest_links: [
 		{ id: "06E1000000000439", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: -3.0d, y: 0.0d }
-		{ id: "06E100000000043A", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 9.5d }
-		{ id: "06E100000000043B", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: -3.0d, y: 17.0d }
-		{ id: "06E100000000043C", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: -3.0d, y: 24.5d }
-		{ id: "06E100000000043D", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: -3.0d, y: 34.0d }
-		{ id: "06E100000000043E", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: -3.0d, y: 41.5d }
-		{ id: "06E100000000043F", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: -3.0d, y: 49.0d }
+		{ id: "06E100000000043A", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 7.5d }
+		{ id: "06E100000000043B", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: -3.0d, y: 15.0d }
+		{ id: "06E100000000043C", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: -3.0d, y: 22.5d }
+		{ id: "06E100000000043D", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: -3.0d, y: 32.0d }
+		{ id: "06E100000000043E", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: -3.0d, y: 39.5d }
+		{ id: "06E100000000043F", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: -3.0d, y: 47.0d }
 		{ id: "06E1000000000440", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: -3.0d, y: 54.5d }
 		{ id: "06E1000000000441", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: -3.0d, y: 62.0d }
 		{ id: "06E1000000000442", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: -3.0d, y: 69.5d }
@@ -21,26 +21,26 @@
 	quests: [
 		{
 			dependencies: ["06E0000000000001"]
-			icon: { id: "ars_nouveau:novice_spell_book" }
-			id: "06E100000000018C"
+			icon: { id: "ars_nouveau:imbuement_chamber" }
+			id: "06E100000000018D"
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
-				{ id: "06E1000000000443", item: { count: 1, id: "ars_nouveau:worn_notebook" }, type: "item" }
-				{ id: "06E1000000000444", item: { count: 1, id: "ars_nouveau:novice_spell_book" }, type: "item" }
+				{ id: "06E1000000000445", item: { count: 1, id: "ars_nouveau:imbuement_chamber" }, type: "item" }
+				{ id: "06E1000000000446", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 4L, type: "item" }
 			]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["06E0000000000001"]
-			icon: { id: "ars_nouveau:imbuement_chamber" }
-			id: "06E100000000018D"
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			id: "06E100000000018C"
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
-				{ id: "06E1000000000445", item: { count: 1, id: "ars_nouveau:imbuement_chamber" }, type: "item" }
-				{ id: "06E1000000000446", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 4L, type: "item" }
+				{ id: "06E1000000000443", item: { count: 1, id: "ars_nouveau:worn_notebook" }, type: "item" }
+				{ id: "06E1000000000444", item: { count: 1, id: "ars_nouveau:novice_spell_book" }, type: "item" }
 			]
 			x: 0.0d
 			y: 2.0d
@@ -54,7 +54,7 @@
 				{ id: "06E1000000000447", item: { count: 1, id: "ars_nouveau:source_jar" }, count: 2L, type: "item" }
 			]
 			x: 2.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000018C"]
@@ -66,7 +66,7 @@
 				{ id: "06E1000000000449", item: { count: 1, id: "ars_nouveau:glyph_light" }, type: "item" }
 			]
 			x: 2.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000018E"]
@@ -76,10 +76,10 @@
 			tasks: [
 				{ id: "06E100000000044A", item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }, type: "item" }
 				{ id: "06E100000000044B", item: { count: 1, id: "ars_nouveau:arcane_core" }, type: "item" }
-				{ id: "06E100000000044C", item: { count: 1, id: "ars_nouveau:arcane_pedestal" }, count: 2L, type: "item" }
+				{ id: "06E100000000044C", item: { count: 1, id: "ars_nouveau:arcane_pedestal" }, count: 3L, type: "item" }
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000190"]
@@ -94,7 +94,7 @@
 				{ id: "06E1000000000451", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, type: "item" }
 			]
 			x: 6.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000018E"]
@@ -110,7 +110,7 @@
 				{ id: "06E1000000000455", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 16L, type: "item" }
 			]
 			x: 4.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E0000000000001"]
@@ -121,7 +121,7 @@
 				{ id: "06E1000000000456", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:30ench", criterion: "", type: "advancement" }
 			]
 			x: 0.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E100000000018C"]
@@ -132,7 +132,7 @@
 				{ id: "06E1000000000457", item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }, type: "item" }
 			]
 			x: 0.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E1000000000193"]
@@ -143,7 +143,7 @@
 				{ id: "06E1000000000458", item: { count: 1, id: "apothic_enchanting:hellshelf" }, type: "item" }
 			]
 			x: 0.0d
-			y: 9.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["06E1000000000195"]
@@ -153,10 +153,10 @@
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
-				{ id: "06E1000000000459", item: { count: 1, id: "apothic_enchanting:hellshelf" }, count: 8L, type: "item" }
+				{ id: "06E1000000000459", item: { count: 1, id: "apothic_enchanting:hellshelf" }, count: 4L, type: "item" }
 			]
 			x: 2.0d
-			y: 9.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E1000000000190"]
@@ -167,7 +167,7 @@
 				{ id: "06E100000000045A", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }
 			]
 			x: 2.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E1000000000190"]
@@ -179,7 +179,7 @@
 				{ id: "06E100000000045C", item: { count: 1, id: "ars_nouveau:arcanist_robes" }, type: "item" }
 			]
 			x: 0.0d
-			y: 11.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["06E1000000000198"]
@@ -191,7 +191,7 @@
 				{ id: "06E100000000045E", icon: { id: "ars_nouveau:familiar_starbuncle" }, advancement: "ars_nouveau:familiar", criterion: "", type: "advancement" }
 			]
 			x: 2.0d
-			y: 11.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E1000000000191"]
@@ -203,7 +203,7 @@
 				{ id: "06E1000000000460", item: { count: 1, id: "ars_nouveau:wixie_charm" }, type: "item" }
 			]
 			x: 4.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["06E0000000000002" "06E1000000000191"]
@@ -214,7 +214,7 @@
 				{ id: "06E1000000000461", item: { count: 1, id: "ars_elemental:lesser_fire_focus" }, type: "item" }
 			]
 			x: 6.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000190"]
@@ -225,7 +225,7 @@
 				{ id: "06E1000000000462", item: { count: 1, id: "ars_technica:calibrated_precision_mechanism" }, type: "item" }
 			]
 			x: 0.0d
-			y: 17.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["06E100000000019C"]
@@ -236,7 +236,7 @@
 				{ id: "06E1000000000463", item: { count: 1, id: "ars_technica:source_motor" }, type: "item" }
 			]
 			x: 2.0d
-			y: 17.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000197"]
@@ -247,7 +247,7 @@
 				{ id: "06E1000000000464", item: { count: 1, id: "ars_creo:starbuncle_wheel" }, type: "item" }
 			]
 			x: 0.0d
-			y: 19.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000194"]
@@ -258,7 +258,7 @@
 				{ id: "06E1000000000465", item: { count: 1, id: "ars_technica:glyph_press" }, type: "item" }
 			]
 			x: 2.0d
-			y: 19.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000197"]
@@ -268,24 +268,26 @@
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
-				{ id: "06E1000000000466", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, count: 4L, type: "item" }
+				{ id: "06E1000000000466", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }
 				{ id: "06E1000000000467", item: { count: 1, id: "ars_nouveau:dominion_wand" }, type: "item" }
 				{ id: "06E1000000000468", item: { count: 1, id: "ars_nouveau:allow_scroll" }, count: 4L, type: "item" }
+				{ id: "06E10000000004F8", icon: { id: "ars_nouveau:starbuncle_charm" }, observation_type: "entity_type", timer: 40L, to_observe: "ars_nouveau:starbuncle", type: "observation" }
 			]
 			x: 4.0d
-			y: 19.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000190"]
 			icon: { id: "ars_nouveau:drygmy_charm" }
 			id: "06E10000000001A1"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E1000000000469", item: { count: 1, id: "ars_nouveau:drygmy_charm" }, type: "item" }
 				{ id: "06E100000000046A", item: { count: 1, id: "ars_nouveau:mob_jar" }, type: "item" }
 			]
 			x: 6.0d
-			y: 19.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000199"]
@@ -297,7 +299,7 @@
 				{ id: "06E100000000046C", item: { count: 1, id: "ars_nouveau:bookwyrm_charm" }, type: "item" }
 			]
 			x: 0.0d
-			y: 21.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["06E1000000000126" "06E1000000000199"]
@@ -309,7 +311,7 @@
 				{ id: "06E100000000046E", item: { count: 1, id: "ars_additions:ritual_locate_structure" }, type: "item" }
 			]
 			x: 2.0d
-			y: 21.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E1000000000196"]
@@ -320,7 +322,7 @@
 				{ id: "06E100000000046F", item: { count: 1, id: "apothic_enchanting:infused_hellshelf" }, type: "item" }
 			]
 			x: 0.0d
-			y: 24.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E1000000000193"]
@@ -332,7 +334,7 @@
 				{ id: "06E1000000000471", item: { count: 1, id: "apothic_enchanting:infused_seashelf" }, type: "item" }
 			]
 			x: 0.0d
-			y: 26.5d
+			y: 24.5d
 		}
 		{
 			dependencies: ["06E10000000001A4" "06E10000000001A5"]
@@ -345,7 +347,7 @@
 				{ id: "06E1000000000472", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:60ench", criterion: "", type: "advancement" }
 			]
 			x: 2.0d
-			y: 24.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E10000000001A0"]
@@ -357,7 +359,7 @@
 				{ id: "06E1000000000474", item: { count: 1, id: "starbunclemania:star_bucket" }, type: "item" }
 			]
 			x: 0.0d
-			y: 28.5d
+			y: 26.5d
 		}
 		{
 			dependencies: ["06E10000000001A7" "06E1000000000192"]
@@ -369,7 +371,7 @@
 				{ id: "06E1000000000476", item: { count: 1, id: "starbunclemania:fluid_sourcelink" }, type: "item" }
 			]
 			x: 2.0d
-			y: 28.5d
+			y: 26.5d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E100000000019A"]
@@ -380,19 +382,20 @@
 				{ id: "06E1000000000477", icon: { id: "ars_nouveau:wixie_charm" }, advancement: "ars_nouveau:wixie_cook", criterion: "", type: "advancement" }
 			]
 			x: 0.0d
-			y: 30.5d
+			y: 28.5d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E1000000000191"]
 			icon: { id: "ars_nouveau:glyph_leap" }
 			id: "06E10000000001AA"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E1000000000478", item: { count: 1, id: "ars_nouveau:glyph_leap" }, type: "item" }
 				{ id: "06E1000000000479", item: { count: 1, id: "ars_nouveau:glyph_launch" }, type: "item" }
 			]
 			x: 2.0d
-			y: 30.5d
+			y: 28.5d
 		}
 		{
 			dependencies: ["06E1000000000127" "06E1000000000194"]
@@ -403,31 +406,7 @@
 				{ id: "06E100000000047A", item: { count: 1, id: "ars_nouveau:glyph_ender_inventory" }, type: "item" }
 			]
 			x: 4.0d
-			y: 30.5d
-		}
-		{
-			dependencies: ["06E1000000000128" "06E10000000001A6"]
-			icon: { id: "apothic_enchanting:deepshelf" }
-			id: "06E10000000001AC"
-			tags: ["ages_points" "path=magic" "points=20"]
-			tasks: [
-				{ id: "06E100000000047B", item: { count: 1, id: "apothic_enchanting:deepshelf" }, type: "item" }
-			]
-			x: 0.0d
-			y: 34.0d
-		}
-		{
-			dependencies: ["06E10000000001AC"]
-			icon: { id: "apothic_enchanting:deepshelf" }
-			id: "06E10000000001AD"
-			shape: "gear"
-			size: 1.5d
-			tags: ["ages_points" "path=magic" "points=40"]
-			tasks: [
-				{ id: "06E100000000047C", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:80ench", criterion: "", type: "advancement" }
-			]
-			x: 2.0d
-			y: 34.0d
+			y: 28.5d
 		}
 		{
 			dependencies: ["06E1000000000128" "06E10000000001A6"]
@@ -438,31 +417,45 @@
 				{ id: "06E100000000047D", item: { count: 1, id: "apothic_enchanting:library" }, type: "item" }
 			]
 			x: 0.0d
-			y: 38.0d
+			y: 34.0d
 		}
 		{
-			dependencies: ["06E1000000000128"]
-			icon: { id: "create_enchantment_industry:blaze_enchanter" }
-			id: "06E10000000001AF"
-			tags: ["ages_points" "path=magic" "points=20"]
+			dependencies: ["06E1000000000128" "06E1000000000190"]
+			icon: { id: "ars_nouveau:basic_spell_turret" }
+			id: "06E10000000004C2"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
-				{ id: "06E100000000047E", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }
-				{ id: "06E100000000047F", icon: { id: "create_enchantment_industry:blaze_enchanter" }, advancement: "create_enchantment_industry:blazing_enchantment", criterion: "", type: "advancement" }
+				{ id: "06E10000000004F9", item: { count: 1, id: "ars_nouveau:basic_spell_turret" }, count: 4L, type: "item" }
+				{ id: "06E10000000004FA", item: { count: 1, id: "ars_nouveau:timer_spell_turret" }, type: "item" }
+				{ id: "06E10000000004FB", icon: { id: "ars_nouveau:timer_spell_turret" }, observation_type: "block", timer: 20L, to_observe: "ars_nouveau:timer_spell_turret", type: "observation" }
 			]
 			x: 2.0d
-			y: 38.0d
+			y: 34.0d
 		}
 		{
-			dependencies: ["06E1000000000128"]
-			icon: { id: "create_enchantment_industry:mechanical_grindstone" }
-			id: "06E10000000001B0"
+			dependencies: ["06E1000000000128" "06E1000000000194"]
+			icon: { id: "ars_nouveau:glyph_crush" }
+			id: "06E10000000004C3"
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
-				{ id: "06E1000000000480", icon: { id: "create_enchantment_industry:experience_hatch" }, advancement: "create_enchantment_industry:spirit_taking", criterion: "", type: "advancement" }
-				{ id: "06E1000000000481", icon: { id: "create_enchantment_industry:mechanical_grindstone" }, advancement: "create_enchantment_industry:gone_with_the_foil", criterion: "", type: "advancement" }
+				{ id: "06E10000000004FC", item: { count: 1, id: "ars_nouveau:glyph_crush" }, type: "item" }
+				{ id: "06E10000000004FD", item: { count: 1, id: "ars_nouveau:glyph_smelt" }, type: "item" }
 			]
 			x: 4.0d
-			y: 38.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["06E1000000000128" "06E10000000001A2"]
+			icon: { id: "ars_nouveau:amethyst_golem_charm" }
+			id: "06E10000000001BD"
+			tags: ["ages_points" "path=magic" "points=20"]
+			tasks: [
+				{ id: "06E100000000049C", item: { count: 1, id: "ars_nouveau:amethyst_golem_charm" }, type: "item" }
+			]
+			x: 6.0d
+			y: 34.0d
 		}
 		{
 			dependencies: ["06E1000000000128" "06E1000000000190"]
@@ -474,8 +467,8 @@
 				{ id: "06E1000000000483", item: { count: 1, id: "ars_additions:water_breathing_charm" }, type: "item" }
 				{ id: "06E1000000000484", item: { count: 1, id: "ars_additions:fire_resistance_charm" }, type: "item" }
 			]
-			x: 6.0d
-			y: 38.0d
+			x: 0.0d
+			y: 36.0d
 		}
 		{
 			dependencies: ["06E1000000000128" "06E1000000000199"]
@@ -487,7 +480,7 @@
 				{ id: "06E1000000000485", item: { count: 1, id: "ars_nouveau:wilden_tribute" }, type: "item" }
 			]
 			x: 0.0d
-			y: 36.0d
+			y: 32.0d
 		}
 		{
 			dependencies: ["06E10000000001B2" "06E100000000019B"]
@@ -500,7 +493,7 @@
 				{ id: "06E1000000000487", item: { count: 1, id: "ars_elemental:fire_focus" }, type: "item" }
 			]
 			x: 2.0d
-			y: 36.0d
+			y: 32.0d
 		}
 		{
 			dependencies: ["06E1000000000129" "06E100000000019B"]
@@ -513,10 +506,9 @@
 				{ id: "06E1000000000488", item: { count: 1, id: "ars_elemental:lesser_fire_focus" }, type: "item" }
 				{ id: "06E1000000000489", item: { count: 1, id: "ars_elemental:lesser_water_focus" }, type: "item" }
 				{ id: "06E100000000048A", item: { count: 1, id: "ars_elemental:lesser_earth_focus" }, type: "item" }
-				{ id: "06E100000000048B", item: { count: 1, id: "ars_elemental:lesser_air_focus" }, type: "item" }
 			]
 			x: 0.0d
-			y: 43.5d
+			y: 41.5d
 		}
 		{
 			dependencies: ["06E1000000000129" "06E1000000000191"]
@@ -529,30 +521,19 @@
 				{ id: "06E100000000048E", item: { count: 1, id: "ars_elemancy:mire_essence" }, type: "item" }
 			]
 			x: 0.0d
-			y: 41.5d
+			y: 39.5d
 		}
 		{
-			dependencies: ["06E1000000000129" "06E10000000001AF"]
-			icon: { id: "create_enchantment_industry:brass_bookshelf" }
-			id: "06E10000000001B6"
+			dependencies: ["06E1000000000129" "06E10000000004C2"]
+			icon: { id: "ars_nouveau:enchanters_mirror" }
+			id: "06E10000000004C4"
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
-				{ id: "06E100000000048F", item: { count: 1, id: "create_enchantment_industry:brass_bookshelf" }, type: "item" }
+				{ id: "06E10000000004FE", item: { count: 1, id: "ars_nouveau:enchanters_mirror" }, type: "item" }
+				{ id: "06E10000000004FF", item: { count: 1, id: "ars_nouveau:spell_prism" }, type: "item" }
 			]
 			x: 2.0d
-			y: 43.5d
-		}
-		{
-			dependencies: ["06E1000000000129" "06E10000000001AF"]
-			icon: { id: "create_enchantment_industry:blaze_forger" }
-			id: "06E10000000001B7"
-			tags: ["ages_points" "path=magic" "points=20"]
-			tasks: [
-				{ id: "06E1000000000490", item: { count: 1, id: "create_enchantment_industry:blaze_forger" }, type: "item" }
-				{ id: "06E1000000000491", icon: { id: "create_enchantment_industry:enchanting_template" }, advancement: "create_enchantment_industry:sigil_casting", criterion: "", type: "advancement" }
-			]
-			x: 4.0d
-			y: 43.5d
+			y: 41.5d
 		}
 		{
 			dependencies: ["06E1000000000129" "06E1000000000194"]
@@ -562,8 +543,8 @@
 			tasks: [
 				{ id: "06E1000000000492", item: { count: 1, id: "ars_zero:mage_spell_staff" }, type: "item" }
 			]
-			x: 6.0d
-			y: 43.5d
+			x: 4.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["06E1000000000129" "06E1000000000190"]
@@ -573,8 +554,8 @@
 			tasks: [
 				{ id: "06E1000000000493", item: { count: 1, id: "not_enough_glyphs:spell_binder" }, type: "item" }
 			]
-			x: 0.0d
-			y: 45.5d
+			x: 6.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["06E1000000000129" "06E1000000000194" "06E10000000001B2"]
@@ -586,8 +567,8 @@
 				{ id: "06E1000000000494", item: { count: 1, id: "ars_nouveau:archmage_spell_book" }, type: "item" }
 				{ id: "06E1000000000495", item: { count: 1, id: "ars_nouveau:glyph_blink" }, type: "item" }
 			]
-			x: 2.0d
-			y: 45.5d
+			x: 0.0d
+			y: 43.5d
 		}
 		{
 			dependencies: ["06E10000000001B3" "06E10000000001B5"]
@@ -599,10 +580,10 @@
 				{ id: "06E1000000000496", item: { count: 1, id: "ars_elemancy:lava_focus" }, type: "item" }
 			]
 			x: 2.0d
-			y: 41.5d
+			y: 39.5d
 		}
 		{
-			dependencies: ["06E100000000012A" "06E1000000000199"]
+			dependencies: ["06E100000000012A"]
 			icon: { id: "ars_nouveau:ritual_sunrise" }
 			id: "06E10000000001BC"
 			shape: "gear"
@@ -619,17 +600,6 @@
 			y: 49.0d
 		}
 		{
-			dependencies: ["06E100000000012A" "06E10000000001A2"]
-			icon: { id: "ars_nouveau:amethyst_golem_charm" }
-			id: "06E10000000001BD"
-			tags: ["ages_points" "path=magic" "points=20"]
-			tasks: [
-				{ id: "06E100000000049C", item: { count: 1, id: "ars_nouveau:amethyst_golem_charm" }, type: "item" }
-			]
-			x: 2.0d
-			y: 49.0d
-		}
-		{
 			dependencies: ["06E100000000012A" "06E1000000000199"]
 			icon: { id: "ars_elemental:firenando_charm" }
 			id: "06E10000000001BE"
@@ -638,7 +608,7 @@
 				{ id: "06E100000000049D", item: { count: 1, id: "ars_elemental:firenando_charm" }, type: "item" }
 				{ id: "06E100000000049E", item: { count: 1, id: "ars_elemental:firenando_familiar" }, type: "item" }
 			]
-			x: 4.0d
+			x: 2.0d
 			y: 49.0d
 		}
 		{
@@ -651,7 +621,7 @@
 				{ id: "06E10000000004A0", item: { count: 1, id: "ars_nouveau:potion_jar" }, count: 2L, type: "item" }
 				{ id: "06E10000000004A1", item: { count: 1, id: "ars_nouveau:alchemical_sourcelink" }, type: "item" }
 			]
-			x: 6.0d
+			x: 4.0d
 			y: 49.0d
 		}
 		{
@@ -663,8 +633,8 @@
 				{ id: "06E10000000004A2", item: { count: 1, id: "ars_nouveau:amulet_of_mana_boost" }, type: "item" }
 				{ id: "06E10000000004A3", item: { count: 1, id: "ars_nouveau:amulet_of_mana_regen" }, type: "item" }
 			]
-			x: 0.0d
-			y: 51.0d
+			x: 6.0d
+			y: 49.0d
 		}
 		{
 			dependencies: ["06E100000000012A" "06E1000000000194"]
@@ -675,7 +645,7 @@
 				{ id: "06E10000000004A4", item: { count: 1, id: "ars_controle:glyph_filter_not" }, type: "item" }
 				{ id: "06E10000000004A5", item: { count: 1, id: "ars_controle:glyph_precise_delay" }, type: "item" }
 			]
-			x: 2.0d
+			x: 0.0d
 			y: 51.0d
 		}
 		{
@@ -687,7 +657,7 @@
 			tasks: [
 				{ id: "06E10000000004A6", item: { count: 1, id: "ars_additions:source_spawner" }, type: "item" }
 			]
-			x: 4.0d
+			x: 2.0d
 			y: 51.0d
 		}
 		{
@@ -699,8 +669,32 @@
 			tasks: [
 				{ id: "06E10000000004A7", item: { count: 1, id: "ars_additions:ritual_chunk_loading" }, type: "item" }
 			]
-			x: 6.0d
+			x: 4.0d
 			y: 51.0d
+		}
+		{
+			dependencies: ["06E100000000012A" "06E10000000001A6"]
+			icon: { id: "apothic_enchanting:deepshelf" }
+			id: "06E10000000001AC"
+			tags: ["ages_points" "path=magic" "points=20"]
+			tasks: [
+				{ id: "06E100000000047B", item: { count: 1, id: "apothic_enchanting:deepshelf" }, type: "item" }
+			]
+			x: 0.0d
+			y: 47.0d
+		}
+		{
+			dependencies: ["06E10000000001AC"]
+			icon: { id: "apothic_enchanting:deepshelf" }
+			id: "06E10000000001AD"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=magic" "points=40"]
+			tasks: [
+				{ id: "06E100000000047C", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:80ench", criterion: "", type: "advancement" }
+			]
+			x: 2.0d
+			y: 47.0d
 		}
 		{
 			dependencies: ["06E100000000012B" "06E1000000000192"]
@@ -717,13 +711,12 @@
 			dependencies: ["06E100000000012B" "06E1000000000192"]
 			icon: { id: "ars_nouveau:relay_warp" }
 			id: "06E10000000001C5"
-			tags: ["ages_points" "path=magic" "points=20"]
+			tags: ["ages_points" "path=magic" "points=10"]
 			tasks: [
 				{ id: "06E10000000004A9", item: { count: 1, id: "ars_nouveau:relay_warp" }, type: "item" }
-				{ id: "06E10000000004AA", item: { count: 1, id: "ars_elemental:air_relay" }, type: "item" }
 			]
 			x: 0.0d
-			y: 56.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["06E10000000001C4"]
@@ -749,7 +742,7 @@
 				{ id: "06E10000000004AE", item: { count: 1, id: "ars_controle:scryers_linkage" }, type: "item" }
 			]
 			x: 2.0d
-			y: 56.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["06E100000000012B" "06E100000000019B"]
@@ -761,7 +754,7 @@
 				{ id: "06E10000000004B0", item: { count: 1, id: "ars_elemental:fire_bangle" }, type: "item" }
 			]
 			x: 4.0d
-			y: 56.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["06E100000000012B" "06E10000000001B1"]
@@ -772,7 +765,7 @@
 				{ id: "06E10000000004B1", item: { count: 1, id: "ars_additions:ender_mask_charm" }, type: "item" }
 			]
 			x: 6.0d
-			y: 56.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["06E100000000012B" "06E10000000001AD"]
@@ -784,7 +777,19 @@
 				{ id: "06E10000000004B2", item: { count: 1, id: "apothic_enchanting:endshelf" }, type: "item" }
 			]
 			x: 0.0d
-			y: 58.5d
+			y: 56.5d
+		}
+		{
+			dependencies: ["06E10000000001CA"]
+			icon: { id: "create_enchantment_industry:brass_bookshelf" }
+			id: "06E10000000001B6"
+			optional: true
+			tags: ["ages_points" "path=magic" "points=20"]
+			tasks: [
+				{ id: "06E100000000048F", item: { count: 1, id: "create_enchantment_industry:brass_bookshelf" }, type: "item" }
+			]
+			x: 2.0d
+			y: 56.5d
 		}
 		{
 			dependencies: ["06E100000000012C"]
@@ -826,6 +831,7 @@
 			dependencies: ["06E100000000012C" "06E1000000000199"]
 			icon: { id: "ars_nouveau:ritual_flight" }
 			id: "06E10000000001CE"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E10000000004B7", item: { count: 1, id: "ars_nouveau:ritual_flight" }, type: "item" }
@@ -837,6 +843,7 @@
 			dependencies: ["06E100000000012C" "06E10000000001AA"]
 			icon: { id: "ars_nouveau:jump_ring" }
 			id: "06E10000000001CF"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E10000000004B8", item: { count: 1, id: "ars_nouveau:jump_ring" }, type: "item" }
@@ -848,6 +855,7 @@
 			dependencies: ["06E10000000001CC" "06E10000000001A1"]
 			icon: { id: "ars_nouveau:planarium" }
 			id: "06E10000000001D0"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E10000000004B9", item: { count: 1, id: "ars_nouveau:planarium" }, type: "item" }
@@ -868,9 +876,10 @@
 			y: 66.0d
 		}
 		{
-			dependencies: ["06E100000000012D" "06E10000000001AD" "06E10000000001B6"]
+			dependencies: ["06E100000000012D" "06E10000000001AD" "06E10000000001CA"]
 			icon: { id: "create_enchantment_industry:brass_bookshelf" }
 			id: "06E10000000001D2"
+			optional: true
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=40"]
@@ -884,6 +893,7 @@
 			dependencies: ["06E10000000001D2" "06E10000000001AE"]
 			icon: { id: "apothic_enchanting:ender_library" }
 			id: "06E10000000001D3"
+			optional: true
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E10000000004BC", item: { count: 1, id: "apothic_enchanting:ender_library" }, type: "item" }
@@ -914,14 +924,16 @@
 			y: 71.5d
 		}
 		{
-			dependencies: ["06E100000000012D" "06E10000000001C6"]
-			icon: { id: "ars_nouveau:source_gem_block" }
-			id: "06E10000000001D6"
+			dependencies: ["06E100000000012D" "06E10000000001CD" "06E10000000001CC"]
+			icon: { id: "ars_nouveau:sourcestone" }
+			id: "06E10000000004C5"
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
-				{ id: "06E10000000004BF", item: { count: 1, id: "ars_nouveau:source_gem_block" }, count: 32L, type: "item" }
+				{ id: "06E1000000000500", item: { count: 1, id: "ars_controle:scroll_holder" }, count: 4L, type: "item" }
+				{ id: "06E1000000000501", item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }, count: 4L, type: "item" }
+				{ id: "06E1000000000502", icon: { id: "ars_nouveau:warp_scroll" }, observation_type: "block", timer: 20L, to_observe: "ars_nouveau:portal", type: "observation" }
 			]
 			x: 4.0d
 			y: 71.5d

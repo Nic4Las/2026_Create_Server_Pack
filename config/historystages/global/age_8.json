@@ -8,6 +8,7 @@
     { "id": "aeronautics:pearlescent_levitite", "unlock_actions": ["pickup", "loot"] },
     { "id": "aeronautics:levitite_blend_bucket", "unlock_actions": ["pickup", "loot"] },
     { "id": "apothic_enchanting:endshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_additions:ender_source_jar", "unlock_actions": ["pickup", "loot"] }
   ],
   "recipes": [

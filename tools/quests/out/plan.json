@@ -67,11 +67,16 @@
       },
       "id": "06E0000000000001",
       "description": [
-        "The server moves through the Ages &etogether&r.",
+        "The server moves through the Ages &etogether&r. We share &eone book&r: a tick means someone on the server did that quest. You can still open it and follow the steps.",
         "",
-        "Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r to the whole server. Points are paid &eonce for the whole server&r, by the first team that finishes a quest. Other teams still complete it in their book.",
+        "Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r. Points are paid once, for the whole server.",
         "",
-        "When all goals of the next Age are met, its content opens for &eeveryone&r.",
+        "Pin the Age 2 quest. It opens at 150 points, with at least 20 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems.",
+        "",
+        "&aKeep:&r ordinary quest tasks only look into your inventory. You keep your items. The whole amount must be in one inventory.",
+        "&6Give away:&r the shipment tasks of the Age quests take the items when you click them. Click only when you want to hand them in.",
+        "",
+        "New player? Ask the colony owner to add you as Officer in the Town Hall, tab Permissions.",
         "",
         "&aFree from the start:&r basic Create, belts and balloons."
       ],
@@ -134,19 +139,19 @@
       "donations": {
         "alloy": {
           "item": "create:andesite_alloy",
-          "goal": 64
+          "goal": 32
         },
         "bread": {
           "item": "minecraft:bread",
-          "goal": 24
+          "goal": 16
         },
         "leather": {
           "item": "minecraft:leather",
-          "goal": 16
+          "goal": 8
         },
         "source_gem": {
           "item": "ars_nouveau:source_gem",
-          "goal": 32,
+          "goal": 8,
           "name": "Source Gems"
         }
       },
@@ -160,6 +165,8 @@
         "&lHow to:&r",
         "1. Finish quests in at least two different paths. A path counts once it has given 20 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
+        "",
+        "&eFirst invitation:&r build the portal together and pack the bags for the blaze hunt. The home crew sets up the mixer for brass while the others are away.",
         "",
         "&lUnlocks:&r",
         "- Tech: Mechanical Crafter, Brass from Blaze Burners",
@@ -217,7 +224,7 @@
           "Logistics Controller"
         ],
         "adventure": [
-          "Structure Compass"
+          "Structure Compass and OmniCompass"
         ],
         "magic": [
           "Source Motor and Starbuncle Wheel",
@@ -226,28 +233,27 @@
         ]
       },
       "stage": "age_3",
-      "points": 380,
+      "points": 370,
       "paths": 2,
       "minPathPoints": 50,
       "donations": {
         "brass": {
           "item": "create:brass_ingot",
-          "goal": 128,
+          "goal": 64,
           "name": "Brass Ingots"
         },
         "honeycomb": {
           "item": "minecraft:honeycomb",
-          "goal": 32
+          "goal": 16
         },
         "quartz": {
           "item": "minecraft:quartz",
-          "goal": 64,
+          "goal": 32,
           "name": "Nether Quartz"
         },
-        "fire_essence": {
-          "item": "ars_nouveau:fire_essence",
-          "goal": 12,
-          "name": "Fire Essences"
+        "magebloom": {
+          "item": "ars_nouveau:magebloom_fiber",
+          "goal": 16
         }
       },
       "alsoOpens": [],
@@ -261,10 +267,12 @@
         "1. Finish quests in at least two different paths. A path counts once it has given 50 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
         "",
+        "&eFirst invitation:&r send the first mail train. Load bread into a wagon and run it to a village on a schedule (Tech: Night Mail).",
+        "",
         "&lUnlocks:&r",
         "- Tech: Precision Mechanism, Trains, Mechanical Arm",
         "- Settlement: Gold Backpack and gold chests, Precision Factory Hut, Logistics Controller",
-        "- Adventure: Structure Compass",
+        "- Adventure: Structure Compass and OmniCompass",
         "- Magic: Source Motor and Starbuncle Wheel, Drygmy Charm and Containment Jar, Tablets of Scrying, Burrowing and Locate Structure"
       ],
       "stats": {
@@ -283,19 +291,19 @@
         },
         "pointsBeforeTotal": 1500,
         "questsIn": {
-          "tech": 11,
+          "tech": 12,
           "settlement": 9,
-          "adventure": 10,
+          "adventure": 11,
           "magic": 8
         },
         "pointsIn": {
-          "tech": 210,
+          "tech": 220,
           "settlement": 210,
-          "adventure": 200,
+          "adventure": 210,
           "magic": 160
         },
-        "pointsDemanded": 380,
-        "share": 0.2533,
+        "pointsDemanded": 370,
+        "share": 0.2467,
         "pathsReachingMin": 4
       }
     },
@@ -313,11 +321,11 @@
         ],
         "settlement": [
           "Brass Factory Hut",
-          "Nether Mine",
           "Trading Depot"
         ],
         "adventure": [
-          "Sea voyages: monuments, pirate ships and sunken ships"
+          "Powered Zipline",
+          "Outing: the seas, with monuments, pirate ships and sunken ships"
         ],
         "magic": [
           "Glyphs of Leap, Launch and Slowfall",
@@ -326,27 +334,28 @@
         ]
       },
       "stage": "age_4",
-      "points": 680,
+      "points": 670,
       "paths": 2,
-      "minPathPoints": 100,
+      "minPathPoints": 90,
       "donations": {
         "precision": {
           "item": "create:precision_mechanism",
-          "goal": 24,
+          "goal": 8,
           "name": "Precision Mechanisms"
         },
-        "sugary_bread": {
-          "item": "minecolonies:sugary_bread",
-          "goal": 16
+        "vegetable_soup": {
+          "item": "farmersdelight:vegetable_soup",
+          "goal": 8,
+          "name": "Vegetable Soups"
         },
         "scrap_metal": {
           "item": "apotheosis:mysterious_scrap_metal",
-          "goal": 16
+          "goal": 8
         },
-        "calibrated": {
-          "item": "ars_technica:calibrated_precision_mechanism",
-          "goal": 8,
-          "name": "Calibrated Precision Mechanisms"
+        "fire_essence": {
+          "item": "ars_nouveau:fire_essence",
+          "goal": 4,
+          "name": "Fire Essences"
         }
       },
       "alsoOpens": [],
@@ -357,44 +366,46 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least two different paths. A path counts once it has given 100 points.",
+        "1. Finish quests in at least two different paths. A path counts once it has given 90 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
+        "",
+        "&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys.",
         "",
         "&lUnlocks:&r",
         "- Tech: Electric motors and alternators, Tesla Coil and solar panels, Basin Heater",
-        "- Settlement: Brass Factory Hut, Nether Mine, Trading Depot",
-        "- Adventure: Sea voyages: monuments, pirate ships and sunken ships",
+        "- Settlement: Brass Factory Hut, Trading Depot",
+        "- Adventure: Powered Zipline, Outing: the seas, with monuments, pirate ships and sunken ships",
         "- Magic: Glyphs of Leap, Launch and Slowfall, Infused hellshelves and seashelves, Glyph of Access Ender Inventory"
       ],
       "stats": {
         "age": 4,
         "questsBefore": {
-          "tech": 33,
+          "tech": 34,
           "settlement": 27,
-          "adventure": 31,
+          "adventure": 32,
           "magic": 24
         },
         "pointsBefore": {
-          "tech": 640,
+          "tech": 650,
           "settlement": 590,
-          "adventure": 560,
+          "adventure": 570,
           "magic": 490
         },
-        "pointsBeforeTotal": 2280,
+        "pointsBeforeTotal": 2300,
         "questsIn": {
           "tech": 11,
-          "settlement": 9,
+          "settlement": 7,
           "adventure": 11,
           "magic": 8
         },
         "pointsIn": {
           "tech": 200,
-          "settlement": 210,
+          "settlement": 170,
           "adventure": 200,
           "magic": 170
         },
-        "pointsDemanded": 680,
-        "share": 0.2982,
+        "pointsDemanded": 670,
+        "share": 0.2913,
         "pathsReachingMin": 4
       }
     },
@@ -418,31 +429,31 @@
           "Heavy Core for the Mace"
         ],
         "magic": [
-          "Deepshelves"
+          "Spell turrets"
         ]
       },
       "stage": "age_5",
-      "points": 1070,
+      "points": 1040,
       "paths": 3,
-      "minPathPoints": 160,
+      "minPathPoints": 140,
       "donations": {
         "electrum": {
           "item": "createaddition:electrum_ingot",
-          "goal": 32,
+          "goal": 16,
           "name": "Electrum Ingots"
         },
-        "steak_dinner": {
-          "item": "minecolonies:steak_dinner",
-          "goal": 8,
-          "name": "Steak Dinners"
+        "pumpkin_pie": {
+          "item": "minecraft:pumpkin_pie",
+          "goal": 16,
+          "name": "Pumpkin Pies"
         },
-        "prismarine": {
-          "item": "minecraft:prismarine_crystals",
+        "kelp": {
+          "item": "minecraft:kelp",
           "goal": 32
         },
         "manipulation": {
           "item": "ars_nouveau:manipulation_essence",
-          "goal": 16,
+          "goal": 4,
           "name": "Manipulation Essences"
         }
       },
@@ -454,44 +465,46 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 160 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 140 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
+        "",
+        "&eFirst invitation:&r strike the first vein. Send the rig's first load to town, let the scouts mark the way to the mine, and set up spell turrets at the pithead.",
         "",
         "&lUnlocks:&r",
         "- Tech: Drilling Machine and Fluid Well Extractor, Blaze Enchanter, Blaze Forger and Infuser",
         "- Settlement: Diamond Backpack and diamond chests, Foremen's Hut",
         "- Adventure: Gateways (Gate Pearls), Heavy Core for the Mace",
-        "- Magic: Deepshelves"
+        "- Magic: Spell turrets"
       ],
       "stats": {
         "age": 5,
         "questsBefore": {
-          "tech": 44,
-          "settlement": 36,
-          "adventure": 42,
+          "tech": 45,
+          "settlement": 34,
+          "adventure": 43,
           "magic": 32
         },
         "pointsBefore": {
-          "tech": 840,
-          "settlement": 800,
-          "adventure": 760,
+          "tech": 850,
+          "settlement": 760,
+          "adventure": 770,
           "magic": 660
         },
-        "pointsBeforeTotal": 3060,
+        "pointsBeforeTotal": 3040,
         "questsIn": {
           "tech": 11,
           "settlement": 9,
-          "adventure": 11,
-          "magic": 8
+          "adventure": 10,
+          "magic": 7
         },
         "pointsIn": {
           "tech": 220,
           "settlement": 210,
-          "adventure": 210,
-          "magic": 170
+          "adventure": 200,
+          "magic": 150
         },
-        "pointsDemanded": 1070,
-        "share": 0.3497,
+        "pointsDemanded": 1040,
+        "share": 0.3421,
         "pathsReachingMin": 4
       }
     },
@@ -504,45 +517,44 @@
       "unlocks": {
         "tech": [
           "Propulsion upgrades and Advanced Control Computer",
-          "Grapplin Whisk",
-          "Affix templates and Brass Bookshelf"
+          "Affix templates and Blaze Composer"
         ],
         "settlement": [
+          "Nether Mine Hut",
           "Netherite Backpack and netherite chests"
         ],
         "adventure": [
           "Gateways: Hellish Fortress and Endless Blaze"
         ],
         "magic": [
-          "Glyph of Blink",
-          "Air foci",
-          "Caster Tomes"
+          "Elemancy dual essences",
+          "Glyph of Blink (needs the Archmage book)",
+          "Air foci (need Wilden Wings)"
         ]
       },
       "stage": "age_6",
-      "points": 1550,
+      "points": 1480,
       "paths": 3,
-      "minPathPoints": 230,
+      "minPathPoints": 190,
       "donations": {
-        "raw_diamond": {
-          "item": "createoreexcavation:raw_diamond",
+        "raw_redstone": {
+          "item": "createoreexcavation:raw_redstone",
+          "goal": 32
+        },
+        "beef_stew": {
+          "item": "farmersdelight:beef_stew",
+          "goal": 8,
+          "name": "Beef Stews"
+        },
+        "emerald": {
+          "item": "minecraft:emerald",
           "goal": 16,
-          "name": "Raw Diamonds"
+          "name": "Emeralds"
         },
-        "pizza": {
-          "item": "minecolonies:mushroom_pizza",
-          "goal": 8,
-          "name": "Mushroom Pizzas"
-        },
-        "echo_shard": {
-          "item": "minecraft:echo_shard",
-          "goal": 8,
-          "name": "Echo Shards"
-        },
-        "deepshelf": {
-          "item": "apothic_enchanting:deepshelf",
+        "source_block": {
+          "item": "ars_nouveau:source_gem_block",
           "goal": 4,
-          "name": "Deepshelves"
+          "name": "Source Gem Blocks"
         }
       },
       "alsoOpens": [],
@@ -553,44 +565,46 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 230 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 190 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
         "",
+        "&eFirst invitation:&r fly the flagship with its Advanced Control Computer to the Nether portal, then sit down together for the server feast.",
+        "",
         "&lUnlocks:&r",
-        "- Tech: Propulsion upgrades and Advanced Control Computer, Grapplin Whisk, Affix templates and Brass Bookshelf",
-        "- Settlement: Netherite Backpack and netherite chests",
+        "- Tech: Propulsion upgrades and Advanced Control Computer, Affix templates and Blaze Composer",
+        "- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests",
         "- Adventure: Gateways: Hellish Fortress and Endless Blaze",
-        "- Magic: Glyph of Blink, Air foci, Caster Tomes"
+        "- Magic: Elemancy dual essences, Glyph of Blink (needs the Archmage book), Air foci (need Wilden Wings)"
       ],
       "stats": {
         "age": 6,
         "questsBefore": {
-          "tech": 55,
-          "settlement": 45,
+          "tech": 56,
+          "settlement": 43,
           "adventure": 53,
-          "magic": 40
+          "magic": 39
         },
         "pointsBefore": {
-          "tech": 1060,
-          "settlement": 1010,
+          "tech": 1070,
+          "settlement": 970,
           "adventure": 970,
-          "magic": 830
+          "magic": 810
         },
-        "pointsBeforeTotal": 3870,
+        "pointsBeforeTotal": 3820,
         "questsIn": {
-          "tech": 11,
-          "settlement": 9,
+          "tech": 10,
+          "settlement": 11,
           "adventure": 11,
-          "magic": 8
+          "magic": 7
         },
         "pointsIn": {
-          "tech": 200,
-          "settlement": 210,
+          "tech": 190,
+          "settlement": 250,
           "adventure": 240,
-          "magic": 170
+          "magic": 150
         },
-        "pointsDemanded": 1550,
-        "share": 0.4005,
+        "pointsDemanded": 1480,
+        "share": 0.3874,
         "pathsReachingMin": 4
       }
     },
@@ -605,41 +619,43 @@
           "Ender Storage",
           "Ender Transmission",
           "Hypertubes",
-          "Ender Modem and Chunk Controller"
-        ],
-        "settlement": [
-          "Modular Bees",
-          "Productivity upgrades Beta and Gamma"
-        ],
-        "adventure": [
-          "Ender Pouch for long trips",
+          "Ender Modem and Chunk Controller",
           "Remote Lens and Entity Launcher"
         ],
+        "settlement": [
+          "Modular Bees"
+        ],
+        "adventure": [
+          "Grapplin Whisk",
+          "Ender Pouch for long trips"
+        ],
         "magic": [
+          "Deepshelves",
           "Source Spawner",
           "Tablet of Arcane Permanence"
         ]
       },
       "stage": "age_7",
-      "points": 2110,
+      "points": 1990,
       "paths": 3,
-      "minPathPoints": 310,
+      "minPathPoints": 260,
       "donations": {
         "blackstone_alloy": {
           "item": "createthrusters:blackstone_alloy",
-          "goal": 64
+          "goal": 32
         },
-        "golden_bread": {
-          "item": "minecolonies:golden_bread",
-          "goal": 16
+        "chicken_soup": {
+          "item": "farmersdelight:chicken_soup",
+          "goal": 8,
+          "name": "Chicken Soups"
         },
         "ancient_debris": {
           "item": "minecraft:ancient_debris",
-          "goal": 8
+          "goal": 4
         },
         "magebloom": {
           "item": "ars_nouveau:magebloom_fiber",
-          "goal": 64
+          "goal": 32
         }
       },
       "alsoOpens": [],
@@ -650,14 +666,16 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 310 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 260 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
         "",
+        "&eFirst invitation:&r open an outpost that gets honeycomb by rail, give each scout a colour code for an Ender Pouch, and clear the sky with the ritual circle.",
+        "",
         "&lUnlocks:&r",
-        "- Tech: Ender Storage, Ender Transmission, Hypertubes, Ender Modem and Chunk Controller",
-        "- Settlement: Modular Bees, Productivity upgrades Beta and Gamma",
-        "- Adventure: Ender Pouch for long trips, Remote Lens and Entity Launcher",
-        "- Magic: Source Spawner, Tablet of Arcane Permanence"
+        "- Tech: Ender Storage, Ender Transmission, Hypertubes, Ender Modem and Chunk Controller, Remote Lens and Entity Launcher",
+        "- Settlement: Modular Bees",
+        "- Adventure: Grapplin Whisk, Ender Pouch for long trips",
+        "- Magic: Deepshelves, Source Spawner, Tablet of Arcane Permanence"
       ],
       "stats": {
         "age": 7,
@@ -665,29 +683,29 @@
           "tech": 66,
           "settlement": 54,
           "adventure": 64,
-          "magic": 48
+          "magic": 46
         },
         "pointsBefore": {
           "tech": 1260,
           "settlement": 1220,
           "adventure": 1210,
-          "magic": 1000
+          "magic": 960
         },
-        "pointsBeforeTotal": 4690,
+        "pointsBeforeTotal": 4650,
         "questsIn": {
           "tech": 11,
           "settlement": 8,
           "adventure": 11,
-          "magic": 8
+          "magic": 9
         },
         "pointsIn": {
           "tech": 190,
           "settlement": 200,
           "adventure": 240,
-          "magic": 170
+          "magic": 210
         },
-        "pointsDemanded": 2110,
-        "share": 0.4499,
+        "pointsDemanded": 1990,
+        "share": 0.428,
         "pathsReachingMin": 4
       }
     },
@@ -696,7 +714,7 @@
       "name": "Age 8: Far Shore",
       "icon": "minecraft:dragon_head",
       "subtitle": null,
-      "summary": "The End opens. Fight the dragon together as a server event.",
+      "summary": "The End opens. The dragon is an optional server event; the outer islands are open to everyone.",
       "unlocks": {
         "tech": [
           "Levitite for floating ships",
@@ -712,51 +730,58 @@
         ],
         "magic": [
           "Endshelves",
-          "Ender Source Jar"
+          "Ender Source Jar",
+          "Brass Bookshelf"
         ]
       },
       "stage": "age_8",
-      "points": 2750,
+      "points": 2600,
       "paths": 3,
-      "minPathPoints": 410,
+      "minPathPoints": 340,
       "donations": {
-        "ender_eye": {
-          "item": "minecraft:ender_eye",
-          "goal": 24,
-          "name": "Eyes of Ender"
-        },
-        "honeycomb_block": {
-          "item": "minecraft:honeycomb_block",
+        "track": {
+          "item": "create:track",
           "goal": 64,
-          "name": "Honeycomb Blocks"
+          "name": "Train Tracks"
         },
         "golden_apple": {
-          "item": "minecraft:enchanted_golden_apple",
-          "goal": 2,
-          "name": "Enchanted Golden Apples"
+          "item": "minecraft:golden_apple",
+          "goal": 4,
+          "name": "Golden Apples"
+        },
+        "ender_eye": {
+          "item": "minecraft:ender_eye",
+          "goal": 4,
+          "name": "Eyes of Ender"
         },
         "source_block": {
           "item": "ars_nouveau:source_gem_block",
-          "goal": 32,
+          "goal": 8,
           "name": "Source Gem Blocks"
         }
       },
       "alsoOpens": [],
       "id": "06E100000000012B",
       "description": [
-        "The End opens. Fight the dragon together as a server event.",
+        "The End opens. The dragon is an optional server event; the outer islands are open to everyone.",
         "",
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 410 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 340 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
+        "",
+        "&eFirst invitation:&r while the expedition goes in, the home crew builds the landing pad and plants a chorus garden.",
+        "",
+        "&6The way home:&r there is no exit portal until the dragon dies. Before you jump in, sleep in a bed near the stronghold: if you die in the End, you wake there. Leave valuables in an Ender Chest and carry little.",
+        "",
+        "&6No dragon needed:&r the outer islands with chorus and the End biomes start about 1000 blocks from the main island. Bridge out, or bring the parts of a small airship and fly. The dragon fight is an optional server event.",
         "",
         "&lUnlocks:&r",
         "- Tech: Levitite for floating ships, End stone for Ender track",
         "- Settlement: End stone and purpur for building, Chorus fruit for Knowledge of the End",
         "- Adventure: The End, Summit Gateways",
-        "- Magic: Endshelves, Ender Source Jar"
+        "- Magic: Endshelves, Ender Source Jar, Brass Bookshelf"
       ],
       "stats": {
         "age": 8,
@@ -764,7 +789,7 @@
           "tech": 77,
           "settlement": 62,
           "adventure": 75,
-          "magic": 56
+          "magic": 55
         },
         "pointsBefore": {
           "tech": 1450,
@@ -777,16 +802,16 @@
           "tech": 10,
           "settlement": 7,
           "adventure": 10,
-          "magic": 7
+          "magic": 8
         },
         "pointsIn": {
-          "tech": 200,
-          "settlement": 150,
+          "tech": 180,
+          "settlement": 130,
           "adventure": 190,
-          "magic": 150
+          "magic": 160
         },
-        "pointsDemanded": 2750,
-        "share": 0.5009,
+        "pointsDemanded": 2600,
+        "share": 0.4736,
         "pathsReachingMin": 4
       }
     },
@@ -803,7 +828,8 @@
         ],
         "settlement": [
           "Colony teleport scrolls",
-          "Chorus Fruit Bread"
+          "Chorus Fruit Bread",
+          "Productivity upgrades Beta and Gamma"
         ],
         "adventure": [
           "Elytra and Happy Ghasts",
@@ -813,31 +839,32 @@
         "magic": [
           "Glide and flight",
           "Warp scrolls, portals and Recall",
-          "Planarium"
+          "Planarium",
+          "Caster Tomes"
         ]
       },
       "stage": "age_9",
-      "points": 3400,
+      "points": 3100,
       "paths": 3,
-      "minPathPoints": 510,
+      "minPathPoints": 400,
       "donations": {
         "end_stone_powder": {
           "item": "aeronautics:end_stone_powder",
-          "goal": 128
-        },
-        "purpur": {
-          "item": "minecraft:purpur_block",
-          "goal": 128,
-          "name": "Purpur Blocks"
-        },
-        "chorus": {
-          "item": "minecraft:chorus_fruit",
           "goal": 64
         },
-        "ender_jar": {
-          "item": "ars_additions:ender_source_jar",
+        "end_stone_bricks": {
+          "item": "minecraft:end_stone_bricks",
+          "goal": 64
+        },
+        "spyglass": {
+          "item": "minecraft:spyglass",
           "goal": 4,
-          "name": "Ender Source Jars"
+          "name": "Spyglasses"
+        },
+        "source_jar": {
+          "item": "ars_nouveau:source_jar",
+          "goal": 4,
+          "name": "Source Jars"
         }
       },
       "alsoOpens": [
@@ -850,14 +877,16 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 510 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 400 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
+        "",
+        "&eFirst invitation:&r fly a first circuit over the old builds together and land at the fuel station. Put destination signs at the old platforms.",
         "",
         "&lUnlocks:&r",
         "- Tech: Jetpacks, Seaglide flight with an elytra",
-        "- Settlement: Colony teleport scrolls, Chorus Fruit Bread",
+        "- Settlement: Colony teleport scrolls, Chorus Fruit Bread, Productivity upgrades Beta and Gamma",
         "- Adventure: Elytra and Happy Ghasts, Enderite, Enderscape Mirror",
-        "- Magic: Glide and flight, Warp scrolls, portals and Recall, Planarium"
+        "- Magic: Glide and flight, Warp scrolls, portals and Recall, Planarium, Caster Tomes"
       ],
       "stats": {
         "age": 9,
@@ -868,12 +897,12 @@
           "magic": 63
         },
         "pointsBefore": {
-          "tech": 1650,
-          "settlement": 1570,
+          "tech": 1630,
+          "settlement": 1550,
           "adventure": 1640,
-          "magic": 1320
+          "magic": 1330
         },
-        "pointsBeforeTotal": 6180,
+        "pointsBeforeTotal": 6150,
         "questsIn": {
           "tech": 5,
           "settlement": 6,
@@ -886,8 +915,8 @@
           "adventure": 150,
           "magic": 140
         },
-        "pointsDemanded": 3400,
-        "share": 0.5502,
+        "pointsDemanded": 3100,
+        "share": 0.5041,
         "pathsReachingMin": 4
       }
     },
@@ -896,16 +925,17 @@
       "name": "Age 10: Homecoming",
       "icon": "minecraft:beacon",
       "subtitle": null,
-      "summary": "Capstone group projects and the last, strongest toys.",
+      "summary": "Capstone group projects, the last toys, and a fair and a tour for everyone.",
       "unlocks": {
         "tech": [
+          "Celebration Thruster",
           "Chunk Loader",
           "Overpowered automata cores",
           "Affix Augmentor",
           "Everlasting and Inception upgrades"
         ],
         "settlement": [
-          "Productivity Omega upgrade",
+          "Productivity Omega upgrade (needs Nether Stars)",
           "Capstone group projects"
         ],
         "adventure": [
@@ -920,42 +950,46 @@
         ]
       },
       "stage": "age_10",
-      "points": 4040,
+      "points": 3550,
       "paths": 3,
-      "minPathPoints": 600,
+      "minPathPoints": 460,
       "donations": {
         "levitite": {
           "item": "aeronautics:levitite",
-          "goal": 32
-        },
-        "chorus_bread": {
-          "item": "minecolonies:chorus_bread",
           "goal": 16
         },
-        "enderite": {
-          "item": "enderitemod:enderite_scrap",
-          "goal": 4
+        "cake": {
+          "item": "minecraft:cake",
+          "goal": 8,
+          "name": "Cakes"
         },
-        "warp_scroll": {
-          "item": "ars_nouveau:warp_scroll",
+        "end_rod": {
+          "item": "minecraft:end_rod",
           "goal": 16,
-          "name": "Warp Scrolls"
+          "name": "End Rods"
+        },
+        "magelight": {
+          "item": "ars_nouveau:magelight_torch",
+          "goal": 16,
+          "name": "Magelight Torches"
         }
       },
       "alsoOpens": [],
       "id": "06E100000000012D",
       "description": [
-        "Capstone group projects and the last, strongest toys.",
+        "Capstone group projects, the last toys, and a fair and a tour for everyone.",
         "",
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least three different paths. A path counts once it has given 600 points.",
+        "1. Finish quests in at least three different paths. A path counts once it has given 460 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
         "",
+        "&eFirst invitation:&r the fair and the tour. Meet at the station, fire the Celebration Thruster and walk through everything the server built (Settlement: Open house).",
+        "",
         "&lUnlocks:&r",
-        "- Tech: Chunk Loader, Overpowered automata cores, Affix Augmentor, Everlasting and Inception upgrades",
-        "- Settlement: Productivity Omega upgrade, Capstone group projects",
+        "- Tech: Celebration Thruster, Chunk Loader, Overpowered automata cores, Affix Augmentor, Everlasting and Inception upgrades",
+        "- Settlement: Productivity Omega upgrade (needs Nether Stars), Capstone group projects",
         "- Adventure: Pinnacle Gateways, Capstone trophies",
         "- Magic: Warp Nexus and warp indexes, Library of Alexandria, Draconic Endshelf, Focus of Elemancy"
       ],
@@ -968,12 +1002,12 @@
           "magic": 70
         },
         "pointsBefore": {
-          "tech": 1760,
-          "settlement": 1730,
+          "tech": 1740,
+          "settlement": 1710,
           "adventure": 1790,
-          "magic": 1460
+          "magic": 1470
         },
-        "pointsBeforeTotal": 6740,
+        "pointsBeforeTotal": 6710,
         "questsIn": {
           "tech": 7,
           "settlement": 5,
@@ -986,8 +1020,8 @@
           "adventure": 150,
           "magic": 170
         },
-        "pointsDemanded": 4040,
-        "share": 0.5994,
+        "pointsDemanded": 3550,
+        "share": 0.5291,
         "pathsReachingMin": 4
       }
     }
@@ -1000,6 +1034,13 @@
       "opensInAge": 10,
       "locks": {
         "items": [
+          {
+            "id": "createthrusters:celebration_thruster",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
           {
             "id": "createendertransmission:chunk_loader",
             "unlock_actions": [
@@ -1328,6 +1369,13 @@
             ]
           },
           {
+            "id": "omnicompass:compass",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
             "id": "ars_technica:source_motor",
             "unlock_actions": [
               "pickup",
@@ -1450,14 +1498,14 @@
             ]
           },
           {
-            "id": "minecolonies:blockhutnetherworker",
+            "id": "trading_floor:trading_depot",
             "unlock_actions": [
               "pickup",
               "loot"
             ]
           },
           {
-            "id": "trading_floor:trading_depot",
+            "id": "createthrusters:powered_zipline",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1670,7 +1718,28 @@
             ]
           },
           {
-            "id": "apothic_enchanting:deepshelf",
+            "id": "ars_nouveau:basic_spell_turret",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_nouveau:timer_spell_turret",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_nouveau:rotating_spell_turret",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_nouveau:spell_turret",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1726,7 +1795,7 @@
             ]
           },
           {
-            "id": "create_sa:grapplin_whisk",
+            "id": "minecolonies:blockhutnetherworker",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1755,13 +1824,6 @@
           },
           {
             "id": "create_enchantment_industry:blaze_composer",
-            "unlock_actions": [
-              "pickup",
-              "loot"
-            ]
-          },
-          {
-            "id": "create_enchantment_industry:brass_bookshelf",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1915,14 +1977,42 @@
             ]
           },
           {
-            "id": "ars_nouveau:caster_tome",
+            "id": "ars_elemancy:lava_essence",
             "unlock_actions": [
               "pickup",
               "loot"
             ]
           },
           {
-            "id": "ars_elemental:air_caster_tome",
+            "id": "ars_elemancy:vapor_essence",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_elemancy:mire_essence",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_elemancy:cinder_essence",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_elemancy:silt_essence",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_elemancy:tempest_essence",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1977,21 +2067,14 @@
             ]
           },
           {
-            "id": "createthrusters:powered_zipline",
+            "id": "create_sa:grapplin_whisk",
             "unlock_actions": [
               "pickup",
               "loot"
             ]
           },
           {
-            "id": "productivelib:upgrade_productivity_2",
-            "unlock_actions": [
-              "pickup",
-              "loot"
-            ]
-          },
-          {
-            "id": "productivelib:upgrade_productivity_3",
+            "id": "apothic_enchanting:deepshelf",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -2053,6 +2136,13 @@
             ]
           },
           {
+            "id": "create_enchantment_industry:brass_bookshelf",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
             "id": "ars_additions:ender_source_jar",
             "unlock_actions": [
               "pickup",
@@ -2073,6 +2163,22 @@
       "locks": {
         "mods": [
           "enderitemod"
+        ],
+        "items": [
+          {
+            "id": "productivelib:upgrade_productivity_2",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "productivelib:upgrade_productivity_3",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          }
         ]
       }
     },
@@ -2425,6 +2531,20 @@
               "pickup",
               "loot"
             ]
+          },
+          {
+            "id": "ars_nouveau:caster_tome",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "ars_elemental:air_caster_tome",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
           }
         ],
         "entities": {
@@ -2609,6 +2729,10 @@
       "minecraft:mansion",
       "nova_structures:illager_manor"
     ],
+    "witch_huts": [
+      "minecraft:swamp_hut",
+      "nova_structures:mangrove_witch_hut"
+    ],
     "frozen_forts": [
       "nova_structures:lone_citadel",
       "nova_structures:stray_fort",
@@ -2721,7 +2845,7 @@
       "title": "Stamp the Tickets",
       "goal": "build a Mechanical Press and make 8 Iron Sheets.",
       "howto": "put a Depot on the ground and a Mechanical Press two blocks above it. Connect the press to your water wheel with shafts. Drop iron ingots on the depot and take the sheets.",
-      "note": null,
+      "note": "&7Already ticked? Press 8 sheets anyway for the shared repair chest: practice counts, even without points.",
       "points": 20,
       "icon": "create:mechanical_press",
       "size": "normal",
@@ -2832,7 +2956,7 @@
       "id": "06E1000000000227",
       "path": "tech",
       "age": 1,
-      "title": "Sploosh",
+      "title": "Sploosh: the Spout",
       "goal": "make Copper Casing and fill a bottle with a Spout.",
       "howto": "use copper ingots on stripped logs to get Copper Casing. Craft a Spout and put it above a Depot. Pump water into the spout from a tank or a pump, and put empty bottles on the depot.",
       "note": null,
@@ -3187,7 +3311,7 @@
       "id": "06E100000000022F",
       "path": "tech",
       "age": 2,
-      "title": "Supercharged",
+      "title": "Supercharged: Electron Tubes",
       "goal": "make 4 Electron Tubes.",
       "howto": "mix nether quartz and redstone into Rose Quartz. Polish it with sandpaper or on a belt under a Deployer. Craft each tube from polished rose quartz and an iron sheet.",
       "note": null,
@@ -3403,7 +3527,7 @@
       "id": "06E1000000000235",
       "path": "tech",
       "age": 2,
-      "title": "Thruster?",
+      "title": "Thruster? A Thruster",
       "goal": "build a Thruster.",
       "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Feed it fuel through pipes and give it a redstone signal. It pushes a ship without propellers.",
       "note": null,
@@ -3651,6 +3775,39 @@
       "manualPosition": false
     },
     {
+      "key": "tech.last_train_home",
+      "id": "06E100000000026D",
+      "path": "tech",
+      "age": 3,
+      "title": "Night Mail: bread by train",
+      "goal": "send a train with bread to a village on a schedule.",
+      "howto": "glue a chest onto a train wagon and fill it with bread. Lay track to a village you mapped. Give the train a schedule there and back, unload the bread at the village and tick the box.",
+      "note": "&7The first mail run of the server. Invite everyone onto the platform.",
+      "points": 10,
+      "icon": "minecraft:bread",
+      "size": "normal",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "tech.conductor"
+      ],
+      "dependencyIds": [
+        "06E100000000023B"
+      ],
+      "dependsOnAge": null,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "The shipment arrived",
+          "id": "06E1000000000323"
+        }
+      ],
+      "rewards": [],
+      "x": 8.0,
+      "y": 17.0,
+      "manualPosition": false
+    },
+    {
       "key": "tech.signals",
       "id": "06E100000000023C",
       "path": "tech",
@@ -3762,7 +3919,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 17.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -3880,7 +4037,7 @@
       "age": 4,
       "title": "The Electrical Age",
       "goal": "make Conductive Casing and a Magnet.",
-      "howto": "use a zinc ingot on andesite casing for Conductive Casing. Magnetize andesite alloy as Power Grid shows in the recipe viewer.",
+      "howto": "use a zinc ingot on andesite casing for Conductive Casing. Magnetize andesite alloy as Power Grid shows in EMI.",
       "note": null,
       "points": 10,
       "icon": "powergrid:conductive_casing",
@@ -4178,8 +4335,8 @@
       "path": "tech",
       "age": 4,
       "title": "Power Plant",
-      "goal": "build a bank of 8 Accumulators.",
-      "howto": "craft Accumulators from brass casing, capacitors and electrum wire. Stack them into one big battery. Charge it from your generators and run the base from it.",
+      "goal": "build a bank of 8 Accumulators and place it.",
+      "howto": "craft Accumulators from brass casing, capacitors and electrum wire. Place them together as one big battery, charge it from your generators and run the base from it.",
       "note": "&7A shared power plant: everyone can wire their machines to the same bank.",
       "points": 40,
       "icon": "createaddition:modular_accumulator",
@@ -4199,6 +4356,15 @@
           "item": "createaddition:modular_accumulator",
           "count": 8,
           "id": "06E10000000002FA"
+        },
+        {
+          "type": "observation",
+          "observe": "block",
+          "target": "createaddition:modular_accumulator",
+          "ticks": 20,
+          "title": "Look at the placed bank",
+          "icon": "createaddition:modular_accumulator",
+          "id": "06E10000000004D1"
         }
       ],
       "rewards": [],
@@ -4277,7 +4443,7 @@
       "age": 5,
       "title": "Prospector",
       "goal": "craft an Ore Vein Finder.",
-      "howto": "craft it from amethyst, redstone ore, a stick and an eye of ender. Use it on the ground to find the nearest ore vein. Veins hold far more ore than normal ore blocks.",
+      "howto": "craft it from amethyst, redstone ore, a stick and an eye of ender. Use it on the ground: it reports ore veins in the chunks close to you. If it finds none, move a few hundred blocks and try again. Veins hold far more ore than normal ore blocks.",
       "note": null,
       "points": 10,
       "icon": "createoreexcavation:vein_finder",
@@ -4342,7 +4508,7 @@
       "title": "Strike a Vein",
       "goal": "build a Drilling Machine with an Iron Drill.",
       "howto": "craft the Drilling Machine and an Iron Drill. Place the machine over an ore vein and put the drill in. Power it with strong rotation and send the output into a chest or drawers.",
-      "note": "&7The rig needs a brass block, precision mechanisms and a sturdy sheet: pool them as a team.",
+      "note": "&7The rig needs a brass block, precision mechanisms and a sturdy sheet: pool them as a team. Age 6 asks the server for 32 Raw Redstone, so look for a redstone vein.",
       "points": 40,
       "icon": "createoreexcavation:drilling_machine",
       "size": "big",
@@ -4379,7 +4545,7 @@
       "age": 5,
       "title": "Diamonds Cut Diamonds",
       "goal": "craft a Diamond Drill.",
-      "howto": "put a diamond block and diamonds around an Iron Drill. It drills harder veins, such as diamond veins.",
+      "howto": "put a diamond block and diamonds around an Iron Drill. Any drill works on most veins, diamond veins included. Only the hardest veins, such as hardened diamond and netherite, need the Netherite Drill, which you make from this one.",
       "note": null,
       "points": 20,
       "icon": "createoreexcavation:diamond_drill",
@@ -4786,9 +4952,9 @@
       "path": "tech",
       "age": 6,
       "title": "I've Seen This Before",
-      "goal": "build an Advanced Control Computer.",
-      "howto": "craft it from computation mechanisms. Put it on a ship with thrusters. It holds the ship steady and can fly it to a set point.",
-      "note": "&7Fit it to the group's flagship: it is the first ship that can fly a route on its own.",
+      "goal": "build an Advanced Control Computer and 4 Thrusters for the flagship.",
+      "howto": "craft the computer from computation mechanisms. Put it on a ship with the thrusters. It holds the ship steady and can fly it to a set point.",
+      "note": "&7Two crews, one ship: one builds the computer, one builds the thrusters.",
       "points": 40,
       "icon": "createthrusters:advanced_contraption_controller",
       "size": "big",
@@ -4808,6 +4974,12 @@
           "title": "I've seen this before",
           "icon": "createthrusters:advanced_contraption_controller",
           "id": "06E100000000030E"
+        },
+        {
+          "type": "item",
+          "item": "createthrusters:thruster",
+          "count": 4,
+          "id": "06E10000000004D2"
         }
       ],
       "rewards": [],
@@ -4882,37 +5054,6 @@
       "manualPosition": false
     },
     {
-      "key": "tech.grapplin_whisk",
-      "id": "06E100000000025F",
-      "path": "tech",
-      "age": 6,
-      "title": "Swing Shift",
-      "goal": "craft a Grapplin Whisk.",
-      "howto": "find the recipe in the recipe viewer. Use it on a block to pull and swing yourself toward it.",
-      "note": null,
-      "points": 10,
-      "icon": "create_sa:grapplin_whisk",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [],
-      "dependencyIds": [
-        "06E1000000000129"
-      ],
-      "dependsOnAge": 6,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "create_sa:grapplin_whisk",
-          "id": "06E1000000000311"
-        }
-      ],
-      "rewards": [],
-      "x": 6.0,
-      "y": 49.5,
-      "manualPosition": false
-    },
-    {
       "key": "tech.affix_template",
       "id": "06E1000000000260",
       "path": "tech",
@@ -4939,8 +5080,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 51.5,
+      "x": 6.0,
+      "y": 49.5,
       "manualPosition": false
     },
     {
@@ -4970,7 +5111,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 0.0,
       "y": 51.5,
       "manualPosition": false
     },
@@ -5006,7 +5147,7 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
+      "x": 2.0,
       "y": 51.5,
       "manualPosition": false
     },
@@ -5306,7 +5447,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 65.0,
+      "y": 63.0,
       "manualPosition": false
     },
     {
@@ -5316,7 +5457,7 @@
       "age": 7,
       "title": "Zip and Zoom",
       "goal": "craft an Entity Launcher and a Powered Zipline.",
-      "howto": "the launcher throws players and mobs along a set path. The zipline pulls you along a rope. Find both recipes in the recipe viewer.",
+      "howto": "Entity Launcher: a claw, a precision mechanism, brass casing, andesite alloy and shafts. Powered Zipline: a rope connector, brass casing, brass sheets and a cogwheel. The launcher throws players and mobs along a set path; the zipline pulls you along a rope.",
       "note": null,
       "points": 20,
       "icon": "createthrusters:entity_launcher",
@@ -5342,39 +5483,37 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 65.0,
+      "y": 63.0,
       "manualPosition": false
     },
     {
-      "key": "tech.last_train_home",
-      "id": "06E100000000026D",
+      "key": "tech.grapplin_whisk",
+      "id": "06E100000000025F",
       "path": "tech",
       "age": 7,
-      "title": "Last Train Home",
-      "goal": "bring a remote shipment onto the platform by rail.",
-      "howto": "feed an Item Transmitter or Ender Chest at a far site into a freight wagon. Send the train home on a schedule and unload it at the station. Tick the box when it arrives.",
+      "title": "Swing Shift",
+      "goal": "craft a Grapplin Whisk.",
+      "howto": "build it on Mechanical Crafters from a whisk, minecart couplings, cogwheels, a heat engine and zinc. Use it on a block to pull and swing yourself toward it.",
       "note": null,
       "points": 10,
-      "icon": "create:portable_storage_interface",
+      "icon": "create_sa:grapplin_whisk",
       "size": "normal",
-      "optional": true,
+      "optional": false,
       "start": false,
-      "deps": [
-        "tech.item_transmitter"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E1000000000265"
+        "06E100000000012A"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 7,
       "tasks": [
         {
-          "type": "checkmark",
-          "title": "The shipment arrived",
-          "id": "06E1000000000323"
+          "type": "item",
+          "item": "create_sa:grapplin_whisk",
+          "id": "06E1000000000311"
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 4.0,
       "y": 63.0,
       "manualPosition": false
     },
@@ -5407,7 +5546,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 68.5,
+      "y": 66.5,
       "manualPosition": false
     },
     {
@@ -5419,9 +5558,9 @@
       "goal": "make Levitite.",
       "howto": "mix end stone powder, zinc nuggets and water in a Basin on a lit Blaze Burner. Pour the Levitite Blend into the world and let it set. Levitite floats and lifts ships without balloons.",
       "note": null,
-      "points": 40,
+      "points": 20,
       "icon": "aeronautics:levitite",
-      "size": "big",
+      "size": "normal",
       "optional": false,
       "start": false,
       "deps": [
@@ -5442,7 +5581,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 68.5,
+      "y": 66.5,
       "manualPosition": false
     },
     {
@@ -5450,9 +5589,9 @@
       "id": "06E1000000000270",
       "path": "tech",
       "age": 8,
-      "title": "Now Available in Pink",
+      "title": "Now Available in Pink: Pearlescent Levitite",
       "goal": "make Pearlescent Levitite.",
-      "howto": "it is a rare form of levitite. Look up the recipe in the recipe viewer and try it.",
+      "howto": "pour more Levitite Blend into the world. Now and then the blend sets as pink Pearlescent Levitite instead of the normal kind. Keep pouring until one does.",
       "note": null,
       "points": 10,
       "icon": "aeronautics:pearlescent_levitite",
@@ -5477,7 +5616,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 68.5,
+      "y": 66.5,
       "manualPosition": false
     },
     {
@@ -5510,7 +5649,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 70.5,
+      "y": 68.5,
       "manualPosition": false
     },
     {
@@ -5544,7 +5683,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 72.5,
+      "y": 70.5,
       "manualPosition": false
     },
     {
@@ -5576,7 +5715,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 76.5,
+      "y": 74.5,
       "manualPosition": false
     },
     {
@@ -5586,7 +5725,7 @@
       "age": 8,
       "title": "Chorium",
       "goal": "make a Chorium Ingot.",
-      "howto": "pop chorus fruit in a furnace. Process it with rose quartz and lava as the recipe viewer shows.",
+      "howto": "pop chorus fruit in a furnace. On a belt, run polished rose quartz four times through a Spout with lava, a Deployer with popped chorus fruit and a Press.",
       "note": null,
       "points": 20,
       "icon": "createcasing:chorium_ingot",
@@ -5607,7 +5746,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 76.5,
+      "y": 74.5,
       "manualPosition": false
     },
     {
@@ -5642,7 +5781,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 74.5,
+      "y": 72.5,
       "manualPosition": false
     },
     {
@@ -5652,12 +5791,12 @@
       "age": 8,
       "title": "Dragon's Breath Industry",
       "goal": "make a bucket of Infused Dragon's Breath.",
-      "howto": "collect dragon's breath at the dragon fight. Infuse it with liquid experience as the recipe viewer shows. It is the top fluid for machine enchanting.",
-      "note": null,
+      "howto": "bottle dragon's breath at the dragon fight, or find bottles in ancient city chests. Infuse it with liquid experience as EMI shows. It is the top fluid for machine enchanting.",
+      "note": "&7Optional: the breath comes from the dragon fight or from ancient city chests.",
       "points": 20,
       "icon": "create_enchantment_industry:infused_dragon_breath_bucket",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -5673,7 +5812,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 76.5,
+      "y": 74.5,
       "manualPosition": false
     },
     {
@@ -5710,7 +5849,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 76.5,
+      "y": 74.5,
       "manualPosition": false
     },
     {
@@ -5741,7 +5880,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 80.0,
+      "y": 78.0,
       "manualPosition": false
     },
     {
@@ -5751,7 +5890,7 @@
       "age": 9,
       "title": "Full Steam Up",
       "goal": "craft a Brass Jetpack.",
-      "howto": "upgrade to brass as the recipe viewer shows. It flies higher and longer than copper.",
+      "howto": "build it on Mechanical Crafters from brass ingots, cogwheels, two encased fans, a steam engine and andesite alloy. It flies higher and longer than copper.",
       "note": null,
       "points": 20,
       "icon": "create_sa:brass_jetpack_chestplate",
@@ -5774,7 +5913,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 80.0,
+      "y": 78.0,
       "manualPosition": false
     },
     {
@@ -5807,7 +5946,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 82.0,
+      "y": 80.0,
       "manualPosition": false
     },
     {
@@ -5845,7 +5984,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 80.0,
+      "y": 78.0,
       "manualPosition": false
     },
     {
@@ -5855,7 +5994,7 @@
       "age": 9,
       "title": "Eyes in the Sky",
       "goal": "craft a Brass Drone and a Drone Controller.",
-      "howto": "find both recipes in the recipe viewer. Hold the controller to fly the drone and scout ahead of your ship.",
+      "howto": "Brass Drone: build it on Mechanical Crafters from two propellers, a redstone link, andesite alloy and a precision mechanism. Drone Controller: a Linked Controller with brass ingots. Hold the controller to fly the drone and scout ahead of your ship.",
       "note": null,
       "points": 20,
       "icon": "create_sa:brass_drone_item",
@@ -5881,7 +6020,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 84.0,
+      "y": 82.0,
       "manualPosition": false
     },
     {
@@ -5892,11 +6031,11 @@
       "title": "Never Sleeps",
       "goal": "craft a Chunk Loader.",
       "howto": "craft it from a beacon and obsidian. Put it at your factory so the machines run while nobody is near.",
-      "note": null,
+      "note": "&7Optional: it needs a Nether Star from the Wither, a hard fight.",
       "points": 20,
       "icon": "createendertransmission:chunk_loader",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -5912,7 +6051,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 89.5,
+      "y": 85.5,
       "manualPosition": false
     },
     {
@@ -5923,11 +6062,11 @@
       "title": "Overpowered",
       "goal": "craft an Overpowered Weak Automata Core.",
       "howto": "put a nether star on a Weak Automata Core. Fit it to a turtle: it acts faster and farther.",
-      "note": null,
+      "note": "&7Optional: it needs a Nether Star from the Wither, a hard fight.",
       "points": 20,
       "icon": "advancedperipherals:overpowered_weak_automata_core",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -5943,7 +6082,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 89.5,
+      "y": 85.5,
       "manualPosition": false
     },
     {
@@ -5954,11 +6093,11 @@
       "title": "Affix Augmentor",
       "goal": "craft an Affix Augmentor.",
       "howto": "craft it from a nether star, a godforged pearl, a nixie tube, brass sheets and amethyst. It improves the affixes on your gear.",
-      "note": null,
+      "note": "&7Optional: it needs a Nether Star from the Wither, a hard fight.",
       "points": 20,
       "icon": "create_enchantment_industry:affix_augmentor",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -5974,7 +6113,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 89.5,
+      "y": 85.5,
       "manualPosition": false
     },
     {
@@ -6007,7 +6146,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 89.5,
+      "y": 85.5,
       "manualPosition": false
     },
     {
@@ -6018,11 +6157,11 @@
       "title": "Experienced Recycler",
       "goal": "make 1,000,000 mB of liquid experience with grindstones.",
       "howto": "build a large line of Mechanical Grindstones fed by a mob farm or the drilling rig. Drain the experience into tanks.",
-      "note": null,
+      "note": "&7Optional: nobody has timed this yet. Treat it as a long side project.",
       "points": 40,
       "icon": "create_enchantment_industry:experience_bucket",
       "size": "big",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -6040,7 +6179,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 91.5,
+      "y": 87.5,
       "manualPosition": false
     },
     {
@@ -6079,7 +6218,7 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
+      "x": 2.0,
       "y": 87.5,
       "manualPosition": false
     },
@@ -6088,22 +6227,20 @@
       "id": "06E1000000000283",
       "path": "tech",
       "age": 10,
-      "title": "Station Fair",
+      "title": "Station Fair: Celebration Thruster",
       "goal": "craft a Celebration Thruster.",
-      "howto": "build it on Mechanical Crafters from gold, a fluid tank and an empty blaze burner. Fire it over the station at the fair.",
+      "howto": "build it on Mechanical Crafters from gold, a fluid tank and an empty blaze burner. Fire it over the station when the server meets for the fair and the tour.",
       "note": null,
       "points": 10,
       "icon": "createthrusters:celebration_thruster",
       "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [
-        "tech.full_steam_ahead"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E1000000000282"
+        "06E100000000012D"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 10,
       "tasks": [
         {
           "type": "item",
@@ -6112,7 +6249,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 4.0,
       "y": 87.5,
       "manualPosition": false
     },
@@ -6121,10 +6258,10 @@
       "id": "06E10000000001D9",
       "path": "settlement",
       "age": 1,
-      "title": "&6Start here:&r Smoke on the horizon",
-      "goal": "set up a first camp: a Campfire, a Flint Knife and a Sleeping Bag.",
-      "howto": "craft a Campfire from 3 sticks, 3 logs and a piece of coal or charcoal. Craft a Flint Knife from flint and a stick: it cuts grass for straw and harvests more from crops. Shear or kill a sheep for white wool and craft a White Sleeping Bag. Sleep in it to skip the night: it does not move your spawn point. Press R on any item to see its recipe.",
-      "note": null,
+      "title": "&6Start here:&r Mark home",
+      "goal": "craft one Campfire.",
+      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs. Place it at the meeting spot and post its coordinates in chat.",
+      "note": "&7Next for the camp: a Flint Knife (flint and a stick) cuts grass for straw, and a White Sleeping Bag skips the night without moving your spawn. Press R on any item to see its recipe in EMI.",
       "points": 20,
       "icon": "minecraft:campfire",
       "size": "big",
@@ -6140,16 +6277,6 @@
           "type": "item",
           "item": "minecraft:campfire",
           "id": "06E1000000000346"
-        },
-        {
-          "type": "item",
-          "item": "farmersdelight:flint_knife",
-          "id": "06E1000000000347"
-        },
-        {
-          "type": "item",
-          "item": "comforts:sleeping_bag_white",
-          "id": "06E1000000000348"
         }
       ],
       "rewards": [],
@@ -6171,13 +6298,11 @@
       "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [
-        "settlement.first_camp"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E10000000001D9"
+        "06E0000000000001"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 1,
       "tasks": [
         {
           "type": "item",
@@ -6187,8 +6312,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6199,7 +6324,7 @@
       "title": "Pots and boards",
       "goal": "set up a Farmer's Delight kitchen and cook a Vegetable Soup.",
       "howto": "craft a Cutting Board and a Cooking Pot (press R on them for the recipes). Place the pot on top of a Campfire or Stove. Put carrots, potatoes, beetroot or cabbage into the pot with a bowl and wait. Villages and wild crops give you the vegetables.",
-      "note": null,
+      "note": "&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it.",
       "points": 20,
       "icon": "farmersdelight:cooking_pot",
       "size": "normal",
@@ -6228,8 +6353,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 4.0,
+      "x": 2.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6260,8 +6385,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 4.0,
+      "x": 4.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6271,7 +6396,7 @@
       "age": 1,
       "title": "Pack the wagon",
       "goal": "craft a Supply Camp.",
-      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand: the whole server builds one colony together.",
+      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand. Pick a plains or forest biome: some colony crops only grow in temperate biomes.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:supplycampdeployer",
@@ -6294,7 +6419,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6304,7 +6429,7 @@
       "age": 1,
       "title": "Found a town",
       "goal": "place the Town Hall and found the colony.",
-      "howto": "place the Supply Camp on flat land: right-click to see a preview, move it with the arrows, then confirm. Take the Town Hall from the camp chest, right-click with it, and confirm the spot the same way. Four citizens arrive. The owner then opens the Town Hall block, tab Permissions, and adds every player as Officer, so colony quests count for all.",
+      "howto": "place the Supply Camp on flat land: right-click for a preview, move it with the arrows, then confirm. Take the Town Hall from the camp chest and place it the same way. Four citizens arrive. The owner then adds every player as Officer in the Town Hall, tab Permissions, so colony quests count for all.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:blockhuttownhall",
@@ -6329,7 +6454,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6374,7 +6499,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6419,7 +6544,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6429,7 +6554,7 @@
       "age": 1,
       "title": "A proper hamlet",
       "goal": "grow the colony to 10 citizens.",
-      "howto": "every citizen needs a bed. Build Residences (one bed per level) and recruit Tavern visitors. Give the new people jobs: a Farm with Field blocks, a Forester's Hut with an axe, a Fisher's Hut by water. Hungry citizens show a request: hand them bread or soup. The Town Hall window shows the count.",
+      "howto": "every citizen needs a bed. Build Residences and recruit Tavern visitors. Give the new people jobs: a Farm, a Forester's Hut, a Fisher's Hut. Hungry citizens show a request: hand them bread or soup. The Town Hall window shows the count.",
       "note": null,
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
@@ -6462,7 +6587,7 @@
       ],
       "rewards": [],
       "x": 10.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6493,7 +6618,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -6539,7 +6664,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 7.5,
+      "y": 5.5,
       "manualPosition": false
     },
     {
@@ -6600,7 +6725,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 7.5,
+      "y": 5.5,
       "manualPosition": false
     },
     {
@@ -6663,7 +6788,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -6708,7 +6833,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 9.5,
+      "y": 7.5,
       "manualPosition": false
     },
     {
@@ -6739,7 +6864,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 9.5,
+      "y": 7.5,
       "manualPosition": false
     },
     {
@@ -6749,7 +6874,7 @@
       "age": 2,
       "title": "Spin cycle",
       "goal": "craft a Centrifuge and spin 8 Wax out of honeycomb.",
-      "howto": "craft a Centrifuge from seven iron ingots around a grindstone. Put honeycombs from the hive into it: it splits them into wax and honey. Save honeycomb too: Age 3 asks the server for 32.",
+      "howto": "craft a Centrifuge from seven iron ingots around a grindstone. Put honeycombs from the hive into it: it splits them into wax and honey. Save honeycomb too: Age 3 asks the server for 16.",
       "note": null,
       "points": 20,
       "icon": "productivebees:centrifuge",
@@ -6778,7 +6903,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 11.5,
+      "y": 9.5,
       "manualPosition": false
     },
     {
@@ -6824,7 +6949,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -6868,7 +6993,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -6914,7 +7039,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 17.0,
+      "y": 15.0,
       "manualPosition": false
     },
     {
@@ -6959,7 +7084,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 17.0,
+      "y": 15.0,
       "manualPosition": false
     },
     {
@@ -6969,7 +7094,7 @@
       "age": 3,
       "title": "Sweet loaves",
       "goal": "have a Bakery at level 3 and 8 Sugary Bread.",
-      "howto": "build a Bakery and upgrade it to level 3. The baker takes wheat, sugar and other ingredients from the Warehouse. At level 3 he bakes Sugary Bread: take it from his hut. Only the colony can make it. Age 4 asks the server for 16.",
+      "howto": "build a Bakery and upgrade it to level 3. The baker takes wheat, sugar and other ingredients from the Warehouse. At level 3 he bakes Sugary Bread: take it from his hut. Only the colony can make it.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:sugary_bread",
@@ -7010,7 +7135,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 19.0,
+      "y": 17.0,
       "manualPosition": false
     },
     {
@@ -7072,7 +7197,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -7108,7 +7233,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -7154,7 +7279,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -7200,7 +7325,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -7231,7 +7356,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 23.0,
+      "y": 21.0,
       "manualPosition": false
     },
     {
@@ -7275,7 +7400,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 23.0,
+      "y": 21.0,
       "manualPosition": false
     },
     {
@@ -7321,7 +7446,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 26.5,
+      "y": 24.5,
       "manualPosition": false
     },
     {
@@ -7372,7 +7497,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 26.5,
+      "y": 24.5,
       "manualPosition": false
     },
     {
@@ -7433,113 +7558,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 30.5,
-      "manualPosition": false
-    },
-    {
-      "key": "settlement.open_nether",
-      "id": "06E10000000001F3",
-      "path": "settlement",
-      "age": 4,
-      "title": "Into the red",
-      "goal": "finish the researches More Scrolls and Open the Nether.",
-      "howto": "build an Enchanter's Tower and upgrade it to level 3. Research More Scrolls: 64 paper, 64 lapis and 1 Ancient Tome (raiders that attack the colony drop them). Then research Open the Nether: 3 Gilded Blackstone. Gilded Blackstone is only found in bastions, which are dangerous: go as a group and leave fast.",
-      "note": null,
-      "points": 20,
-      "icon": "minecraft:gilded_blackstone",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "settlement.hot_research"
-      ],
-      "dependencyIds": [
-        "06E1000000000127",
-        "06E10000000001EA"
-      ],
-      "dependsOnAge": 4,
-      "tasks": [
-        {
-          "type": "colony",
-          "metric": "research",
-          "research": "minecolonies:technology/morescrolls",
-          "title": "Research More Scrolls",
-          "icon": "minecolonies:ancienttome",
-          "id": "06E100000000036B",
-          "tags": [
-            "ages_colony",
-            "metric=research",
-            "research=minecolonies:technology/morescrolls",
-            "value=1"
-          ],
-          "maxProgress": 1,
-          "defaultTitle": "Research: More Scrolls"
-        },
-        {
-          "type": "colony",
-          "metric": "research",
-          "research": "minecolonies:technology/opennether",
-          "title": "Research Open the Nether",
-          "icon": "minecraft:gilded_blackstone",
-          "id": "06E100000000036C",
-          "tags": [
-            "ages_colony",
-            "metric=research",
-            "research=minecolonies:technology/opennether",
-            "value=1"
-          ],
-          "maxProgress": 1,
-          "defaultTitle": "Research: Open the Nether"
-        }
-      ],
-      "rewards": [],
-      "x": 0.0,
-      "y": 28.5,
-      "manualPosition": false
-    },
-    {
-      "key": "settlement.nether_mine",
-      "id": "06E10000000001F4",
-      "path": "settlement",
-      "age": 4,
-      "title": "Expedition company",
-      "goal": "build a Nether Mine.",
-      "howto": "craft the Nether Mine hut (planks, a Build Tool and obsidian) and build it. Its worker goes on trips to the Nether through the hut and brings back Nether goods. Send food and tools when the hut asks for them.",
-      "note": null,
-      "points": 20,
-      "icon": "minecolonies:blockhutnetherworker",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "settlement.open_nether"
-      ],
-      "dependencyIds": [
-        "06E10000000001F3"
-      ],
-      "dependsOnAge": null,
-      "tasks": [
-        {
-          "type": "colony",
-          "metric": "building",
-          "building": "netherworker",
-          "value": 1,
-          "title": "Nether Mine level 1",
-          "icon": "minecolonies:blockhutnetherworker",
-          "id": "06E100000000036D",
-          "tags": [
-            "ages_colony",
-            "metric=building",
-            "building=minecolonies:netherworker",
-            "value=1"
-          ],
-          "maxProgress": 1,
-          "defaultTitle": "Nether Mine level 1"
-        }
-      ],
-      "rewards": [],
-      "x": 2.0,
-      "y": 28.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
@@ -7585,7 +7604,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 30.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
@@ -7594,8 +7613,8 @@
       "path": "settlement",
       "age": 4,
       "title": "Shop by machine",
-      "goal": "trade with a villager and craft a Trading Depot.",
-      "howto": "right-click a villager with a job and pick an offer. Then craft a Trading Depot (press R on it). Place it next to the villager's job block and feed it the items for a trade: the villager trades by himself, and belts or funnels can feed and empty the depot.",
+      "goal": "craft a Trading Depot and set it up at a villager.",
+      "howto": "craft it from a Depot and two electron tubes. Place it next to a villager's job block and feed it the items for a trade: the villager trades by himself. Belts or funnels can feed and empty the depot.",
       "note": null,
       "points": 20,
       "icon": "trading_floor:trading_depot",
@@ -7609,10 +7628,12 @@
       "dependsOnAge": 4,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "minecraft:adventure/trade",
-          "title": "Trade with a villager",
-          "icon": "minecraft:emerald",
+          "type": "observation",
+          "observe": "block",
+          "target": "trading_floor:trading_depot",
+          "ticks": 20,
+          "title": "Look at a placed Trading Depot",
+          "icon": "trading_floor:trading_depot",
           "id": "06E100000000036F"
         },
         {
@@ -7623,7 +7644,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 30.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
@@ -7666,51 +7687,59 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 30.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
-      "key": "settlement.thirty_five_citizens",
-      "id": "06E10000000001F8",
+      "key": "settlement.harbour",
+      "id": "06E10000000004C6",
       "path": "settlement",
       "age": 4,
-      "title": "Market town",
-      "goal": "grow the colony to 35 citizens.",
-      "howto": "Residences at level 4 and the Outpost research give more room. Keep the Chef's Kitchen and Dining Hall stocked, and recruit at the Tavern.",
-      "note": null,
+      "title": "The harbour",
+      "goal": "build a harbour: a Fisher's Hut at level 3 and 4 boats at the pier.",
+      "howto": "build the Fisher's Hut on the shore and upgrade it to level 3. Build a lit pier next to it and moor the boats there. Divers and the submarine crew start their trips from here.",
+      "note": "&7A public work for Live Wires: the seas open, and the town gets its waterfront.",
       "points": 40,
-      "icon": "minecolonies:blockhutcitizen",
+      "icon": "minecolonies:blockhutfisherman",
       "size": "big",
       "optional": false,
       "start": false,
       "deps": [
-        "settlement.twenty_five_citizens"
+        "settlement.builder_3"
       ],
       "dependencyIds": [
         "06E1000000000127",
-        "06E10000000001EF"
+        "06E10000000001E7"
       ],
       "dependsOnAge": 4,
       "tasks": [
         {
           "type": "colony",
-          "metric": "citizens",
-          "value": 35,
-          "title": "35 citizens",
-          "icon": "minecolonies:blockhutcitizen",
-          "id": "06E1000000000374",
+          "metric": "building",
+          "building": "fisherman",
+          "value": 3,
+          "title": "Fisher's Hut level 3",
+          "icon": "minecolonies:blockhutfisherman",
+          "id": "06E10000000004D3",
           "tags": [
             "ages_colony",
-            "metric=citizens",
-            "value=35"
+            "metric=building",
+            "building=minecolonies:fisherman",
+            "value=3"
           ],
-          "maxProgress": 35,
-          "defaultTitle": "Colony: 35 citizens"
+          "maxProgress": 3,
+          "defaultTitle": "Fisher's Hut level 3"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:oak_boat",
+          "count": 4,
+          "id": "06E10000000004D4"
         }
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 32.5,
+      "y": 28.5,
       "manualPosition": false
     },
     {
@@ -7758,7 +7787,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 36.0,
+      "y": 32.0,
       "manualPosition": false
     },
     {
@@ -7820,7 +7849,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 36.0,
+      "y": 32.0,
       "manualPosition": false
     },
     {
@@ -7882,7 +7911,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
@@ -7944,7 +7973,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
@@ -7990,7 +8019,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
@@ -8000,7 +8029,7 @@
       "age": 5,
       "title": "Pizza night",
       "goal": "have a Bakery at level 4 and 4 Mushroom Pizzas.",
-      "howto": "upgrade the Bakery to level 4. Press R on the Mushroom Pizza to see its ingredients and stock them in the Warehouse. Take the pizzas from the baker's hut. Age 6 asks the server for 8.",
+      "howto": "upgrade the Bakery to level 4. Press R on the Mushroom Pizza to see its ingredients and stock them in the Warehouse. Take the pizzas from the baker's hut.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:mushroom_pizza",
@@ -8042,7 +8071,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
@@ -8076,7 +8105,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 40.0,
+      "y": 36.0,
       "manualPosition": false
     },
     {
@@ -8110,7 +8139,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 40.0,
+      "y": 36.0,
       "manualPosition": false
     },
     {
@@ -8128,11 +8157,11 @@
       "optional": false,
       "start": false,
       "deps": [
-        "settlement.thirty_five_citizens"
+        "settlement.twenty_five_citizens"
       ],
       "dependencyIds": [
         "06E1000000000128",
-        "06E10000000001F8"
+        "06E10000000001EF"
       ],
       "dependsOnAge": 5,
       "tasks": [
@@ -8154,7 +8183,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 40.0,
+      "y": 36.0,
       "manualPosition": false
     },
     {
@@ -8200,7 +8229,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 43.5,
+      "y": 39.5,
       "manualPosition": false
     },
     {
@@ -8247,7 +8276,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 43.5,
+      "y": 39.5,
       "manualPosition": false
     },
     {
@@ -8292,7 +8321,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 45.5,
+      "y": 41.5,
       "manualPosition": false
     },
     {
@@ -8302,7 +8331,7 @@
       "age": 6,
       "title": "Golden crust",
       "goal": "have a Bakery at level 5 and 8 Golden Bread.",
-      "howto": "upgrade the Bakery to level 5. Press R on the Golden Bread to see its ingredients and stock them in the Warehouse. Take the loaves from the baker's hut. Age 7 asks the server for 16.",
+      "howto": "upgrade the Bakery to level 5. Press R on the Golden Bread to see its ingredients and stock them in the Warehouse. Take the loaves from the baker's hut.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:golden_bread",
@@ -8344,7 +8373,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 47.5,
+      "y": 45.5,
       "manualPosition": false
     },
     {
@@ -8419,7 +8448,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 47.5,
+      "y": 45.5,
       "manualPosition": false
     },
     {
@@ -8481,7 +8510,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 47.5,
+      "y": 45.5,
       "manualPosition": false
     },
     {
@@ -8527,7 +8556,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 47.5,
+      "y": 45.5,
       "manualPosition": false
     },
     {
@@ -8569,7 +8598,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 49.5,
+      "y": 47.5,
       "manualPosition": false
     },
     {
@@ -8603,7 +8632,113 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 49.5,
+      "y": 47.5,
+      "manualPosition": false
+    },
+    {
+      "key": "settlement.open_nether",
+      "id": "06E10000000001F3",
+      "path": "settlement",
+      "age": 6,
+      "title": "Into the red",
+      "goal": "finish the researches More Scrolls and Open the Nether.",
+      "howto": "build an Enchanter's Tower at level 3. Research More Scrolls: 64 paper, 64 lapis and an Ancient Tome. Then research Open the Nether: 3 Gilded Blackstone.",
+      "note": "&7Optional: the Ancient Tome drops only from raiders that attack the colony, and Gilded Blackstone comes from bastions. Go as a group and leave fast.",
+      "points": 20,
+      "icon": "minecraft:gilded_blackstone",
+      "size": "normal",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "settlement.hot_research"
+      ],
+      "dependencyIds": [
+        "06E1000000000129",
+        "06E10000000001EA"
+      ],
+      "dependsOnAge": 6,
+      "tasks": [
+        {
+          "type": "colony",
+          "metric": "research",
+          "research": "minecolonies:technology/morescrolls",
+          "title": "Research More Scrolls",
+          "icon": "minecolonies:ancienttome",
+          "id": "06E100000000036B",
+          "tags": [
+            "ages_colony",
+            "metric=research",
+            "research=minecolonies:technology/morescrolls",
+            "value=1"
+          ],
+          "maxProgress": 1,
+          "defaultTitle": "Research: More Scrolls"
+        },
+        {
+          "type": "colony",
+          "metric": "research",
+          "research": "minecolonies:technology/opennether",
+          "title": "Research Open the Nether",
+          "icon": "minecraft:gilded_blackstone",
+          "id": "06E100000000036C",
+          "tags": [
+            "ages_colony",
+            "metric=research",
+            "research=minecolonies:technology/opennether",
+            "value=1"
+          ],
+          "maxProgress": 1,
+          "defaultTitle": "Research: Open the Nether"
+        }
+      ],
+      "rewards": [],
+      "x": 0.0,
+      "y": 41.5,
+      "manualPosition": false
+    },
+    {
+      "key": "settlement.nether_mine",
+      "id": "06E10000000001F4",
+      "path": "settlement",
+      "age": 6,
+      "title": "Expedition company",
+      "goal": "build a Nether Mine.",
+      "howto": "craft the Nether Mine hut (planks, a Build Tool and obsidian) and build it. Its worker goes on trips to the Nether through the hut and brings back Nether goods. Send food and tools when the hut asks for them.",
+      "note": "&7Optional: it needs the Open the Nether research.",
+      "points": 20,
+      "icon": "minecolonies:blockhutnetherworker",
+      "size": "normal",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "settlement.open_nether"
+      ],
+      "dependencyIds": [
+        "06E10000000001F3"
+      ],
+      "dependsOnAge": null,
+      "tasks": [
+        {
+          "type": "colony",
+          "metric": "building",
+          "building": "netherworker",
+          "value": 1,
+          "title": "Nether Mine level 1",
+          "icon": "minecolonies:blockhutnetherworker",
+          "id": "06E100000000036D",
+          "tags": [
+            "ages_colony",
+            "metric=building",
+            "building=minecolonies:netherworker",
+            "value=1"
+          ],
+          "maxProgress": 1,
+          "defaultTitle": "Nether Mine level 1"
+        }
+      ],
+      "rewards": [],
+      "x": 2.0,
+      "y": 43.5,
       "manualPosition": false
     },
     {
@@ -8650,7 +8785,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 55.0,
+      "y": 53.0,
       "manualPosition": false
     },
     {
@@ -8712,7 +8847,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 55.0,
+      "y": 53.0,
       "manualPosition": false
     },
     {
@@ -8759,7 +8894,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 55.0,
+      "y": 53.0,
       "manualPosition": false
     },
     {
@@ -8821,7 +8956,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 55.0,
+      "y": 53.0,
       "manualPosition": false
     },
     {
@@ -8867,7 +9002,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 57.0,
+      "y": 55.0,
       "manualPosition": false
     },
     {
@@ -8901,7 +9036,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 53.0,
+      "y": 51.0,
       "manualPosition": false
     },
     {
@@ -8911,7 +9046,7 @@
       "age": 7,
       "title": "The bee yard",
       "goal": "craft a Modular Beehive core.",
-      "howto": "craft an Adult upgrade (craft a Child upgrade from a base, flowers and honeycomb blocks, then craft it again). Craft Scented Planks from wax, Honey Jelly and planks. Put the Simulator, the Adult upgrade, iron bars, an Advanced Beehive and Scented Planks together into the core. Build the hive around it as the core's page in JEI shows.",
+      "howto": "craft an Adult upgrade (a Child upgrade from a base, flowers and honeycomb blocks, crafted again). Craft Scented Planks from wax, Honey Jelly and planks. Combine the Simulator, the Adult upgrade, iron bars, an Advanced Beehive and Scented Planks into the core. EMI shows the hive shape.",
       "note": null,
       "points": 40,
       "icon": "modularbees:modular_beehive_core",
@@ -8934,7 +9069,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 53.0,
+      "y": 51.0,
       "manualPosition": false
     },
     {
@@ -8978,7 +9113,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 57.0,
+      "y": 55.0,
       "manualPosition": false
     },
     {
@@ -9057,7 +9192,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 62.5,
+      "y": 60.5,
       "manualPosition": false
     },
     {
@@ -9095,7 +9230,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 60.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -9127,7 +9262,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 62.5,
+      "y": 60.5,
       "manualPosition": false
     },
     {
@@ -9161,7 +9296,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 60.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -9207,7 +9342,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 62.5,
+      "y": 60.5,
       "manualPosition": false
     },
     {
@@ -9241,51 +9376,50 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 62.5,
+      "y": 60.5,
       "manualPosition": false
     },
     {
-      "key": "settlement.eighty_five_citizens",
-      "id": "06E1000000000219",
+      "key": "settlement.landing_pad",
+      "id": "06E10000000004C7",
       "path": "settlement",
       "age": 8,
-      "title": "Standing room only",
-      "goal": "grow the colony to 85 citizens.",
-      "howto": "build more Residences at level 5 and keep recruiting. A big town needs more food: add farms, herders and a second Dining Hall.",
-      "note": null,
-      "points": 40,
-      "icon": "minecolonies:blockhutcitizen",
-      "size": "big",
+      "title": "Landing pad",
+      "goal": "build a landing pad for the End crews: 64 Smooth Stone Slabs, 16 Lanterns and a spare White Bed.",
+      "howto": "build a flat, lit pad near the stronghold portal or the station. Put the bed in a small hut at its edge. Crews sleep there before they jump into the End: if they die, they wake at that bed.",
+      "note": "&7The job for everyone who stays home on dragon night.",
+      "points": 20,
+      "icon": "minecraft:smooth_stone_slab",
+      "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [
-        "settlement.seventy_five_citizens"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E100000000012B",
-        "06E1000000000212"
+        "06E100000000012B"
       ],
       "dependsOnAge": 8,
       "tasks": [
         {
-          "type": "colony",
-          "metric": "citizens",
-          "value": 85,
-          "title": "85 citizens",
-          "icon": "minecolonies:blockhutcitizen",
-          "id": "06E10000000003A9",
-          "tags": [
-            "ages_colony",
-            "metric=citizens",
-            "value=85"
-          ],
-          "maxProgress": 85,
-          "defaultTitle": "Colony: 85 citizens"
+          "type": "item",
+          "item": "minecraft:smooth_stone_slab",
+          "count": 64,
+          "id": "06E10000000004D5"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:lantern",
+          "count": 16,
+          "id": "06E10000000004D6"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:white_bed",
+          "id": "06E10000000004D7"
         }
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 64.5,
+      "y": 62.5,
       "manualPosition": false
     },
     {
@@ -9295,7 +9429,7 @@
       "age": 9,
       "title": "Bread from the void",
       "goal": "have 8 Chorus Fruit Bread.",
-      "howto": "stock chorus fruit in the Warehouse. The baker bakes Chorus Bread after the Know the End research. Take it from the Bakery. Age 10 asks the server for 16.",
+      "howto": "stock chorus fruit in the Warehouse. The baker bakes Chorus Bread after the Know the End research. Take it from the Bakery.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:chorus_bread",
@@ -9320,7 +9454,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 70.0,
+      "y": 68.0,
       "manualPosition": false
     },
     {
@@ -9331,11 +9465,11 @@
       "title": "Home by post",
       "goal": "have 4 Colony Teleport Scrolls and 1 Area Teleport Scroll.",
       "howto": "the Enchanter's Tower writes teleport scrolls (the area scroll needs level 2). Order them in the hut's crafting list and supply what its request asks for. Read a scroll to travel to the Town Hall; the area scroll takes friends next to you along.",
-      "note": null,
+      "note": "&7Optional: the Enchanter's Tower needs the More Scrolls research, which needs raid loot.",
       "points": 20,
       "icon": "minecolonies:scroll_tp",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "settlement.open_nether"
@@ -9360,7 +9494,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 70.0,
+      "y": 68.0,
       "manualPosition": false
     },
     {
@@ -9370,7 +9504,7 @@
       "age": 9,
       "title": "Here be dragons",
       "goal": "craft a Productivity Alpha upgrade.",
-      "howto": "Productivity Alpha needs Draconic Chunks: look up the Draconic Bee and the Draconic Chunk in JEI to see how the End gives them. Craft the upgrade from an Upgrade Base, a Honey Block, honeycomb blocks and 2 Draconic Chunks. Hives with it make more combs.",
+      "howto": "Productivity Alpha needs Draconic Chunks from Draconic Bees. EMI shows how they spawn from an obsidian nest in the End; it needs dragon's breath, found in ancient city chests or at the dragon fight. Craft the upgrade from an Upgrade Base, a Honey Block, honeycomb blocks and 2 Draconic Chunks.",
       "note": null,
       "points": 20,
       "icon": "productivelib:upgrade_productivity",
@@ -9394,7 +9528,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 68.0,
+      "y": 66.0,
       "manualPosition": false
     },
     {
@@ -9429,7 +9563,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 68.0,
+      "y": 66.0,
       "manualPosition": false
     },
     {
@@ -9475,7 +9609,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 70.0,
+      "y": 68.0,
       "manualPosition": false
     },
     {
@@ -9486,18 +9620,18 @@
       "title": "One hundred voices",
       "goal": "grow the colony to 100 citizens.",
       "howto": "keep building Residences and recruiting. With teleport scrolls and flight, far farms and mines can feed the town. Check happiness in the Town Hall window.",
-      "note": null,
+      "note": "&7Optional: big towns grow slowly on a server that also runs ships and trains.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
       "size": "big",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
-        "settlement.eighty_five_citizens"
+        "settlement.seventy_five_citizens"
       ],
       "dependencyIds": [
         "06E100000000012C",
-        "06E1000000000219"
+        "06E1000000000212"
       ],
       "dependsOnAge": 9,
       "tasks": [
@@ -9519,7 +9653,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 70.0,
+      "y": 68.0,
       "manualPosition": false
     },
     {
@@ -9530,11 +9664,11 @@
       "title": "The station fair",
       "goal": "lay out the fair: 4 each of six colony dishes and three Farmer's Delight feasts.",
       "howto": "the Bakery and the Chef's Kitchen cook the colony dishes; press R on each to stock the Warehouse with the ingredients. Players cook the feasts in Cooking Pots. Each task is done when one player holds the full amount. Then set up stalls at the station and invite everyone.",
-      "note": null,
+      "note": "&7Optional: a menu for visitors. The tour of Homecoming does not need it.",
       "points": 40,
       "icon": "minecolonies:golden_bread",
       "size": "big",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "settlement.server_feast",
@@ -9601,7 +9735,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 73.5,
+      "y": 71.5,
       "manualPosition": false
     },
     {
@@ -9697,8 +9831,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 75.5,
+      "x": 2.0,
+      "y": 71.5,
       "manualPosition": false
     },
     {
@@ -9731,8 +9865,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 75.5,
+      "x": 4.0,
+      "y": 71.5,
       "manualPosition": false
     },
     {
@@ -9740,22 +9874,20 @@
       "id": "06E1000000000223",
       "path": "settlement",
       "age": 10,
-      "title": "Open house",
-      "goal": "give the whole server a tour of the capital.",
-      "howto": "meet at the station, walk through every district, the bee yard and the factories, and end at the Town Hall. Take a screenshot together, then tick this off.",
-      "note": null,
+      "title": "Open house: the tour",
+      "goal": "give the whole server a tour of everything you built.",
+      "howto": "meet at the station. Visit every district, the bee yard, the factories, the portal hub and the trophy wall, and end at the Town Hall. Take a screenshot together, then tick this off.",
+      "note": "&7The common ending of the book: every path shows what it built.",
       "points": 10,
       "icon": "minecraft:bell",
       "size": "normal",
       "optional": true,
       "start": false,
-      "deps": [
-        "settlement.station_fair"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E1000000000220"
+        "06E100000000012D"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 10,
       "tasks": [
         {
           "type": "checkmark",
@@ -9764,8 +9896,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 73.5,
+      "x": 6.0,
+      "y": 71.5,
       "manualPosition": false
     },
     {
@@ -9776,11 +9908,11 @@
       "title": "The grand city",
       "goal": "grow the colony to 120 citizens.",
       "howto": "the last stretch: more Residences, more food, more happiness. Everyone on the server pitches in with one house each.",
-      "note": null,
+      "note": "&7Optional: the last stretch for a server that loves its town.",
       "points": 40,
       "icon": "minecolonies:blockhuttownhall",
       "size": "big",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "settlement.hundred_citizens"
@@ -9808,8 +9940,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 75.5,
+      "x": 0.0,
+      "y": 73.5,
       "manualPosition": false
     },
     {
@@ -9817,9 +9949,9 @@
       "id": "06E100000000012E",
       "path": "adventure",
       "age": 1,
-      "title": "&6Start here:&r Lace up your boots",
-      "goal": "walk 500 blocks and carry 8 Torches.",
-      "howto": "craft torches from sticks and coal or charcoal (burn logs in a furnace). Then pick a direction and walk. Only walking counts, not sprinting or riding. Turn around when it gets dark and follow your torches home.",
+      "title": "&6Start here:&r Torch trail",
+      "goal": "carry 8 Torches and walk 100 blocks.",
+      "howto": "craft torches from sticks and coal or charcoal (burn logs in a furnace). Walk 100 blocks without sprinting and place torches to mark the way back.",
       "note": null,
       "points": 20,
       "icon": "minecraft:leather_boots",
@@ -9835,8 +9967,8 @@
         {
           "type": "stat",
           "stat": "minecraft:walk_one_cm",
-          "value": 50000,
-          "title": "Walk 500 blocks",
+          "value": 10000,
+          "title": "Walk 100 blocks",
           "icon": "minecraft:leather_boots",
           "id": "06E10000000003C9"
         },
@@ -9857,22 +9989,20 @@
       "id": "06E100000000011D",
       "path": "adventure",
       "age": 1,
-      "title": "Other people",
+      "title": "Find our neighbours",
       "goal": "visit any village.",
-      "howto": "follow a river or open plains until you see houses. Walk in between them. Villages from other mods count too.",
+      "howto": "follow open ground or a river. Walk between the houses. Share the coordinates so the next visitor can trade.",
       "note": null,
       "points": 20,
       "icon": "minecraft:emerald",
       "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [
-        "adventure.first_steps"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E100000000012E"
+        "06E0000000000001"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 1,
       "tasks": [
         {
           "type": "structure",
@@ -9883,8 +10013,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -9918,8 +10048,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 0.0,
+      "x": 2.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -9952,7 +10082,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -10170,7 +10300,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10457,7 +10587,7 @@
       "id": "06E100000000013C",
       "path": "adventure",
       "age": 2,
-      "title": "Finders keepers",
+      "title": "Finders keepers: 10 loot chests",
       "goal": "open 10 loot chests or barrels.",
       "howto": "every chest in a ruin or village is yours to open. Everyone gets their own copy, so you never take loot from a friend.",
       "note": null,
@@ -10858,6 +10988,38 @@
       "manualPosition": false
     },
     {
+      "key": "adventure.salvager",
+      "id": "06E100000000015C",
+      "path": "adventure",
+      "age": 3,
+      "title": "Rags to riches: salvaging",
+      "goal": "salvage gear into 4 Mysterious Scrap Metal.",
+      "howto": "craft a Salvaging Table. Put affixed gear you do not need into it: common (white-named) pieces give 1 to 4 scrap each.",
+      "note": "&7Age 4 asks the server for 8 Mysterious Scrap Metal.",
+      "points": 10,
+      "icon": "apotheosis:mysterious_scrap_metal",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E1000000000126"
+      ],
+      "dependsOnAge": 3,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "apotheosis:mysterious_scrap_metal",
+          "count": 4,
+          "id": "06E1000000000405"
+        }
+      ],
+      "rewards": [],
+      "x": 4.0,
+      "y": 33.0,
+      "manualPosition": false
+    },
+    {
       "key": "adventure.far_horizons",
       "id": "06E1000000000147",
       "path": "adventure",
@@ -10907,7 +11069,7 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
+      "x": 6.0,
       "y": 33.0,
       "manualPosition": false
     },
@@ -11123,7 +11285,7 @@
       "id": "06E100000000014E",
       "path": "adventure",
       "age": 4,
-      "title": "Here be monsters?",
+      "title": "Here be monsters? The Typhon",
       "goal": "find the Typhon at sea.",
       "howto": "it is a great stone sea creature in the ocean. Use the Structure Compass and sail close. It is quiet inside.",
       "note": null,
@@ -11322,8 +11484,8 @@
       "path": "adventure",
       "age": 5,
       "title": "Wanted posters",
-      "goal": "as a group, find every kind of illager hold.",
-      "howto": "the list in the advancement shows which ones are missing. Use the Structure Compass and ride the trains to the far ends. Touch the edge of each hold and leave. Never fight a crowd alone.",
+      "goal": "find six kinds of illager and witch homes.",
+      "howto": "split up: each find counts for the whole team. Use the Structure Compass and the trains. Touch the edge of each site and leave. Never fight a crowd alone.",
       "note": null,
       "points": 40,
       "icon": "minecraft:crossbow",
@@ -11337,11 +11499,46 @@
       "dependsOnAge": 5,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "nova_structures:adventure/find_all_illager_structures",
-          "title": "Find all illager holds",
+          "type": "structure",
+          "structure": "minecraft:pillager_outpost",
+          "title": "A pillager outpost",
           "icon": "minecraft:crossbow",
           "id": "06E10000000003FD"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:illager_camp",
+          "title": "An illager camp",
+          "icon": "minecraft:campfire",
+          "id": "06E10000000004D8"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:illager_hideout",
+          "title": "An illager hideout",
+          "icon": "minecraft:iron_axe",
+          "id": "06E10000000004D9"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:witch_villa",
+          "title": "A witch villa",
+          "icon": "minecraft:cauldron",
+          "id": "06E10000000004DA"
+        },
+        {
+          "type": "structure",
+          "structure": "#shared_ages:witch_huts",
+          "title": "A witch hut",
+          "icon": "minecraft:brewing_stand",
+          "id": "06E10000000004DB"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:badlands_miner_outpost",
+          "title": "A badlands miner outpost",
+          "icon": "minecraft:red_sand",
+          "id": "06E10000000004DC"
         }
       ],
       "rewards": [],
@@ -11387,7 +11584,7 @@
       "id": "06E1000000000156",
       "path": "adventure",
       "age": 5,
-      "title": "Shh",
+      "title": "Shh: the ancient city",
       "goal": "reach an ancient city.",
       "howto": "find it deep under mountains with the Structure Compass. Sneak all the time. Wool blocks under your feet make no sound. Never break sculk shriekers. If the screen goes dark, walk away quietly.",
       "note": null,
@@ -11457,7 +11654,7 @@
       "age": 5,
       "title": "Echoes",
       "goal": "have an Echo Shard.",
-      "howto": "ancient city chests hold echo shards. Sneak to a chest, open it and sneak back out. The server needs echo shards for Age 6.",
+      "howto": "ancient city chests hold echo shards. Sneak to a chest, open it and sneak back out.",
       "note": null,
       "points": 10,
       "icon": "minecraft:echo_shard",
@@ -11556,7 +11753,7 @@
       "age": 5,
       "title": "Dressed for the frontier",
       "goal": "wear affixed gear in every armor slot and hold an affixed weapon.",
-      "howto": "loot chests until you have a helmet, chestplate, leggings, boots and a weapon with coloured names. Put them all on.",
+      "howto": "loot chests until you have a helmet, chestplate, leggings, boots and a weapon with coloured names. One player must wear all five pieces at once: pool the finds.",
       "note": null,
       "points": 20,
       "icon": "minecraft:iron_chestplate",
@@ -11580,38 +11777,6 @@
       "rewards": [],
       "x": 0.0,
       "y": 50.0,
-      "manualPosition": false
-    },
-    {
-      "key": "adventure.salvager",
-      "id": "06E100000000015C",
-      "path": "adventure",
-      "age": 5,
-      "title": "Rags to riches",
-      "goal": "have 4 Timeworn Fabric.",
-      "howto": "craft a Salvaging Table. Put green-named (uncommon) gear you do not need into it.",
-      "note": null,
-      "points": 10,
-      "icon": "apotheosis:timeworn_fabric",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [],
-      "dependencyIds": [
-        "06E1000000000128"
-      ],
-      "dependsOnAge": 5,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "apotheosis:timeworn_fabric",
-          "count": 4,
-          "id": "06E1000000000405"
-        }
-      ],
-      "rewards": [],
-      "x": 0.0,
-      "y": 56.0,
       "manualPosition": false
     },
     {
@@ -11643,7 +11808,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 0.0,
       "y": 56.0,
       "manualPosition": false
     },
@@ -11721,33 +11886,52 @@
       "path": "adventure",
       "age": 6,
       "title": "Gold on, eyes down",
-      "goal": "find every kind of piglin home.",
-      "howto": "wear gold armor all the time. Search crimson forests and Nether wastes for hamlets, outstations and the great donjon. The advancement lists what is missing.",
+      "goal": "find the four kinds of piglin home: a camp, an outstation, a hamlet and the donjon.",
+      "howto": "wear gold armor all the time. Search crimson forests and Nether wastes. Each find counts for the whole team, so split up. Touch the edge and leave.",
       "note": null,
       "points": 20,
       "icon": "minecraft:golden_helmet",
       "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [
-        "adventure.bastion"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E100000000015F"
+        "06E1000000000129"
       ],
-      "dependsOnAge": null,
+      "dependsOnAge": 6,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "nova_structures:nether/find_piglins",
-          "title": "Find all piglin homes",
-          "icon": "minecraft:golden_helmet",
+          "type": "structure",
+          "structure": "nova_structures:piglin_camp",
+          "title": "A piglin camp",
+          "icon": "minecraft:gold_nugget",
           "id": "06E1000000000409"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:piglin_outstation",
+          "title": "A piglin outstation",
+          "icon": "minecraft:golden_helmet",
+          "id": "06E10000000004DD"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:hamlet",
+          "title": "A piglin hamlet",
+          "icon": "minecraft:crimson_planks",
+          "id": "06E10000000004DE"
+        },
+        {
+          "type": "structure",
+          "structure": "nova_structures:piglin_donjon",
+          "title": "The piglin donjon",
+          "icon": "minecraft:gilded_blackstone",
+          "id": "06E10000000004DF"
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 59.5,
+      "x": 0.0,
+      "y": 65.5,
       "manualPosition": false
     },
     {
@@ -11779,8 +11963,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 67.5,
+      "x": 2.0,
+      "y": 65.5,
       "manualPosition": false
     },
     {
@@ -11812,8 +11996,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 67.5,
+      "x": 4.0,
+      "y": 65.5,
       "manualPosition": false
     },
     {
@@ -11822,8 +12006,8 @@
       "path": "adventure",
       "age": 6,
       "title": "Soul searcher",
-      "goal": "as a group, visit every Incendium biome in the Nether.",
-      "howto": "keep one shared map of the Nether. Build a rail or ice road from the portal and branch out. Bring fire resistance. The advancement lists the biomes still missing.",
+      "goal": "visit the eight Incendium biomes of the Nether.",
+      "howto": "keep one shared map of the Nether. Build a rail or ice road from the portal and branch out. Each biome counts for the team once someone stands in it. Bring fire resistance.",
       "note": null,
       "points": 40,
       "icon": "minecraft:soul_lantern",
@@ -11837,16 +12021,65 @@
       "dependsOnAge": 6,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "incendium:misc/soul_searcher",
-          "title": "Visit all Incendium biomes",
-          "icon": "minecraft:soul_lantern",
+          "type": "biome",
+          "biome": "incendium:infernal_dunes",
+          "title": "Infernal Dunes",
+          "icon": "minecraft:magma_block",
           "id": "06E100000000040C"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:quartz_flats",
+          "title": "Quartz Flats",
+          "icon": "minecraft:quartz",
+          "id": "06E10000000004E0"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:toxic_heap",
+          "title": "Toxic Heap",
+          "icon": "minecraft:slime_ball",
+          "id": "06E10000000004E1"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:withered_forest",
+          "title": "Withered Forest",
+          "icon": "minecraft:wither_rose",
+          "id": "06E10000000004E2"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:ash_barrens",
+          "title": "Ash Barrens",
+          "icon": "minecraft:basalt",
+          "id": "06E10000000004E3"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:inverted_forest",
+          "title": "Inverted Forest",
+          "icon": "minecraft:crimson_stem",
+          "id": "06E10000000004E4"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:weeping_valley",
+          "title": "Weeping Valley",
+          "icon": "minecraft:weeping_vines",
+          "id": "06E10000000004E5"
+        },
+        {
+          "type": "biome",
+          "biome": "incendium:volcanic_deltas",
+          "title": "Volcanic Deltas",
+          "icon": "minecraft:blackstone",
+          "id": "06E10000000004E6"
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 67.5,
+      "x": 6.0,
+      "y": 65.5,
       "manualPosition": false
     },
     {
@@ -11911,7 +12144,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 0.0,
       "y": 67.5,
       "manualPosition": false
     },
@@ -11945,7 +12178,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 61.5,
+      "y": 59.5,
       "manualPosition": false
     },
     {
@@ -11980,7 +12213,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 63.5,
+      "y": 61.5,
       "manualPosition": false
     },
     {
@@ -12015,7 +12248,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 65.5,
+      "y": 63.5,
       "manualPosition": false
     },
     {
@@ -12045,8 +12278,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 69.5,
+      "x": 2.0,
+      "y": 67.5,
       "manualPosition": false
     },
     {
@@ -12079,7 +12312,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 73.0,
+      "y": 71.0,
       "manualPosition": false
     },
     {
@@ -12113,7 +12346,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 73.0,
+      "y": 71.0,
       "manualPosition": false
     },
     {
@@ -12124,7 +12357,7 @@
       "title": "Sky pirates",
       "goal": "as a group, land on a ship that floats in the sky.",
       "howto": "these ships float around height 200. Ask the tech crew for an airship, fly up beside one and step onto the deck. Leave before the crew notices.",
-      "note": null,
+      "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 40,
       "icon": "minecraft:phantom_membrane",
       "size": "big",
@@ -12146,7 +12379,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 77.0,
+      "y": 75.0,
       "manualPosition": false
     },
     {
@@ -12157,7 +12390,7 @@
       "title": "Towers above the trees",
       "goal": "reach a tower in the sky: bandit towers, thornborn towers or the mechanical nest.",
       "howto": "use the Structure Compass, then fly up by airship or build a long staircase. The quest is done at the base.",
-      "note": null,
+      "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 20,
       "icon": "minecraft:scaffolding",
       "size": "normal",
@@ -12179,7 +12412,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 77.0,
+      "y": 75.0,
       "manualPosition": false
     },
     {
@@ -12190,7 +12423,7 @@
       "title": "Spot the keep",
       "goal": "find Keep Kayra.",
       "howto": "it is a huge castle in swamps and forests. Use the Structure Compass. Stand at the edge, take a screenshot and leave.",
-      "note": null,
+      "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 20,
       "icon": "minecraft:stone_bricks",
       "size": "normal",
@@ -12212,7 +12445,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 77.0,
+      "y": 75.0,
       "manualPosition": false
     },
     {
@@ -12223,7 +12456,7 @@
       "title": "Desert palace",
       "goal": "find the Shiraz Palace.",
       "howto": "it is a great palace in deserts. Bring water and a bed, and take the long train or an airship. Stop at the gate.",
-      "note": null,
+      "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 20,
       "icon": "minecraft:smooth_sandstone",
       "size": "normal",
@@ -12245,7 +12478,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 77.0,
+      "y": 75.0,
       "manualPosition": false
     },
     {
@@ -12256,7 +12489,7 @@
       "title": "Cherry shrine",
       "goal": "find the Kisegi Sanctuary.",
       "howto": "it is a temple in plains and cherry groves. Use the Structure Compass. Look from the edge. The vaults inside are for strong groups.",
-      "note": null,
+      "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 20,
       "icon": "minecraft:cherry_log",
       "size": "normal",
@@ -12278,7 +12511,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 79.0,
+      "y": 77.0,
       "manualPosition": false
     },
     {
@@ -12309,7 +12542,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 79.0,
+      "y": 77.0,
       "manualPosition": false
     },
     {
@@ -12340,7 +12573,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 79.0,
+      "y": 77.0,
       "manualPosition": false
     },
     {
@@ -12373,7 +12606,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 75.0,
+      "y": 73.0,
       "manualPosition": false
     },
     {
@@ -12382,8 +12615,8 @@
       "path": "adventure",
       "age": 7,
       "title": "Mini-boss hunters",
-      "goal": "as a group, defeat every mini-boss of the Dungeons and Taverns sites.",
-      "howto": "the advancement lists the bosses. Plan one evening per boss. Bring the whole crew, totems and golden apples.",
+      "goal": "defeat three mini-bosses of the Dungeons and Taverns sites.",
+      "howto": "each boss counts for the team once one player lands the last hit. Plan one evening per boss. Bring the whole crew, totems and golden apples.",
       "note": null,
       "points": 40,
       "icon": "minecraft:wither_skeleton_skull",
@@ -12400,15 +12633,29 @@
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "nova_structures:adventure/kill_all_minibosses",
-          "title": "Defeat all mini-bosses",
-          "icon": "minecraft:wither_skeleton_skull",
+          "advancement": "nova_structures:adventure/kill_breeze_boss",
+          "title": "Defeat the Breeze boss",
+          "icon": "minecraft:breeze_rod",
           "id": "06E100000000041D"
+        },
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/kill_cave_spider_boss",
+          "title": "Defeat the cave spider boss",
+          "icon": "minecraft:spider_eye",
+          "id": "06E10000000004E7"
+        },
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/kill_guardian_boss",
+          "title": "Defeat the guardian boss",
+          "icon": "minecraft:trident",
+          "id": "06E10000000004E8"
         }
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 75.0,
+      "y": 73.0,
       "manualPosition": false
     },
     {
@@ -12418,7 +12665,7 @@
       "age": 8,
       "title": "Far shore",
       "goal": "enter the End.",
-      "howto": "fill the portal in the stronghold with Eyes of Ender and jump in. Bring blocks, a pumpkin to wear against endermen and a bed you never use there.",
+      "howto": "fill the portal with Eyes of Ender and jump in. First sleep in a bed near the stronghold: there is no exit until the dragon dies, and if you die you wake at that bed. Leave valuables in an Ender Chest. Bring blocks and a pumpkin to wear.",
       "note": null,
       "points": 20,
       "icon": "minecraft:end_portal_frame",
@@ -12441,7 +12688,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 82.5,
+      "y": 80.5,
       "manualPosition": false
     },
     {
@@ -12475,7 +12722,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 82.5,
+      "y": 80.5,
       "manualPosition": false
     },
     {
@@ -12510,7 +12757,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 84.5,
+      "y": 82.5,
       "manualPosition": false
     },
     {
@@ -12520,7 +12767,7 @@
       "age": 8,
       "title": "Dragon night",
       "goal": "defeat the Ender Dragon together as a server event.",
-      "howto": "pick an evening. Bring bows and many arrows, blocks to climb the towers, slow falling, food and a pumpkin. Shoot the crystals first. Everyone who joins gets the advancement.",
+      "howto": "pick an evening. Bring bows and many arrows, blocks to climb the towers, slow falling, food and a pumpkin. Shoot the crystals first. Bring glass bottles too: tech, magic and the beekeepers need the dragon's breath. The quest counts for everyone.",
       "note": null,
       "points": 40,
       "icon": "minecraft:dragon_head",
@@ -12545,7 +12792,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 86.5,
+      "y": 84.5,
       "manualPosition": false
     },
     {
@@ -12556,11 +12803,11 @@
       "title": "Mind the void",
       "goal": "jump through an End gateway to the outer islands.",
       "howto": "small gateways appear at the edge of the main island after the dragon is gone. Throw an ender pearl into one. Build a bridge home before you explore.",
-      "note": null,
+      "note": "&7Optional: the gateways appear only after the dragon dies.",
       "points": 20,
       "icon": "minecraft:ender_pearl",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "adventure.the_end"
@@ -12580,7 +12827,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 88.5,
+      "y": 86.5,
       "manualPosition": false
     },
     {
@@ -12589,8 +12836,8 @@
       "path": "adventure",
       "age": 8,
       "title": "Outer islands",
-      "goal": "as a group, visit every biome of the outer End.",
-      "howto": "reach the outer islands through an End gateway, or bridge about 1000 blocks out from the main island. Split up, keep a shared map and bridge the gaps. Wear slow falling when you jump. The advancement lists what is missing.",
+      "goal": "visit seven biomes of the outer End.",
+      "howto": "no dragon fight is needed: bridge about 1000 blocks out from the main island, or bring the parts of a small airship and fly. After the dragon, End gateways are faster. Each biome counts for the team once someone stands in it.",
       "note": null,
       "points": 40,
       "icon": "minecraft:chorus_flower",
@@ -12606,16 +12853,58 @@
       "dependsOnAge": null,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "enderscape:explore_end",
-          "title": "Visit every End biome",
+          "type": "biome",
+          "biome": "minecraft:end_highlands",
+          "title": "End Highlands",
           "icon": "minecraft:chorus_flower",
           "id": "06E1000000000423"
+        },
+        {
+          "type": "biome",
+          "biome": "minecraft:end_midlands",
+          "title": "End Midlands",
+          "icon": "minecraft:end_stone",
+          "id": "06E10000000004E9"
+        },
+        {
+          "type": "biome",
+          "biome": "minecraft:small_end_islands",
+          "title": "Small End Islands",
+          "icon": "minecraft:end_stone_bricks",
+          "id": "06E10000000004EA"
+        },
+        {
+          "type": "biome",
+          "biome": "enderscape:celestial_grove",
+          "title": "Celestial Grove",
+          "icon": "minecraft:amethyst_shard",
+          "id": "06E10000000004EB"
+        },
+        {
+          "type": "biome",
+          "biome": "enderscape:corrupt_barrens",
+          "title": "Corrupt Barrens",
+          "icon": "minecraft:obsidian",
+          "id": "06E10000000004EC"
+        },
+        {
+          "type": "biome",
+          "biome": "enderscape:magnia_crags",
+          "title": "Magnia Crags",
+          "icon": "minecraft:iron_ingot",
+          "id": "06E10000000004ED"
+        },
+        {
+          "type": "biome",
+          "biome": "enderscape:veiled_woodlands",
+          "title": "Veiled Woodlands",
+          "icon": "minecraft:chorus_fruit",
+          "id": "06E10000000004EE"
         }
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 90.5,
+      "y": 88.5,
       "manualPosition": false
     },
     {
@@ -12650,7 +12939,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 92.5,
+      "y": 90.5,
       "manualPosition": false
     },
     {
@@ -12685,7 +12974,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 94.5,
+      "y": 92.5,
       "manualPosition": false
     },
     {
@@ -12720,7 +13009,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 96.5,
+      "y": 94.5,
       "manualPosition": false
     },
     {
@@ -12755,7 +13044,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 98.5,
+      "y": 96.5,
       "manualPosition": false
     },
     {
@@ -12788,7 +13077,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 102.0,
+      "y": 100.0,
       "manualPosition": false
     },
     {
@@ -12821,7 +13110,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 108.0,
+      "y": 106.0,
       "manualPosition": false
     },
     {
@@ -12854,7 +13143,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 108.0,
+      "y": 106.0,
       "manualPosition": false
     },
     {
@@ -12887,7 +13176,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 104.0,
+      "y": 102.0,
       "manualPosition": false
     },
     {
@@ -12897,7 +13186,7 @@
       "age": 9,
       "title": "Exotic matter",
       "goal": "as a group, make an Enderite Ingot.",
-      "howto": "pool your Enderite Scrap in one chest, then follow the recipe in EMI. The server needs scrap for Age 10 too.",
+      "howto": "pool everyone's Enderite Scrap in one chest: each miner brings what they found. Then follow the recipe in EMI.",
       "note": null,
       "points": 40,
       "icon": "enderitemod:enderite_ingot",
@@ -12922,7 +13211,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 104.0,
+      "y": 102.0,
       "manualPosition": false
     },
     {
@@ -12957,7 +13246,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 102.0,
+      "y": 100.0,
       "manualPosition": false
     },
     {
@@ -12992,7 +13281,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 106.0,
+      "y": 104.0,
       "manualPosition": false
     },
     {
@@ -13001,8 +13290,8 @@
       "path": "adventure",
       "age": 10,
       "title": "Wanderer",
-      "goal": "as a group, visit every Biomes O' Plenty biome.",
-      "howto": "this is the long project of the server. Keep a list at the station of what is missing. Use the Nature's Compass, trains, airships and elytra. It includes Nether and End biomes.",
+      "goal": "visit ten Biomes O' Plenty biomes.",
+      "howto": "use the Nature's Compass, trains and airships. Each biome counts for the team once someone stands in it. Keep a list at the station of what is still missing.",
       "note": null,
       "points": 40,
       "icon": "biomesoplenty:music_disc_wanderer",
@@ -13016,16 +13305,79 @@
       "dependsOnAge": 10,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "biomesoplenty:biomesoplenty/all_biomes",
-          "title": "Visit all BOP biomes",
-          "icon": "biomesoplenty:music_disc_wanderer",
+          "type": "biome",
+          "biome": "biomesoplenty:lavender_field",
+          "title": "Lavender Field",
+          "icon": "minecraft:purple_dye",
           "id": "06E100000000042F"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:redwood_forest",
+          "title": "Redwood Forest",
+          "icon": "minecraft:spruce_log",
+          "id": "06E10000000004EF"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:mystic_grove",
+          "title": "Mystic Grove",
+          "icon": "minecraft:amethyst_shard",
+          "id": "06E10000000004F0"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:maple_woods",
+          "title": "Maple Woods",
+          "icon": "minecraft:orange_dye",
+          "id": "06E10000000004F1"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:bayou",
+          "title": "Bayou",
+          "icon": "minecraft:lily_pad",
+          "id": "06E10000000004F2"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:cold_desert",
+          "title": "Cold Desert",
+          "icon": "minecraft:snowball",
+          "id": "06E10000000004F3"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:jade_cliffs",
+          "title": "Jade Cliffs",
+          "icon": "minecraft:emerald",
+          "id": "06E10000000004F4"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:rainforest",
+          "title": "Rainforest",
+          "icon": "minecraft:jungle_sapling",
+          "id": "06E10000000004F5"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:snowblossom_grove",
+          "title": "Snowblossom Grove",
+          "icon": "minecraft:pink_petals",
+          "id": "06E10000000004F6"
+        },
+        {
+          "type": "biome",
+          "biome": "biomesoplenty:aspen_glade",
+          "title": "Aspen Glade",
+          "icon": "minecraft:birch_sapling",
+          "id": "06E10000000004F7"
         }
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 111.5,
+      "y": 109.5,
       "manualPosition": false
     },
     {
@@ -13071,7 +13423,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 111.5,
+      "y": 109.5,
       "manualPosition": false
     },
     {
@@ -13082,11 +13434,11 @@
       "title": "The egg",
       "goal": "pick up the Dragon Egg.",
       "howto": "it sits on the exit portal after the dragon fight. Do not hit it: it teleports. Place a torch under it and break the block below, or push it with a piston.",
-      "note": null,
+      "note": "&7Optional: the egg appears only after the dragon fight.",
       "points": 20,
       "icon": "minecraft:dragon_egg",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [],
       "dependencyIds": [
@@ -13104,7 +13456,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 111.5,
+      "y": 109.5,
       "manualPosition": false
     },
     {
@@ -13137,7 +13489,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 111.5,
+      "y": 109.5,
       "manualPosition": false
     },
     {
@@ -13170,7 +13522,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 113.5,
+      "y": 111.5,
       "manualPosition": false
     },
     {
@@ -13201,43 +13553,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 113.5,
-      "manualPosition": false
-    },
-    {
-      "key": "magic.spell_book",
-      "id": "06E100000000018C",
-      "path": "magic",
-      "age": 1,
-      "title": "&6Start here:&r A book of spells",
-      "goal": "craft a Worn Notebook and a Novice Spell Book.",
-      "howto": "craft a book with a lapis lazuli: that is the Worn Notebook, the guide of Ars Nouveau. Then craft the notebook with an iron shovel, pickaxe, axe and sword to get the Novice Spell Book. Hold the book and press C to open it. Put Projectile and Break into a spell, close the book and right-click a block to cast it.",
-      "note": "&7Lost? Open the Worn Notebook. Every block of this chapter has a page there.",
-      "points": 20,
-      "icon": "ars_nouveau:novice_spell_book",
-      "size": "big",
-      "optional": false,
-      "start": true,
-      "deps": [],
-      "dependencyIds": [
-        "06E0000000000001"
-      ],
-      "dependsOnAge": 1,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "ars_nouveau:worn_notebook",
-          "id": "06E1000000000443"
-        },
-        {
-          "type": "item",
-          "item": "ars_nouveau:novice_spell_book",
-          "id": "06E1000000000444"
-        }
-      ],
-      "rewards": [],
-      "x": 0.0,
-      "y": 0.0,
+      "y": 111.5,
       "manualPosition": false
     },
     {
@@ -13245,15 +13561,15 @@
       "id": "06E100000000018D",
       "path": "magic",
       "age": 1,
-      "title": "Purple rain",
+      "title": "&6Start here:&r First four Source Gems",
       "goal": "craft an Imbuement Chamber and make 4 Source Gems.",
-      "howto": "find an Archwood tree: it has blue, red, green or purple leaves and grows in Archwood Forests and in other forests. Craft its logs into planks. Craft the chamber from 6 Archwood Planks and 2 gold ingots. Place it and right-click it with an amethyst shard or lapis lazuli. Wait: the chamber slowly gathers source by itself and turns the item into a Source Gem.",
+      "howto": "look for trees with bright coloured leaves: that is Archwood. Craft the chamber from six Archwood planks and two gold ingots. Put lapis or amethyst into it one at a time: it slowly turns each into a Source Gem. Make a second batch for the eight-gem shipment of Age 2.",
       "note": null,
       "points": 20,
       "icon": "ars_nouveau:imbuement_chamber",
-      "size": "normal",
+      "size": "big",
       "optional": false,
-      "start": false,
+      "start": true,
       "deps": [],
       "dependencyIds": [
         "06E0000000000001"
@@ -13274,6 +13590,42 @@
       ],
       "rewards": [],
       "x": 0.0,
+      "y": 0.0,
+      "manualPosition": false
+    },
+    {
+      "key": "magic.spell_book",
+      "id": "06E100000000018C",
+      "path": "magic",
+      "age": 1,
+      "title": "A book of spells",
+      "goal": "craft a Worn Notebook and a Novice Spell Book.",
+      "howto": "craft a book with lapis lazuli for the Worn Notebook, the guide of Ars Nouveau. Craft the notebook with an iron shovel, pickaxe, axe and sword for the Novice Spell Book. Hold it and press C. Put Projectile and Break into a spell and right-click a block to cast it.",
+      "note": "&7A first step next to the Source Gems. Lost? Open the Worn Notebook: every block of this chapter has a page there.",
+      "points": 20,
+      "icon": "ars_nouveau:novice_spell_book",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E0000000000001"
+      ],
+      "dependsOnAge": 1,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ars_nouveau:worn_notebook",
+          "id": "06E1000000000443"
+        },
+        {
+          "type": "item",
+          "item": "ars_nouveau:novice_spell_book",
+          "id": "06E1000000000444"
+        }
+      ],
+      "rewards": [],
+      "x": 0.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -13282,7 +13634,7 @@
       "id": "06E100000000018E",
       "path": "magic",
       "age": 1,
-      "title": "Not a fluid!",
+      "title": "Not a fluid! Source Jars",
       "goal": "craft two Source Jars.",
       "howto": "put 3 Archwood Slabs in the top row, 3 in the bottom row and glass on both sides of the middle row. Jars store source. Machines like the Imbuement Chamber take source from jars within 2 blocks, so they work much faster.",
       "note": null,
@@ -13308,7 +13660,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -13346,7 +13698,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13354,9 +13706,9 @@
       "id": "06E1000000000190",
       "path": "magic",
       "age": 1,
-      "title": "Magic mod mechanic",
-      "goal": "build an Enchanting Apparatus with an Arcane Core and two Arcane Pedestals.",
-      "howto": "craft 8 Sourcestone from stone around a Source Gem. Place the Arcane Core and put the Apparatus directly on top of it. Place the pedestals within 3 blocks. To craft, put the ingredients on the pedestals and right-click the Apparatus with the middle item. Keep a Source Jar with source next to it.",
+      "title": "A workbench for spells",
+      "goal": "build an Enchanting Apparatus with an Arcane Core and three Arcane Pedestals.",
+      "howto": "craft 8 Sourcestone from stone around a Source Gem. Place the Arcane Core and stack the Apparatus on it. Put the pedestals within three blocks, and a Source Jar with source next to it. For essences, move all three pedestals beside the Imbuement Chamber.",
       "note": null,
       "points": 20,
       "icon": "ars_nouveau:enchanting_apparatus",
@@ -13384,13 +13736,13 @@
         {
           "type": "item",
           "item": "ars_nouveau:arcane_pedestal",
-          "count": 2,
+          "count": 3,
           "id": "06E100000000044C"
         }
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -13443,7 +13795,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -13453,8 +13805,8 @@
       "age": 1,
       "title": "The source works",
       "goal": "build a shared source farm: a Volcanic and an Agronomic Sourcelink, 4 Source Jars and 16 Source Gems in stock.",
-      "howto": "sourcelinks make source and fill all jars within 5 blocks. Craft them from gold, 2 Source Gems and a lava bucket (Volcanic) or wheat (Agronomic). Feed the Volcanic one logs or coal; Archwood logs give extra. Put the Agronomic one in the middle of a field: growing crops and trees make source. Build it at spawn so everyone can imbue there.",
-      "note": "&7Age 2 asks the server for 32 Source Gems. Collect them here.",
+      "howto": "sourcelinks make source and fill jars within 5 blocks. Craft them from gold, 2 Source Gems and a lava bucket (Volcanic) or wheat (Agronomic). Feed the Volcanic one logs or coal. Put the Agronomic one in a field: growing crops make source. Build it at spawn so everyone can imbue there.",
+      "note": "&7Age 2 asks the server for 8 Source Gems. Collect them here.",
       "points": 40,
       "icon": "ars_nouveau:volcanic_sourcelink",
       "size": "big",
@@ -13493,7 +13845,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 4.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13526,7 +13878,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 6.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13560,7 +13912,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -13594,7 +13946,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 9.5,
+      "y": 7.5,
       "manualPosition": false
     },
     {
@@ -13603,8 +13955,8 @@
       "path": "magic",
       "age": 2,
       "title": "The red reading room",
-      "goal": "collect 8 Hellshelves for a shared enchanting room.",
-      "howto": "split the work: some players bring blaze rods, some ghast tears for Regeneration potions, some nether bricks. Put the shelves around one enchanting table near spawn so everyone can enchant there. Later Ages infuse these shelves, so do not throw spares away.",
+      "goal": "collect 4 Hellshelves for a shared enchanting room.",
+      "howto": "ghast tears for the Regeneration potions are a job for an adventurer: ghasts drop them in the Nether. Others bring blaze rods and nether bricks. Put the shelves around one enchanting table near spawn. Keep spares: later Ages infuse them.",
       "note": null,
       "points": 40,
       "icon": "apothic_enchanting:hellshelf",
@@ -13622,13 +13974,13 @@
         {
           "type": "item",
           "item": "apothic_enchanting:hellshelf",
-          "count": 8,
+          "count": 4,
           "id": "06E1000000000459"
         }
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 9.5,
+      "y": 7.5,
       "manualPosition": false
     },
     {
@@ -13662,7 +14014,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -13673,7 +14025,7 @@
       "title": "Dressed for magic",
       "goal": "harvest 16 Magebloom Fiber and wear Arcanist Robes.",
       "howto": "put any seeds on the Enchanting Apparatus and 4 Source Gems on the pedestals: you get Magebloom seeds. Plant them like wheat, harvest the flowers and craft them into fiber. For the robes, put an iron chestplate on the Apparatus with 4 fiber on the pedestals. Magic armor gives you more mana.",
-      "note": null,
+      "note": "&7Age 3 asks the server for 16 Magebloom Fiber. Plant a big bed.",
       "points": 20,
       "icon": "ars_nouveau:magebloom_fiber",
       "size": "normal",
@@ -13702,7 +14054,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 11.5,
+      "y": 9.5,
       "manualPosition": false
     },
     {
@@ -13712,7 +14064,7 @@
       "age": 2,
       "title": "This seems familiar",
       "goal": "build a Ritual Brazier and bind your first familiar.",
-      "howto": "craft the brazier from an Arcane Pedestal, a Source Gem Block and 3 gold ingots. Craft the Tablet of Binding (purple Archwood log, Blank Parchment, ender pearl, 3 Source Gems); Blank Parchment is paper in 8 Magebloom Fiber. Put a full Source Jar next to the brazier, right-click the brazier with the tablet, then with an empty hand to start. A Starbuncle next to it turns into a Bound Script. Use the script, then summon the familiar from the Familiars tab of your spell book.",
+      "howto": "craft the brazier from an Arcane Pedestal, a Source Gem Block and 3 gold ingots, and the Tablet of Binding (see EMI). Put a full Source Jar next to the brazier, use the tablet on it, then click it with an empty hand. A Starbuncle next to it becomes a Bound Script: use the script, then summon the familiar from your spell book.",
       "note": null,
       "points": 20,
       "icon": "ars_nouveau:ritual_brazier",
@@ -13742,7 +14094,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 11.5,
+      "y": 9.5,
       "manualPosition": false
     },
     {
@@ -13750,7 +14102,7 @@
       "id": "06E100000000019A",
       "path": "magic",
       "age": 2,
-      "title": "Free the inner child",
+      "title": "Free the inner child: Wixie Charm",
       "goal": "scribe the Glyph of Dispel and make a Wixie Charm.",
       "howto": "scribe Dispel from an Abjuration Essence and 3 milk buckets. Find a witch in a swamp, hit it until it has half its health or less, then hit it with Projectile + Dispel. It turns into a Wixie Token. Put the token on the Apparatus with a sapling, an emerald, a crafting table and a brewing stand.",
       "note": null,
@@ -13781,7 +14133,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -13815,7 +14167,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 13.5,
+      "y": 11.5,
       "manualPosition": false
     },
     {
@@ -13826,7 +14178,7 @@
       "title": "Beyond atomic clocks",
       "goal": "make a Calibrated Precision Mechanism (Ars Technica).",
       "howto": "put a Precision Mechanism on the Enchanting Apparatus. On the pedestals: 4 amethyst shards and 4 Source Gems. It costs 500 source.",
-      "note": "&7Age 4 asks the server for 8 of them.",
+      "note": null,
       "points": 20,
       "icon": "ars_technica:calibrated_precision_mechanism",
       "size": "normal",
@@ -13849,7 +14201,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 17.0,
+      "y": 15.0,
       "manualPosition": false
     },
     {
@@ -13882,7 +14234,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 17.0,
+      "y": 15.0,
       "manualPosition": false
     },
     {
@@ -13890,7 +14242,7 @@
       "id": "06E100000000019E",
       "path": "magic",
       "age": 3,
-      "title": "Hamster power",
+      "title": "Hamster power: Starbuncle Wheel",
       "goal": "craft a Starbuncle Wheel (Ars Creo).",
       "howto": "craft a Starbuncle Charm together with a Water Wheel. Place it and the Starbuncle runs inside and makes rotation for Create, for free. A gold block in front of the wheel makes it faster.",
       "note": null,
@@ -13916,7 +14268,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 19.0,
+      "y": 17.0,
       "manualPosition": false
     },
     {
@@ -13950,7 +14302,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 19.0,
+      "y": 17.0,
       "manualPosition": false
     },
     {
@@ -13959,8 +14311,8 @@
       "path": "magic",
       "age": 3,
       "title": "Smallest postmaster",
-      "goal": "set up a Starbuncle sorting system: 4 Starbuncle Charms, a Dominion Wand and 4 Item Scrolls: Allow.",
-      "howto": "hold all 4 charms at once to finish the task, then release the Starbuncles by using the charms on the ground. Dominion Wand: 2 Source Gems and a gold ingot around a stick on the Apparatus. Click a chest, then a Starbuncle: it takes from that chest. Click the Starbuncle, then a chest: it delivers there. Give each Starbuncle an Item Scroll: Allow (Blank Parchment and a chest) set to its items. One shared input chest now sorts into the right chests.",
+      "goal": "set up a Starbuncle sorting system: a Starbuncle Charm, a Dominion Wand and 4 Item Scrolls: Allow, with the Starbuncles at work.",
+      "howto": "Dominion Wand: 2 Source Gems and a gold ingot around a stick on the Apparatus. Release Starbuncles from their charms. Click a chest, then a Starbuncle: it takes from there. Click the Starbuncle, then a chest: it delivers there. Give each one an Item Scroll: Allow set to its items.",
       "note": null,
       "points": 40,
       "icon": "ars_nouveau:dominion_wand",
@@ -13979,7 +14331,7 @@
         {
           "type": "item",
           "item": "ars_nouveau:starbuncle_charm",
-          "count": 4,
+          "count": 1,
           "id": "06E1000000000466"
         },
         {
@@ -13992,11 +14344,20 @@
           "item": "ars_nouveau:allow_scroll",
           "count": 4,
           "id": "06E1000000000468"
+        },
+        {
+          "type": "observation",
+          "observe": "entity_type",
+          "target": "ars_nouveau:starbuncle",
+          "ticks": 40,
+          "title": "Watch a Starbuncle at work",
+          "icon": "ars_nouveau:starbuncle_charm",
+          "id": "06E10000000004F8"
         }
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 19.0,
+      "y": 17.0,
       "manualPosition": false
     },
     {
@@ -14004,14 +14365,14 @@
       "id": "06E10000000001A1",
       "path": "magic",
       "age": 3,
-      "title": "Moose dance",
+      "title": "Moose dance: Drygmy Charm",
       "goal": "make a Drygmy Charm and a Containment Jar.",
-      "howto": "find a wild Drygmy, a rare green critter near animals. Throw a Wilden Horn next to it (Wilden Hunters drop horns) to get a Drygmy Token. On the Apparatus: the token in the middle; fish, wheat, an apple, a carrot, seeds and 3 Source Gems on the pedestals. Use the charm on mossy cobblestone. The Drygmy collects drops from mobs nearby without killing them. Mobs in Containment Jars count as nearby.",
-      "note": null,
+      "howto": "find a wild Drygmy near animals and throw a Wilden Horn next to it for a Drygmy Token. Put the token on the Apparatus with fish, wheat, an apple, a carrot, seeds and 3 Source Gems. Use the charm on mossy cobblestone: it collects drops from mobs nearby without killing them.",
+      "note": "&7Optional: the Wilden Horn comes from fighting a Wilden Hunter.",
       "points": 20,
       "icon": "ars_nouveau:drygmy_charm",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.apparatus"
@@ -14035,7 +14396,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 19.0,
+      "y": 17.0,
       "manualPosition": false
     },
     {
@@ -14045,7 +14406,7 @@
       "age": 3,
       "title": "Bookwyrm library",
       "goal": "build a Storage Lectern and get a Bookwyrm Charm.",
-      "howto": "put a lectern on the Apparatus with 4 chests on the pedestals. Craft the Tablet of Awakening (green Archwood log, one sapling of each Archwood color, 4 Source Gems). Start it at the Ritual Brazier and right-click the brazier with a book and quill as augment: you get a Bookwyrm Charm. Use the charm on the lectern. Link chests with the Dominion Wand: chest first, then the lectern.",
+      "howto": "put a lectern on the Apparatus with 4 chests on the pedestals. Start the Tablet of Awakening at the Ritual Brazier with a book and quill as augment for a Bookwyrm Charm (EMI shows the tablet). Use the charm on the lectern. Link chests with the Dominion Wand: chest first, then the lectern.",
       "note": null,
       "points": 20,
       "icon": "ars_nouveau:storage_lectern",
@@ -14074,7 +14435,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -14082,7 +14443,7 @@
       "id": "06E10000000001A3",
       "path": "magic",
       "age": 3,
-      "title": "Finders keepers",
+      "title": "Finding rituals: Scrying and Locate Structure",
       "goal": "craft the Tablets of Scrying and Locate Structure.",
       "howto": "Scrying: purple Archwood log, 3 spider eyes, glowstone and a Source Gem Block. Locate Structure (Ars Additions): purple Archwood log, a compass, a Source Gem and a Wayfinder (amethyst shard in 4 gold ingots). Start them at the Ritual Brazier. The Worn Notebook shows which augment picks the ore or structure.",
       "note": null,
@@ -14113,7 +14474,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 21.0,
+      "y": 19.0,
       "manualPosition": false
     },
     {
@@ -14147,7 +14508,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 24.5,
+      "y": 22.5,
       "manualPosition": false
     },
     {
@@ -14157,7 +14518,7 @@
       "age": 4,
       "title": "The purity of the seas",
       "goal": "craft a Seashelf and infuse it.",
-      "howto": "Seashelf: prismarine bricks in the top and bottom rows; a water bottle, a bookshelf and a pufferfish in the middle. Prismarine comes from ocean monuments. Infuse it at the table like the Hellshelf: 45 Eterna, 15 Quanta and 10 Arcana.",
+      "howto": "Seashelf: prismarine bricks in the top and bottom rows; a water bottle, a bookshelf and a pufferfish in the middle. No monument needed: blow lapis through soul fire with an Encased Fan for prismarine shards. Infuse it at the table like the Hellshelf: 45 Eterna, 15 Quanta and 10 Arcana.",
       "note": null,
       "points": 20,
       "icon": "apothic_enchanting:seashelf",
@@ -14186,7 +14547,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 26.5,
+      "y": 24.5,
       "manualPosition": false
     },
     {
@@ -14223,7 +14584,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 24.5,
+      "y": 22.5,
       "manualPosition": false
     },
     {
@@ -14262,7 +14623,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 28.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
@@ -14272,7 +14633,7 @@
       "age": 4,
       "title": "A source sprinkler",
       "goal": "build a Source Condenser and a Fluid Sourcelink.",
-      "howto": "craft the Condenser from a Fluid Jar and a Source Relay (gold around a Source Gem Block). It turns source from nearby jars into Liquefied Source in a tank below it. Fill a bucket with it and craft the Fluid Sourcelink with gold and 2 Source Gems. The Fluid Sourcelink burns fluids like lava, milk or Create chocolate from a tank below it into source.",
+      "howto": "craft the Condenser from a Fluid Jar and a Source Relay. It turns source from nearby jars into Liquefied Source in a tank below. Craft the Fluid Sourcelink from a bucket of it, gold and 2 Source Gems. It burns lava, milk or Create chocolate from a tank below it into source.",
       "note": null,
       "points": 20,
       "icon": "starbunclemania:fluid_sourcelink",
@@ -14302,7 +14663,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 28.5,
+      "y": 26.5,
       "manualPosition": false
     },
     {
@@ -14338,7 +14699,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 30.5,
+      "y": 28.5,
       "manualPosition": false
     },
     {
@@ -14349,11 +14710,11 @@
       "title": "Up and away",
       "goal": "scribe the Glyphs of Leap and Launch.",
       "howto": "both need Air Essence: imbue a Source Gem with a feather, a Wilden Wing and arrows on the pedestals. Wilden Stalkers drop the wings; they live in dens in forests. Leap: Air Essence and 3 Wilden Wings. Launch: Air Essence and 3 rabbit hides. Cast Self + Leap to jump far.",
-      "note": null,
+      "note": "&7Optional: Wilden Wings come from fighting Wilden Stalkers.",
       "points": 20,
       "icon": "ars_nouveau:glyph_leap",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.essences"
@@ -14377,7 +14738,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 30.5,
+      "y": 28.5,
       "manualPosition": false
     },
     {
@@ -14411,76 +14772,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 30.5,
-      "manualPosition": false
-    },
-    {
-      "key": "magic.deepshelf",
-      "id": "06E10000000001AC",
-      "path": "magic",
-      "age": 5,
-      "title": "Delving into darkness",
-      "goal": "infuse a Deepshelf.",
-      "howto": "craft a Dormant Deepshelf: cracked deepslate tiles in the top and bottom rows, 3 books in the middle. Put it into the shared enchanting table and pick the Infusion. It needs 60 Eterna, 40 Quanta and 40 Arcana.",
-      "note": "&7Age 6 asks the server for 4 Deepshelves.",
-      "points": 20,
-      "icon": "apothic_enchanting:deepshelf",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "magic.sixty"
-      ],
-      "dependencyIds": [
-        "06E1000000000128",
-        "06E10000000001A6"
-      ],
-      "dependsOnAge": 5,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "apothic_enchanting:deepshelf",
-          "id": "06E100000000047B"
-        }
-      ],
-      "rewards": [],
-      "x": 0.0,
-      "y": 34.0,
-      "manualPosition": false
-    },
-    {
-      "key": "magic.eighty",
-      "id": "06E10000000001AD",
-      "path": "magic",
-      "age": 5,
-      "title": "Enchantments from the depths",
-      "goal": "enchant an item at level 80 at the shared table.",
-      "howto": "add Deepshelves to the shared table until it offers level 80. Everyone can infuse Deepshelves there. Build a few extra: the next Age needs them too.",
-      "note": null,
-      "points": 40,
-      "icon": "apothic_enchanting:deepshelf",
-      "size": "big",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "magic.deepshelf"
-      ],
-      "dependencyIds": [
-        "06E10000000001AC"
-      ],
-      "dependsOnAge": null,
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "apothic_enchanting:80ench",
-          "title": "Enchant at level 80",
-          "icon": "minecraft:enchanting_table",
-          "id": "06E100000000047C"
-        }
-      ],
-      "rewards": [],
-      "x": 2.0,
-      "y": 34.0,
+      "y": 28.5,
       "manualPosition": false
     },
     {
@@ -14514,85 +14806,129 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
-      "key": "magic.blaze_enchanter",
-      "id": "06E10000000001AF",
+      "key": "magic.spell_turret",
+      "id": "06E10000000004C2",
       "path": "magic",
       "age": 5,
-      "title": "Blaze Enchantry",
-      "goal": "build a Blaze Enchanter and enchant an item with it.",
-      "howto": "at a smithing table, upgrade a Blaze Burner with an enchanting table and a Blaze Upgrade Smithing Template (recipe in EMI). Pipe liquid experience into it and give it an item to enchant. Hold W over the block to see the Ponder scene.",
-      "note": null,
-      "points": 20,
-      "icon": "create_enchantment_industry:blaze_enchanter",
-      "size": "normal",
+      "title": "Turret workshop",
+      "goal": "set up 4 Basic Spell Turrets and a Timer Spell Turret as an automatic farm or mine.",
+      "howto": "Basic Spell Turret: Source Gems, gold ingots and a redstone block. Put one on the Apparatus with a clock for the Timer Turret. Click a turret with your spell book to load a Touch spell, such as Touch + Harvest over a field. Each player can load one turret.",
+      "note": "&7Magic's own machines: a turret casts the same spell again and again.",
+      "points": 40,
+      "icon": "ars_nouveau:basic_spell_turret",
+      "size": "big",
       "optional": false,
       "start": false,
-      "deps": [],
+      "deps": [
+        "magic.apparatus"
+      ],
       "dependencyIds": [
-        "06E1000000000128"
+        "06E1000000000128",
+        "06E1000000000190"
       ],
       "dependsOnAge": 5,
       "tasks": [
         {
           "type": "item",
-          "item": "create_enchantment_industry:blaze_enchanter",
-          "id": "06E100000000047E"
+          "item": "ars_nouveau:basic_spell_turret",
+          "count": 4,
+          "id": "06E10000000004F9"
         },
         {
-          "type": "advancement",
-          "advancement": "create_enchantment_industry:blazing_enchantment",
-          "title": "Enchant with a Blaze Enchanter",
-          "icon": "create_enchantment_industry:blaze_enchanter",
-          "id": "06E100000000047F"
+          "type": "item",
+          "item": "ars_nouveau:timer_spell_turret",
+          "id": "06E10000000004FA"
+        },
+        {
+          "type": "observation",
+          "observe": "block",
+          "target": "ars_nouveau:timer_spell_turret",
+          "ticks": 20,
+          "title": "Look at a placed Timer Turret",
+          "icon": "ars_nouveau:timer_spell_turret",
+          "id": "06E10000000004FB"
         }
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 38.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
-      "key": "magic.liquid_xp",
-      "id": "06E10000000001B0",
+      "key": "magic.ore_spells",
+      "id": "06E10000000004C3",
       "path": "magic",
       "age": 5,
-      "title": "Bottle an evening",
-      "goal": "store your XP in an Experience Hatch and strip an enchanted item with a Mechanical Grindstone.",
-      "howto": "craft the Mechanical Grindstone (andesite alloy around a shaft) and power it. Drop spare enchanted loot on it: it turns the enchantments into liquid experience. Right-click an Experience Hatch to store your own levels as liquid experience. Pipe it all into one tank for the Blaze Enchanter.",
+      "title": "Ore spells: Crush and Smelt",
+      "goal": "scribe the Glyphs of Crush and Smelt.",
+      "howto": "Crush: an Earth Essence, a grindstone and a piston. Smelt: a Fire Essence, 4 blast furnaces and a blaze rod. Build Touch + Break + Crush + Smelt and try it on ore at the drilling rig or in your mine.",
       "note": null,
       "points": 20,
-      "icon": "create_enchantment_industry:mechanical_grindstone",
+      "icon": "ars_nouveau:glyph_crush",
       "size": "normal",
       "optional": false,
       "start": false,
-      "deps": [],
+      "deps": [
+        "magic.mage_book"
+      ],
       "dependencyIds": [
-        "06E1000000000128"
+        "06E1000000000128",
+        "06E1000000000194"
       ],
       "dependsOnAge": 5,
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "create_enchantment_industry:spirit_taking",
-          "title": "Store XP in an Experience Hatch",
-          "icon": "create_enchantment_industry:experience_hatch",
-          "id": "06E1000000000480"
+          "type": "item",
+          "item": "ars_nouveau:glyph_crush",
+          "id": "06E10000000004FC"
         },
         {
-          "type": "advancement",
-          "advancement": "create_enchantment_industry:gone_with_the_foil",
-          "title": "Disenchant with a Mechanical Grindstone",
-          "icon": "create_enchantment_industry:mechanical_grindstone",
-          "id": "06E1000000000481"
+          "type": "item",
+          "item": "ars_nouveau:glyph_smelt",
+          "id": "06E10000000004FD"
         }
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 38.0,
+      "y": 34.0,
+      "manualPosition": false
+    },
+    {
+      "key": "magic.amethyst_golem",
+      "id": "06E10000000001BD",
+      "path": "magic",
+      "age": 5,
+      "title": "Purple amethyst eater",
+      "goal": "get an Amethyst Golem Charm.",
+      "howto": "carry a Ritual Brazier and a Source Jar to an amethyst geode. Start the Ritual of Awakening next to Budding Amethyst: you get the charm. Use it on a block, then give the golem a home with the Dominion Wand: golem first, then a chest. It harvests amethyst and stores the shards in the chest.",
+      "note": null,
+      "points": 20,
+      "icon": "ars_nouveau:amethyst_golem_charm",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "magic.lectern"
+      ],
+      "dependencyIds": [
+        "06E1000000000128",
+        "06E10000000001A2"
+      ],
+      "dependsOnAge": 5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ars_nouveau:amethyst_golem_charm",
+          "id": "06E100000000049C"
+        }
+      ],
+      "rewards": [],
+      "x": 6.0,
+      "y": 34.0,
       "manualPosition": false
     },
     {
@@ -14635,8 +14971,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 38.0,
+      "x": 0.0,
+      "y": 36.0,
       "manualPosition": false
     },
     {
@@ -14670,7 +15006,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 36.0,
+      "y": 32.0,
       "manualPosition": false
     },
     {
@@ -14680,7 +15016,7 @@
       "age": 5,
       "title": "Elemental maestro",
       "goal": "imbue a Mark of Mastery and make a Focus of Fire.",
-      "howto": "put the Wilden Tribute into the Imbuement Chamber with one of each essence on 8 pedestals: Earth, Fire, Water, Air, Abjuration, Conjuration, Manipulation and Anima. Anima Essence is a Source Gem with a wither skeleton skull, bone meal and a golden apple. It needs 10000 source. Then put your Lesser Focus of Fire on the Apparatus with the Mark on a pedestal.",
+      "howto": "put the Wilden Tribute into the Imbuement Chamber with one of each of the 8 essences on pedestals (Anima: a Source Gem with a wither skeleton skull, bone meal and a golden apple). It needs 10000 source. Then put your Lesser Focus of Fire on the Apparatus with the Mark on a pedestal.",
       "note": null,
       "points": 20,
       "icon": "ars_elemental:mark_of_mastery",
@@ -14710,7 +15046,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 36.0,
+      "y": 32.0,
       "manualPosition": false
     },
     {
@@ -14719,9 +15055,9 @@
       "path": "magic",
       "age": 6,
       "title": "The elemental college",
-      "goal": "imbue all four Lesser Foci: Fire, Water, Earth and Air.",
-      "howto": "each focus is an amethyst shard in the Imbuement Chamber with 3 matching essences and 3 gold ingots on the pedestals, 5000 source each. Air Essence needs Wilden Wings. Split the work: one player per element, one shared bank of Source Jars.",
-      "note": null,
+      "goal": "imbue three Lesser Foci: Fire, Water and Earth.",
+      "howto": "each focus is an amethyst shard in the Imbuement Chamber with 3 matching essences and 3 gold ingots on the pedestals, 5000 source each. Split the work: one player per element, one shared bank of Source Jars.",
+      "note": "&7The Lesser Focus of Air needs Wilden Wings from a fight. Make it too if you have them.",
       "points": 40,
       "icon": "ars_elemental:lesser_air_focus",
       "size": "big",
@@ -14750,16 +15086,11 @@
           "type": "item",
           "item": "ars_elemental:lesser_earth_focus",
           "id": "06E100000000048A"
-        },
-        {
-          "type": "item",
-          "item": "ars_elemental:lesser_air_focus",
-          "id": "06E100000000048B"
         }
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 43.5,
+      "y": 41.5,
       "manualPosition": false
     },
     {
@@ -14803,82 +15134,46 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 41.5,
+      "y": 39.5,
       "manualPosition": false
     },
     {
-      "key": "magic.brass_bookshelf",
-      "id": "06E10000000001B6",
+      "key": "magic.mirror",
+      "id": "06E10000000004C4",
       "path": "magic",
       "age": 6,
-      "title": "Shelves with gears",
-      "goal": "build a Brass Bookshelf.",
-      "howto": "Create: Enchantment Industry makes it on a sequenced assembly line; EMI shows the steps. Several Brass Bookshelves around one table reach very high Eterna. Build them for the level 100 table of the last Age.",
+      "title": "Mirror and prism",
+      "goal": "craft an Enchanter's Mirror and a Spell Prism.",
+      "howto": "Mirror: a Source Gem Block on the Apparatus with 2 Manipulation Essences, 2 glass, 2 Archwood logs and 2 gold ingots. It casts a spell on yourself without the book. Prism: gold, Archwood planks and a quartz block. It bends turret spells around corners.",
       "note": null,
       "points": 20,
-      "icon": "create_enchantment_industry:brass_bookshelf",
+      "icon": "ars_nouveau:enchanters_mirror",
       "size": "normal",
       "optional": false,
       "start": false,
       "deps": [
-        "magic.blaze_enchanter"
+        "magic.spell_turret"
       ],
       "dependencyIds": [
         "06E1000000000129",
-        "06E10000000001AF"
+        "06E10000000004C2"
       ],
       "dependsOnAge": 6,
       "tasks": [
         {
           "type": "item",
-          "item": "create_enchantment_industry:brass_bookshelf",
-          "id": "06E100000000048F"
+          "item": "ars_nouveau:enchanters_mirror",
+          "id": "06E10000000004FE"
+        },
+        {
+          "type": "item",
+          "item": "ars_nouveau:spell_prism",
+          "id": "06E10000000004FF"
         }
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 43.5,
-      "manualPosition": false
-    },
-    {
-      "key": "magic.sigils",
-      "id": "06E10000000001B7",
-      "path": "magic",
-      "age": 6,
-      "title": "Sigil casting",
-      "goal": "build a Blaze Forger and apply an Enchanting Template with it.",
-      "howto": "at a smithing table, upgrade a Blaze Burner with an anvil and a Blaze Upgrade Smithing Template. Write enchantments onto an Enchanting Template in the Blaze Enchanter. Then let the Blaze Forger put the template on a tool. Ponder (hold W) shows both machines.",
-      "note": null,
-      "points": 20,
-      "icon": "create_enchantment_industry:blaze_forger",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "magic.blaze_enchanter"
-      ],
-      "dependencyIds": [
-        "06E1000000000129",
-        "06E10000000001AF"
-      ],
-      "dependsOnAge": 6,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "create_enchantment_industry:blaze_forger",
-          "id": "06E1000000000490"
-        },
-        {
-          "type": "advancement",
-          "advancement": "create_enchantment_industry:sigil_casting",
-          "title": "Apply an Enchanting Template",
-          "icon": "create_enchantment_industry:enchanting_template",
-          "id": "06E1000000000491"
-        }
-      ],
-      "rewards": [],
-      "x": 4.0,
-      "y": 43.5,
+      "y": 41.5,
       "manualPosition": false
     },
     {
@@ -14911,8 +15206,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 43.5,
+      "x": 4.0,
+      "y": 41.5,
       "manualPosition": false
     },
     {
@@ -14945,8 +15240,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 45.5,
+      "x": 6.0,
+      "y": 41.5,
       "manualPosition": false
     },
     {
@@ -14986,8 +15281,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 45.5,
+      "x": 0.0,
+      "y": 43.5,
       "manualPosition": false
     },
     {
@@ -15022,7 +15317,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 41.5,
+      "y": 39.5,
       "manualPosition": false
     },
     {
@@ -15039,12 +15334,9 @@
       "size": "big",
       "optional": false,
       "start": false,
-      "deps": [
-        "magic.familiar"
-      ],
+      "deps": [],
       "dependencyIds": [
-        "06E100000000012A",
-        "06E1000000000199"
+        "06E100000000012A"
       ],
       "dependsOnAge": 7,
       "tasks": [
@@ -15076,40 +15368,6 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 49.0,
-      "manualPosition": false
-    },
-    {
-      "key": "magic.amethyst_golem",
-      "id": "06E10000000001BD",
-      "path": "magic",
-      "age": 7,
-      "title": "Purple amethyst eater",
-      "goal": "get an Amethyst Golem Charm.",
-      "howto": "carry a Ritual Brazier and a Source Jar to an amethyst geode. Start the Ritual of Awakening next to Budding Amethyst: you get the charm. Use it on a block, then give the golem a home with the Dominion Wand: golem first, then a chest. It harvests amethyst and stores the shards in the chest.",
-      "note": null,
-      "points": 20,
-      "icon": "ars_nouveau:amethyst_golem_charm",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "magic.lectern"
-      ],
-      "dependencyIds": [
-        "06E100000000012A",
-        "06E10000000001A2"
-      ],
-      "dependsOnAge": 7,
-      "tasks": [
-        {
-          "type": "item",
-          "item": "ars_nouveau:amethyst_golem_charm",
-          "id": "06E100000000049C"
-        }
-      ],
-      "rewards": [],
-      "x": 2.0,
       "y": 49.0,
       "manualPosition": false
     },
@@ -15148,7 +15406,7 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
+      "x": 2.0,
       "y": 49.0,
       "manualPosition": false
     },
@@ -15157,9 +15415,9 @@
       "id": "06E10000000001BF",
       "path": "magic",
       "age": 7,
-      "title": "Meld'em, mash'em",
+      "title": "Meld'em, mash'em: Potion Melder",
       "goal": "build a Potion Melder, 2 Potion Jars and an Alchemical Sourcelink.",
-      "howto": "Potion Jar: a Source Jar and an Abjuration Essence. Melder: a Potion Jar on the Apparatus with 2 Abjuration Essences, 2 gold blocks and 4 blaze rods. It mixes the potions of two jars into one with both effects. Alchemical Sourcelink: gold, 2 Source Gems and a brewing stand; it burns potions from jars next to it into lots of source.",
+      "howto": "Potion Jar: a Source Jar and an Abjuration Essence. Melder: a Potion Jar on the Apparatus with 2 Abjuration Essences, 2 gold blocks and 4 blaze rods; it mixes two jars into one potion with both effects. Alchemical Sourcelink: gold, 2 Source Gems and a brewing stand; it burns potions into source.",
       "note": null,
       "points": 20,
       "icon": "ars_nouveau:potion_melder",
@@ -15193,7 +15451,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 4.0,
       "y": 49.0,
       "manualPosition": false
     },
@@ -15232,8 +15490,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 51.0,
+      "x": 6.0,
+      "y": 49.0,
       "manualPosition": false
     },
     {
@@ -15271,7 +15529,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 0.0,
       "y": 51.0,
       "manualPosition": false
     },
@@ -15307,7 +15565,7 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
+      "x": 2.0,
       "y": 51.0,
       "manualPosition": false
     },
@@ -15341,8 +15599,77 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 4.0,
       "y": 51.0,
+      "manualPosition": false
+    },
+    {
+      "key": "magic.deepshelf",
+      "id": "06E10000000001AC",
+      "path": "magic",
+      "age": 7,
+      "title": "Delving into darkness",
+      "goal": "infuse a Deepshelf.",
+      "howto": "craft a Dormant Deepshelf: cracked deepslate tiles in the top and bottom rows, 3 books in the middle. Put it into the shared enchanting table and pick the Infusion. It needs 60 Eterna, 40 Quanta and 40 Arcana.",
+      "note": null,
+      "points": 20,
+      "icon": "apothic_enchanting:deepshelf",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "magic.sixty"
+      ],
+      "dependencyIds": [
+        "06E100000000012A",
+        "06E10000000001A6"
+      ],
+      "dependsOnAge": 7,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "apothic_enchanting:deepshelf",
+          "id": "06E100000000047B"
+        }
+      ],
+      "rewards": [],
+      "x": 0.0,
+      "y": 47.0,
+      "manualPosition": false
+    },
+    {
+      "key": "magic.eighty",
+      "id": "06E10000000001AD",
+      "path": "magic",
+      "age": 7,
+      "title": "Enchantments from the depths",
+      "goal": "enchant an item at level 80 at the shared table.",
+      "howto": "add Deepshelves to the shared table until it offers level 80. Everyone can infuse Deepshelves there.",
+      "note": null,
+      "points": 40,
+      "icon": "apothic_enchanting:deepshelf",
+      "size": "big",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "magic.deepshelf"
+      ],
+      "dependencyIds": [
+        "06E10000000001AC"
+      ],
+      "dependsOnAge": null,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "apothic_enchanting:80ench",
+          "title": "Enchant at level 80",
+          "icon": "minecraft:enchanting_table",
+          "id": "06E100000000047C"
+        }
+      ],
+      "rewards": [],
+      "x": 2.0,
+      "y": 47.0,
       "manualPosition": false
     },
     {
@@ -15385,10 +15712,10 @@
       "path": "magic",
       "age": 8,
       "title": "Source across the void",
-      "goal": "craft a Source Warp Relay and an Air Relay.",
-      "howto": "put a Source Relay on the Apparatus with 4 ender pearls and 4 popped chorus fruit. Link Warp Relays with the Dominion Wand to move source much farther than normal relays. For the Air Relay (Ars Elemental), put a Warp Relay on the Apparatus with 2 Air Essences and 2 diamonds.",
+      "goal": "craft a Source Warp Relay.",
+      "howto": "put a Source Relay on the Apparatus with 4 ender pearls and 4 popped chorus fruit. Link Warp Relays with the Dominion Wand to move source much farther than normal relays.",
       "note": null,
-      "points": 20,
+      "points": 10,
       "icon": "ars_nouveau:relay_warp",
       "size": "normal",
       "optional": false,
@@ -15406,16 +15733,11 @@
           "type": "item",
           "item": "ars_nouveau:relay_warp",
           "id": "06E10000000004A9"
-        },
-        {
-          "type": "item",
-          "item": "ars_elemental:air_relay",
-          "id": "06E10000000004AA"
         }
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 56.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -15425,8 +15747,8 @@
       "age": 8,
       "title": "The source reserve",
       "goal": "stock 4 Ender Source Jars and 16 Source Gem Blocks.",
-      "howto": "run every sourcelink, and let Amethyst Golems feed the Imbuement Chambers. Craft 9 Source Gems into a block. Place the Ender Source Jars in every base: all of them share the reserve.",
-      "note": "&7Age 9 asks the server for 4 Ender Source Jars.",
+      "howto": "run every sourcelink and let Amethyst Golems feed the Imbuement Chambers. Craft 4 Source Gems into a block (2 by 2). Place the Ender Source Jars in every base: all of them share the reserve.",
+      "note": null,
       "points": 40,
       "icon": "ars_nouveau:source_gem_block",
       "size": "big",
@@ -15494,7 +15816,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 56.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -15533,7 +15855,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 56.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -15567,7 +15889,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 56.5,
+      "y": 58.5,
       "manualPosition": false
     },
     {
@@ -15577,8 +15899,8 @@
       "age": 8,
       "title": "Dragon-slaying enchanter",
       "goal": "craft an Endshelf.",
-      "howto": "bottle Dragon's Breath during the dragon fight. Infuse it at the shared table (80 Eterna, 60 Arcana, Quanta 15 to 30) into Infused Breath. Endshelf: end stone bricks in the top and bottom rows; Infused Breath, a bookshelf and an ender pearl in the middle.",
-      "note": "&7Optional: the breath comes from the Ender Dragon.",
+      "howto": "bottle dragon's breath at the dragon fight or find it in ancient city chests. Infuse it at the shared table (80 Eterna, 60 Arcana, Quanta 15 to 30). Endshelf: end stone bricks in the top and bottom rows; Infused Breath, a bookshelf and an ender pearl in the middle.",
+      "note": "&7Optional: dragon's breath comes from the dragon fight or from ancient city chests.",
       "points": 20,
       "icon": "apothic_enchanting:endshelf",
       "size": "normal",
@@ -15601,7 +15923,40 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 58.5,
+      "y": 56.5,
+      "manualPosition": false
+    },
+    {
+      "key": "magic.brass_bookshelf",
+      "id": "06E10000000001B6",
+      "path": "magic",
+      "age": 8,
+      "title": "Shelves with gears",
+      "goal": "build a Brass Bookshelf.",
+      "howto": "it starts from a Pearl Endshelf, so make an Endshelf first. Create: Enchantment Industry builds it on a sequenced assembly line; EMI shows the steps. Several of them around one table reach very high Eterna.",
+      "note": "&7Optional: the Endshelf needs dragon's breath.",
+      "points": 20,
+      "icon": "create_enchantment_industry:brass_bookshelf",
+      "size": "normal",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "magic.endshelf"
+      ],
+      "dependencyIds": [
+        "06E10000000001CA"
+      ],
+      "dependsOnAge": null,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "create_enchantment_industry:brass_bookshelf",
+          "id": "06E100000000048F"
+        }
+      ],
+      "rewards": [],
+      "x": 2.0,
+      "y": 56.5,
       "manualPosition": false
     },
     {
@@ -15612,7 +15967,7 @@
       "title": "Return address",
       "goal": "craft two Warp Scrolls.",
       "howto": "4 lapis lazuli, a Blank Parchment and 4 Source Gems. Sneak and use a scroll to write your position on it. Use it later to teleport back there, in the same dimension; the scroll is used up. Keep one at home for a rescue.",
-      "note": "&7Age 10 asks the server for 16 Warp Scrolls.",
+      "note": null,
       "points": 10,
       "icon": "ars_nouveau:warp_scroll",
       "size": "normal",
@@ -15681,7 +16036,7 @@
       "age": 9,
       "title": "Thinking with portals",
       "goal": "open a Warp Portal for the server.",
-      "howto": "build a rectangle frame of Sourcestone at spawn, any size up to 21 by 21, and place a full Source Jar next to it. Write a destination on a Warp Scroll, then throw the scroll into the frame. Build a portal hub with one portal to each base.",
+      "howto": "build a rectangle frame of Sourcestone at spawn, any size up to 21 by 21, and place a full Source Jar next to it. Write a destination on a Warp Scroll, then throw the scroll into the frame.",
       "note": null,
       "points": 40,
       "icon": "ars_nouveau:sourcestone",
@@ -15717,11 +16072,11 @@
       "title": "Ritual of flight",
       "goal": "craft the Tablet of Flight.",
       "howto": "craft a purple Archwood log, 3 Wilden Wings, 2 diamonds and an ender pearl. Start it at a Ritual Brazier with a full Source Jar: players around it can fly while the ritual runs. Put one at the building site of your next big project.",
-      "note": null,
+      "note": "&7Optional: Wilden Wings come from fighting Wilden Stalkers.",
       "points": 20,
       "icon": "ars_nouveau:ritual_flight",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.familiar"
@@ -15751,11 +16106,11 @@
       "title": "Spring in your step",
       "goal": "craft a Ring of Jumping.",
       "howto": "craft a Ring of Potential (iron nuggets around a Source Gem). Put it on the Apparatus with 3 Wilden Wings and an Air Essence. Wear it to jump again in mid-air; each jump costs a little mana.",
-      "note": null,
+      "note": "&7Optional: Wilden Wings come from fighting Wilden Stalkers.",
       "points": 20,
       "icon": "ars_nouveau:jump_ring",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.leap"
@@ -15785,11 +16140,11 @@
       "title": "A world in a jar",
       "goal": "craft a Planarium.",
       "howto": "put a Containment Jar on the Apparatus with a Stabilized Warp Scroll, a Conjuration Essence and a diamond. Conjuration Essence: a Source Gem with a Wilden Horn, a Starbuncle Token and a book. Name the Planarium in an anvil, then sneak and use it to enter your own pocket world.",
-      "note": null,
+      "note": "&7Optional: the Conjuration Essence needs a Wilden Horn from a fight.",
       "points": 20,
       "icon": "ars_nouveau:planarium",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.stable_warp",
@@ -15854,20 +16209,20 @@
       "title": "Draconic enchanting",
       "goal": "enchant an item at level 100 at the shared table.",
       "howto": "rebuild the shared table one last time with Brass Bookshelves, Endshelves or both, until it offers level 100. Fill the Experience Hatch together: one player enchants with everyone's XP.",
-      "note": null,
+      "note": "&7Optional: Endshelves and Brass Bookshelves need dragon's breath.",
       "points": 40,
       "icon": "create_enchantment_industry:brass_bookshelf",
       "size": "big",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.eighty",
-        "magic.brass_bookshelf"
+        "magic.endshelf"
       ],
       "dependencyIds": [
         "06E100000000012D",
         "06E10000000001AD",
-        "06E10000000001B6"
+        "06E10000000001CA"
       ],
       "dependsOnAge": 10,
       "tasks": [
@@ -15892,11 +16247,11 @@
       "title": "Library of Alexandria",
       "goal": "upgrade the Enchantment Library to the Library of Alexandria.",
       "howto": "put the Enchantment Library into the shared enchanting table and pick the Infusion. It needs 100 Eterna, 45 to 50 Quanta and 100 Arcana. It keeps all stored enchantments and holds the highest levels.",
-      "note": null,
+      "note": "&7Optional: it needs the level 100 table.",
       "points": 20,
       "icon": "apothic_enchanting:ender_library",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "magic.hundred",
@@ -15988,33 +16343,50 @@
       "manualPosition": false
     },
     {
-      "key": "magic.arcane_vault",
-      "id": "06E10000000001D6",
+      "key": "magic.portal_hub",
+      "id": "06E10000000004C5",
       "path": "magic",
       "age": 10,
-      "title": "The arcane vault",
-      "goal": "fill the server vault with 32 Source Gem Blocks.",
-      "howto": "this is the last group goal of the magic path. Run every farm you built: sourcelinks, Amethyst Golems and Imbuement Chambers. Keep the blocks in one shared vault next to the portal hub.",
-      "note": null,
+      "title": "The portal hub",
+      "goal": "build a portal hub at spawn with a portal to every base: 4 Warp Scroll Holders and 4 Stabilized Warp Scrolls.",
+      "howto": "build one Sourcestone frame per base around a plaza. Fit each frame with a Warp Scroll Holder and a Stabilized Warp Scroll written at that base. Keep Source Jars full next to the frames.",
+      "note": "&7The last group goal of magic: one step from spawn to every home.",
       "points": 40,
-      "icon": "ars_nouveau:source_gem_block",
+      "icon": "ars_nouveau:sourcestone",
       "size": "big",
       "optional": false,
       "start": false,
       "deps": [
-        "magic.source_reserve"
+        "magic.portal",
+        "magic.stable_warp"
       ],
       "dependencyIds": [
         "06E100000000012D",
-        "06E10000000001C6"
+        "06E10000000001CD",
+        "06E10000000001CC"
       ],
       "dependsOnAge": 10,
       "tasks": [
         {
           "type": "item",
-          "item": "ars_nouveau:source_gem_block",
-          "count": 32,
-          "id": "06E10000000004BF"
+          "item": "ars_controle:scroll_holder",
+          "count": 4,
+          "id": "06E1000000000500"
+        },
+        {
+          "type": "item",
+          "item": "ars_nouveau:stable_warp_scroll",
+          "count": 4,
+          "id": "06E1000000000501"
+        },
+        {
+          "type": "observation",
+          "observe": "block",
+          "target": "ars_nouveau:portal",
+          "ticks": 20,
+          "title": "Look at an open Warp Portal",
+          "icon": "ars_nouveau:warp_scroll",
+          "id": "06E1000000000502"
         }
       ],
       "rewards": [],
@@ -16123,15 +16495,15 @@
       },
       {
         "age": 8,
-        "y": 68.5
+        "y": 66.5
       },
       {
         "age": 9,
-        "y": 80.0
+        "y": 78.0
       },
       {
         "age": 10,
-        "y": 87.5
+        "y": 85.5
       }
     ],
     "settlement": [
@@ -16141,39 +16513,39 @@
       },
       {
         "age": 2,
-        "y": 7.5
+        "y": 5.5
       },
       {
         "age": 3,
-        "y": 17.0
+        "y": 15.0
       },
       {
         "age": 4,
-        "y": 26.5
+        "y": 24.5
       },
       {
         "age": 5,
-        "y": 36.0
+        "y": 32.0
       },
       {
         "age": 6,
-        "y": 43.5
+        "y": 39.5
       },
       {
         "age": 7,
-        "y": 53.0
+        "y": 51.0
       },
       {
         "age": 8,
-        "y": 60.5
+        "y": 58.5
       },
       {
         "age": 9,
-        "y": 68.0
+        "y": 66.0
       },
       {
         "age": 10,
-        "y": 73.5
+        "y": 71.5
       }
     ],
     "adventure": [
@@ -16203,19 +16575,19 @@
       },
       {
         "age": 7,
-        "y": 73.0
+        "y": 71.0
       },
       {
         "age": 8,
-        "y": 82.5
+        "y": 80.5
       },
       {
         "age": 9,
-        "y": 102.0
+        "y": 100.0
       },
       {
         "age": 10,
-        "y": 111.5
+        "y": 109.5
       }
     ],
     "magic": [
@@ -16225,27 +16597,27 @@
       },
       {
         "age": 2,
-        "y": 9.5
+        "y": 7.5
       },
       {
         "age": 3,
-        "y": 17.0
+        "y": 15.0
       },
       {
         "age": 4,
-        "y": 24.5
+        "y": 22.5
       },
       {
         "age": 5,
-        "y": 34.0
+        "y": 32.0
       },
       {
         "age": 6,
-        "y": 41.5
+        "y": 39.5
       },
       {
         "age": 7,
-        "y": 49.0
+        "y": 47.0
       },
       {
         "age": 8,

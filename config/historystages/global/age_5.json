@@ -26,7 +26,10 @@
     { "id": "cclogistics:foremens_hut", "unlock_actions": ["pickup", "loot"] },
     { "id": "gateways:gate_pearl", "unlock_actions": ["pickup", "loot"] },
     { "id": "minecraft:heavy_core", "unlock_actions": ["pickup", "loot"] },
-    { "id": "apothic_enchanting:deepshelf", "unlock_actions": ["pickup", "loot"] }
+    { "id": "ars_nouveau:basic_spell_turret", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:timer_spell_turret", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:rotating_spell_turret", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:spell_turret", "unlock_actions": ["pickup", "loot"] }
   ],
   "recipes": [
     "apotheosis:gateways/tiered/frontier",
