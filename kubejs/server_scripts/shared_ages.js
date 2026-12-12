@@ -351,14 +351,19 @@ const agesReattach = () => {
 }
 agesReattach()
 ServerEvents.loaded((event) => {
-  agesReattach()
+  let server = event.server
   // The ledger is the truth: repair the locks if they ever drift apart.
-  let l = agesLoad(event.server)
+  let l = agesLoad(server)
   Object.keys(AGES).forEach((a) => {
     if (l.age < parseInt(a)) return
     AGES[a].stages.forEach((s) => { if (!HistoryStages.isUnlocked(s)) HistoryStages.unlock(s) })
   })
-  agesCheckNext(event.server)
+  // FTB Quests reads the book after this event (the book is still empty here), so check a
+  // moment later. Otherwise the hand-in tasks are not found and the next Age cannot open at start.
+  server.scheduleInTicks(20, () => {
+    agesReattach()
+    agesCheckNext(server)
+  })
 })
 // A finished hand-in task or Age quest may open the next Age.
 FTBQuestsEvents.completed('#ages_donation', (event) => { agesCheckNext(event.server) })
