@@ -56,13 +56,24 @@ TASK_FIELDS = {
     'stat': ({'stat', 'value'}, set()),
     'checkmark': (set(), set()),
     'observation': ({'observe', 'target'}, {'ticks'}),
+    'colony': ({'metric'}, {'value', 'building', 'research'}),
 }
+# Colony task: fields per metric (required, allowed). The script reads the tags, see render_task.
+COLONY_METRICS = {
+    'citizens': ({'value'}, set()),
+    'building': ({'building', 'value'}, set()),
+    'research': ({'research'}, set()),
+}
+COLONY_MAX_LEVEL = 5
+COLONY_MAX_CITIZENS = 250  # MineColonies default maxcitizenpercolony
 TASK_COMMON = {'type', 'title', 'icon', 'key'}
 QUEST_REQUIRED = {'key', 'age', 'title', 'goal', 'howto', 'points', 'icon', 'deps', 'tasks'}
 QUEST_OPTIONAL = {'note', 'subtitle', 'size', 'optional', 'start', 'x', 'y', 'rewards'}
 AGE1_FIELDS = ({'n', 'name', 'icon', 'text'}, {'subtitle', 'summary', 'unlocks'})
-AGE_FIELDS = ({'n', 'name', 'icon', 'stage', 'points', 'paths', 'minPathPoints', 'contributors',
-               'donations', 'summary', 'unlocks', 'locks'}, {'subtitle', 'text', 'alsoOpens'})
+AGE_FIELDS = ({'n', 'name', 'icon', 'stage', 'points', 'paths', 'minPathPoints',
+               'donations', 'summary', 'unlocks', 'locks'}, {'subtitle', 'text', 'alsoOpens', 'contributors'})
+TEAM_DEFAULT = {'name': 'The Server', 'color': '#FFAA00'}
+COLOR_RE = re.compile(r'^#[0-9A-Fa-f]{6}$')
 
 
 class SpecError(Exception):
@@ -88,10 +99,16 @@ class Report:
 class Registry:
     """Ids from docs/registry. A kind whose file is missing is None and is not checked."""
 
-    def __init__(self, folder):
+    def __init__(self, folder, colony=None):
         self.folder = Path(folder) if folder else None
         self.items = self.entities = self.dimensions = self.structures = None
         self.advancements = self.biomes = self.blocks = self.mods = self.item_tags = None
+        # From tools/quests/colony.json: building name -> {id, title}, research id -> title.
+        self.colony_buildings = self.colony_research = None
+        if colony and Path(colony).is_file():
+            data = read_json(colony)
+            self.colony_buildings = data.get('buildings')
+            self.colony_research = data.get('research')
         if not self.folder or not self.folder.is_dir():
             return
         self.items = self._tsv('items.tsv', lambda v: v)
@@ -268,11 +285,20 @@ def build_model(spec, reg, rep):
     if not check_fields(af, {'book', 'paths', 'ages'}, {'flight', 'stages'}, 'ages.json', rep):
         return None
     book = af['book']
-    if check_fields(book, {'title', 'chapter', 'icon'}, set(), 'ages.json book', rep):
+    team = dict(TEAM_DEFAULT)
+    if check_fields(book, {'title', 'chapter', 'icon'}, {'team'}, 'ages.json book', rep):
         check_text(book['title'], 'ages.json book.title', rep)
         check_text(book['chapter'], 'ages.json book.chapter', rep)
         if check_rl(book['icon'], 'ages.json book.icon', rep):
             ids_check.item(book['icon'], 'ages.json book.icon')
+        if 'team' in book and check_fields(book['team'], set(), {'name', 'color'}, 'ages.json book.team', rep):
+            if 'name' in book['team'] and check_text(book['team']['name'], 'ages.json book.team.name', rep):
+                team['name'] = book['team']['name']
+            if 'color' in book['team']:
+                if not isinstance(book['team']['color'], str) or not COLOR_RE.match(book['team']['color']):
+                    rep.error('ages.json book.team.color: a colour like "#FFAA00"')
+                else:
+                    team['color'] = book['team']['color']
 
     # paths
     paths = []
@@ -425,7 +451,8 @@ def build_model(spec, reg, rep):
                               'locks': check_locks(a['locks'], where + '.locks'), 'age': i + 1}
             for f in ('points', 'minPathPoints'):
                 check_int(a[f], f'{where}.{f}', rep, 1)
-            check_int(a['contributors'], f'{where}.contributors', rep, 0)
+            if 'contributors' in a:
+                rep.warn(f'{where}.contributors: ignored; everyone is in one server team now, so there is no donor rule')
             if check_int(a['paths'], f'{where}.paths', rep, 1) and a['paths'] > len(path_ids):
                 rep.error(f'{where}.paths: {a["paths"]} is more than the {len(path_ids)} paths that exist')
             don = a['donations']
@@ -447,7 +474,7 @@ def build_model(spec, reg, rep):
                 rep.error(f'{where}.alsoOpens: must be a list of stage names')
                 also = []
             age.update({'stage': a['stage'], 'points': a['points'], 'paths': a['paths'],
-                        'minPathPoints': a['minPathPoints'], 'contributors': a['contributors'],
+                        'minPathPoints': a['minPathPoints'],
                         'donations': don, 'alsoOpens': also})
         ages.append(age)
     if rep.errors:
@@ -570,7 +597,7 @@ def build_model(spec, reg, rep):
     if rep.errors:
         return None
 
-    model = {'book': book, 'paths': paths, 'ages': ages, 'stages': stages, 'flight': flight,
+    model = {'book': book, 'team': team, 'paths': paths, 'ages': ages, 'stages': stages, 'flight': flight,
              'quests': quests, 'structure_tags': stags}
     check_graph(model, rep)
     if rep.errors:
@@ -651,8 +678,85 @@ def check_tasks(q, qw, rep, ids_check, custom_tags):
                     ids_check.entity(t['target'], tw + '.target')
             if 'ticks' in t:
                 check_int(t['ticks'], tw + '.ticks', rep, 0)
+        elif ty == 'colony':
+            t = check_colony_task(t, tw, rep, ids_check.reg)
+            if t is None:
+                continue
         out.append(dict(t, key=tkey))
     return out
+
+
+def check_colony_task(t, tw, rep, reg):
+    """Checks a colony task and returns it with the resolved fields the renderer needs
+    (_tags, _title, _max), or None after an error."""
+    metric = t['metric']
+    if metric not in COLONY_METRICS:
+        rep.error(f'{tw}.metric: must be one of {", ".join(COLONY_METRICS)}')
+        return None
+    req, opt = COLONY_METRICS[metric]
+    ok = True
+    for f in sorted(req - t.keys()):
+        rep.error(f'{tw}: metric "{metric}" needs the field "{f}"')
+        ok = False
+    for f in sorted(({'value', 'building', 'research'} - req - opt) & t.keys()):
+        rep.error(f'{tw}: field "{f}" does not belong to metric "{metric}"')
+        ok = False
+    if not ok:
+        return None
+    if 'icon' not in t:
+        rep.warn(f'{tw}: give a colony task an "icon" (for example the hut item)')
+    tags = ['ages_colony', f'metric={metric}']
+    if metric == 'citizens':
+        if not check_int(t['value'], tw + '.value', rep, 1):
+            return None
+        if t['value'] > COLONY_MAX_CITIZENS:
+            rep.warn(f'{tw}.value: {t["value"]} citizens is more than MineColonies allows by default ({COLONY_MAX_CITIZENS})')
+        title = f'Colony: {t["value"]} citizens'
+        maximum = t['value']
+    elif metric == 'building':
+        b = t['building']
+        level = t['value']
+        if not is_int(level) or not 1 <= level <= COLONY_MAX_LEVEL:
+            rep.error(f'{tw}.value: a building level is a whole number from 1 to {COLONY_MAX_LEVEL}, got {json.dumps(level)}')
+            return None
+        if not isinstance(b, str) or not NAME_RE.match(b):
+            rep.error(f'{tw}.building: the MineColonies building name without namespace, like "townhall", got {json.dumps(b)}')
+            return None
+        known = reg.colony_buildings
+        if known is None:
+            rep.warn('tools/quests/colony.json not found, colony building and research names unchecked')
+            bid, bname = f'minecolonies:{b}', ' '.join(w.capitalize() for w in b.split('_'))
+        elif b not in known:
+            hint = difflib.get_close_matches(b, list(known), 1, 0.6)
+            rep.error(f'{tw}.building: unknown colony building "{b}"' + (f' (did you mean "{hint[0]}"?)' if hint else '') +
+                      '; the names are in tools/quests/colony.json')
+            return None
+        else:
+            bid, bname = known[b]['id'], known[b]['title']
+        tags += [f'building={bid}', f'value={level}']
+        title = f'{bname} level {level}'
+        maximum = level
+    else:
+        r = t['research']
+        if not check_rl(r, tw + '.research', rep):
+            return None
+        known = reg.colony_research
+        if known is None:
+            rep.warn('tools/quests/colony.json not found, colony building and research names unchecked')
+            rname = r.split('/')[-1].replace('_', ' ').capitalize()
+        elif r not in known:
+            hint = difflib.get_close_matches(r, list(known), 1, 0.6)
+            rep.error(f'{tw}.research: unknown research "{r}"' + (f' (did you mean "{hint[0]}"?)' if hint else '') +
+                      '; research ids look like "minecolonies:civilian/keen" and are in tools/quests/colony.json')
+            return None
+        else:
+            rname = known[r]
+        tags += [f'research={r}', 'value=1']
+        title = f'Research: {rname}'
+        maximum = 1
+    if metric == 'citizens':
+        tags.append(f'value={t["value"]}')
+    return dict(t, _tags=tags, _title=title, _max=maximum)
 
 
 def check_rewards(q, qw, rep, ids_check):
@@ -1053,7 +1157,7 @@ def item_name(item, reg, override=None):
 
 
 def ledger_kinds(age):
-    return ['points', 'paths'] + [f'donate:{k}' for k in age['donations']] + ['contributors']
+    return ['points', 'paths'] + [f'donate:{k}' for k in age['donations']]
 
 
 def age_desc(age, paths):
@@ -1071,11 +1175,9 @@ def age_desc(age, paths):
         lines.append(f'{step}. Finish quests in any path. A path counts once it has given {age["minPathPoints"]} points.')
     step += 1
     if age['donations']:
-        lines.append(f'{step}. Carry the items and &eclick a [Click to hand in] line&r. Having the items is not enough: '
-                     f'they are taken from your inventory. Everyone\'s donations are added up.')
+        lines.append(f'{step}. Hand in the items: carry them, open the item below and press Submit, or just click it. '
+                     f'The items are taken from your inventory. Everyone hands in for the whole server.')
         step += 1
-    if age['contributors'] > 1:
-        lines.append(f'{step}. At least {age["contributors"]} different players must hand in something.')
     if age['text']:
         lines += [''] + list(age['text'])
     if any(age['unlocks'].get(p['id']) for p in paths):
@@ -1132,6 +1234,12 @@ def render_task(t, tid):
         out['observation_type'] = t['observe']
         out['timer'] = L(t.get('ticks', 0))
         out['to_observe'] = t['target']
+    elif ty == 'colony':
+        # A custom task: shared_ages.js finds it by the "ages_colony" tag and sets its maximum and
+        # check. FTB Quests loads tags as plain strings; only its editor limits them to a-z0-9_.
+        out['tags'] = list(t['_tags'])
+        out['type'] = 'custom'
+        return out
     out['type'] = ty
     return out
 
@@ -1157,6 +1265,7 @@ def render(model, reg, ids):
                  'x': D(0), 'y': D((n - 1) * LADDER_STEP)}
         if n > 1:
             quest['dependencies'] = [age_qid[n - 1]]
+            quest['tags'] = ['ages_age', f'age={n}']
         if n == 1:
             tid = ids.get('age.1#start')
             quest['tasks'].append({'id': tid, 'icon': {'id': a['icon']}, 'tags': ['ages_task', 'age=1', 'kind=start'], 'type': 'custom'})
@@ -1168,11 +1277,16 @@ def render(model, reg, ids):
                     icon, title = 'minecraft:experience_bottle', 'Server-wide Age Points'
                 elif kind == 'paths':
                     icon, title = 'minecraft:compass', f'Paths that contributed {a["minPathPoints"]}+ points'
-                elif kind == 'contributors':
-                    icon, title = 'minecraft:player_head', 'Players who donated'
                 else:
-                    d = a['donations'][kind[7:]]
-                    icon, title = d['item'], f'&e[Click to hand in]&r {item_name(d["item"], reg, d.get("name"))}'
+                    # A native item task that takes the items. The whole server is one FTB team, so
+                    # its progress is shared. The script finds it by its tags.
+                    key = kind[7:]
+                    d = a['donations'][key]
+                    quest['tasks'].append({'consume_items': True, 'count': L(d['goal']), 'id': tid,
+                                           'item': {'count': 1, 'id': d['item']},
+                                           'tags': ['ages_donation', f'age={n}', f'key={key}'], 'type': 'item'})
+                    lang[f'task.{tid}.title'] = f'Hand in {item_name(d["item"], reg, d.get("name"))}'
+                    continue
                 quest['tasks'].append({'id': tid, 'icon': {'id': icon}, 'tags': ['ages_task', f'age={n}', f'kind={kind}'], 'type': 'custom'})
                 lang[f'task.{tid}.title'] = title
         ladder.append(quest)
@@ -1223,6 +1337,8 @@ def render(model, reg, ids):
                 entry['tasks'].append(render_task(t, tid))
                 if 'title' in t:
                     lang[f'task.{tid}.title'] = t['title']
+                elif t['type'] == 'colony':
+                    lang[f'task.{tid}.title'] = t['_title']
             if q['rewards']:
                 entry['rewards'] = []
                 for r in q['rewards']:
@@ -1243,7 +1359,10 @@ def render(model, reg, ids):
                 'goal': q['goal'], 'howto': q['howto'], 'note': q['note'], 'points': q['points'], 'icon': q['icon'],
                 'size': q['size'], 'optional': q['optional'], 'start': q['start'],
                 'deps': q['deps'], 'dependencyIds': deps, 'dependsOnAge': q['age'] if auto_age_dep else None,
-                'tasks': [dict({k: v for k, v in t.items() if k != 'key'}, id=tid) for t, tid in zip(q['tasks'], task_ids)],
+                'tasks': [dict({k: v for k, v in t.items() if k != 'key' and not k.startswith('_')}, id=tid,
+                               **({'tags': t['_tags'], 'maxProgress': t['_max'], 'defaultTitle': t['_title']}
+                                  if t['type'] == 'colony' else {}))
+                          for t, tid in zip(q['tasks'], task_ids)],
                 'rewards': [{k: v for k, v in r.items() if k != 'key'} for r in q['rewards']],
                 'x': x, 'y': y, 'manualPosition': q['x'] is not None,
             })
@@ -1263,13 +1382,13 @@ def render(model, reg, ids):
 
     # --- script rules
     rules = {'_comment': 'Generated by tools/quests/build.py from tools/quests/spec. Do not edit.',
-             'paths': path_ids, 'ages': {},
+             'paths': path_ids, 'team': dict(model['team']), 'ages': {},
              'flight': {'stage': model['flight']['stage'], 'effects': model['flight']['effects']}}
     for a in model['ages'][1:]:
         rules['ages'][str(a['n'])] = {
             'stage': a['stage'], 'stages': [a['stage']] + list(a['alsoOpens']), 'name': a['name'],
             'quest': age_qid[a['n']], 'points': a['points'], 'paths': a['paths'],
-            'minPathPoints': a['minPathPoints'], 'contributors': a['contributors'],
+            'minPathPoints': a['minPathPoints'],
             'donations': {k: {'item': d['item'], 'goal': d['goal']} for k, d in a['donations'].items()}}
     files['kubejs/config/shared_ages.json'] = json.dumps(rules, indent=2) + '\n'
 
@@ -1277,7 +1396,7 @@ def render(model, reg, ids):
     stats = age_stats(model)
     plan = {
         '_comment': 'Generated by tools/quests/build.py. Everything the quest book contains, in one file.',
-        'book': book, 'paths': paths, 'flight': model['flight'],
+        'book': book, 'team': model['team'], 'paths': paths, 'flight': model['flight'],
         'ages': [], 'stages': [], 'structureTags': model['structure_tags'], 'quests': plan_quests,
         'layout': layouts,
     }
@@ -1345,7 +1464,7 @@ OWNED = [('config/ftbquests/quests/chapters', '*.snbt'), ('config/historystages/
 
 def run(spec_dir, ids_path, reg_dir):
     """Load from disk, validate and render. Returns (report, files, ids, model)."""
-    reg = Registry(reg_dir)
+    reg = Registry(reg_dir, HERE / 'colony.json')
     try:
         spec = load_spec(spec_dir)
         table = load_ids(ids_path)

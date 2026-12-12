@@ -1,0 +1,1098 @@
+{
+  "path": "magic",
+  "quests": [
+    {
+      "key": "magic.spell_book",
+      "age": 1,
+      "start": true,
+      "size": "big",
+      "title": "A book of spells",
+      "goal": "craft a Worn Notebook and a Novice Spell Book.",
+      "howto": "craft a book with a lapis lazuli: that is the Worn Notebook, the guide of Ars Nouveau. Then craft the notebook with an iron shovel, pickaxe, axe and sword to get the Novice Spell Book. Hold the book and press C to open it. Put Projectile and Break into a spell, close the book and right-click a block to cast it.",
+      "note": "&7Lost? Open the Worn Notebook. Every block of this chapter has a page there.",
+      "points": 20,
+      "icon": "ars_nouveau:novice_spell_book",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:worn_notebook" },
+        { "type": "item", "item": "ars_nouveau:novice_spell_book" }
+      ]
+    },
+    {
+      "key": "magic.imbuement",
+      "age": 1,
+      "title": "Purple rain",
+      "goal": "craft an Imbuement Chamber and make 4 Source Gems.",
+      "howto": "find an Archwood tree: it has blue, red, green or purple leaves and grows in Archwood Forests and in other forests. Craft its logs into planks. Craft the chamber from 6 Archwood Planks and 2 gold ingots. Place it and right-click it with an amethyst shard or lapis lazuli. Wait: the chamber slowly gathers source by itself and turns the item into a Source Gem.",
+      "points": 20,
+      "icon": "ars_nouveau:imbuement_chamber",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:imbuement_chamber" },
+        { "type": "item", "item": "ars_nouveau:source_gem", "count": 4 }
+      ]
+    },
+    {
+      "key": "magic.source_jar",
+      "age": 1,
+      "title": "Not a fluid!",
+      "goal": "craft two Source Jars.",
+      "howto": "put 3 Archwood Slabs in the top row, 3 in the bottom row and glass on both sides of the middle row. Jars store source. Machines like the Imbuement Chamber take source from jars within 2 blocks, so they work much faster.",
+      "points": 10,
+      "icon": "ars_nouveau:source_jar",
+      "deps": ["magic.imbuement"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:source_jar", "count": 2 }
+      ]
+    },
+    {
+      "key": "magic.scribe",
+      "age": 1,
+      "title": "Light the stairs",
+      "goal": "build a Scribe's Table and scribe the Glyph of Light.",
+      "howto": "craft the table from Archwood Slabs, gold nuggets and Archwood Logs. Right-click it with your spell book, click Light and press Select. Throw a lantern and a torch onto the table. Scribing also costs a few levels of XP. Then build the spell Touch + Light and light up your mine stairs.",
+      "points": 20,
+      "icon": "ars_nouveau:scribes_table",
+      "deps": ["magic.spell_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:scribes_table" },
+        { "type": "item", "item": "ars_nouveau:glyph_light" }
+      ]
+    },
+    {
+      "key": "magic.apparatus",
+      "age": 1,
+      "title": "Magic mod mechanic",
+      "goal": "build an Enchanting Apparatus with an Arcane Core and two Arcane Pedestals.",
+      "howto": "craft 8 Sourcestone from stone around a Source Gem. Place the Arcane Core and put the Apparatus directly on top of it. Place the pedestals within 3 blocks. To craft, put the ingredients on the pedestals and right-click the Apparatus with the middle item. Keep a Source Jar with source next to it.",
+      "points": 20,
+      "icon": "ars_nouveau:enchanting_apparatus",
+      "deps": ["magic.source_jar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:enchanting_apparatus" },
+        { "type": "item", "item": "ars_nouveau:arcane_core" },
+        { "type": "item", "item": "ars_nouveau:arcane_pedestal", "count": 2 }
+      ]
+    },
+    {
+      "key": "magic.essences",
+      "age": 1,
+      "title": "Essence of everything",
+      "goal": "imbue Earth, Water, Fire, Abjuration and Manipulation Essence.",
+      "howto": "place 3 Arcane Pedestals right next to the Imbuement Chamber and put the 3 items from EMI on them (Earth: iron ingot, seeds, dirt). Then put a Source Gem into the chamber. Each essence needs 2000 source, so keep full Source Jars next to the chamber.",
+      "points": 20,
+      "icon": "ars_nouveau:earth_essence",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:earth_essence" },
+        { "type": "item", "item": "ars_nouveau:water_essence" },
+        { "type": "item", "item": "ars_nouveau:fire_essence" },
+        { "type": "item", "item": "ars_nouveau:abjuration_essence" },
+        { "type": "item", "item": "ars_nouveau:manipulation_essence" }
+      ]
+    },
+    {
+      "key": "magic.source_works",
+      "age": 1,
+      "size": "big",
+      "title": "The source works",
+      "goal": "build a shared source farm: a Volcanic and an Agronomic Sourcelink, 4 Source Jars and 16 Source Gems in stock.",
+      "howto": "sourcelinks make source and fill all jars within 5 blocks. Craft them from gold, 2 Source Gems and a lava bucket (Volcanic) or wheat (Agronomic). Feed the Volcanic one logs or coal; Archwood logs give extra. Put the Agronomic one in the middle of a field: growing crops and trees make source. Build it at spawn so everyone can imbue there.",
+      "note": "&7Age 2 asks the server for 32 Source Gems. Collect them here.",
+      "points": 40,
+      "icon": "ars_nouveau:volcanic_sourcelink",
+      "deps": ["magic.source_jar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:volcanic_sourcelink" },
+        { "type": "item", "item": "ars_nouveau:agronomic_sourcelink" },
+        { "type": "item", "item": "ars_nouveau:source_jar", "count": 4 },
+        { "type": "item", "item": "ars_nouveau:source_gem", "count": 16 }
+      ]
+    },
+    {
+      "key": "magic.enchanting_basics",
+      "age": 1,
+      "title": "The basics",
+      "goal": "enchant an item at level 30.",
+      "howto": "craft an enchanting table and place bookshelves around it, one block away with air in between, like in vanilla. Apothic Enchanting shows three values at the table: Eterna sets the highest level, Quanta the luck, Arcana the number of enchantments. Add shelves until the table offers level 30. Bring lapis and 30 levels of XP.",
+      "points": 20,
+      "icon": "minecraft:enchanting_table",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "apothic_enchanting:30ench", "title": "Enchant at level 30", "icon": "minecraft:enchanting_table" }
+      ]
+    },
+
+    {
+      "key": "magic.mage_book",
+      "age": 2,
+      "title": "Mage's Spell Book",
+      "goal": "upgrade your spell book to the Mage's Spell Book.",
+      "howto": "craft your Novice Spell Book with obsidian, 3 diamonds, 2 quartz blocks and 2 blaze rods. Quartz and blaze rods come from the Nether. Your glyphs and spells stay in the book. Now the Scribe's Table offers tier 2 glyphs.",
+      "points": 20,
+      "icon": "ars_nouveau:apprentice_spell_book",
+      "deps": ["magic.spell_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:apprentice_spell_book" }
+      ]
+    },
+    {
+      "key": "magic.hellshelf",
+      "age": 2,
+      "title": "The chaos of hell",
+      "goal": "craft a Hellshelf.",
+      "howto": "put nether bricks in the top and bottom rows. Middle row: a blaze rod, a bookshelf and a Potion of Regeneration (brew it from a ghast tear). Hellshelves give more Eterna and Quanta than bookshelves.",
+      "points": 10,
+      "icon": "apothic_enchanting:hellshelf",
+      "deps": ["magic.enchanting_basics"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:hellshelf" }
+      ]
+    },
+    {
+      "key": "magic.red_reading_room",
+      "age": 2,
+      "size": "big",
+      "title": "The red reading room",
+      "goal": "collect 8 Hellshelves for a shared enchanting room.",
+      "howto": "split the work: some players bring blaze rods, some ghast tears for Regeneration potions, some nether bricks. Put the shelves around one enchanting table near spawn so everyone can enchant there. Later Ages infuse these shelves, so do not throw spares away.",
+      "points": 40,
+      "icon": "apothic_enchanting:hellshelf",
+      "deps": ["magic.hellshelf"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:hellshelf", "count": 8 }
+      ]
+    },
+    {
+      "key": "magic.starbuncle",
+      "age": 2,
+      "title": "The cutest hopper",
+      "goal": "make a Starbuncle Charm.",
+      "howto": "find a wild Starbuncle in a forest: a small, shy, orange critter. Hold a gold nugget and stand still: it comes, takes the nugget and leaves a Starbuncle Token. Put the token on the Enchanting Apparatus and 4 gold ingots on the pedestals.",
+      "points": 20,
+      "icon": "ars_nouveau:starbuncle_charm",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:starbuncle_charm" }
+      ]
+    },
+    {
+      "key": "magic.magebloom",
+      "age": 2,
+      "title": "Dressed for magic",
+      "goal": "harvest 16 Magebloom Fiber and wear Arcanist Robes.",
+      "howto": "put any seeds on the Enchanting Apparatus and 4 Source Gems on the pedestals: you get Magebloom seeds. Plant them like wheat, harvest the flowers and craft them into fiber. For the robes, put an iron chestplate on the Apparatus with 4 fiber on the pedestals. Magic armor gives you more mana.",
+      "points": 20,
+      "icon": "ars_nouveau:magebloom_fiber",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:magebloom_fiber", "count": 16 },
+        { "type": "item", "item": "ars_nouveau:arcanist_robes" }
+      ]
+    },
+    {
+      "key": "magic.familiar",
+      "age": 2,
+      "title": "This seems familiar",
+      "goal": "build a Ritual Brazier and bind your first familiar.",
+      "howto": "craft the brazier from an Arcane Pedestal, a Source Gem Block and 3 gold ingots. Craft the Tablet of Binding (purple Archwood log, Blank Parchment, ender pearl, 3 Source Gems); Blank Parchment is paper in 8 Magebloom Fiber. Put a full Source Jar next to the brazier, right-click the brazier with the tablet, then with an empty hand to start. A Starbuncle next to it turns into a Bound Script. Use the script, then summon the familiar from the Familiars tab of your spell book.",
+      "points": 20,
+      "icon": "ars_nouveau:ritual_brazier",
+      "deps": ["magic.magebloom"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:ritual_brazier" },
+        { "type": "advancement", "advancement": "ars_nouveau:familiar", "title": "Bind a familiar", "icon": "ars_nouveau:familiar_starbuncle" }
+      ]
+    },
+    {
+      "key": "magic.wixie",
+      "age": 2,
+      "title": "Free the inner child",
+      "goal": "scribe the Glyph of Dispel and make a Wixie Charm.",
+      "howto": "scribe Dispel from an Abjuration Essence and 3 milk buckets. Find a witch in a swamp, hit it until it has half its health or less, then hit it with Projectile + Dispel. It turns into a Wixie Token. Put the token on the Apparatus with a sapling, an emerald, a crafting table and a brewing stand.",
+      "points": 20,
+      "icon": "ars_nouveau:wixie_charm",
+      "deps": ["magic.essences"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:glyph_dispel" },
+        { "type": "item", "item": "ars_nouveau:wixie_charm" }
+      ]
+    },
+    {
+      "key": "magic.fire_focus",
+      "age": 2,
+      "title": "The way of fire",
+      "goal": "imbue a Lesser Focus of Fire (Ars Elemental).",
+      "howto": "put an amethyst shard into the Imbuement Chamber. On the pedestals around it: 3 Fire Essences and 3 gold ingots. It needs 5000 source, so fill several jars first. Wear the focus in its curio slot: it makes your fire spells stronger.",
+      "points": 10,
+      "icon": "ars_elemental:lesser_fire_focus",
+      "deps": ["magic.essences"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemental:lesser_fire_focus" }
+      ]
+    },
+
+    {
+      "key": "magic.calibrated",
+      "age": 3,
+      "title": "Beyond atomic clocks",
+      "goal": "make a Calibrated Precision Mechanism (Ars Technica).",
+      "howto": "put a Precision Mechanism on the Enchanting Apparatus. On the pedestals: 4 amethyst shards and 4 Source Gems. It costs 500 source.",
+      "note": "&7Age 4 asks the server for 8 of them.",
+      "points": 20,
+      "icon": "ars_technica:calibrated_precision_mechanism",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_technica:calibrated_precision_mechanism" }
+      ]
+    },
+    {
+      "key": "magic.source_motor",
+      "age": 3,
+      "title": "Turning the spell",
+      "goal": "build a Source Motor.",
+      "howto": "craft it from brass ingots, cogwheels, an electron tube and a Calibrated Precision Mechanism. Place a Source Jar next to it: the motor turns source into rotation. Set the speed on its value panel. More stress capacity costs more source.",
+      "points": 20,
+      "icon": "ars_technica:source_motor",
+      "deps": ["magic.calibrated"],
+      "tasks": [
+        { "type": "item", "item": "ars_technica:source_motor" }
+      ]
+    },
+    {
+      "key": "magic.starbuncle_wheel",
+      "age": 3,
+      "title": "Hamster power",
+      "goal": "craft a Starbuncle Wheel (Ars Creo).",
+      "howto": "craft a Starbuncle Charm together with a Water Wheel. Place it and the Starbuncle runs inside and makes rotation for Create, for free. A gold block in front of the wheel makes it faster.",
+      "points": 20,
+      "icon": "ars_creo:starbuncle_wheel",
+      "deps": ["magic.starbuncle"],
+      "tasks": [
+        { "type": "item", "item": "ars_creo:starbuncle_wheel" }
+      ]
+    },
+    {
+      "key": "magic.technica_press",
+      "age": 3,
+      "title": "Press, but make it magic",
+      "goal": "scribe the Glyph of Press (Ars Technica).",
+      "howto": "it is a tier 2 glyph, so open the Scribe's Table with your Mage's Spell Book. Throw a Manipulation Essence and a Mechanical Press onto the table. A spell with Press does the work of a press on items.",
+      "points": 10,
+      "icon": "ars_technica:glyph_press",
+      "deps": ["magic.mage_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_technica:glyph_press" }
+      ]
+    },
+    {
+      "key": "magic.post_office",
+      "age": 3,
+      "size": "big",
+      "title": "Smallest postmaster",
+      "goal": "set up a Starbuncle sorting system: 4 Starbuncle Charms, a Dominion Wand and 4 Item Scrolls: Allow.",
+      "howto": "hold all 4 charms at once to finish the task, then release the Starbuncles by using the charms on the ground. Dominion Wand: 2 Source Gems and a gold ingot around a stick on the Apparatus. Click a chest, then a Starbuncle: it takes from that chest. Click the Starbuncle, then a chest: it delivers there. Give each Starbuncle an Item Scroll: Allow (Blank Parchment and a chest) set to its items. One shared input chest now sorts into the right chests.",
+      "points": 40,
+      "icon": "ars_nouveau:dominion_wand",
+      "deps": ["magic.starbuncle"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:starbuncle_charm", "count": 4 },
+        { "type": "item", "item": "ars_nouveau:dominion_wand" },
+        { "type": "item", "item": "ars_nouveau:allow_scroll", "count": 4 }
+      ]
+    },
+    {
+      "key": "magic.drygmy",
+      "age": 3,
+      "title": "Moose dance",
+      "goal": "make a Drygmy Charm and a Containment Jar.",
+      "howto": "find a wild Drygmy, a rare green critter near animals. Throw a Wilden Horn next to it (Wilden Hunters drop horns) to get a Drygmy Token. On the Apparatus: the token in the middle; fish, wheat, an apple, a carrot, seeds and 3 Source Gems on the pedestals. Use the charm on mossy cobblestone. The Drygmy collects drops from mobs nearby without killing them. Mobs in Containment Jars count as nearby.",
+      "points": 20,
+      "icon": "ars_nouveau:drygmy_charm",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:drygmy_charm" },
+        { "type": "item", "item": "ars_nouveau:mob_jar" }
+      ]
+    },
+    {
+      "key": "magic.lectern",
+      "age": 3,
+      "title": "Bookwyrm library",
+      "goal": "build a Storage Lectern and get a Bookwyrm Charm.",
+      "howto": "put a lectern on the Apparatus with 4 chests on the pedestals. Craft the Tablet of Awakening (green Archwood log, one sapling of each Archwood color, 4 Source Gems). Start it at the Ritual Brazier and right-click the brazier with a book and quill as augment: you get a Bookwyrm Charm. Use the charm on the lectern. Link chests with the Dominion Wand: chest first, then the lectern.",
+      "points": 20,
+      "icon": "ars_nouveau:storage_lectern",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:storage_lectern" },
+        { "type": "item", "item": "ars_nouveau:bookwyrm_charm" }
+      ]
+    },
+    {
+      "key": "magic.finding_rituals",
+      "age": 3,
+      "title": "Finders keepers",
+      "goal": "craft the Tablets of Scrying and Locate Structure.",
+      "howto": "Scrying: purple Archwood log, 3 spider eyes, glowstone and a Source Gem Block. Locate Structure (Ars Additions): purple Archwood log, a compass, a Source Gem and a Wayfinder (amethyst shard in 4 gold ingots). Start them at the Ritual Brazier. The Worn Notebook shows which augment picks the ore or structure.",
+      "points": 10,
+      "icon": "ars_nouveau:ritual_scrying",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:ritual_scrying" },
+        { "type": "item", "item": "ars_additions:ritual_locate_structure" }
+      ]
+    },
+
+    {
+      "key": "magic.infused_hellshelf",
+      "age": 4,
+      "title": "Mastering the inferno",
+      "goal": "infuse a Hellshelf.",
+      "howto": "put a Hellshelf into the item slot of the shared enchanting table. When the table has at least 45 Eterna and 30 Quanta, the list shows an Infusion; pick it. Hover over the table values to see them.",
+      "points": 20,
+      "icon": "apothic_enchanting:infused_hellshelf",
+      "deps": ["magic.red_reading_room"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:infused_hellshelf" }
+      ]
+    },
+    {
+      "key": "magic.seashelves",
+      "age": 4,
+      "title": "The purity of the seas",
+      "goal": "craft a Seashelf and infuse it.",
+      "howto": "Seashelf: prismarine bricks in the top and bottom rows; a water bottle, a bookshelf and a pufferfish in the middle. Prismarine comes from ocean monuments. Infuse it at the table like the Hellshelf: 45 Eterna, 15 Quanta and 10 Arcana.",
+      "points": 20,
+      "icon": "apothic_enchanting:seashelf",
+      "deps": ["magic.enchanting_basics"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:seashelf" },
+        { "type": "item", "item": "apothic_enchanting:infused_seashelf" }
+      ]
+    },
+    {
+      "key": "magic.sixty",
+      "age": 4,
+      "size": "big",
+      "title": "Mastering hell and sea",
+      "goal": "enchant an item at level 60 at the shared table.",
+      "howto": "replace the shelves around the shared table with Infused Hellshelves and Infused Seashelves until the table offers level 60. Everyone brings shelves and XP; one player enchants.",
+      "points": 40,
+      "icon": "apothic_enchanting:infused_hellshelf",
+      "deps": ["magic.infused_hellshelf", "magic.seashelves"],
+      "tasks": [
+        { "type": "advancement", "advancement": "apothic_enchanting:60ench", "title": "Enchant at level 60", "icon": "minecraft:enchanting_table" }
+      ]
+    },
+    {
+      "key": "magic.fluid_starbuncles",
+      "age": 4,
+      "title": "Fluid transport",
+      "goal": "craft a Fluid Jar and a Starbucket (Starbunclemania).",
+      "howto": "Fluid Jar: a gold ingot on top, glass, a Water Essence and glass in the middle, 3 blue Archwood logs at the bottom. Put a Fluid Jar on the Apparatus with 4 gold nuggets for the Starbucket. Give the Starbucket to a Starbuncle and link two tanks with the Dominion Wand: it carries fluids between them.",
+      "points": 20,
+      "icon": "starbunclemania:star_bucket",
+      "deps": ["magic.post_office"],
+      "tasks": [
+        { "type": "item", "item": "starbunclemania:fluid_jar" },
+        { "type": "item", "item": "starbunclemania:star_bucket" }
+      ]
+    },
+    {
+      "key": "magic.fluid_sourcelink",
+      "age": 4,
+      "title": "A source sprinkler",
+      "goal": "build a Source Condenser and a Fluid Sourcelink.",
+      "howto": "craft the Condenser from a Fluid Jar and a Source Relay (gold around a Source Gem Block). It turns source from nearby jars into Liquefied Source in a tank below it. Fill a bucket with it and craft the Fluid Sourcelink with gold and 2 Source Gems. The Fluid Sourcelink burns fluids like lava, milk or Create chocolate from a tank below it into source.",
+      "points": 20,
+      "icon": "starbunclemania:fluid_sourcelink",
+      "deps": ["magic.fluid_starbuncles", "magic.source_works"],
+      "tasks": [
+        { "type": "item", "item": "starbunclemania:source_condenser" },
+        { "type": "item", "item": "starbunclemania:fluid_sourcelink" }
+      ]
+    },
+    {
+      "key": "magic.wixie_kitchen",
+      "age": 4,
+      "title": "What is the Wixie cooking?",
+      "goal": "put a Wixie to work at a furnace or a Cooking Pot.",
+      "howto": "use a Wixie Charm on a furnace or a Farmer's Delight Cooking Pot: it becomes a Wixie cauldron. Put the ingredients in chests next to it, right-click it with the item you want, and keep a Source Jar with source nearby. The Wixie cooks it for you.",
+      "points": 20,
+      "icon": "starbunclemania:cooking_pot_wixie_cauldron",
+      "deps": ["magic.wixie"],
+      "tasks": [
+        { "type": "advancement", "advancement": "ars_nouveau:wixie_cook", "title": "Let a Wixie cook", "icon": "ars_nouveau:wixie_charm" }
+      ]
+    },
+    {
+      "key": "magic.leap",
+      "age": 4,
+      "title": "Up and away",
+      "goal": "scribe the Glyphs of Leap and Launch.",
+      "howto": "both need Air Essence: imbue a Source Gem with a feather, a Wilden Wing and arrows on the pedestals. Wilden Stalkers drop the wings; they live in dens in forests. Leap: Air Essence and 3 Wilden Wings. Launch: Air Essence and 3 rabbit hides. Cast Self + Leap to jump far.",
+      "points": 20,
+      "icon": "ars_nouveau:glyph_leap",
+      "deps": ["magic.essences"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:glyph_leap" },
+        { "type": "item", "item": "ars_nouveau:glyph_launch" }
+      ]
+    },
+    {
+      "key": "magic.ender_inventory",
+      "age": 4,
+      "title": "Pocket void",
+      "goal": "scribe the Glyph of Access Ender Inventory.",
+      "howto": "it is a tier 2 glyph: throw a Manipulation Essence and an ender chest onto the Scribe's Table. Cast Self + Access Ender Inventory to open your ender chest anywhere.",
+      "points": 10,
+      "icon": "minecraft:ender_chest",
+      "deps": ["magic.mage_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:glyph_ender_inventory" }
+      ]
+    },
+
+    {
+      "key": "magic.deepshelf",
+      "age": 5,
+      "title": "Delving into darkness",
+      "goal": "infuse a Deepshelf.",
+      "howto": "craft a Dormant Deepshelf: cracked deepslate tiles in the top and bottom rows, 3 books in the middle. Put it into the shared enchanting table and pick the Infusion. It needs 60 Eterna, 40 Quanta and 40 Arcana.",
+      "note": "&7Age 6 asks the server for 4 Deepshelves.",
+      "points": 20,
+      "icon": "apothic_enchanting:deepshelf",
+      "deps": ["magic.sixty"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:deepshelf" }
+      ]
+    },
+    {
+      "key": "magic.eighty",
+      "age": 5,
+      "size": "big",
+      "title": "Enchantments from the depths",
+      "goal": "enchant an item at level 80 at the shared table.",
+      "howto": "add Deepshelves to the shared table until it offers level 80. Everyone can infuse Deepshelves there. Build a few extra: the next Age needs them too.",
+      "points": 40,
+      "icon": "apothic_enchanting:deepshelf",
+      "deps": ["magic.deepshelf"],
+      "tasks": [
+        { "type": "advancement", "advancement": "apothic_enchanting:80ench", "title": "Enchant at level 80", "icon": "minecraft:enchanting_table" }
+      ]
+    },
+    {
+      "key": "magic.library",
+      "age": 5,
+      "title": "The shared library",
+      "goal": "craft an Enchantment Library.",
+      "howto": "an enchanting table in the middle, 4 infused shelves on the sides and 4 ender chests in the corners. Put enchanted books into it: it stores their enchantments. Take out any stored enchantment as a book later. Place it at spawn so everyone can share books.",
+      "points": 20,
+      "icon": "apothic_enchanting:library",
+      "deps": ["magic.sixty"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:library" }
+      ]
+    },
+    {
+      "key": "magic.blaze_enchanter",
+      "age": 5,
+      "title": "Blaze Enchantry",
+      "goal": "build a Blaze Enchanter and enchant an item with it.",
+      "howto": "at a smithing table, upgrade a Blaze Burner with an enchanting table and a Blaze Upgrade Smithing Template (recipe in EMI). Pipe liquid experience into it and give it an item to enchant. Hold W over the block to see the Ponder scene.",
+      "points": 20,
+      "icon": "create_enchantment_industry:blaze_enchanter",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "create_enchantment_industry:blaze_enchanter" },
+        { "type": "advancement", "advancement": "create_enchantment_industry:blazing_enchantment", "title": "Enchant with a Blaze Enchanter", "icon": "create_enchantment_industry:blaze_enchanter" }
+      ]
+    },
+    {
+      "key": "magic.liquid_xp",
+      "age": 5,
+      "title": "Bottle an evening",
+      "goal": "store your XP in an Experience Hatch and strip an enchanted item with a Mechanical Grindstone.",
+      "howto": "craft the Mechanical Grindstone (andesite alloy around a shaft) and power it. Drop spare enchanted loot on it: it turns the enchantments into liquid experience. Right-click an Experience Hatch to store your own levels as liquid experience. Pipe it all into one tank for the Blaze Enchanter.",
+      "points": 20,
+      "icon": "create_enchantment_industry:mechanical_grindstone",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "create_enchantment_industry:spirit_taking", "title": "Store XP in an Experience Hatch", "icon": "create_enchantment_industry:experience_hatch" },
+        { "type": "advancement", "advancement": "create_enchantment_industry:gone_with_the_foil", "title": "Disenchant with a Mechanical Grindstone", "icon": "create_enchantment_industry:mechanical_grindstone" }
+      ]
+    },
+    {
+      "key": "magic.charms",
+      "age": 5,
+      "title": "Lucky charms",
+      "goal": "make a Night Vision, a Water Breathing and a Fire Resistance Charm (Ars Additions).",
+      "howto": "each one is a glass bottle on the Enchanting Apparatus. Night Vision: a lantern and a torch on the pedestals. Water Breathing: a pufferfish, an ink sac and kelp. Fire Resistance: magma cream, a lava bucket and flint and steel. Carry them: they protect you when you need it.",
+      "points": 10,
+      "icon": "ars_additions:fire_resistance_charm",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:night_vision_charm" },
+        { "type": "item", "item": "ars_additions:water_breathing_charm" },
+        { "type": "item", "item": "ars_additions:fire_resistance_charm" }
+      ]
+    },
+    {
+      "key": "magic.wilden_tribute",
+      "age": 5,
+      "optional": true,
+      "title": "The Chimera's tribute",
+      "goal": "summon the Wilden Chimera and claim a Wilden Tribute.",
+      "howto": "craft the Tablet of Summon Wilden (purple Archwood log, 3 Wilden drops and a lapis block). Start it at a Ritual Brazier far away from any base: the Chimera breaks blocks around it. Fight it as a group and take the Wilden Tribute it drops.",
+      "note": "&7Optional: a hard boss fight. The Tribute leads to the strongest magic of later Ages.",
+      "points": 20,
+      "icon": "ars_nouveau:wilden_tribute",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:wilden_tribute" }
+      ]
+    },
+    {
+      "key": "magic.mastery",
+      "age": 5,
+      "optional": true,
+      "title": "Elemental maestro",
+      "goal": "imbue a Mark of Mastery and make a Focus of Fire.",
+      "howto": "put the Wilden Tribute into the Imbuement Chamber with one of each essence on 8 pedestals: Earth, Fire, Water, Air, Abjuration, Conjuration, Manipulation and Anima. Anima Essence is a Source Gem with a wither skeleton skull, bone meal and a golden apple. It needs 10000 source. Then put your Lesser Focus of Fire on the Apparatus with the Mark on a pedestal.",
+      "points": 20,
+      "icon": "ars_elemental:mark_of_mastery",
+      "deps": ["magic.wilden_tribute", "magic.fire_focus"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemental:mark_of_mastery" },
+        { "type": "item", "item": "ars_elemental:fire_focus" }
+      ]
+    },
+
+    {
+      "key": "magic.college",
+      "age": 6,
+      "size": "big",
+      "title": "The elemental college",
+      "goal": "imbue all four Lesser Foci: Fire, Water, Earth and Air.",
+      "howto": "each focus is an amethyst shard in the Imbuement Chamber with 3 matching essences and 3 gold ingots on the pedestals, 5000 source each. Air Essence needs Wilden Wings. Split the work: one player per element, one shared bank of Source Jars.",
+      "points": 40,
+      "icon": "ars_elemental:lesser_air_focus",
+      "deps": ["magic.fire_focus"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemental:lesser_fire_focus" },
+        { "type": "item", "item": "ars_elemental:lesser_water_focus" },
+        { "type": "item", "item": "ars_elemental:lesser_earth_focus" },
+        { "type": "item", "item": "ars_elemental:lesser_air_focus" }
+      ]
+    },
+    {
+      "key": "magic.elemancy",
+      "age": 6,
+      "title": "Two schools at once",
+      "goal": "imbue Lava, Vapor and Mire Essence (Ars Elemancy).",
+      "howto": "put a Manipulation Essence into the Imbuement Chamber and two element essences on the pedestals. Lava: Fire and Earth. Vapor: Water and Fire. Mire: Water and Earth. Each needs 3000 source.",
+      "points": 20,
+      "icon": "ars_elemancy:lava_essence",
+      "deps": ["magic.essences"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemancy:lava_essence" },
+        { "type": "item", "item": "ars_elemancy:vapor_essence" },
+        { "type": "item", "item": "ars_elemancy:mire_essence" }
+      ]
+    },
+    {
+      "key": "magic.brass_bookshelf",
+      "age": 6,
+      "title": "Shelves with gears",
+      "goal": "build a Brass Bookshelf.",
+      "howto": "Create: Enchantment Industry makes it on a sequenced assembly line; EMI shows the steps. Several Brass Bookshelves around one table reach very high Eterna. Build them for the level 100 table of the last Age.",
+      "points": 20,
+      "icon": "create_enchantment_industry:brass_bookshelf",
+      "deps": ["magic.blaze_enchanter"],
+      "tasks": [
+        { "type": "item", "item": "create_enchantment_industry:brass_bookshelf" }
+      ]
+    },
+    {
+      "key": "magic.sigils",
+      "age": 6,
+      "title": "Sigil casting",
+      "goal": "build a Blaze Forger and apply an Enchanting Template with it.",
+      "howto": "at a smithing table, upgrade a Blaze Burner with an anvil and a Blaze Upgrade Smithing Template. Write enchantments onto an Enchanting Template in the Blaze Enchanter. Then let the Blaze Forger put the template on a tool. Ponder (hold W) shows both machines.",
+      "points": 20,
+      "icon": "create_enchantment_industry:blaze_forger",
+      "deps": ["magic.blaze_enchanter"],
+      "tasks": [
+        { "type": "item", "item": "create_enchantment_industry:blaze_forger" },
+        { "type": "advancement", "advancement": "create_enchantment_industry:sigil_casting", "title": "Apply an Enchanting Template", "icon": "create_enchantment_industry:enchanting_template" }
+      ]
+    },
+    {
+      "key": "magic.staff",
+      "age": 6,
+      "title": "Staff of the arcane",
+      "goal": "craft a Mage's Spell Staff (Ars Zero).",
+      "howto": "craft an Archwood Rod from 3 Archwood logs in a diagonal line. Craft the rod with an iron shovel, pickaxe, axe and sword for the Novice Staff. Upgrade it like the book: obsidian, 3 diamonds, 2 quartz blocks and 2 blaze rods. A staff casts spells in three phases: when you start, while you hold, and when you let go.",
+      "points": 20,
+      "icon": "ars_zero:mage_spell_staff",
+      "deps": ["magic.mage_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_zero:mage_spell_staff" }
+      ]
+    },
+    {
+      "key": "magic.spell_binder",
+      "age": 6,
+      "title": "Bound in leather",
+      "goal": "craft a Spell Binder (Not Enough Glyphs).",
+      "howto": "put a Novice Spell Book on the Enchanting Apparatus with 8 leather on the pedestals. The binder holds spell parchments. Read its page in the Worn Notebook to try the extra glyphs of Not Enough Glyphs.",
+      "points": 10,
+      "icon": "not_enough_glyphs:spell_binder",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "not_enough_glyphs:spell_binder" }
+      ]
+    },
+    {
+      "key": "magic.archmage",
+      "age": 6,
+      "optional": true,
+      "title": "Archmage",
+      "goal": "craft the Archmage Spell Book and scribe the Glyph of Blink.",
+      "howto": "craft the Mage's Spell Book with 3 ender pearls, 2 emeralds, a Totem of Undying, a nether star and a Wilden Tribute. Now you can scribe tier 3 glyphs. Blink: a Manipulation Essence and 4 ender pearls. Self + Blink teleports you a few blocks where you look.",
+      "note": "&7Optional: it needs the Wither and the Wilden Chimera.",
+      "points": 20,
+      "icon": "ars_nouveau:archmage_spell_book",
+      "deps": ["magic.mage_book", "magic.wilden_tribute"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:archmage_spell_book" },
+        { "type": "item", "item": "ars_nouveau:glyph_blink" }
+      ]
+    },
+    {
+      "key": "magic.dual_focus",
+      "age": 6,
+      "optional": true,
+      "title": "Lava, but focused",
+      "goal": "make a Focus of Lava (Ars Elemancy).",
+      "howto": "put a Lava Essence on the Enchanting Apparatus with a Focus of Fire and a Focus of Earth on the pedestals. Both major foci need a Mark of Mastery, so this takes two Wilden Tributes.",
+      "points": 20,
+      "icon": "ars_elemancy:lava_focus",
+      "deps": ["magic.mastery", "magic.elemancy"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemancy:lava_focus" }
+      ]
+    },
+
+    {
+      "key": "magic.ritual_circle",
+      "age": 7,
+      "size": "big",
+      "title": "Circle of rituals",
+      "goal": "craft the Tablets of Cloudshaping, Sunrise, Moonfall, Overgrowth and Conjure Island.",
+      "howto": "each tablet is a normal crafting recipe with an Archwood log; EMI shows them. Build a ritual plaza with several Ritual Braziers and a bank of Source Jars, so anyone can change the weather, skip the night or grow the farms.",
+      "points": 40,
+      "icon": "ars_nouveau:ritual_sunrise",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:ritual_cloudshaping" },
+        { "type": "item", "item": "ars_nouveau:ritual_sunrise" },
+        { "type": "item", "item": "ars_nouveau:ritual_moonfall" },
+        { "type": "item", "item": "ars_nouveau:ritual_overgrowth" },
+        { "type": "item", "item": "ars_nouveau:ritual_conjure_island_plains" }
+      ]
+    },
+    {
+      "key": "magic.amethyst_golem",
+      "age": 7,
+      "title": "Purple amethyst eater",
+      "goal": "get an Amethyst Golem Charm.",
+      "howto": "carry a Ritual Brazier and a Source Jar to an amethyst geode. Start the Ritual of Awakening next to Budding Amethyst: you get the charm. Use it on a block, then give the golem a home with the Dominion Wand: golem first, then a chest. It harvests amethyst and stores the shards in the chest.",
+      "points": 20,
+      "icon": "ars_nouveau:amethyst_golem_charm",
+      "deps": ["magic.lectern"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:amethyst_golem_charm" }
+      ]
+    },
+    {
+      "key": "magic.firenando",
+      "age": 7,
+      "title": "They call me Firenando",
+      "goal": "make a Firenando Charm and bind a Firenando familiar (Ars Elemental).",
+      "howto": "put a magma block on the Apparatus. On the pedestals: 2 Fire Essences, a netherite scrap and 2 nether bricks. Use the charm to summon the Firenando, then start the Ritual of Binding next to it to get its familiar script.",
+      "points": 20,
+      "icon": "ars_elemental:firenando_charm",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemental:firenando_charm" },
+        { "type": "item", "item": "ars_elemental:firenando_familiar" }
+      ]
+    },
+    {
+      "key": "magic.potion_lab",
+      "age": 7,
+      "title": "Meld'em, mash'em",
+      "goal": "build a Potion Melder, 2 Potion Jars and an Alchemical Sourcelink.",
+      "howto": "Potion Jar: a Source Jar and an Abjuration Essence. Melder: a Potion Jar on the Apparatus with 2 Abjuration Essences, 2 gold blocks and 4 blaze rods. It mixes the potions of two jars into one with both effects. Alchemical Sourcelink: gold, 2 Source Gems and a brewing stand; it burns potions from jars next to it into lots of source.",
+      "points": 20,
+      "icon": "ars_nouveau:potion_melder",
+      "deps": ["magic.wixie"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:potion_melder" },
+        { "type": "item", "item": "ars_nouveau:potion_jar", "count": 2 },
+        { "type": "item", "item": "ars_nouveau:alchemical_sourcelink" }
+      ]
+    },
+    {
+      "key": "magic.amulets",
+      "age": 7,
+      "title": "Mana to spare",
+      "goal": "craft an Amulet of Mana Boost and an Amulet of Mana Regeneration.",
+      "howto": "craft a Dull Trinket: iron nuggets around a Source Gem. Put it on the Apparatus. Boost: 3 diamonds and 5 Source Gems on the pedestals. Regeneration: 2 diamonds, 2 gold ingots and 4 Source Gems. Wear one in the necklace slot.",
+      "points": 20,
+      "icon": "ars_nouveau:amulet_of_mana_boost",
+      "deps": ["magic.apparatus"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:amulet_of_mana_boost" },
+        { "type": "item", "item": "ars_nouveau:amulet_of_mana_regen" }
+      ]
+    },
+    {
+      "key": "magic.spell_logic",
+      "age": 7,
+      "title": "If this, then zap",
+      "goal": "scribe the Glyph of Filter: NOT and the Glyph of Precise Delay (Ars Controle).",
+      "howto": "Filter: NOT needs an Item Scroll: Allow and a redstone torch. Precise Delay is tier 2: a Manipulation Essence, a clock and a comparator. Filters choose which targets a spell hits; Precise Delay waits an exact number of ticks.",
+      "points": 10,
+      "icon": "ars_controle:glyph_precise_delay",
+      "deps": ["magic.mage_book"],
+      "tasks": [
+        { "type": "item", "item": "ars_controle:glyph_filter_not" },
+        { "type": "item", "item": "ars_controle:glyph_precise_delay" }
+      ]
+    },
+    {
+      "key": "magic.source_spawner",
+      "age": 7,
+      "optional": true,
+      "title": "Spawned from source",
+      "goal": "craft a Source Spawner (Ars Additions).",
+      "howto": "Focus of Summoning: a Source Gem Block on the Apparatus with a Wilden Horn, Spike, Wing, Tribute and a gold ingot. Then put a Drygmy Charm on the Apparatus with the Focus of Summoning and a Conjuration Essence. The spawner spawns the mobs of the Containment Jars next to it and pays with source.",
+      "points": 20,
+      "icon": "ars_additions:source_spawner",
+      "deps": ["magic.drygmy", "magic.wilden_tribute"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:source_spawner" }
+      ]
+    },
+    {
+      "key": "magic.permanence",
+      "age": 7,
+      "optional": true,
+      "title": "Arcane permanence",
+      "goal": "craft the Tablet of Arcane Permanence (Ars Additions).",
+      "howto": "craft a blue Archwood log, a nether star, a Source Gem and an Earth Essence. While the ritual runs at a Ritual Brazier, it keeps the chunks around it loaded.",
+      "note": "&7Optional: the nether star comes from the Wither.",
+      "points": 20,
+      "icon": "ars_additions:ritual_chunk_loading",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:ritual_chunk_loading" }
+      ]
+    },
+
+    {
+      "key": "magic.ender_jar",
+      "age": 8,
+      "title": "A jar with no bottom",
+      "goal": "craft an Ender Source Jar (Ars Additions).",
+      "howto": "put a Source Jar on the Apparatus with 4 ender pearls and 4 popped chorus fruit. Smelt chorus fruit from the End to pop it. All Ender Source Jars share one pool of source, wherever they stand.",
+      "points": 20,
+      "icon": "ars_additions:ender_source_jar",
+      "deps": ["magic.source_works"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:ender_source_jar" }
+      ]
+    },
+    {
+      "key": "magic.warp_relay",
+      "age": 8,
+      "title": "Source across the void",
+      "goal": "craft a Source Warp Relay and an Air Relay.",
+      "howto": "put a Source Relay on the Apparatus with 4 ender pearls and 4 popped chorus fruit. Link Warp Relays with the Dominion Wand to move source much farther than normal relays. For the Air Relay (Ars Elemental), put a Warp Relay on the Apparatus with 2 Air Essences and 2 diamonds.",
+      "points": 20,
+      "icon": "ars_nouveau:relay_warp",
+      "deps": ["magic.source_works"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:relay_warp" },
+        { "type": "item", "item": "ars_elemental:air_relay" }
+      ]
+    },
+    {
+      "key": "magic.source_reserve",
+      "age": 8,
+      "size": "big",
+      "title": "The source reserve",
+      "goal": "stock 4 Ender Source Jars and 16 Source Gem Blocks.",
+      "howto": "run every sourcelink, and let Amethyst Golems feed the Imbuement Chambers. Craft 9 Source Gems into a block. Place the Ender Source Jars in every base: all of them share the reserve.",
+      "note": "&7Age 9 asks the server for 4 Ender Source Jars.",
+      "points": 40,
+      "icon": "ars_nouveau:source_gem_block",
+      "deps": ["magic.ender_jar"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:ender_source_jar", "count": 4 },
+        { "type": "item", "item": "ars_nouveau:source_gem_block", "count": 16 }
+      ]
+    },
+    {
+      "key": "magic.remote",
+      "age": 8,
+      "title": "Long arm of the wand",
+      "goal": "craft a Remote and a Scryer's Linkage (Ars Controle).",
+      "howto": "Remote: a Dominion Wand on the Apparatus with 4 ender pearls and 4 popped chorus fruit. It sets up what a Dominion Wand can, from far away. Scryer's Linkage: a Scryer's Crystal (eye of ender and a Source Gem) with the same ring. Wand the target block, then the Linkage: machines next to the Linkage now reach that block.",
+      "points": 20,
+      "icon": "ars_controle:remote",
+      "deps": ["magic.post_office"],
+      "tasks": [
+        { "type": "item", "item": "ars_controle:remote" },
+        { "type": "item", "item": "ars_controle:scryers_linkage" }
+      ]
+    },
+    {
+      "key": "magic.bangle",
+      "age": 8,
+      "title": "Bangle of fire",
+      "goal": "craft a Base Bangle and a Fire Bangle (Ars Elemental).",
+      "howto": "craft a Ring of Potential: iron nuggets around a Source Gem. Put it on the Apparatus with a Source Gem Block, 2 gold blocks and an End Crystal for the Base Bangle. Then put the Base Bangle on the Apparatus with 3 Fire Essences and a fire charge.",
+      "points": 20,
+      "icon": "ars_elemental:fire_bangle",
+      "deps": ["magic.fire_focus"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemental:base_bangle" },
+        { "type": "item", "item": "ars_elemental:fire_bangle" }
+      ]
+    },
+    {
+      "key": "magic.ender_mask",
+      "age": 8,
+      "title": "Don't look at me",
+      "goal": "make a Charm of Ender Serenity (Ars Additions).",
+      "howto": "put a glass bottle on the Apparatus with a pumpkin and a chorus fruit on the pedestals. Carry it, and Endermen do not get angry when you look at them.",
+      "points": 10,
+      "icon": "ars_additions:ender_mask_charm",
+      "deps": ["magic.charms"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:ender_mask_charm" }
+      ]
+    },
+    {
+      "key": "magic.endshelf",
+      "age": 8,
+      "optional": true,
+      "title": "Dragon-slaying enchanter",
+      "goal": "craft an Endshelf.",
+      "howto": "bottle Dragon's Breath during the dragon fight. Infuse it at the shared table (80 Eterna, 60 Arcana, Quanta 15 to 30) into Infused Breath. Endshelf: end stone bricks in the top and bottom rows; Infused Breath, a bookshelf and an ender pearl in the middle.",
+      "note": "&7Optional: the breath comes from the Ender Dragon.",
+      "points": 20,
+      "icon": "apothic_enchanting:endshelf",
+      "deps": ["magic.eighty"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:endshelf" }
+      ]
+    },
+
+    {
+      "key": "magic.warp_scroll",
+      "age": 9,
+      "title": "Return address",
+      "goal": "craft two Warp Scrolls.",
+      "howto": "4 lapis lazuli, a Blank Parchment and 4 Source Gems. Sneak and use a scroll to write your position on it. Use it later to teleport back there, in the same dimension; the scroll is used up. Keep one at home for a rescue.",
+      "note": "&7Age 10 asks the server for 16 Warp Scrolls.",
+      "points": 10,
+      "icon": "ars_nouveau:warp_scroll",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:warp_scroll", "count": 2 }
+      ]
+    },
+    {
+      "key": "magic.stable_warp",
+      "age": 9,
+      "title": "Stable footing",
+      "goal": "craft a Stabilized Warp Scroll and a Warp Scroll Holder.",
+      "howto": "Stabilized: a Warp Scroll on the Apparatus with 4 blaze powder and 2 ender pearls. It is not used up. Warp Scroll Holder (Ars Controle): 8 Sourcestone Slabs in a ring. Build it into a portal frame and put a scroll in to open or close the portal.",
+      "points": 20,
+      "icon": "ars_nouveau:stable_warp_scroll",
+      "deps": ["magic.warp_scroll"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:stable_warp_scroll" },
+        { "type": "item", "item": "ars_controle:scroll_holder" }
+      ]
+    },
+    {
+      "key": "magic.portal",
+      "age": 9,
+      "size": "big",
+      "title": "Thinking with portals",
+      "goal": "open a Warp Portal for the server.",
+      "howto": "build a rectangle frame of Sourcestone at spawn, any size up to 21 by 21, and place a full Source Jar next to it. Write a destination on a Warp Scroll, then throw the scroll into the frame. Build a portal hub with one portal to each base.",
+      "points": 40,
+      "icon": "ars_nouveau:sourcestone",
+      "deps": ["magic.warp_scroll"],
+      "tasks": [
+        { "type": "advancement", "advancement": "ars_nouveau:create_portal", "title": "Open a Warp Portal", "icon": "ars_nouveau:warp_scroll" }
+      ]
+    },
+    {
+      "key": "magic.flight_ritual",
+      "age": 9,
+      "title": "Ritual of flight",
+      "goal": "craft the Tablet of Flight.",
+      "howto": "craft a purple Archwood log, 3 Wilden Wings, 2 diamonds and an ender pearl. Start it at a Ritual Brazier with a full Source Jar: players around it can fly while the ritual runs. Put one at the building site of your next big project.",
+      "points": 20,
+      "icon": "ars_nouveau:ritual_flight",
+      "deps": ["magic.familiar"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:ritual_flight" }
+      ]
+    },
+    {
+      "key": "magic.jump_ring",
+      "age": 9,
+      "title": "Spring in your step",
+      "goal": "craft a Ring of Jumping.",
+      "howto": "craft a Ring of Potential (iron nuggets around a Source Gem). Put it on the Apparatus with 3 Wilden Wings and an Air Essence. Wear it to jump again in mid-air; each jump costs a little mana.",
+      "points": 20,
+      "icon": "ars_nouveau:jump_ring",
+      "deps": ["magic.leap"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:jump_ring" }
+      ]
+    },
+    {
+      "key": "magic.planarium",
+      "age": 9,
+      "title": "A world in a jar",
+      "goal": "craft a Planarium.",
+      "howto": "put a Containment Jar on the Apparatus with a Stabilized Warp Scroll, a Conjuration Essence and a diamond. Conjuration Essence: a Source Gem with a Wilden Horn, a Starbuncle Token and a book. Name the Planarium in an anvil, then sneak and use it to enter your own pocket world.",
+      "points": 20,
+      "icon": "ars_nouveau:planarium",
+      "deps": ["magic.stable_warp", "magic.drygmy"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:planarium" }
+      ]
+    },
+    {
+      "key": "magic.glide",
+      "age": 9,
+      "optional": true,
+      "title": "Gliding",
+      "goal": "scribe the Glyph of Glide.",
+      "howto": "it is tier 3, so you need the Archmage Spell Book. Throw an Air Essence, an elytra and 3 diamonds onto the Scribe's Table. Cast Self + Glide and fly like with an elytra.",
+      "points": 10,
+      "icon": "ars_nouveau:glyph_glide",
+      "deps": ["magic.archmage"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:glyph_glide" }
+      ]
+    },
+
+    {
+      "key": "magic.hundred",
+      "age": 10,
+      "size": "big",
+      "title": "Draconic enchanting",
+      "goal": "enchant an item at level 100 at the shared table.",
+      "howto": "rebuild the shared table one last time with Brass Bookshelves, Endshelves or both, until it offers level 100. Fill the Experience Hatch together: one player enchants with everyone's XP.",
+      "points": 40,
+      "icon": "create_enchantment_industry:brass_bookshelf",
+      "deps": ["magic.eighty", "magic.brass_bookshelf"],
+      "tasks": [
+        { "type": "advancement", "advancement": "apothic_enchanting:100ench", "title": "Enchant at level 100", "icon": "minecraft:enchanting_table" }
+      ]
+    },
+    {
+      "key": "magic.ender_library",
+      "age": 10,
+      "title": "Library of Alexandria",
+      "goal": "upgrade the Enchantment Library to the Library of Alexandria.",
+      "howto": "put the Enchantment Library into the shared enchanting table and pick the Infusion. It needs 100 Eterna, 45 to 50 Quanta and 100 Arcana. It keeps all stored enchantments and holds the highest levels.",
+      "points": 20,
+      "icon": "apothic_enchanting:ender_library",
+      "deps": ["magic.hundred", "magic.library"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:ender_library" }
+      ]
+    },
+    {
+      "key": "magic.warp_index",
+      "age": 10,
+      "title": "Storage at your fingertips",
+      "goal": "craft a Warp Index (Ars Additions).",
+      "howto": "craft a Mundane Belt (leather and a Source Gem). Put it on the Apparatus with an Enchanter's Eye, a Scryer's Crystal, a Starbuncle Charm and a Bookwyrm Charm on the pedestals. Bind it to your Storage Lectern and open your storage from anywhere in the same dimension.",
+      "points": 20,
+      "icon": "ars_additions:warp_index",
+      "deps": ["magic.lectern"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:warp_index" }
+      ]
+    },
+    {
+      "key": "magic.warp_nexus",
+      "age": 10,
+      "title": "Nine doors",
+      "goal": "take a Warp Nexus home.",
+      "howto": "a Warp Nexus has no recipe. Find a Nexus Tower (Ars Additions); an Explorer's Warp Scroll from ruined warp portals can lead there. Mine the Nexus at the top. Sneak and use it to store 9 Warp Scrolls; use it to pick a destination, even in another dimension. Away from the tower each jump costs 1000 source.",
+      "points": 20,
+      "icon": "ars_additions:warp_nexus",
+      "deps": ["magic.stable_warp"],
+      "tasks": [
+        { "type": "item", "item": "ars_additions:warp_nexus" }
+      ]
+    },
+    {
+      "key": "magic.arcane_vault",
+      "age": 10,
+      "size": "big",
+      "title": "The arcane vault",
+      "goal": "fill the server vault with 32 Source Gem Blocks.",
+      "howto": "this is the last group goal of the magic path. Run every farm you built: sourcelinks, Amethyst Golems and Imbuement Chambers. Keep the blocks in one shared vault next to the portal hub.",
+      "points": 40,
+      "icon": "ars_nouveau:source_gem_block",
+      "deps": ["magic.source_reserve"],
+      "tasks": [
+        { "type": "item", "item": "ars_nouveau:source_gem_block", "count": 32 }
+      ]
+    },
+    {
+      "key": "magic.elemancer",
+      "age": 10,
+      "optional": true,
+      "title": "Focus of Elemancy",
+      "goal": "make the Focus of Elemancy (Ars Elemancy).",
+      "howto": "imbue an Elemancer Essence: a Source Gem with Air, Fire, Water and Earth Essence. Put it on the Apparatus with two matching dual foci, for example the Focus of Lava and the Focus of Tempest. Each dual focus needs two major foci.",
+      "points": 20,
+      "icon": "ars_elemancy:elemancer_focus",
+      "deps": ["magic.dual_focus"],
+      "tasks": [
+        { "type": "item", "item": "ars_elemancy:elemancer_focus" }
+      ]
+    },
+    {
+      "key": "magic.draconic",
+      "age": 10,
+      "optional": true,
+      "title": "The final bookshelf",
+      "goal": "craft a Draconic Endshelf.",
+      "howto": "put a dragon head on top of an Endshelf and 5 ender pearls around and below it. Dragon heads hang on the ships of End cities.",
+      "points": 10,
+      "icon": "apothic_enchanting:draconic_endshelf",
+      "deps": ["magic.endshelf"],
+      "tasks": [
+        { "type": "item", "item": "apothic_enchanting:draconic_endshelf" }
+      ]
+    }
+  ]
+}

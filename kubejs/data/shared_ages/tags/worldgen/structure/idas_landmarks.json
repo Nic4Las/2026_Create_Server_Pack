@@ -1,0 +1,13 @@
+{
+  "values": [
+    { "id": "idas:collectors_museum", "required": false },
+    { "id": "idas:bazaar", "required": false },
+    { "id": "idas:tree_of_wisdom", "required": false },
+    { "id": "idas:tinkers_workshop", "required": false },
+    { "id": "idas:windswept_shrine", "required": false },
+    { "id": "idas:snifferhenge", "required": false },
+    { "id": "idas:desert_market/desert_market", "required": false },
+    { "id": "idas:desert_market/desert_market_orange", "required": false },
+    { "id": "idas:desert_market/desert_market_red", "required": false }
+  ]
+}

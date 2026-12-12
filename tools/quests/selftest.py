@@ -98,7 +98,7 @@ def base_spec():
             'ages': [
                 {'n': 1, 'name': 'Age 1', 'icon': 'minecraft:stone', 'text': ['Hello', '', 'World']},
                 {'n': 2, 'name': 'Age 2', 'icon': 'minecraft:iron_ingot', 'stage': 'age_2', 'points': 60,
-                 'paths': 2, 'minPathPoints': 10, 'contributors': 1,
+                 'paths': 2, 'minPathPoints': 10,
                  'donations': {'bread': {'item': 'minecraft:bread', 'goal': 8}},
                  'summary': 'Iron for all.', 'unlocks': {'tech': ['Iron'], 'farm': ['Hoes'], 'fight': ['Nether']},
                  'locks': {'items': [{'id': 'minecraft:iron_block', 'unlock_actions': ['pickup']}],
@@ -117,6 +117,11 @@ def base_spec():
             'farm': {'path': 'farm', 'quests': [
                 q('farm.a', 1, [{'type': 'stat', 'stat': 'minecraft:jump', 'value': 10}], start=True),
                 q('farm.b', 1, [{'type': 'biome', 'biome': '#minecraft:is_forest'}], deps=['farm.a']),
+                q('farm.c', 1, [{'type': 'colony', 'metric': 'citizens', 'value': 25, 'icon': 'minecraft:bread'},
+                                {'type': 'colony', 'metric': 'building', 'building': 'townhall', 'value': 3,
+                                 'icon': 'minecraft:bread'},
+                                {'type': 'colony', 'metric': 'research', 'research': 'minecolonies:civilian/keen',
+                                 'icon': 'minecraft:bread', 'title': 'Read up'}], deps=['farm.a']),
             ]},
             'fight': {'path': 'fight', 'quests': [
                 q('fight.a', 1, [{'type': 'kill', 'entity': 'minecraft:zombie', 'count': 3}], start=True),
@@ -151,6 +156,19 @@ def fake_registry():
     reg.blocks = {'minecraft:stone'}
     reg.mods = {'minecraft', 'othermod'}
     reg.item_tags = {'c:ingots/iron': {'minecraft:iron_ingot'}}
+    reg.colony_buildings = {'townhall': {'id': 'minecolonies:townhall', 'title': 'Town Hall'},
+                            'windmill': {'id': 'coloniescreate:windmill', 'title': 'Create Windmill'}}
+    reg.colony_research = {'minecolonies:civilian/keen': 'Keen', 'cclogistics:logistics/stock_tablets': 'Stock Tablet'}
+    return reg
+
+
+def colony_task(s, i):
+    return quest_of(s, 'farm.c')['tasks'][i]
+
+
+def fake_registry_without_colony():
+    reg = fake_registry()
+    reg.colony_buildings = reg.colony_research = None
     return reg
 
 
@@ -202,7 +220,7 @@ CASES = [
                               quest_of(s, 'tech.b')['tasks'].append({'type': 'item', 'item': 'minecraft:iron_ingot'})), 'tag c:ingots/iron'),
     ('locked donation', lambda s: age2(s)['donations'].update(blk={'item': 'minecraft:iron_block', 'goal': 1}), 'cannot be handed in'),
     ('points unreachable', lambda s: age2(s).update(points=500), 'quests of earlier Ages give only'),
-    ('path minimum unreachable', lambda s: age2(s).update(minPathPoints=50), 'paths can reach that'),
+    ('path minimum unreachable', lambda s: age2(s).update(minPathPoints=70), 'paths can reach that'),
     ('too many paths', lambda s: age2(s).update(paths=4), 'more than the 3 paths'),
     ('points not rising', lambda s: s['ages_file']['ages'].append(dict(copy.deepcopy(age2(s)), n=3, stage='age_3', locks={})), 'must be higher than Age 2'),
     ('age gap', lambda s: age2(s).update(n=3), '"n" must be 2'),
@@ -217,7 +235,22 @@ CASES = [
     ('x without y', lambda s: quest_of(s, 'tech.b').update(x=3), 'give both "x" and "y"'),
     ('overlap', lambda s: (quest_of(s, 'tech.b').update(x=10, y=10), quest_of(s, 'tech.c').update(x=10.5, y=10)), 'overlap'),
     ('bad unlock action', lambda s: age2(s)['locks']['items'][0].update(unlock_actions=['fly']), 'unlock_actions'),
+    ('bad team colour', lambda s: s['ages_file']['book'].update(team={'color': 'gold'}), 'book.team.color'),
+    ('unknown team field', lambda s: s['ages_file']['book'].update(team={'colour': '#FFAA00'}), 'unknown field "colour"'),
     ('lock unknown mod', lambda s: age2(s)['locks']['mods'].append('nomod'), 'unknown mod'),
+    ('colony unknown metric', lambda s: colony_task(s, 0).update(metric='happiness'), 'metric: must be one of'),
+    ('colony citizens without value', lambda s: colony_task(s, 0).pop('value'), 'needs the field "value"'),
+    ('colony citizens zero', lambda s: colony_task(s, 0).update(value=0), 'must be a whole number >= 1'),
+    ('colony citizens with building', lambda s: colony_task(s, 0).update(building='townhall'), 'does not belong to metric "citizens"'),
+    ('colony building without name', lambda s: colony_task(s, 1).pop('building'), 'needs the field "building"'),
+    ('colony building level 6', lambda s: colony_task(s, 1).update(value=6), 'from 1 to 5'),
+    ('colony building level 0', lambda s: colony_task(s, 1).update(value=0), 'from 1 to 5'),
+    ('colony building with namespace', lambda s: colony_task(s, 1).update(building='minecolonies:townhall'), 'without namespace'),
+    ('colony unknown building', lambda s: colony_task(s, 1).update(building='townhal'), 'did you mean "townhall"'),
+    ('colony research without id', lambda s: colony_task(s, 2).pop('research'), 'needs the field "research"'),
+    ('colony research with value', lambda s: colony_task(s, 2).update(value=2), 'does not belong to metric "research"'),
+    ('colony research bad id', lambda s: colony_task(s, 2).update(research='Keen'), 'is not a valid id'),
+    ('colony unknown research', lambda s: colony_task(s, 2).update(research='minecolonies:civilian/keem'), 'unknown research'),
 ]
 
 
@@ -268,10 +301,47 @@ def main():
     check('observation task fields', obs.get('observation_type') == 'block' and obs.get('to_observe') == 'minecraft:stone'
           and obs.get('timer') == 20, obs)
     ages = parse_snbt(files['config/ftbquests/quests/chapters/ages.snbt'])
-    kinds = [t['tags'][2] for t in ages['quests'][1]['tasks']]
-    check('ledger tasks', kinds == ['kind=points', 'kind=paths', 'kind=donate:bread', 'kind=contributors'], kinds)
+    a2 = ages['quests'][1]
+    kinds = [t['tags'][2] for t in a2['tasks']]
+    check('ledger tasks', kinds == ['kind=points', 'kind=paths', 'key=bread'], kinds)
+    check('Age quest tags', a2.get('tags') == ['ages_age', 'age=2'] and 'tags' not in ages['quests'][0], a2.get('tags'))
+    don = a2['tasks'][2]
+    check('donation is a native item task that takes the items',
+          don.get('type') == 'item' and don.get('consume_items') is True and don.get('count') == 8
+          and don.get('item') == {'count': 1, 'id': 'minecraft:bread'} and don.get('tags') == ['ages_donation', 'age=2', 'key=bread']
+          and don.get('id') == ids.table['age.2#donate:bread'], don)
+    check('donation title', lang.get(f'task.{don["id"]}.title') == 'Hand in Bread', lang.get(f'task.{don["id"]}.title'))
     rules = json.loads(files['kubejs/config/shared_ages.json'])
-    check('script rules', rules['paths'] == ['tech', 'farm', 'fight'] and rules['ages']['2']['quest'] == ids.table['age.2'])
+    check('script rules', rules['paths'] == ['tech', 'farm', 'fight'] and rules['ages']['2']['quest'] == ids.table['age.2']
+          and 'contributors' not in rules['ages']['2'] and rules['team'] == {'name': 'The Server', 'color': '#FFAA00'}, rules)
+    teamed = base_spec()
+    teamed['ages_file']['book']['team'] = {'name': 'Everyone', 'color': '#3366FF'}
+    age2(teamed)['contributors'] = 3
+    rep_t, files_t, _, _ = run_case(teamed)
+    check('team name and colour from book.team', not rep_t.errors and
+          json.loads(files_t['kubejs/config/shared_ages.json'])['team'] == {'name': 'Everyone', 'color': '#3366FF'}, rep_t.errors)
+    check('contributors is ignored with a warning', any('contributors: ignored' in w for w in rep_t.warnings), rep_t.warnings)
+
+    # 3b. colony tasks: custom tasks with tags, default titles, maximum in the plan
+    farm = parse_snbt(files['config/ftbquests/quests/chapters/farm.snbt'])
+    fcq = {x['id']: x for x in farm['quests']}[ids.table['farm.c']]
+    ct = fcq['tasks']
+    check('colony tasks are custom', [t['type'] for t in ct] == ['custom'] * 3, ct)
+    check('colony citizens tags', ct[0].get('tags') == ['ages_colony', 'metric=citizens', 'value=25'], ct[0])
+    check('colony building tags', ct[1].get('tags') == ['ages_colony', 'metric=building', 'building=minecolonies:townhall', 'value=3'], ct[1])
+    check('colony research tags', ct[2].get('tags') == ['ages_colony', 'metric=research', 'research=minecolonies:civilian/keen', 'value=1'], ct[2])
+    check('colony default titles', lang.get(f'task.{ct[0]["id"]}.title') == 'Colony: 25 citizens'
+          and lang.get(f'task.{ct[1]["id"]}.title') == 'Town Hall level 3'
+          and lang.get(f'task.{ct[2]["id"]}.title') == 'Read up', [lang.get(f'task.{t["id"]}.title') for t in ct])
+    plan = json.loads(files['tools/quests/out/plan.json'])
+    pt = [x for x in plan['quests'] if x['key'] == 'farm.c'][0]['tasks']
+    check('colony max progress in plan', [t['maxProgress'] for t in pt] == [25, 3, 1] and not any(k.startswith('_') for t in pt for k in t), pt)
+    rep_nc, _, _, _ = run_case(base_spec(), reg=fake_registry_without_colony())
+    check('colony names unchecked without colony.json (warning only)', not rep_nc.errors
+          and any('colony.json not found' in w for w in rep_nc.warnings), rep_nc.errors)
+    real = build.Registry(None, build.HERE / 'colony.json')
+    check('colony.json loads and knows townhall and keen', real.colony_buildings and 'townhall' in real.colony_buildings
+          and 'minecolonies:civilian/keen' in (real.colony_research or {}), 'tools/quests/colony.json missing or broken')
 
     # 4. no overlaps in automatic layout
     for rel, text in files.items():

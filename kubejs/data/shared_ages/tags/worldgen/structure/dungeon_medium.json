@@ -1,0 +1,21 @@
+{
+  "values": [
+    { "id": "nova_structures:stray_fort", "required": false },
+    { "id": "nova_structures:lone_citadel", "required": false },
+    { "id": "nova_structures:toxic_lair", "required": false },
+    { "id": "nova_structures:badlands_miner_outpost", "required": false },
+    { "id": "nova_structures:illager_hideout", "required": false },
+    { "id": "nova_structures:witch_villa", "required": false },
+    { "id": "dungeons_arise:illager_windmill", "required": false },
+    { "id": "dungeons_arise:mushroom_mines", "required": false },
+    { "id": "dungeons_arise:bandit_village", "required": false },
+    { "id": "dungeons_arise:scorched_mines", "required": false },
+    { "id": "dungeons_arise:coliseum", "required": false },
+    { "id": "dungeons_arise:monastery", "required": false },
+    { "id": "dungeons_arise:thornborn_towers", "required": false },
+    { "id": "dungeons_arise:bandit_towers", "required": false },
+    { "id": "idas:apothecary_abode", "required": false },
+    { "id": "idas:ancient_mines", "required": false },
+    { "id": "idas:ruins_of_the_deep", "required": false }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#nova_structures:nether_skeleton_towers",
+    "#nova_structures:nether_skeleton_camps",
+    { "id": "idas:nether_pump_camp", "required": false },
+    { "id": "idas:animal_den/foxhound_den", "required": false },
+    { "id": "idas:ancient_portal/nether_ancient_portal", "required": false },
+    { "id": "betterdungeons:small_nether_dungeon", "required": false },
+    { "id": "minecraft:ruined_portal_nether", "required": false }
+  ]
+}

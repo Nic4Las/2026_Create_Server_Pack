@@ -1,0 +1,26 @@
+{
+  "display_name": "Age 10: Homecoming",
+  "icon": "minecraft:beacon",
+  "mode": "external",
+  "notify": false,
+  "items": [
+    { "id": "createendertransmission:chunk_loader", "unlock_actions": ["pickup", "loot"] },
+    { "id": "advancedperipherals:overpowered_weak_automata_core", "unlock_actions": ["pickup", "loot"] },
+    { "id": "advancedperipherals:overpowered_end_automata_core", "unlock_actions": ["pickup", "loot"] },
+    { "id": "advancedperipherals:overpowered_husbandry_automata_core", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_enchantment_industry:affix_augmentor", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedbackpacks:everlasting_upgrade", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedbackpacks:inception_upgrade", "unlock_actions": ["pickup", "loot"] },
+    { "id": "productivelib:upgrade_productivity_4", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:warp_nexus", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:warp_index", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:stabilized_warp_index", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:ender_library", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:draconic_endshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"] }
+  ],
+  "recipes": [
+    "apotheosis:gateways/tiered/pinnacle",
+    "apotheosis:fallback/gateways/tiered/pinnacle"
+  ]
+}

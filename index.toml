@@ -6,19 +6,23 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "c36e42923d41a123ac7bd957c0b1d241a2c64aacb8e44d7781ea4c0ae0d9ac68"
+hash = "d06eb504ccf5d939404017df9bb9eb5ca8c3954cef615a07cac6194ea85942e8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
-hash = "89862501becd8e7bc65d583d284a6e68e147a73709f796b759fcf4caf8fded09"
+hash = "595f98bd32fb542dd4e764f930474740b4a39a561d463714b92a6ba7f337548c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magic.snbt"
+hash = "cb00d46de0146150988dcacd74793876861056ed48521a68552506d8b37c0f6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
-hash = "3ec13d2c6becfe5ddfce561354ca5360204e984605f19d0e2e4d6dd13a25a810"
+hash = "15d89938d84b2a4355e91e04ef6bea438b3212e606c32d210b56b5c3a0856756"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech.snbt"
-hash = "b706588b16a177681f6af714c1cef0bc9b88f0720984db9e0caf497d49e51077"
+hash = "4bad610b266a3cf23e20c80819b5a9d55b964f7b942449678159d992aa240e97"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -26,27 +30,135 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f6dade760b30783917862f9135eb307fec8ffca6f7bfb86a9b83e99a8250f20f"
+hash = "c711c80aa4088453f9d9b17bb8402ef051841ae326a5f8443fc0274fd60457f2"
+
+[[files]]
+file = "config/historystages/global/age_10.json"
+hash = "603f4dfb1fbbaa9b04d7677a70c34e9205782e034ee92a315336bd672d5b3491"
 
 [[files]]
 file = "config/historystages/global/age_2.json"
-hash = "d7b49f6db38cd3d1780b64fda2d1c315a3a851427441ef76486e446071795cba"
+hash = "191b386513dfe3beaba9d4b2976210260da89381ac584e60f41ce21bfd4613f0"
+
+[[files]]
+file = "config/historystages/global/age_3.json"
+hash = "8194d66206eb0d84fb4134f4a24bb7b48b46e2dda6178f7ab6221a4cb44be541"
+
+[[files]]
+file = "config/historystages/global/age_4.json"
+hash = "30c050a3cd7b6ac01206d63d4bfa9a3beef6b90afb04c71f1711f8f9e5689721"
+
+[[files]]
+file = "config/historystages/global/age_5.json"
+hash = "0420cf98c0b957c031c0e9900702467c1178bd1fba1d953436f04f9314589569"
+
+[[files]]
+file = "config/historystages/global/age_6.json"
+hash = "0a4c2f554ca749eff09747602033cb13b1b1d3db52c001c4fe68285a3d9df063"
+
+[[files]]
+file = "config/historystages/global/age_7.json"
+hash = "75432d1f56e32d1a468d11edb179fe1ca65f7b59927bb79b297345017d8a3ffd"
+
+[[files]]
+file = "config/historystages/global/age_8.json"
+hash = "b413506da91311683ba0c93dae94ac478744b3ebc7e36fc46cadcacb1bbca12d"
+
+[[files]]
+file = "config/historystages/global/age_9.json"
+hash = "094038b26437addc087758df6eb343935218c67598dda1d5e272172fdcabf2a1"
 
 [[files]]
 file = "config/historystages/global/age_end.json"
-hash = "d487f10efdbf4c574d9f69b7fff5866e4ce4d9f0b178f58cc227791a60646bd8"
+hash = "2f7a6c2a7efc284ac8abf90527088b4db57f2c73703e8f01f0e0f212cd1335fc"
 
 [[files]]
 file = "kubejs/config/shared_ages.json"
-hash = "55abd3698e3190f4b74d469d9059b3bcd12df38ff7a264d13b05f4a8174718ab"
+hash = "5543e78d2758dbf62285c56bb71825ef327d9b030f6201593150f545efebeee8"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/camps.json"
+hash = "b1c1b6932f351fd6f8e64ed097be3f45ce07932b92b59d2d197e84050771dd6c"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/create_relics.json"
+hash = "223b906550bfbe788a92befded8d14e085880e07b0aed9fb3b375d3a871a17b1"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/dungeon_easy.json"
+hash = "76609bf490671616f1b10ba8e952950cfe184c00fad50261a5c9106df4c5830f"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/dungeon_medium.json"
+hash = "fd40a0a11bc358f7ba4ba7d874a11f5ca834b9b06ad6518dcd2637e7d4446378"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/frozen_forts.json"
+hash = "ae0f9bdfaa2c8f5e493a597e69bf7facb64410ba78d93520f4eb666437fcf372"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/high_towers.json"
+hash = "021026c6b9903912c09d77ee5fb68fa72082a642570ea6efc71a34267bb91a53"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/idas_calm.json"
+hash = "d00f353fbc1ceaf842707babb48edea15163c7f21ec68be12b4076fcb904b852"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/idas_landmarks.json"
+hash = "5ded13045632da285a443657f02e96e99b45262687ed4986e3d50a2a5c786312"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/incendium_sites.json"
+hash = "21e8a2baa7767ed8c87f6a5535f098d28d6e319b38280edc3befe1d87a273aa1"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/landmarks_small.json"
+hash = "936c426c1a5f675010d7e4b340ff82d1d07dada0033ff07430e307524a06cdf4"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/mansions.json"
+hash = "a92fb09e53254647e76463792e6769a8cfe412bb31b6f75e277e60c8557a5ea9"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/nether_small.json"
+hash = "45db0414152d32188c7f6a47c1bf8bb144091e3cd56f9c0921ab5bd970a1d260"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/nether_strongholds.json"
+hash = "82644557e9c1c96e0d153ffdde7c5e9d385e627a4b23ddc741de79a487a2cfb7"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/old_ruins.json"
+hash = "5741bdb51e9c95ddef1744afdac4d7799b4d3088bda0ba362115041c7892fc49"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/pirate_ships.json"
+hash = "24de2bfa09b439da9afa7312e568a452ab1d5f0c677fe9967421b2157e1567dc"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/sky_ships.json"
+hash = "9ef0de4b3c9fb8b02171effaed91593b507a9768653497c3d3b912923e4f22e2"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/sunken.json"
+hash = "400fb0ce06f8dc654acbc4b085fb734f47240bc02c61288d525b0135c9df171a"
+
+[[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/taverns.json"
+hash = "c4d42b59b9e64cbaa89d0c2f0ecdbd394b021cb1eee9ccefc5b2de3d263f3276"
 
 [[files]]
 file = "kubejs/data/shared_ages/tags/worldgen/structure/villages.json"
 hash = "b5ec8e4c274e2ef364b6247a3eefe443321647561cfeef46d5915a0b008067ca"
 
 [[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/wda_small.json"
+hash = "3062031af2246eb022005608479b591f3ff35b9db26ba71b3e70058ddb230f8f"
+
+[[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "403418a85d5e756b93e6737d5caa03bbf9894cae5af1d6a8bb6da84edea890bd"
+hash = "c91c03c04dd1eec3c1def931d67cd8d406065ef44492d5255b47f9c7c187b125"
 
 [[files]]
 file = "mods/absolute-kinematics.pw.toml"

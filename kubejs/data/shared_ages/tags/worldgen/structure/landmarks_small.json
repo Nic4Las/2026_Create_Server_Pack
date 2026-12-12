@@ -1,0 +1,22 @@
+{
+  "values": [
+    "#nova_structures:firewatch_tower",
+    "#nova_structures:remnants",
+    { "id": "nova_structures:well_birch", "required": false },
+    { "id": "nova_structures:well_dark_oak", "required": false },
+    { "id": "nova_structures:well_jungle", "required": false },
+    { "id": "nova_structures:well_oak", "required": false },
+    { "id": "nova_structures:well_savana", "required": false },
+    { "id": "nova_structures:well_spruce", "required": false },
+    { "id": "nova_structures:wild_ruin", "required": false },
+    { "id": "idas:ancient_statue/ancient_statue_desert", "required": false },
+    { "id": "idas:ancient_statue/ancient_statue_jungle", "required": false },
+    { "id": "idas:ancient_statue/ancient_statue_plains", "required": false },
+    { "id": "idas:ruined_well", "required": false },
+    { "id": "dungeons_arise:wishing_well", "required": false },
+    { "id": "biomeswevegone:dripstone_arch", "required": false },
+    { "id": "biomeswevegone:lush_arch", "required": false },
+    { "id": "biomeswevegone:red_rock_arch", "required": false },
+    { "id": "biomeswevegone:rugged_fossil", "required": false }
+  ]
+}

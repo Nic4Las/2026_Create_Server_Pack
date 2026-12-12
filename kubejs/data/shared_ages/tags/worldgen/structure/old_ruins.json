@@ -1,0 +1,12 @@
+{
+  "values": [
+    { "id": "nova_structures:desert_ruins", "required": false },
+    { "id": "nova_structures:jungle_ruins", "required": false },
+    { "id": "nova_structures:ruin_town", "required": false },
+    { "id": "nova_structures:wild_ruin", "required": false },
+    "#nova_structures:remnants",
+    { "id": "minecraft:trail_ruins", "required": false },
+    { "id": "idas:ruined_well", "required": false },
+    { "id": "create_structures_arise:createoldruine", "required": false }
+  ]
+}

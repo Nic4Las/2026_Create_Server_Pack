@@ -1,11 +1,22 @@
 {
-  "display_name": "Age 2",
-  "icon": "create:mechanical_crafter",
+  "display_name": "Age 2: Red Horizon",
+  "icon": "create:blaze_burner",
   "mode": "external",
   "notify": false,
   "items": [
     { "id": "create:mechanical_crafter", "unlock_actions": ["pickup", "loot"] },
-    { "id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"] }
+    { "id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:iron_chest", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:iron_barrel", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:iron_shulker_box", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:iron_tank", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:limited_iron_barrel_1", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:limited_iron_barrel_2", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:limited_iron_barrel_3", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:limited_iron_barrel_4", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:basic_to_iron_tier_upgrade", "unlock_actions": ["pickup", "loot"] },
+    { "id": "sophisticatedstorage:copper_to_iron_tier_upgrade", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:apprentice_spell_book", "unlock_actions": ["pickup", "loot"] }
   ],
   "dimensions": [
     "minecraft:the_nether"

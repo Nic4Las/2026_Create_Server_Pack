@@ -3,31 +3,272 @@
   "paths": [
     "tech",
     "settlement",
-    "adventure"
+    "adventure",
+    "magic"
   ],
+  "team": {
+    "name": "The Server",
+    "color": "#FFAA00"
+  },
   "ages": {
     "2": {
       "stage": "age_2",
       "stages": [
         "age_2"
       ],
-      "name": "Age 2",
+      "name": "Age 2: Red Horizon",
       "quest": "06E0000000000002",
-      "points": 100,
+      "points": 150,
       "paths": 2,
       "minPathPoints": 20,
-      "contributors": 1,
       "donations": {
         "alloy": {
           "item": "create:andesite_alloy",
-          "goal": 32
+          "goal": 64
         },
         "bread": {
           "item": "minecraft:bread",
+          "goal": 24
+        },
+        "leather": {
+          "item": "minecraft:leather",
           "goal": 16
         },
-        "bone": {
-          "item": "minecraft:bone",
+        "source_gem": {
+          "item": "ars_nouveau:source_gem",
+          "goal": 32
+        }
+      }
+    },
+    "3": {
+      "stage": "age_3",
+      "stages": [
+        "age_3"
+      ],
+      "name": "Age 3: The Night Mail",
+      "quest": "06E1000000000126",
+      "points": 380,
+      "paths": 2,
+      "minPathPoints": 50,
+      "donations": {
+        "brass": {
+          "item": "create:brass_ingot",
+          "goal": 128
+        },
+        "honeycomb": {
+          "item": "minecraft:honeycomb",
+          "goal": 32
+        },
+        "quartz": {
+          "item": "minecraft:quartz",
+          "goal": 64
+        },
+        "fire_essence": {
+          "item": "ars_nouveau:fire_essence",
+          "goal": 12
+        }
+      }
+    },
+    "4": {
+      "stage": "age_4",
+      "stages": [
+        "age_4"
+      ],
+      "name": "Age 4: Live Wires",
+      "quest": "06E1000000000127",
+      "points": 680,
+      "paths": 2,
+      "minPathPoints": 100,
+      "donations": {
+        "precision": {
+          "item": "create:precision_mechanism",
+          "goal": 24
+        },
+        "sugary_bread": {
+          "item": "minecolonies:sugary_bread",
+          "goal": 16
+        },
+        "scrap_metal": {
+          "item": "apotheosis:mysterious_scrap_metal",
+          "goal": 16
+        },
+        "calibrated": {
+          "item": "ars_technica:calibrated_precision_mechanism",
+          "goal": 8
+        }
+      }
+    },
+    "5": {
+      "stage": "age_5",
+      "stages": [
+        "age_5"
+      ],
+      "name": "Age 5: Deep Drill",
+      "quest": "06E1000000000128",
+      "points": 1070,
+      "paths": 3,
+      "minPathPoints": 160,
+      "donations": {
+        "electrum": {
+          "item": "createaddition:electrum_ingot",
+          "goal": 32
+        },
+        "steak_dinner": {
+          "item": "minecolonies:steak_dinner",
+          "goal": 8
+        },
+        "prismarine": {
+          "item": "minecraft:prismarine_crystals",
+          "goal": 32
+        },
+        "manipulation": {
+          "item": "ars_nouveau:manipulation_essence",
+          "goal": 16
+        }
+      }
+    },
+    "6": {
+      "stage": "age_6",
+      "stages": [
+        "age_6"
+      ],
+      "name": "Age 6: Deep Fire",
+      "quest": "06E1000000000129",
+      "points": 1550,
+      "paths": 3,
+      "minPathPoints": 230,
+      "donations": {
+        "raw_diamond": {
+          "item": "createoreexcavation:raw_diamond",
+          "goal": 16
+        },
+        "pizza": {
+          "item": "minecolonies:mushroom_pizza",
+          "goal": 8
+        },
+        "echo_shard": {
+          "item": "minecraft:echo_shard",
+          "goal": 8
+        },
+        "deepshelf": {
+          "item": "apothic_enchanting:deepshelf",
+          "goal": 4
+        }
+      }
+    },
+    "7": {
+      "stage": "age_7",
+      "stages": [
+        "age_7"
+      ],
+      "name": "Age 7: The Long Reach",
+      "quest": "06E100000000012A",
+      "points": 2110,
+      "paths": 3,
+      "minPathPoints": 310,
+      "donations": {
+        "blackstone_alloy": {
+          "item": "createthrusters:blackstone_alloy",
+          "goal": 64
+        },
+        "golden_bread": {
+          "item": "minecolonies:golden_bread",
+          "goal": 16
+        },
+        "ancient_debris": {
+          "item": "minecraft:ancient_debris",
+          "goal": 8
+        },
+        "magebloom": {
+          "item": "ars_nouveau:magebloom_fiber",
+          "goal": 64
+        }
+      }
+    },
+    "8": {
+      "stage": "age_8",
+      "stages": [
+        "age_8"
+      ],
+      "name": "Age 8: Far Shore",
+      "quest": "06E100000000012B",
+      "points": 2750,
+      "paths": 3,
+      "minPathPoints": 410,
+      "donations": {
+        "ender_eye": {
+          "item": "minecraft:ender_eye",
+          "goal": 24
+        },
+        "honeycomb_block": {
+          "item": "minecraft:honeycomb_block",
+          "goal": 64
+        },
+        "golden_apple": {
+          "item": "minecraft:enchanted_golden_apple",
+          "goal": 2
+        },
+        "source_block": {
+          "item": "ars_nouveau:source_gem_block",
+          "goal": 32
+        }
+      }
+    },
+    "9": {
+      "stage": "age_9",
+      "stages": [
+        "age_9",
+        "age_end"
+      ],
+      "name": "Age 9: Open Skies",
+      "quest": "06E100000000012C",
+      "points": 3400,
+      "paths": 3,
+      "minPathPoints": 510,
+      "donations": {
+        "end_stone_powder": {
+          "item": "aeronautics:end_stone_powder",
+          "goal": 128
+        },
+        "purpur": {
+          "item": "minecraft:purpur_block",
+          "goal": 128
+        },
+        "chorus": {
+          "item": "minecraft:chorus_fruit",
+          "goal": 64
+        },
+        "ender_jar": {
+          "item": "ars_additions:ender_source_jar",
+          "goal": 4
+        }
+      }
+    },
+    "10": {
+      "stage": "age_10",
+      "stages": [
+        "age_10"
+      ],
+      "name": "Age 10: Homecoming",
+      "quest": "06E100000000012D",
+      "points": 4040,
+      "paths": 3,
+      "minPathPoints": 600,
+      "donations": {
+        "levitite": {
+          "item": "aeronautics:levitite",
+          "goal": 32
+        },
+        "chorus_bread": {
+          "item": "minecolonies:chorus_bread",
+          "goal": 16
+        },
+        "enderite": {
+          "item": "enderitemod:enderite_scrap",
+          "goal": 4
+        },
+        "warp_scroll": {
+          "item": "ars_nouveau:warp_scroll",
           "goal": 16
         }
       }
@@ -38,7 +279,8 @@
     "effects": [
       "ars_nouveau:flight",
       "ars_nouveau:glide",
-      "apothic_attributes:flying"
+      "apothic_attributes:flying",
+      "ars_zero:zero_gravity"
     ]
   }
 }

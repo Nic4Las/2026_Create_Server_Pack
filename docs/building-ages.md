@@ -14,9 +14,12 @@ Every field of the spec is described in [tools/quests/README.md](../tools/quests
 | Locks | `config/historystages/global/<stage>.json` | What stays closed until the Age opens |
 | Progress | `world/kubejs_persistent_data.nbt` | One ledger for the whole server. Never edit it by hand |
 
-A player finishes a quest, the script adds its points to the ledger, and every team's book shows
-the new total. When all goals of the next Age are met, the script opens that Age's stages and
-History Stages unlocks the content for everyone, without `/reload`.
+Every player is put into one FTB team, the server team, when they log in. So everyone shares one
+quest book and its progress. A player finishes a quest, the script adds its points to the ledger
+(once per quest for the whole server), and the book shows the new total. Players hand in the items
+of an Age with the normal FTB Quests item tasks on the Age quest. When the points, paths and items
+of the next Age are complete, the script opens that Age's stages and History Stages unlocks the
+content for everyone, without `/reload`.
 
 **The generated files are not edited by hand, and not in the in-game editor.** The next build
 overwrites them. This also applies to `kubejs/config/shared_ages.json` and the stage files.
@@ -78,7 +81,8 @@ Rules:
 - **Never rename a `key`.** The key decides the id, and players' progress hangs on the id.
 - **Add tasks at the end** of a quest's task list. Task ids follow their position.
 - A quest that needs a locked item must be in the Age that unlocks it. The build checks this.
-- A quest pays once per team, and never twice for the same player after switching teams.
+- A quest pays its points once for the whole server, for the first team that finishes it.
+  Everyone is in the server team, so in practice the quest pays when the first player finishes it.
 
 Ids of items, mobs, structures and so on are in `docs/registry/`. The build checks them there.
 To group several structures for one task, add a list to `tools/quests/spec/structure_tags.json`
@@ -98,7 +102,6 @@ Precision Mechanism for 64 Brass Ingots.
   "points": 260,
   "paths": 2,
   "minPathPoints": 60,
-  "contributors": 1,
   "donations": { "brass": { "item": "create:brass_ingot", "goal": 64 } },
   "summary": "Brass and precise machines for everyone.",
   "unlocks": { "tech": ["Precision Mechanism"], "settlement": ["..."], "adventure": ["..."] },
@@ -108,20 +111,21 @@ Precision Mechanism for 64 Brass Ingots.
 }
 ```
 
-The build makes the Age quest with its bars, the rules for the script and
+The build makes the Age quest with its bars and one hand-in task per donation, the rules for the
+script and
 `config/historystages/global/age_3.json`. Then add quests with `"age": 3`.
 
 ### Getting the numbers right
 The build prints a table after each run. It shows, for every Age, the points goal, the points
 that quests of earlier Ages give, the share of them the goal asks for, and the same per path.
 - **Points never reset.** `points` and `minPathPoints` count everything since Age 1, so each Age
-  needs higher numbers than the one before. Donations and contributors start at zero each Age.
+  needs higher numbers than the one before. Each Age has its own donations.
 - **Ask for about 60-80% of the available points**, so nobody has to do every quest. Early Ages
   may ask for less. The build warns below 15% and above 85%, and fails above 100%.
 - **Never ask for something this Age or a later one locks.** The build checks quests and
   donations against all locks.
-- `contributors` is the number of different players who donated. Keep it at or below the number of
-  players who are really active.
+- `contributors` is gone. The build ignores it with a warning: everyone is in one team, so
+  there is no "different players" rule any more.
 - Ages are numbered without gaps.
 
 ### What a lock can do
@@ -137,27 +141,55 @@ players can find and keep it, but not craft, place, use or wear it.
   Age, add `"alsoOpens": ["age_end"]` to that Age.
 - **Not tested:** whether MineColonies workers or Create deployers respect the locks.
 
+### Handing in items
+Players hand in with the normal FTB Quests item task: carry the items and click the task in the
+Age quest, or open the task and press Submit. The task takes the items and keeps the count; it
+does not need the whole amount at once.
+
+**Tip: deliver by belt.** FTB Quests has Task Screens (`ftbquests:screen_1`, `screen_3`,
+`screen_5`, `screen_7`). Place one, link it to a hand-in task with the Task Screen Configurator
+(`ftbquests:task_screen_configurator`), and it accepts items from hoppers and pipes for the team
+of the player who placed it. A Create belt or funnel that feeds the screen fills the donation by
+itself. Not tested yet.
+
+### The server team
+- The first player who logs in creates the team (name and colour from `book.team` in
+  `ages.json`, default "The Server") and becomes its owner. Everyone else joins it at login.
+- A player who is in another party leaves it first. If they own a party with other members, FTB
+  Teams hands the party to another member. Their old quest progress stays with their old team; the
+  server team's progress is what counts.
+- Players who were online during `/reload` join within 10 seconds.
+- If the join fails, the player and the online admins get a message, and
+  `logs/kubejs/server.log` has the reason. `/ages team` tries again for everyone online.
+- Do not leave or disband the server team. If it is gone, the next login creates a new one, and
+  the hand-in progress of the old team is lost (the points are in the ledger and stay).
+
 ## Testing
 
-These commands need operator rights, except `/ages handin`.
+These commands need operator rights.
 
 | Command | Use |
 |---|---|
-| `/ages status` | Current Age and what the next one still needs |
+| `/ages status` | Current Age and what the next one still needs (points, paths, every donation), and the server team |
 | `/ages points tech 50` | Add points |
-| `/ages donate brass 64` | Add a donation, by its key in the spec |
-| `/ages handin` | Hand in everything you carry that is needed |
-| `/ages reset` | Back to Age 1, with all Ages locked again |
+| `/ages donate brass 64` | Count 64 items for the donation `brass` of the next Age without taking any (server team) |
+| `/ages team` | Put every online player into the server team now |
+| `/ages reset` | Back to Age 1, with all Ages locked again. The server team stays |
 | `/ages structures` | Write all structures and tags to `local/structures.json` |
 | `/history global unlock age_end` | Open a stage that has no Age |
-| `/ftbquests change_progress @s reset-all` | Clear your quest progress |
+| `/ftbquests change_progress @s reset-all` | Clear the quest progress of your team (the server team: everyone's) |
 
-For a clean run, use both `/ages reset` and `/ftbquests change_progress @s reset-all`.
+For a clean run, use both `/ages reset` and `/ftbquests change_progress @s reset-all`. The hand-in
+tasks are quest progress, so only the second command clears them.
 
 **Something does not work?** Look at `logs/kubejs/server.log` in the server folder first.
 - `shared_ages.json is missing or broken`: run the build and update the server.
 - A quest pays nothing: check that its `points` is above 0 and the build ran.
 - An Age does not open: `/ages status` shows the missing goal.
+- A player sees other progress than the others: they are not in the server team. `/ages status`
+  shows the team size; `/ages team` puts them in.
+- A colony task shows no progress: the player must belong to the colony (owner, officer, friend
+  ...). `logs/kubejs/server.log` shows one warning if MineColonies cannot be read.
 - A goal shows no progress: the book and `kubejs/config/shared_ages.json` come from different
   builds. Run the build and update again.
 - An item is not locked: check its id, then the newest file in `config/historystages/logs/`.

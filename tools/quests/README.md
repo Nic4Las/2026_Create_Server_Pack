@@ -21,6 +21,7 @@ The build stops with a list of `ERROR:` lines when the spec has a mistake, and w
 | `spec/quests/<path>.json` | yes | The quests of one path |
 | `spec/structure_tags.json` | yes | Groups of structures for structure tasks |
 | `ids.json` | only add, never change | Quest book id of every key. The build adds new keys itself |
+| `colony.json` | only when the colony mods update | MineColonies building names and research ids, with English names, for colony tasks |
 | `out/plan.json` | no | Everything in one file, for review and for the web view |
 
 The build writes these files. **Never edit them by hand or in the in-game editor:** the next build
@@ -56,7 +57,8 @@ and `chapter_groups.snbt` are not generated.
 
 ```json
 {
-  "book": { "title": "Shared Ages", "chapter": "The Ages", "icon": "minecraft:clock" },
+  "book": { "title": "Shared Ages", "chapter": "The Ages", "icon": "minecraft:clock",
+            "team": { "name": "The Server", "color": "#FFAA00" } },
   "paths": [ ... ],
   "flight": { "stage": "age_end", "effects": ["ars_nouveau:flight"] },
   "stages": [ ... ],
@@ -69,6 +71,7 @@ and `chapter_groups.snbt` are not generated.
 | `book.title` | yes | Name of the quest book |
 | `book.chapter` | yes | Title of the Ages chapter |
 | `book.icon` | yes | Item id, icon of the Ages chapter |
+| `book.team` | no | `name` and `color` (`"#RRGGBB"`) of the FTB team every player joins. Default: "The Server", `#FFAA00` |
 | `paths` | yes | The paths, in chapter order. 3 or 4 is the design; any number works |
 | `flight` | no | Personal flight stays off until `flight.stage` opens. `effects`: effect ids the script removes |
 | `stages` | no | Extra History Stages that are not an Age's own stage, for example `age_end` |
@@ -111,7 +114,6 @@ Age 1 is open from the start and has no goals.
 | `points` | yes | Age Points the server needs in total, all paths, counted since the start. Must be higher than the Age before |
 | `paths` | yes | How many paths must count. At most the number of paths |
 | `minPathPoints` | yes | Points a path needs, counted since the start, before it counts |
-| `contributors` | yes | Different players who must hand in something in this Age. `0` or `1` = no real limit |
 | `donations` | yes | `{ "key": { "item": id, "goal": n, "name": text? } }`. May be `{}` |
 | `summary` | yes | One sentence: what this Age is about. First line of the Age quest |
 | `unlocks` | yes | `{ "<path id>": ["Short thing", ...] }`. Shown in the Age quest, one line per path. Give every path something |
@@ -119,12 +121,22 @@ Age 1 is open from the start and has no goals.
 | `alsoOpens` | no | Names of extra stages from `stages` that open together with this Age, for example `["age_end"]` |
 | `text` | no | More lines for the Age quest, after the "How to" steps |
 | `subtitle` | no | Default: "Pin this quest to follow it on your screen" |
+| `contributors` | no | Ignored, with a warning. The donor rule is gone: everyone is in one team |
 
 Donation keys use a-z, 0-9 and `_` (admins type them in `/ages donate <key> <n>`). Donation
-`name` is the item name on the hand-in button; without it the build takes the name from
-`docs/registry/items.tsv`. Use it for plurals: `"name": "Bones"`.
+`name` is the item name in the task title "Hand in <name>"; without it the build takes the name
+from `docs/registry/items.tsv`. Use it for plurals: `"name": "Bones"`.
 
-Donations and contributors start at zero in every Age. Points never reset.
+Each donation becomes a normal FTB Quests item task on the Age quest that **takes** the items
+(`consume_items: true`). A player carries the items and clicks the task, or opens it and presses
+Submit. All players are in one FTB team, so everyone fills the same bar. Points never reset;
+each Age has its own donations.
+
+**When an Age opens:** when the server's points and paths reach the goals and every donation of
+the Age is handed in. The script opens it at once.
+
+**Points are paid once for the whole server**, by the first team that finishes the quest. With
+one server team that is always the case; the rule guards players who are outside the team.
 
 ### Extra stages
 
@@ -167,7 +179,6 @@ players can find and keep it, but not craft, place, use or wear it. All actions:
   "points": 260,
   "paths": 2,
   "minPathPoints": 60,
-  "contributors": 2,
   "donations": {
     "brass": { "item": "create:brass_ingot", "goal": 64 },
     "leather": { "item": "minecraft:leather", "goal": 32 }
@@ -189,8 +200,8 @@ players can find and keep it, but not craft, place, use or wear it. All actions:
 }
 ```
 
-The build makes from it: the Age 3 hexagon in the Ages chapter with one bar each for points,
-paths, every donation and contributors; the rules in `kubejs/config/shared_ages.json`; and
+The build makes from it: the Age 3 hexagon in the Ages chapter with one bar each for points and
+paths and one hand-in task per donation; the rules in `kubejs/config/shared_ages.json`; and
 `config/historystages/global/age_3.json`.
 
 ## quests/&lt;path&gt;.json
@@ -213,7 +224,7 @@ which quests share a row; it does not change ids.
 | `howto` | yes | Concrete steps, as the end of "How to: ...". Example: `"place it next to flowing water."` |
 | `note` | no | One more paragraph after "How to" |
 | `subtitle` | no | Grey line under the title |
-| `points` | yes | Age Points for the path when a team finishes it. `0` = no points (and no reward line) |
+| `points` | yes | Age Points for the path when the quest is finished, once for the whole server. `0` = no points (and no reward line) |
 | `icon` | yes | Item id |
 | `deps` | yes | Quest keys that must be finished first. May name quests of other paths. `[]` = only the Age |
 | `tasks` | yes | At least one task, see below. All tasks must be done |
@@ -267,6 +278,7 @@ Every task can also have `title` (text shown instead of the default), `icon` (it
 | `stat` | `stat`, `value` | The vanilla statistic reaches the value | `{ "type": "stat", "stat": "minecraft:walk_one_cm", "value": 100000 }` |
 | `checkmark` | none | The player clicks it | `{ "type": "checkmark", "title": "Read this" }` |
 | `observation` | `observe`, `target`, `ticks` (default 0) | The player looks at the target for `ticks` (20 = 1 s) | `{ "type": "observation", "observe": "block", "target": "create:water_wheel", "ticks": 40 }` |
+| `colony` | `metric`, then see below | A MineColonies colony the player belongs to reaches the goal | `{ "type": "colony", "metric": "citizens", "value": 25 }` |
 
 `observe` is one of `block`, `block_tag`, `block_state`, `block_entity`, `block_entity_type`,
 `entity_type`, `entity_type_tag`.
@@ -280,6 +292,36 @@ Notes:
   `minecraft:walk_one_cm`, `minecraft:jump`, `minecraft:play_time` (in ticks).
 - Give `kill`, `structure`, `dimension`, `biome` and `stat` tasks a `title` and an `icon`:
   the defaults are plain.
+
+#### Colony tasks (MineColonies)
+
+| Metric | Fields | Done when | Default title |
+|---|---|---|---|
+| `citizens` | `value` (1 or more) | The colony has at least `value` citizens | "Colony: 25 citizens" |
+| `building` | `building`, `value` (level 1-5) | The colony has this building at level `value` or higher | "Town Hall level 3" |
+| `research` | `research` | The colony has finished this research | "Research: Keen" |
+
+```json
+{ "type": "colony", "metric": "building", "building": "townhall", "value": 3, "icon": "minecolonies:blockhuttownhall" }
+{ "type": "colony", "metric": "research", "research": "minecolonies:civilian/keen", "icon": "minecraft:book" }
+```
+
+- `building` is the building name without namespace, as in `colony.json`: `townhall`, `builder`,
+  `residence`, `baker`, `kitchen`, `university` ... Create&colonies (`windmill`, `brassfactory` ...)
+  and Colony Logistics (`freight_depot`, `foremens_hut`) buildings work too. The build checks the
+  name and writes the full id into the task.
+- `research` is the full id `<namespace>:<branch>/<name>`, for example
+  `minecolonies:technology/woodwork` or `cclogistics:logistics/stock_tablets`. The build checks it
+  against `colony.json`.
+- "The colony" is any colony the player belongs to, as owner or with any rank except hostile, in
+  any dimension. The best colony counts. The script checks every 5 seconds for each online player;
+  progress never goes down.
+- Give every colony task an `icon` (warning otherwise), for example the hut item.
+- In the book it is an FTB Quests `custom` task with the tags `ages_colony`, `metric=<metric>`,
+  `value=<n>` and `building=<namespace:id>` or `research=<id>`. FTB Quests loads tags as plain
+  strings; only its in-game editor limits new tags to a-z, 0-9 and `_`.
+- `colony.json` comes from the mod jars (see its `_comment`). Update it when MineColonies,
+  Create&colonies or Colony Logistics update.
 
 ### Example quest
 
@@ -341,7 +383,7 @@ FTB Quests knows quests and tasks only by 16-digit hex ids. `ids.json` maps ever
 | `tech.water_wheel` | a quest |
 | `tech.water_wheel#1` | its first task (by position), or `tech.water_wheel#basin` for a task with `"key": "basin"` |
 | `tech.water_wheel#r1` | its first reward |
-| `age.3` | the Age 3 quest; `age.3#points`, `age.3#paths`, `age.3#contributors`, `age.3#donate:<key>` its bars |
+| `age.3` | the Age 3 quest; `age.3#points`, `age.3#paths` its bars, `age.3#donate:<key>` its hand-in tasks |
 | `chapter.tech` | a chapter; `link.tech.3` the Age 3 link in it |
 
 - The build gives a new key the next free id. Ids start with `06E`.

@@ -8,3 +8,4 @@ Thumbs.db
 *.mrpack
 *.zip
 build/
+__pycache__/

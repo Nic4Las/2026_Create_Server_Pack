@@ -1,0 +1,8 @@
+{
+  "values": [
+    { "id": "dungeons_arise:heavenly_challenger", "required": false },
+    { "id": "dungeons_arise:heavenly_conqueror", "required": false },
+    { "id": "dungeons_arise:heavenly_rider", "required": false },
+    { "id": "create_structures_arise:pillagersteampunkairship", "required": false }
+  ]
+}

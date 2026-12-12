@@ -1,91 +1,490 @@
 {
-  "book": {
-    "title": "Shared Ages (prototype)",
-    "chapter": "The Ages",
-    "icon": "minecraft:clock"
-  },
+  "book": {"title": "Shared Ages", "chapter": "The Ages", "icon": "minecraft:clock"},
   "paths": [
-    { "id": "tech", "title": "Tech", "icon": "create:cogwheel" },
-    { "id": "settlement", "title": "Settlement", "icon": "minecraft:bell" },
-    { "id": "adventure", "title": "Adventure", "icon": "minecraft:map" }
+    {"id": "tech", "title": "Tech", "icon": "create:cogwheel"},
+    {"id": "settlement", "title": "Settlement", "icon": "minecraft:bell"},
+    {"id": "adventure", "title": "Adventure", "icon": "minecraft:map"},
+    {"id": "magic", "title": "Magic", "icon": "ars_nouveau:novice_spell_book"}
   ],
   "flight": {
     "stage": "age_end",
-    "effects": ["ars_nouveau:flight", "ars_nouveau:glide", "apothic_attributes:flying"]
+    "effects": ["ars_nouveau:flight", "ars_nouveau:glide", "apothic_attributes:flying", "ars_zero:zero_gravity"]
   },
   "stages": [
     {
       "stage": "age_end",
-      "name": "The End Age",
+      "name": "Open Skies: flight and teleport",
       "icon": "minecraft:elytra",
       "locks": {
-        "dimensions": ["minecraft:the_end"],
         "items": [
-          { "id": "minecraft:elytra", "unlock_actions": ["pickup", "loot"] },
-          { "id": "enderitemod:enderite_elytra", "unlock_actions": ["pickup", "loot"] },
-          { "id": "enderitemod:enderite_elytra_seperated", "unlock_actions": ["pickup", "loot"] },
-          { "id": "create_sa:andesite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
-          { "id": "create_sa:copper_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
-          { "id": "create_sa:brass_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
-          { "id": "create_sa:netherite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
-          { "id": "create_sa:curios_jetpack", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:ritual_flight", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:glyph_glide", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:belt_of_levitation", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:ritual_warping", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:warp_scroll", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_nouveau:stable_warp_scroll", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:glyph_recall", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:nexus_warp_scroll", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:warp_index", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:stabilized_warp_index", "unlock_actions": ["pickup", "loot"] },
-          { "id": "ars_additions:warp_nexus", "unlock_actions": ["pickup", "loot"] }
-        ]
+          {"id": "minecraft:elytra", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:dried_ghast", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:white_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:orange_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:magenta_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:light_blue_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:yellow_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:lime_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:pink_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:gray_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:light_gray_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:cyan_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:purple_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:blue_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:brown_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:green_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:red_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:black_harness", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:andesite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:copper_jetpack_chestplate", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:brass_jetpack_chestplate", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:netherite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:curios_jetpack", "unlock_actions": ["pickup", "loot"]},
+          {"id": "enderitemod:enderite_elytra", "unlock_actions": ["pickup", "loot"]},
+          {"id": "enderitemod:enderite_elytra_seperated", "unlock_actions": ["pickup", "loot"]},
+          {"id": "enderscape:mirror", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecolonies:scroll_tp", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecolonies:scroll_area_tp", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecolonies:chorus_bread", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:ritual_flight", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_glide", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:belt_of_levitation", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:jump_ring", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:thread_gliding", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_zero:staff_aetherwalk", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_zero:zero_gravity_effect", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:ritual_warping", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:warp_scroll", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:stable_warp_scroll", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:portal", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:planarium", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:glyph_mark", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:glyph_recall", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:unstable_reliquary", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:nexus_warp_scroll", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_controle:scroll_holder", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_controle:warping_spell_prism", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_zero:staff_switcheroo", "unlock_actions": ["pickup", "loot"]}
+        ],
+        "entities": {
+          "interactionlock": ["minecraft:happy_ghast"]
+        }
       }
     }
   ],
   "ages": [
     {
       "n": 1,
-      "name": "Age 1",
-      "icon": "minecraft:oak_sapling",
+      "name": "Age 1: First Smoke",
+      "icon": "minecraft:campfire",
       "subtitle": "The journey starts here",
-      "summary": "The start: basic Create, belts, trains and balloons.",
+      "summary": "The start: basic Create, belts and balloons, a camp, a village and the first spell.",
       "text": [
         "The server moves through the Ages &etogether&r.",
         "",
-        "Every quest in the three path chapters gives &bAge Points&r to the whole server. When all goals of the next Age are met, its content opens for &eeveryone&r.",
+        "Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r to the whole server. Points are paid &eonce for the whole server&r, by the first team that finishes a quest. Other teams still complete it in their book.",
         "",
-        "&aAlways free:&r basic Create, belts, trains and balloons."
-      ]
+        "When all goals of the next Age are met, its content opens for &eeveryone&r.",
+        "",
+        "&aFree from the start:&r basic Create, belts and balloons."
+      ],
+      "unlocks": {
+        "tech": ["Basic Create, belts and balloons", "Packages and frogports"],
+        "settlement": ["Camp and Town Hall", "Farmer's Delight kitchen"],
+        "adventure": ["Villages, taverns and ruins", "Shipwrecks and archaeology"],
+        "magic": ["Novice spell book", "Source and the Enchanting Apparatus"]
+      }
     },
     {
       "n": 2,
-      "name": "Age 2",
-      "icon": "create:mechanical_crafter",
+      "name": "Age 2: Red Horizon",
+      "icon": "create:blaze_burner",
       "stage": "age_2",
-      "points": 100,
+      "points": 150,
       "paths": 2,
       "minPathPoints": 20,
-      "contributors": 1,
       "donations": {
-        "alloy": { "item": "create:andesite_alloy", "goal": 32 },
-        "bread": { "item": "minecraft:bread", "goal": 16 },
-        "bone": { "item": "minecraft:bone", "goal": 16, "name": "Bones" }
+        "alloy": {"item": "create:andesite_alloy", "goal": 64},
+        "bread": {"item": "minecraft:bread", "goal": 24},
+        "leather": {"item": "minecraft:leather", "goal": 16},
+        "source_gem": {"item": "ars_nouveau:source_gem", "goal": 32, "name": "Source Gems"}
       },
-      "summary": "The first step together: machines that craft, bigger backpacks and the Nether.",
+      "summary": "Cross the fire line: the Nether opens, and Blaze Burners bring brass.",
       "unlocks": {
-        "tech": ["Mechanical Crafter"],
-        "settlement": ["Iron Backpack"],
-        "adventure": ["The Nether"]
+        "tech": ["Mechanical Crafter", "Brass from Blaze Burners"],
+        "settlement": ["Iron Backpack", "Iron chests, barrels and tanks"],
+        "adventure": ["The Nether"],
+        "magic": ["Mage's Spell Book", "Blaze rods for hellshelves"]
       },
       "locks": {
         "dimensions": ["minecraft:the_nether"],
         "items": [
-          { "id": "create:mechanical_crafter", "unlock_actions": ["pickup", "loot"] },
-          { "id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"] }
+          {"id": "create:mechanical_crafter", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:iron_backpack", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_chest", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_barrel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_shulker_box", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_tank", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_iron_barrel_1", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_iron_barrel_2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_iron_barrel_3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_iron_barrel_4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:basic_to_iron_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:copper_to_iron_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:apprentice_spell_book", "unlock_actions": ["pickup", "loot"]}
         ]
+      }
+    },
+    {
+      "n": 3,
+      "name": "Age 3: The Night Mail",
+      "icon": "create:precision_mechanism",
+      "stage": "age_3",
+      "points": 380,
+      "paths": 2,
+      "minPathPoints": 50,
+      "donations": {
+        "brass": {"item": "create:brass_ingot", "goal": 128, "name": "Brass Ingots"},
+        "honeycomb": {"item": "minecraft:honeycomb", "goal": 32},
+        "quartz": {"item": "minecraft:quartz", "goal": 64, "name": "Nether Quartz"},
+        "fire_essence": {"item": "ars_nouveau:fire_essence", "goal": 12, "name": "Fire Essences"}
+      },
+      "summary": "Precision mechanisms put trains on the rails and connect the bases.",
+      "unlocks": {
+        "tech": ["Precision Mechanism", "Trains", "Mechanical Arm"],
+        "settlement": ["Gold Backpack and gold chests", "Precision Factory Hut", "Logistics Controller"],
+        "adventure": ["Structure Compass"],
+        "magic": [
+          "Source Motor and Starbuncle Wheel",
+          "Drygmy Charm and Containment Jar",
+          "Tablets of Scrying, Burrowing and Locate Structure"
+        ]
+      },
+      "locks": {
+        "items": [
+          {"id": "create:precision_mechanism", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:gold_backpack", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_chest", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_barrel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_shulker_box", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_tank", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_gold_barrel_1", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_gold_barrel_2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_gold_barrel_3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_gold_barrel_4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:basic_to_gold_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:copper_to_gold_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_to_gold_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "coloniescreate:blockhutprecisionfactory", "unlock_actions": ["pickup", "loot"]},
+          {"id": "cclogistics:logistics_controller", "unlock_actions": ["pickup", "loot"]},
+          {"id": "structurecompass:structure_compass", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_technica:source_motor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_creo:starbuncle_wheel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:drygmy_charm", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:mob_jar", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:ritual_scrying", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:ritual_burrowing", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:ritual_locate_structure", "unlock_actions": ["pickup", "loot"]}
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "name": "Age 4: Live Wires",
+      "icon": "createaddition:tesla_coil",
+      "stage": "age_4",
+      "points": 680,
+      "paths": 2,
+      "minPathPoints": 100,
+      "donations": {
+        "precision": {"item": "create:precision_mechanism", "goal": 24, "name": "Precision Mechanisms"},
+        "sugary_bread": {"item": "minecolonies:sugary_bread", "goal": 16},
+        "scrap_metal": {"item": "apotheosis:mysterious_scrap_metal", "goal": 16},
+        "calibrated": {"item": "ars_technica:calibrated_precision_mechanism", "goal": 8, "name": "Calibrated Precision Mechanisms"}
+      },
+      "summary": "Electricity runs the factories, and the seas call the explorers.",
+      "unlocks": {
+        "tech": ["Electric motors and alternators", "Tesla Coil and solar panels", "Basin Heater"],
+        "settlement": ["Brass Factory Hut", "Nether Mine", "Trading Depot"],
+        "adventure": ["Sea voyages: monuments, pirate ships and sunken ships"],
+        "magic": [
+          "Glyphs of Leap, Launch and Slowfall",
+          "Infused hellshelves and seashelves",
+          "Glyph of Access Ender Inventory"
+        ]
+      },
+      "locks": {
+        "items": [
+          {"id": "createaddition:electric_motor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createaddition:alternator", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createaddition:tesla_coil", "unlock_actions": ["pickup", "loot"]},
+          {"id": "powergrid:electric_motor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "powergrid:generator_commutator", "unlock_actions": ["pickup", "loot"]},
+          {"id": "powergrid:generator_induction_rotor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "powergrid:solar_panel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "powergrid:basin_heater", "unlock_actions": ["pickup", "loot"]},
+          {"id": "coloniescreate:blockhutbrassfactory", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecolonies:blockhutnetherworker", "unlock_actions": ["pickup", "loot"]},
+          {"id": "trading_floor:trading_depot", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_leap", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_launch", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_slowfall", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_ender_inventory", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:infused_hellshelf", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:infused_seashelf", "unlock_actions": ["pickup", "loot"]}
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "name": "Age 5: Deep Drill",
+      "icon": "createoreexcavation:drilling_machine",
+      "stage": "age_5",
+      "points": 1070,
+      "paths": 3,
+      "minPathPoints": 160,
+      "donations": {
+        "electrum": {"item": "createaddition:electrum_ingot", "goal": 32, "name": "Electrum Ingots"},
+        "steak_dinner": {"item": "minecolonies:steak_dinner", "goal": 8, "name": "Steak Dinners"},
+        "prismarine": {"item": "minecraft:prismarine_crystals", "goal": 32},
+        "manipulation": {"item": "ars_nouveau:manipulation_essence", "goal": 16, "name": "Manipulation Essences"}
+      },
+      "summary": "Drill the deep ores, enchant by machine and explore the strongholds of the Overworld.",
+      "unlocks": {
+        "tech": ["Drilling Machine and Fluid Well Extractor", "Blaze Enchanter, Blaze Forger and Infuser"],
+        "settlement": ["Diamond Backpack and diamond chests", "Foremen's Hut"],
+        "adventure": ["Gateways (Gate Pearls)", "Heavy Core for the Mace"],
+        "magic": ["Deepshelves"]
+      },
+      "locks": {
+        "items": [
+          {"id": "createoreexcavation:drilling_machine", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createoreexcavation:extractor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:blaze_enchanter", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:classic_blaze_enchanter", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:blaze_forger", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:infuser", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:diamond_backpack", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:diamond_chest", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:diamond_barrel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:diamond_shulker_box", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:diamond_tank", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_diamond_barrel_1", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_diamond_barrel_2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_diamond_barrel_3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_diamond_barrel_4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:basic_to_diamond_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:copper_to_diamond_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_to_diamond_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_to_diamond_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "cclogistics:foremens_hut", "unlock_actions": ["pickup", "loot"]},
+          {"id": "gateways:gate_pearl", "unlock_actions": ["pickup", "loot"]},
+          {"id": "minecraft:heavy_core", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:deepshelf", "unlock_actions": ["pickup", "loot"]}
+        ],
+        "recipes": ["apotheosis:gateways/tiered/frontier", "apotheosis:gateways/tiered/ascent"]
+      }
+    },
+    {
+      "n": 6,
+      "name": "Age 6: Deep Fire",
+      "icon": "minecraft:netherite_ingot",
+      "stage": "age_6",
+      "points": 1550,
+      "paths": 3,
+      "minPathPoints": 230,
+      "donations": {
+        "raw_diamond": {"item": "createoreexcavation:raw_diamond", "goal": 16, "name": "Raw Diamonds"},
+        "pizza": {"item": "minecolonies:mushroom_pizza", "goal": 8, "name": "Mushroom Pizzas"},
+        "echo_shard": {"item": "minecraft:echo_shard", "goal": 8, "name": "Echo Shards"},
+        "deepshelf": {"item": "apothic_enchanting:deepshelf", "goal": 4, "name": "Deepshelves"}
+      },
+      "summary": "Netherite, the deep Nether and the Archmage's book.",
+      "unlocks": {
+        "tech": [
+          "Propulsion upgrades and Advanced Control Computer",
+          "Grapplin Whisk",
+          "Affix templates and Brass Bookshelf"
+        ],
+        "settlement": ["Netherite Backpack and netherite chests"],
+        "adventure": ["Gateways: Hellish Fortress and Endless Blaze"],
+        "magic": ["Glyph of Blink", "Air foci", "Caster Tomes"]
+      },
+      "locks": {
+        "items": [
+          {"id": "createthrusters:propulsion_upgrade_t1", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:propulsion_upgrade_t2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:propulsion_upgrade_t3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:propulsion_upgrade_t4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_sa:grapplin_whisk", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:brass_affix_template", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:crystal_affix_template", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:apotheotic_affix_template", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:blaze_composer", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:netherite_backpack", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:netherite_chest", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:netherite_barrel", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:netherite_shulker_box", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:netherite_tank", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_netherite_barrel_1", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_netherite_barrel_2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_netherite_barrel_3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:limited_netherite_barrel_4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:basic_to_netherite_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:copper_to_netherite_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:iron_to_netherite_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:gold_to_netherite_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:glyph_blink", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemental:lesser_air_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemental:air_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "not_enough_glyphs:thread_air_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemancy:cinder_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemancy:silt_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemancy:tempest_focus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_nouveau:caster_tome", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemental:air_caster_tome", "unlock_actions": ["pickup", "loot"]}
+        ],
+        "recipes": ["gateways:hellish_fortress", "gateways:endless/blaze"]
+      }
+    },
+    {
+      "n": 7,
+      "name": "Age 7: The Long Reach",
+      "icon": "enderstorage:ender_chest",
+      "stage": "age_7",
+      "points": 2110,
+      "paths": 3,
+      "minPathPoints": 310,
+      "donations": {
+        "blackstone_alloy": {"item": "createthrusters:blackstone_alloy", "goal": 64},
+        "golden_bread": {"item": "minecolonies:golden_bread", "goal": 16},
+        "ancient_debris": {"item": "minecraft:ancient_debris", "goal": 8},
+        "magebloom": {"item": "ars_nouveau:magebloom_fiber", "goal": 64}
+      },
+      "summary": "Ender logistics reach across the world, and airships find the sky dungeons.",
+      "unlocks": {
+        "tech": ["Ender Storage", "Ender Transmission", "Hypertubes", "Ender Modem and Chunk Controller"],
+        "settlement": ["Modular Bees", "Productivity upgrades Beta and Gamma"],
+        "adventure": ["Ender Pouch for long trips", "Remote Lens and Entity Launcher"],
+        "magic": ["Source Spawner", "Tablet of Arcane Permanence"]
+      },
+      "locks": {
+        "mods": ["enderstorage", "createendertransmission", "create_hypertube", "modularbees"],
+        "items": [
+          {"id": "computercraft:wireless_modem_advanced", "unlock_actions": ["pickup", "loot"]},
+          {"id": "advancedperipherals:chunk_controller", "unlock_actions": ["pickup", "loot"]},
+          {"id": "railways:remote_lens", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:entity_launcher", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"]},
+          {"id": "productivelib:upgrade_productivity_2", "unlock_actions": ["pickup", "loot"]},
+          {"id": "productivelib:upgrade_productivity_3", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:source_spawner", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:ritual_chunk_loading", "unlock_actions": ["pickup", "loot"]}
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "name": "Age 8: Far Shore",
+      "icon": "minecraft:dragon_head",
+      "stage": "age_8",
+      "points": 2750,
+      "paths": 3,
+      "minPathPoints": 410,
+      "donations": {
+        "ender_eye": {"item": "minecraft:ender_eye", "goal": 24, "name": "Eyes of Ender"},
+        "honeycomb_block": {"item": "minecraft:honeycomb_block", "goal": 64, "name": "Honeycomb Blocks"},
+        "golden_apple": {"item": "minecraft:enchanted_golden_apple", "goal": 2, "name": "Enchanted Golden Apples"},
+        "source_block": {"item": "ars_nouveau:source_gem_block", "goal": 32, "name": "Source Gem Blocks"}
+      },
+      "summary": "The End opens. Fight the dragon together as a server event.",
+      "unlocks": {
+        "tech": ["Levitite for floating ships", "End stone for Ender track"],
+        "settlement": ["End stone and purpur for building", "Chorus fruit for Knowledge of the End"],
+        "adventure": ["The End", "Summit Gateways"],
+        "magic": ["Endshelves", "Ender Source Jar"]
+      },
+      "locks": {
+        "dimensions": ["minecraft:the_end"],
+        "items": [
+          {"id": "aeronautics:levitite", "unlock_actions": ["pickup", "loot"]},
+          {"id": "aeronautics:pearlescent_levitite", "unlock_actions": ["pickup", "loot"]},
+          {"id": "aeronautics:levitite_blend_bucket", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:endshelf", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:ender_source_jar", "unlock_actions": ["pickup", "loot"]}
+        ],
+        "recipes": ["apotheosis:gateways/tiered/summit"]
+      }
+    },
+    {
+      "n": 9,
+      "name": "Age 9: Open Skies",
+      "icon": "minecraft:elytra",
+      "stage": "age_9",
+      "points": 3400,
+      "paths": 3,
+      "minPathPoints": 510,
+      "donations": {
+        "end_stone_powder": {"item": "aeronautics:end_stone_powder", "goal": 128},
+        "purpur": {"item": "minecraft:purpur_block", "goal": 128, "name": "Purpur Blocks"},
+        "chorus": {"item": "minecraft:chorus_fruit", "goal": 64},
+        "ender_jar": {"item": "ars_additions:ender_source_jar", "goal": 4, "name": "Ender Source Jars"}
+      },
+      "summary": "Personal flight and teleport open for everyone: elytra, jetpacks, spells and warp scrolls.",
+      "unlocks": {
+        "tech": ["Jetpacks", "Seaglide flight with an elytra"],
+        "settlement": ["Colony teleport scrolls", "Chorus Fruit Bread"],
+        "adventure": ["Elytra and Happy Ghasts", "Enderite", "Enderscape Mirror"],
+        "magic": ["Glide and flight", "Warp scrolls, portals and Recall", "Planarium"]
+      },
+      "locks": {
+        "mods": ["enderitemod"]
+      },
+      "alsoOpens": ["age_end"]
+    },
+    {
+      "n": 10,
+      "name": "Age 10: Homecoming",
+      "icon": "minecraft:beacon",
+      "stage": "age_10",
+      "points": 4040,
+      "paths": 3,
+      "minPathPoints": 600,
+      "donations": {
+        "levitite": {"item": "aeronautics:levitite", "goal": 32},
+        "chorus_bread": {"item": "minecolonies:chorus_bread", "goal": 16},
+        "enderite": {"item": "enderitemod:enderite_scrap", "goal": 4},
+        "warp_scroll": {"item": "ars_nouveau:warp_scroll", "goal": 16, "name": "Warp Scrolls"}
+      },
+      "summary": "Capstone group projects and the last, strongest toys.",
+      "unlocks": {
+        "tech": ["Chunk Loader", "Overpowered automata cores", "Affix Augmentor", "Everlasting and Inception upgrades"],
+        "settlement": ["Productivity Omega upgrade", "Capstone group projects"],
+        "adventure": ["Pinnacle Gateways", "Capstone trophies"],
+        "magic": ["Warp Nexus and warp indexes", "Library of Alexandria", "Draconic Endshelf", "Focus of Elemancy"]
+      },
+      "locks": {
+        "items": [
+          {"id": "createendertransmission:chunk_loader", "unlock_actions": ["pickup", "loot"]},
+          {"id": "advancedperipherals:overpowered_weak_automata_core", "unlock_actions": ["pickup", "loot"]},
+          {"id": "advancedperipherals:overpowered_end_automata_core", "unlock_actions": ["pickup", "loot"]},
+          {"id": "advancedperipherals:overpowered_husbandry_automata_core", "unlock_actions": ["pickup", "loot"]},
+          {"id": "create_enchantment_industry:affix_augmentor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:everlasting_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sophisticatedbackpacks:inception_upgrade", "unlock_actions": ["pickup", "loot"]},
+          {"id": "productivelib:upgrade_productivity_4", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:warp_nexus", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:warp_index", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_additions:stabilized_warp_index", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:ender_library", "unlock_actions": ["pickup", "loot"]},
+          {"id": "apothic_enchanting:draconic_endshelf", "unlock_actions": ["pickup", "loot"]},
+          {"id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"]}
+        ],
+        "recipes": ["apotheosis:gateways/tiered/pinnacle", "apotheosis:fallback/gateways/tiered/pinnacle"]
       }
     }
   ]
