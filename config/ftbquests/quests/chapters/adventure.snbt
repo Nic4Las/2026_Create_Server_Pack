@@ -27,7 +27,7 @@
 			id: "06E100000000011D"
 			tags: ["ages_points" "path=adventure" "points=20"]
 			tasks: [
-				{ id: "06E1000000000119", icon: { id: "minecraft:emerald" }, structure: "#minecraft:village", type: "structure" }
+				{ id: "06E1000000000119", icon: { id: "minecraft:emerald" }, structure: "#shared_ages:villages", type: "structure" }
 			]
 			x: 2.5d
 			y: 0.0d

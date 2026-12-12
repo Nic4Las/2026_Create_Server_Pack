@@ -6,7 +6,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "d92deeeaa065129d337483e8ecddab19a7bd9b124d0ff9a9384db02c7a2724b2"
+hash = "f133ffbeec4ddb628f1f50b2f81061f7bd801da4709c67d15e460db06aae74f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
@@ -26,7 +26,7 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dfcdb708458182c4b57ec1154e2d492369803699e48893d87e0a8a0892149f4b"
+hash = "2a0e125943d823b24362a91d5eacdcc59d83650370a7c4ca93533f3f93f723b9"
 
 [[files]]
 file = "config/historystages/global/age_2.json"
@@ -37,8 +37,12 @@ file = "config/historystages/global/age_end.json"
 hash = "80e96262739d961740552ad6708604811b98461640ef17ba53bdc184f89ceb02"
 
 [[files]]
+file = "kubejs/data/shared_ages/tags/worldgen/structure/villages.json"
+hash = "b5ec8e4c274e2ef364b6247a3eefe443321647561cfeef46d5915a0b008067ca"
+
+[[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "54e0bbefebd80e5764fe2277bafe2d886bddcc7dc4732a73aaed2c07172c4766"
+hash = "39c91e0810930ad08383688e2057e663eb144b63c8c29d0c77b4a989549d995e"
 
 [[files]]
 file = "mods/absolute-kinematics.pw.toml"

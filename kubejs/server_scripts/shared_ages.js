@@ -1,7 +1,7 @@
 // Shared Ages - PROTOTYPE. One ledger for the whole server; every team's quest book reads from it.
 // Design: docs/shared-ages.md. Locks: config/historystages/global/<stage>.json
 // Quest tags used: "ages_points" on point quests (plus "path=<path>" and "points=<n>"),
-// "ages_task" on ledger tasks (plus "age=<n>" and "kind=<points|paths|contributors|donate:<item key>>").
+// "ages_task" on ledger tasks (plus "age=<n>" and "kind=<start|points|paths|contributors|donate:<item key>>").
 
 let AGES_PATHS = ['tech', 'settlement', 'adventure']
 const AGES = {
@@ -37,6 +37,7 @@ const agesLoad = (server) => {
   if (!l.contributors) l.contributors = []
   if (!l.paid) l.paid = {} // quest id -> player uuids it already paid for
   if (!l.seen) l.seen = {} // player uuid -> last Age announced to them
+  if (!l.pinned) l.pinned = {} // player uuid -> last Age pinned on their screen
   return l
 }
 const agesSave = (server, l) => server.persistentData.putString('shared_ages', JSON.stringify(l))
@@ -46,6 +47,7 @@ const agesCountedPaths = (l, def) => AGES_PATHS.filter((p) => l.points[p] >= def
 let agesGoal = (age, kind) => kind.startsWith('donate:') ? AGES[age].donations[kind.substring(7)].goal : AGES[age][kind]
 // Current value and goal of one requirement. Ages already reached always read as full.
 const agesValue = (l, age, kind) => {
+  if (kind === 'start') return { value: 1, goal: 1 } // Age 1 is open from the start and has no AGES entry
   let def = AGES[age]
   let goal = agesGoal(age, kind)
   let value = 0
@@ -57,6 +59,24 @@ const agesValue = (l, age, kind) => {
   return { value: Math.min(value, goal), goal: goal }
 }
 const agesKinds = (def) => ['points', 'paths', 'contributors'].concat(Object.keys(def.donations).map((k) => 'donate:' + k))
+
+// What is left to donate for the next Age, or null while points or paths are still missing.
+const agesMissingItems = (l) => {
+  let next = l.age + 1
+  let def = AGES[next]
+  if (!def) return null
+  let open = (kind) => { let v = agesValue(l, next, kind); return v.goal - v.value }
+  if (open('points') > 0 || open('paths') > 0) return null
+  return Object.keys(def.donations).map((k) => ({ item: def.donations[k].item, count: open('donate:' + k) })).filter((m) => m.count > 0)
+}
+const agesRemind = (player, l) => {
+  let missing = agesMissingItems(l)
+  if (!missing || missing.length === 0) return
+  let text = Text.gold('The points for ' + AGES[l.age + 1].name + ' are complete! Still to hand in: ')
+  missing.forEach((m, i) => { text = text.append(Text.white((i ? ', ' : '') + m.count + ' ')).append(Item.of(m.item).hoverName) })
+  player.tell(text)
+  player.tell(Text.green('[Click here to hand in what you carry]').underlined().clickRunCommand('/ages handin'))
+}
 
 // ---------- quest book ----------
 const agesFile = () => Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile').INSTANCE
@@ -94,6 +114,9 @@ const agesPin = (player, age) => {
   try {
     let id = file.getID(def.quest)
     file.getOrCreateTeamData(player).setQuestPinned(player, id, true)
+    let l = agesLoad(player.server)
+    l.pinned[String(player.uuid)] = age
+    agesSave(player.server, l)
     let Net = Java.loadClass('dev.ftb.mods.ftbquests.net.TogglePinnedResponseMessage')
     Java.loadClass('dev.architectury.networking.NetworkManager')['sendToPlayer(net.minecraft.server.level.ServerPlayer,net.minecraft.network.protocol.common.custom.CustomPacketPayload)'](player, new Net(id, true))
   } catch (e) {
@@ -153,10 +176,11 @@ const agesDonate = (server, age, key, amount, uuid) => {
 }
 
 // ---------- ledger tasks in the book ----------
-const agesHandIn = (player, age, key) => {
+// Takes what is still missing of one item and returns how many were taken.
+const agesTakeItems = (player, age, key) => {
   let server = player.server
   let l = agesLoad(server)
-  if (l.age + 1 !== age) return
+  if (l.age + 1 !== age) return 0
   let def = AGES[age].donations[key]
   let missing = def.goal - (l.donated[key] || 0)
   let taken = 0
@@ -169,12 +193,16 @@ const agesHandIn = (player, age, key) => {
     missing -= n
     taken += n
   }
-  if (taken === 0) {
-    player.tell(Text.red(missing > 0 ? 'You have none of this item in your inventory.' : 'This donation is already complete.'))
-    return
+  if (taken > 0) {
+    player.tell(Text.green('Handed in ' + taken + ' ').append(Item.of(def.item).hoverName).append('. Thank you!'))
+    agesDonate(server, age, key, taken, String(player.uuid))
   }
-  player.tell(Text.green('Handed in ' + taken + '. Thank you!'))
-  agesDonate(server, age, key, taken, String(player.uuid))
+  return taken
+}
+// keys: which donations to fill. The quest book passes one, the chat link passes all.
+const agesHandIn = (player, age, keys) => {
+  let taken = keys.reduce((sum, key) => sum + agesTakeItems(player, age, key), 0)
+  if (taken === 0) player.tell(Text.red('You carry nothing that is still needed here.'))
 }
 const agesAttach = (task) => {
   if (!task.getTags().contains('ages_task')) return false
@@ -192,7 +220,7 @@ const agesAttach = (task) => {
   if (kind.startsWith('donate:')) {
     task.setEnableButton(true)
     task.setCheckTimer(0) // 0 = only runs on click, never takes items by itself
-    task.setCheck((data, player) => agesHandIn(player, age, kind.substring(7)))
+    task.setCheck((data, player) => agesHandIn(player, age, [kind.substring(7)]))
   } else {
     task.setCheckTimer(20)
     task.setCheck((data, player) => {
@@ -244,7 +272,11 @@ FTBQuestsEvents.completed('#ages_points', (event) => {
   agesSave(server, l)
   if (alreadyPaid) return
   agesAddPoints(server, path, points)
-  event.getOnlineMembers().forEach((p) => p.tell(Text.aqua('+' + points + ' Age Points (' + path + ') for the whole server')))
+  let after = agesLoad(server)
+  event.getOnlineMembers().forEach((p) => {
+    p.tell(Text.aqua('+' + points + ' Age Points (' + path + ') for the whole server'))
+    agesRemind(p, after)
+  })
 })
 
 // ---------- players ----------
@@ -254,12 +286,13 @@ PlayerEvents.loggedIn((event) => {
   let uuid = String(player.uuid)
   let l = agesLoad(server)
   if (l.age > 1 && (l.seen[uuid] || 1) < l.age) agesAnnounce(player, AGES[l.age].name)
-  let first = l.seen[uuid] === undefined
   l.seen[uuid] = l.age
   agesSave(server, l)
   server.scheduleInTicks(40, () => {
     agesPush(server)
-    if (first) agesPin(player, l.age + 1)
+    let now = agesLoad(server)
+    if (now.pinned[uuid] !== now.age + 1) agesPin(player, now.age + 1)
+    agesRemind(player, now)
   })
 })
 PlayerEvents.tick((event) => {
@@ -274,12 +307,32 @@ PlayerEvents.tick((event) => {
   })
 })
 
-// ---------- admin commands, for testing only ----------
+// ---------- commands: /ages handin is for everyone, the rest is for admins and testing ----------
 ServerEvents.commandRegistry((event) => {
   let { commands: Commands, arguments: Arguments } = event
   let say = (ctx, text) => { ctx.source.sendSystemMessage(Text.of(text)); return 1 }
-  event.register(Commands.literal('ages').requires((s) => s.hasPermission(2))
-    .then(Commands.literal('status').executes((ctx) => {
+  let admin = (name) => Commands.literal(name).requires((s) => s.hasPermission(2))
+  event.register(Commands.literal('ages')
+    .then(Commands.literal('handin').executes((ctx) => {
+      let player = ctx.source.player
+      let next = player ? agesLoad(ctx.source.server).age + 1 : 0
+      if (!AGES[next]) return say(ctx, 'There is nothing to hand in right now')
+      agesHandIn(player, next, Object.keys(AGES[next].donations))
+      return 1
+    }))
+    // Writes every structure in the game, with its tags, to local/structures.json.
+    .then(admin('structures').executes((ctx) => {
+      let out = {}
+      let Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+      ctx.source.server.registryAccess().registryOrThrow(Registries.STRUCTURE).holders().forEach((h) => {
+        let tags = []
+        h.tags().forEach((t) => { tags.push(String(t.location())) })
+        out[String(h.key().location())] = tags.sort()
+      })
+      JsonIO.write('local/structures.json', out)
+      return say(ctx, Object.keys(out).length + ' structures written to local/structures.json')
+    }))
+    .then(admin('status').executes((ctx) => {
       let l = agesLoad(ctx.source.server)
       let next = l.age + 1
       let text = 'Age ' + l.age + ' | points ' + JSON.stringify(l.points)
@@ -291,7 +344,7 @@ ServerEvents.commandRegistry((event) => {
       }
       return say(ctx, text)
     }))
-    .then(Commands.literal('points')
+    .then(admin('points')
       .then(Commands.argument('path', Arguments.WORD.create(event))
         .then(Commands.argument('amount', Arguments.INTEGER.create(event)).executes((ctx) => {
           let path = String(Arguments.WORD.getResult(ctx, 'path'))
@@ -299,7 +352,7 @@ ServerEvents.commandRegistry((event) => {
           agesAddPoints(ctx.source.server, path, Number(Arguments.INTEGER.getResult(ctx, 'amount')))
           return say(ctx, 'Points added')
         }))))
-    .then(Commands.literal('donate')
+    .then(admin('donate')
       .then(Commands.argument('key', Arguments.WORD.create(event))
         .then(Commands.argument('amount', Arguments.INTEGER.create(event)).executes((ctx) => {
           let server = ctx.source.server
@@ -309,7 +362,7 @@ ServerEvents.commandRegistry((event) => {
           agesDonate(server, age, key, Number(Arguments.INTEGER.getResult(ctx, 'amount')), 'admin')
           return say(ctx, 'Donation added')
         }))))
-    .then(Commands.literal('reset').executes((ctx) => {
+    .then(admin('reset').executes((ctx) => {
       let server = ctx.source.server
       server.persistentData.remove('shared_ages')
       Object.keys(AGES).forEach((a) => HistoryStages.lock(AGES[a].stage))
