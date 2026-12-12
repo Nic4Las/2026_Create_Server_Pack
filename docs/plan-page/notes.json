@@ -1,0 +1,115 @@
+{
+  "branch": "branch quests/full-path · not merged · 2026-12-12",
+  "testState": "headless: pass",
+  "decisions": [
+    {
+      "id": "magic",
+      "title": "Magic as a fourth path",
+      "text": "Magic has its own chapter and its own score. An Age needs 2 paths in Ages 2-4 and 3 of 4 from Age 5. The advisers disagreed: Astra wanted it so mages get a career of their own; the Opus researcher and the Fable review say magic overlaps every other path and is the weakest path (most quests check an inventory, several need mob drops). Any three paths can open every Age, so nobody is forced into magic.",
+      "recommend": "Keep four paths for the first playtest. Folding magic back into the other three only changes quest tags.",
+      "options": ["Keep four paths", "Fold magic into the other paths", "Talk about it"]
+    },
+    {
+      "id": "team",
+      "title": "One server team with native hand-ins",
+      "text": "Your idea, built and tested headless. The script puts every player into the team \"The Server\" at login. Hand-ins are ordinary quest tasks on the Age quest that take the items. The rule \"N different players must donate\" is gone, because native hand-ins do not record who submitted. Side effect: a quest ticked by one player is ticked for all.",
+      "recommend": "Keep it. Bring the donor rule back only if one player ends up carrying every Age.",
+      "options": ["Keep, no donor rule", "I want the donor rule back", "Talk about it"]
+    },
+    {
+      "id": "trains",
+      "title": "Trains arrive in Age 3, the Nether in Age 2",
+      "text": "In our Create version brass needs a Blaze Burner (Nether), and train casings and controls need brass and a Precision Mechanism. So \"trains from the start\" is not possible without recipe changes. Age 1 is andesite, copper, balloons and packages. Age 2 opens the Nether. Age 3 releases the Precision Mechanism and with it trains.",
+      "recommend": "Accept it. Age 3 becomes the train Age with a mail-by-train quest.",
+      "options": ["Accept", "Make trains earlier with a recipe change", "Talk about it"]
+    },
+    {
+      "id": "flight",
+      "title": "The End in Age 8, flight and teleport in Age 9",
+      "text": "Age 8 opens the End. Elytra found there can be kept but not worn until Age 9, which also opens jetpacks, spell flight, warp scrolls and the Happy Ghast. The dragon fight is an optional server event. Airships are the way to fly before that. Short-range Blink opens in Age 6.",
+      "recommend": "Keep. Blink at Age 6 is the one thing I would watch in the playtest.",
+      "options": ["Keep", "Flight together with the End (Age 8)", "Blink also to Age 9", "Talk about it"]
+    },
+    {
+      "id": "pacing",
+      "title": "Thresholds: 20% of the book early, about 55% late",
+      "text": "Age 2 needs 150 points (about 8 quests) and four small hand-ins, so it should open in the first hour or two. Estimates from the two reviews for six players: Age 3 on day one, Age 5 after roughly 10-15 hours together, Age 10 after roughly 40-50. These are estimates, not playtest data.",
+      "recommend": "Play the first three Ages, then tune the numbers. They are one file: tools/quests/spec/ages.json.",
+      "options": ["Fine for a playtest", "Faster", "Slower", "Talk about it"]
+    },
+    {
+      "id": "mods",
+      "title": "New mods",
+      "text": "Nothing was added. The scout recommends FTB Filter System (quests that accept \"any fish\" or \"any log\"), Create Central Kitchen (Create automation for Farmer's Delight), Tide (100+ fish, a peaceful adventure collection) and Mc2Discord (Age-ups reach offline friends). See the Mod ideas tab.",
+      "recommend": "Add FTB Filter System first: it removes the most awkward quest limits. Try the others in a playtest.",
+      "options": ["Add FTB Filter System", "Add all four recommended", "No new mods for now", "Talk about it"]
+    },
+    {
+      "id": "apoth",
+      "title": "Apotheosis world tiers",
+      "text": "Apotheosis raises its world tier per player by itself, which makes mobs and loot stronger outside the Age ladder. Other packs override the tier advancements and grant them per Age. This is not built yet.",
+      "recommend": "Tie the world tiers to Ages 3, 5, 7 and 10, and let players stay in the lowest tier if they avoid combat.",
+      "options": ["Build it as recommended", "Leave Apotheosis alone", "Talk about it"]
+    },
+    {
+      "id": "configs",
+      "title": "Config changes found during research",
+      "text": "Not applied yet: Nature's Compass can teleport (allowTeleport = true); Structure Compass searches on the main server thread; MineColonies raids are on and teleport to an ally's Town Hall is allowed; Ars caster tomes with random spells spawn in loot; the Create&colonies emerald market is a small economy; Apotheosis flight affixes cannot be locked by item id.",
+      "recommend": "Turn compass teleport off, make the structure search async, turn colony raids off and disable the market. I can do this next.",
+      "options": ["Apply the recommended set", "Leave the configs", "Talk about it"]
+    }
+  ],
+  "status": [
+    { "state": "done", "title": "Ten Ages with rules, hand-ins and locks", "text": "tools/quests/spec/ages.json. Ten stage files plus the flight and teleport stage. Every hand-in item can be made one Age earlier; the headless walk from Age 1 to 10 confirmed that no Age asks for a locked item." },
+    { "state": "done", "title": "354 quests on four paths", "text": "Tech 99, adventure 98, settlement 80, magic 77. 52 are optional (bosses, hard dungeons, showcases). Every quest has a goal and a how-to. Every item, structure, biome and advancement id is checked against a registry dump of the real game." },
+    { "state": "done", "title": "Quest generator and checker", "text": "The book, the lock files and the script rules are generated from the spec with tools/quests/build.py. It refuses unknown ids, quests that need locked items, broken dependencies and unreachable Ages. Guide: docs/building-ages.md and tools/quests/README.md." },
+    { "state": "done", "title": "One server team, native hand-ins, pay once", "text": "Tested headless with two fake players: auto-join, moving a player out of another party, shared hand-in progress, the Age opening on the last hand-in, persistence over a restart." },
+    { "state": "done", "title": "MineColonies colony tasks", "text": "Quests can check citizen count, building level and finished research through the MineColonies API. Tested headless on a colony made through the API. 41 settlement quests use it." },
+    { "state": "done", "title": "Headless server test: 9 of 9 checks pass", "text": "Clean load of book, stages and script; the whole ladder to Age 10; /reload; reset; a missing config file. Six script bugs were found and fixed on the way. The test ran before the review fixes; a short smoke run on the final commit is in progress." },
+    { "state": "untested", "title": "Not seen in a real client yet", "text": "The quest screen and its Submit button, titles and sounds when an Age opens, the pinned quest, crafting in a real grid, colony building levels with a built Town Hall, the observation tasks, and whether glyph locks stop the Scribe's Table." },
+    { "state": "untested", "title": "Locks that need a playtest", "text": "Whether deployers and colony workers respect locks (History Stages only hooks players and recipes), whether a thrown warp scroll gets past its lock, whether the interaction lock stops riding a Happy Ghast." },
+    { "state": "planned", "title": "Apotheosis world tiers per Age", "text": "See Decisions." },
+    { "state": "planned", "title": "Config fixes", "text": "See Decisions." },
+    { "state": "planned", "title": "Rewards and a late-joiner kit", "text": "No quest gives a reward yet. Idea from both reviews: a small per-player kit on each Age quest (food, a map, tools), so someone who joins in week two is useful at once." },
+    { "state": "open", "title": "Not merged", "text": "Everything is on branch quests/full-path in a worktree (build/worktrees/quest-path). main is untouched. The test server is on this branch." }
+  ],
+  "reviewIntro": "Two independent reviews of the finished plan: a Fable agent checked soft locks, recipes and numbers against the mod jars; Astra 6.3 reviewed the player experience. Their findings were applied in one pass. What is left open is marked.",
+  "reviews": [
+    { "state": "done", "label": "Fixed", "by": "Fable", "title": "A required magic quest was impossible before Age 8", "text": "The Brass Bookshelf recipe starts from an End shelf. Quest and lock moved to Age 8." },
+    { "state": "done", "label": "Fixed", "by": "Fable", "title": "Raw diamond hand-in depended on very rare veins", "text": "Diamond veins are spaced far wider than iron and the Vein Finder only sees nearby ones. The Age 6 hand-in is now raw redstone. Vein distances still deserve a look in the game." },
+    { "state": "done", "label": "Fixed", "by": "Fable + Astra", "title": "\"Group\" quests that one player had to do alone", "text": "Six quests used a single advancement (all illager holds, 69 biomes, ...). Advancements are per player. They now have one structure or biome task per target, so the team fills them together." },
+    { "state": "done", "label": "Fixed", "by": "Astra + Fable", "title": "Hand-ins depended on one colony's kitchen", "text": "Five Ages needed food only a levelled colony building makes, so the NPC builder set the pace. All nine shipments now use things any player can make or gather: for example 64 brass, 16 honeycomb, 32 quartz and 16 magebloom for Age 3." },
+    { "state": "done", "label": "Fixed", "by": "Astra + Fable", "title": "Late Ages demanded old-quest cleanup", "text": "Age 10 needed more new points than Age 9 contains. Thresholds for Ages 8-10 are now 2600, 3100 and 3550." },
+    { "state": "done", "label": "Fixed", "by": "Fable", "title": "Hidden combat requirements", "text": "Quests that need a Nether Star, bastion loot, raider drops or boss drops are optional now. Every path reaches its minimum without a fight, and any three paths can open every Age." },
+    { "state": "done", "label": "Fixed", "by": "Astra", "title": "The first hour", "text": "The Age 1 text no longer talks about other teams and explains keep versus give away. Five Age 1 quests were rewritten, the magic start now leads to the Source Gems the first shipment needs." },
+    { "state": "done", "label": "Fixed", "by": "Fable", "title": "Leaks", "text": "The Omnicompass gave a free structure compass in Age 1 (now locked with it until Age 3). Caster tomes moved to the flight stage." },
+    { "state": "untested", "label": "Partly", "by": "Astra", "title": "A way home from the End without the dragon", "text": "The Age 8 texts now say what to bring and how to reach the outer islands by bridge or airship. Whether an airship assembles in the End is not tested." },
+    { "state": "open", "label": "Open", "by": "Fable", "title": "Mob drops in required magic quests", "text": "The witch (Wixie) and ghast tear chains are still required magic quests. They are ordinary mob fights, not bosses. A peaceful source for Wilden Wings would need a small script." },
+    { "state": "open", "label": "Open", "by": "Astra", "title": "Too many quests only check an inventory", "text": "67 of 77 magic quests and a third of the 40-point goals check items. Some were reworked; a real fix needs working-installation checks, which FTB Quests cannot do without more script or the ExtraQuests mod." },
+    { "state": "open", "label": "Open", "by": "Astra", "title": "Each Age opening as a shared event", "text": "Every Age text now starts with one invitation for the whole group, and Age 3 has a mail-by-train quest. Bigger ideas are not built: a station tower that lights a floor per Age, a time capsule, a persistent log of server firsts." },
+    { "state": "open", "label": "Open", "by": "Fable", "title": "Path minimums rarely bind", "text": "Tech, settlement and adventure pass their minimum long before the points total is reached. The rule mainly guarantees breadth early on. Raise the minimums if one path ends up ignored." }
+  ],
+  "mods": [
+    { "name": "FTB Filter System", "adds": "Item tasks that accept a group: any fish, any log, any gem. ATM10 uses it in about 400 quests.", "risk": "Low. CurseForge only.", "view": "Add first." },
+    { "name": "Create: Central Kitchen", "adds": "Create automation for Farmer's Delight cooking. Links tech and settlement.", "risk": "Low to medium. Overlaps Slice & Dice on cutting boards.", "view": "Playtest." },
+    { "name": "Tide", "adds": "100+ fish and a fishing journal: a peaceful collection for the adventure path.", "risk": "Low.", "view": "Playtest." },
+    { "name": "Mc2Discord", "adds": "Server-only Discord relay, so an Age opening reaches friends who are offline.", "risk": "Low. Needs a check that script broadcasts are relayed.", "view": "Worth it if you use Discord." },
+    { "name": "ExtraQuests + ExtraLib", "adds": "Server-wide counter tasks (\"the server smelts 5,000 ore\") and rotating daily quests.", "risk": "Medium. Patches FTB Quests internals; version match not confirmed.", "view": "Later, if you want counters." },
+    { "name": "Create Cosmonautics", "adds": "Rockets and a Moon on top of Aeronautics. A striking final Age.", "risk": "High. 72 open issues, data loss when ships change dimension.", "view": "Not now." },
+    { "name": "Rejected", "adds": "Waystone-like teleport and flight mods, Twilight Forest and other combat dimensions, Create New Age (overlap), Bountiful (economy).", "risk": "-", "view": "Against the design." }
+  ],
+  "flow": [
+    { "who": "4 Opus researchers", "did": "One report per path, built on the earlier modpack research and verified against our jars." },
+    { "who": "Opus: registry dump", "did": "Started the test server once and dumped every item, entity, structure, biome and advancement id." },
+    { "who": "Astra 6.3: ideas", "did": "Age names and themes, shipments, signature quests, the fourth path." },
+    { "who": "Opus: mod scout", "did": "Candidate mods from other packs, checked for 1.21.1 builds." },
+    { "who": "Fable (lead)", "did": "Decided the ladder and the rules, wrote the design doc, briefed and integrated everything." },
+    { "who": "Opus: generator", "did": "Spec format, build.py with checker and tests." },
+    { "who": "Opus: script", "did": "Server team, native hand-ins, colony tasks." },
+    { "who": "5 Opus authors", "did": "Age definitions and locks, then one quest line per path." },
+    { "who": "Fable reviewer", "did": "Soft locks, recipes and numbers checked against the jars." },
+    { "who": "Astra 6.3 reviewer", "did": "Player experience, pacing, shipments." },
+    { "who": "Opus: fixes", "did": "Applied both reviews to the spec." },
+    { "who": "Opus: headless test", "did": "Ran the server with fake players, fixed six script bugs." }
+  ]
+}
