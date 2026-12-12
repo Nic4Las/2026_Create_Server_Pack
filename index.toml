@@ -837,7 +837,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "28ae469c20532272a78e1e8c90babc0dd87a304798c1f04d4015e6310a382ab8"
+hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
 metafile = true
 
 [[files]]
@@ -902,7 +902,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "14add788d586dba7b3000a7ae2a835be4a5c7c41992b2019d973ee4c046de646"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
@@ -1018,11 +1018,6 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "86cc50d0858d32dcc3739a610cdcafd32f3cedd2f89bf81a87df7f3346a25760"
-metafile = true
-
-[[files]]
-file = "mods/worldedit.pw.toml"
-hash = "652bff585f5d89f276ba8ac5a5fb80c0900fce9f9b070146ad5d6c778214a599"
 metafile = true
 
 [[files]]
