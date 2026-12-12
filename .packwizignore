@@ -1,0 +1,4 @@
+# not part of the pack
+build/
+*.zip
+*.mrpack

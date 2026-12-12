@@ -1,0 +1,13 @@
+name = "Create&colonies"
+filename = "coloniescreate-1.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5f712eef71ad94f158c092e0e16705d48d82ab29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9884333
+project-id = 1814496

@@ -7,3 +7,4 @@ Thumbs.db
 # packwiz export artifacts
 *.mrpack
 *.zip
+build/
