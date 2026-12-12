@@ -498,15 +498,17 @@ PlayerEvents.loggedIn((event) => {
 })
 PlayerEvents.tick((event) => {
   let player = event.player
+  // Entity.tickCount: KubeJS has no player.age (undefined), which made both checks below never run.
+  let ticks = Number(player.tickCount)
   // Every 10 seconds: players who were online during /reload, or whose join failed, join now.
-  if (player.age % 200 === 100) {
+  if (ticks % 200 === 100) {
     try {
       if (!agesInServerTeam(player)) agesEnsureTeam(player, true)
     } catch (e) {
       agesTeamFailed(player, e, true)
     }
   }
-  if (player.age % 20 !== 0 || player.isCreative() || player.isSpectator()) return
+  if (ticks % 20 !== 0 || player.isCreative() || player.isSpectator()) return
   if (!AGES_FLIGHT_STAGE || HistoryStages.isUnlocked(AGES_FLIGHT_STAGE)) return
   AGES_FLIGHT_EFFECTS.forEach((id) => {
     if (player.potionEffects.isActive(id)) {
@@ -574,7 +576,7 @@ ServerEvents.commandRegistry((event) => {
           let team = agesServerTeam(server)
           let file = agesFile()
           let targets = []
-          if (team) targets.push(file.getOrCreateTeamData(team))
+          if (team) targets.push(file['getOrCreateTeamData(dev.ftb.mods.ftbteams.api.Team)'](team))
           else file.getAllTeamData().forEach((d) => targets.push(d))
           targets.forEach((d) => d.setProgress(task, Math.min(Number(task.getMaxProgress()), agesProgress(d, task) + amount)))
           agesCheckNext(server)

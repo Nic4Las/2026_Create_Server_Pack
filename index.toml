@@ -158,7 +158,7 @@ hash = "3062031af2246eb022005608479b591f3ff35b9db26ba71b3e70058ddb230f8f"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "ecc47e84bc2f6852f6bc0af78daaaa1804ef99abc1e0f0e3facd768ae518741a"
+hash = "b6320c7e833b5f5385f3bd6af2942657f245da88cbc1248a94d96ee9135b5cb4"
 
 [[files]]
 file = "mods/absolute-kinematics.pw.toml"
