@@ -28,13 +28,12 @@ if (-not (Test-Path $installer)) {
 }
 
 # Jars are locked while the game or server runs, which would leave a half-finished update.
+# The process list does not show which instance a game belongs to, so check the log file it keeps open.
 function Assert-NotRunning([string]$Folder) {
-    $forms = @($Folder, $Folder.Replace('\', '/'))
-    $running = Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" | Where-Object {
-        $line = [string]$_.CommandLine
-        $forms | Where-Object { $line.IndexOf($_, [StringComparison]::OrdinalIgnoreCase) -ge 0 }
-    }
-    if ($running) { throw "Close the game or server that uses $Folder first." }
+    $log = Join-Path $Folder 'logs\latest.log'
+    if (-not (Test-Path $log)) { return }
+    try { [IO.File]::Open($log, 'Open', 'ReadWrite', 'None').Close() }
+    catch { throw "Close the game or server that uses $Folder first." }
 }
 
 function Install-Pack([string]$PackToml, [string]$Side, [string]$Folder, [string]$Parent) {
@@ -48,7 +47,7 @@ function Install-Pack([string]$PackToml, [string]$Side, [string]$Folder, [string
 }
 
 $client = Join-Path $Instance 'minecraft'
-if ($Target -ne 'server') { Assert-NotRunning $Instance }
+if ($Target -ne 'server') { Assert-NotRunning $client }
 if ($Target -ne 'client') { Assert-NotRunning $server }
 
 if ($Ref) {
