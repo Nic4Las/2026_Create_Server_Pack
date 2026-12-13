@@ -37,6 +37,10 @@ file = "config/historystages/global/age_end.json"
 hash = "80e96262739d961740552ad6708604811b98461640ef17ba53bdc184f89ceb02"
 
 [[files]]
+file = "config/sky_archipelago-common.toml"
+hash = "578b1278148107965127ecb0e73e90cc6f99e3309063cbd4f8d8184dc0f3eefd"
+
+[[files]]
 file = "kubejs/data/shared_ages/tags/worldgen/structure/villages.json"
 hash = "b5ec8e4c274e2ef364b6247a3eefe443321647561cfeef46d5915a0b008067ca"
 
