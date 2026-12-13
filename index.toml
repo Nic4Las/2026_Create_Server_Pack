@@ -935,6 +935,11 @@ hash = "78ae9e9212f365acb872f749fb4c08897f5a577bf3fe00f6c82fb92d8e79af48"
 metafile = true
 
 [[files]]
+file = "mods/sky-archipelago.pw.toml"
+hash = "746605920354c6d4db2bdbed47c34d782f92af265b5956ffb5cdf7a840e4e6cf"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "aa39c956bc3e2ab77d27d56d8ed163d50aa3d937263454084f0e256d26e06037"
 metafile = true
