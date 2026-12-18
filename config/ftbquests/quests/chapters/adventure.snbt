@@ -7,19 +7,20 @@
 	id: "06E0000000000013"
 	order_index: 3
 	quest_links: [
-		{ id: "06E1000000000124", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: -3.0d, y: 0.0d }
-		{ id: "06E1000000000125", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 11.5d }
-		{ id: "06E10000000003C1", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: -3.0d, y: 25.0d }
-		{ id: "06E10000000003C2", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: -3.0d, y: 36.5d }
-		{ id: "06E10000000003C3", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: -3.0d, y: 48.0d }
-		{ id: "06E10000000003C4", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: -3.0d, y: 59.5d }
-		{ id: "06E10000000003C5", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: -3.0d, y: 71.0d }
-		{ id: "06E10000000003C6", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: -3.0d, y: 80.5d }
-		{ id: "06E10000000003C7", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: -3.0d, y: 100.0d }
-		{ id: "06E10000000003C8", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: -3.0d, y: 109.5d }
+		{ id: "06E1000000000124", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: 1.0d, y: -2.5d }
+		{ id: "06E1000000000125", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: 7.0d, y: -2.5d }
+		{ id: "06E10000000003C1", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: 14.0d, y: -2.5d }
+		{ id: "06E10000000003C2", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: 22.0d, y: -2.5d }
+		{ id: "06E10000000003C3", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: 29.0d, y: -2.5d }
+		{ id: "06E10000000003C4", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: 35.0d, y: -2.5d }
+		{ id: "06E10000000003C5", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: 41.0d, y: -2.5d }
+		{ id: "06E10000000003C6", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: 48.0d, y: -2.5d }
+		{ id: "06E10000000003C7", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: 55.0d, y: -2.5d }
+		{ id: "06E10000000003C8", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: 60.0d, y: -2.5d }
 	]
 	quests: [
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:leather_boots" }
 			id: "06E100000000012E"
@@ -31,9 +32,10 @@
 				{ id: "06E10000000003CA", item: { count: 1, id: "minecraft:torch" }, count: 8L, type: "item" }
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:emerald" }
 			id: "06E100000000011D"
@@ -42,7 +44,7 @@
 				{ id: "06E1000000000119", icon: { id: "minecraft:emerald" }, structure: "#shared_ages:villages", type: "structure" }
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000011D"]
@@ -53,7 +55,7 @@
 				{ id: "06E10000000003CB", icon: { id: "minecraft:emerald" }, advancement: "minecraft:adventure/trade", criterion: "", type: "advancement" }
 			]
 			x: 2.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000012E"]
@@ -64,9 +66,10 @@
 				{ id: "06E10000000003CC", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }
 			]
 			x: 2.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:barrel" }
 			id: "06E1000000000131"
@@ -75,9 +78,10 @@
 				{ id: "06E10000000003CD", icon: { id: "minecraft:barrel" }, structure: "#shared_ages:taverns", type: "structure" }
 			]
 			x: 0.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:cobblestone_wall" }
 			id: "06E1000000000132"
@@ -86,9 +90,10 @@
 				{ id: "06E10000000003CE", icon: { id: "minecraft:cobblestone_wall" }, structure: "#shared_ages:landmarks_small", type: "structure" }
 			]
 			x: 2.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "create:cogwheel" }
 			id: "06E1000000000133"
@@ -96,10 +101,11 @@
 			tasks: [
 				{ id: "06E10000000003CF", icon: { id: "create:cogwheel" }, structure: "#shared_ages:create_relics", type: "structure" }
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 0.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:oak_boat" }
 			id: "06E1000000000134"
@@ -107,10 +113,11 @@
 			tasks: [
 				{ id: "06E10000000003D0", icon: { id: "minecraft:oak_boat" }, structure: "#minecraft:shipwreck", type: "structure" }
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 2.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:filled_map" }
 			id: "06E1000000000135"
@@ -124,9 +131,10 @@
 				{ id: "06E10000000003D4", icon: { id: "minecraft:rail" }, structure: "#minecraft:mineshaft", type: "structure" }
 			]
 			x: 0.0d
-			y: 8.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:bone" }
 			id: "06E100000000011C"
@@ -136,7 +144,7 @@
 				{ id: "06E1000000000118", item: { count: 1, id: "minecraft:bone" }, count: 16L, type: "item" }
 			]
 			x: 0.0d
-			y: 4.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E100000000011C"]
@@ -148,9 +156,10 @@
 				{ id: "06E100000000011A", item: { count: 1, id: "minecraft:rotten_flesh" }, count: 16L, type: "item" }
 			]
 			x: 2.0d
-			y: 4.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "minecraft:netherrack" }
 			id: "06E100000000011F"
@@ -158,10 +167,11 @@
 			tasks: [
 				{ id: "06E100000000011B", icon: { id: "minecraft:netherrack" }, dimension: "minecraft:the_nether", type: "dimension" }
 			]
-			x: 0.0d
-			y: 11.5d
+			x: 6.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "minecraft:crying_obsidian" }
 			id: "06E1000000000136"
@@ -169,8 +179,8 @@
 			tasks: [
 				{ id: "06E10000000003D5", icon: { id: "minecraft:crying_obsidian" }, advancement: "minecraft:nether/obtain_crying_obsidian", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 19.5d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000011F"]
@@ -181,8 +191,8 @@
 				{ id: "06E10000000003D6", icon: { id: "minecraft:magma_block" }, advancement: "incendium:misc/root", criterion: "", type: "advancement" }
 				{ id: "06E10000000003D7", item: { count: 1, id: "minecraft:quartz" }, count: 16L, type: "item" }
 			]
-			x: 2.0d
-			y: 11.5d
+			x: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000011F"]
@@ -192,8 +202,8 @@
 			tasks: [
 				{ id: "06E10000000003D8", icon: { id: "minecraft:nether_bricks" }, advancement: "minecraft:nether/find_fortress", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 13.5d
+			x: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000011F"]
@@ -203,8 +213,8 @@
 			tasks: [
 				{ id: "06E10000000003D9", icon: { id: "minecraft:skeleton_skull" }, structure: "#shared_ages:nether_small", type: "structure" }
 			]
-			x: 2.0d
-			y: 15.5d
+			x: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000011F"]
@@ -214,10 +224,11 @@
 			tasks: [
 				{ id: "06E10000000003DA", icon: { id: "minecraft:saddle" }, advancement: "minecraft:nether/ride_strider", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 17.5d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "minecraft:brush" }
 			id: "06E100000000013B"
@@ -225,10 +236,11 @@
 			tasks: [
 				{ id: "06E10000000003DB", icon: { id: "minecraft:brush" }, advancement: "minecraft:adventure/salvage_sherd", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 19.5d
+			x: 6.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "minecraft:chest" }
 			id: "06E100000000013C"
@@ -236,10 +248,11 @@
 			tasks: [
 				{ id: "06E10000000003DC", icon: { id: "minecraft:chest" }, advancement: "lootr:10loot", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 19.5d
+			x: 6.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000130"]
 			icon: { id: "naturescompass:naturescompass" }
 			id: "06E100000000013D"
@@ -254,9 +267,10 @@
 				{ id: "06E10000000003E1", icon: { id: "minecraft:red_sand" }, biome: "#c:is_badlands", type: "biome" }
 			]
 			x: 6.0d
-			y: 19.5d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "minecraft:mossy_cobblestone" }
 			id: "06E100000000013E"
@@ -265,10 +279,11 @@
 			tasks: [
 				{ id: "06E10000000003E2", icon: { id: "minecraft:mossy_cobblestone" }, structure: "#betterdungeons:better_dungeons", type: "structure" }
 			]
-			x: 0.0d
-			y: 21.5d
+			x: 8.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "structurecompass:structure_compass" }
 			id: "06E100000000013F"
@@ -276,8 +291,8 @@
 			tasks: [
 				{ id: "06E10000000003E3", item: { count: 1, id: "structurecompass:structure_compass" }, type: "item" }
 			]
-			x: 0.0d
-			y: 25.0d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000013F"]
@@ -287,8 +302,8 @@
 			tasks: [
 				{ id: "06E10000000003E4", icon: { id: "minecraft:copper_block" }, advancement: "minecraft:adventure/minecraft_trials_edition", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 25.0d
+			x: 14.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000140"]
@@ -299,8 +314,8 @@
 			tasks: [
 				{ id: "06E10000000003E5", icon: { id: "minecraft:trial_key" }, advancement: "minecraft:adventure/under_lock_and_key", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 25.0d
+			x: 16.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000013F"]
@@ -310,10 +325,11 @@
 			tasks: [
 				{ id: "06E10000000003E6", icon: { id: "minecraft:painting" }, structure: "#shared_ages:idas_landmarks", type: "structure" }
 			]
-			x: 2.0d
-			y: 27.0d
+			x: 14.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "minecraft:oak_door" }
 			id: "06E1000000000143"
@@ -322,10 +338,11 @@
 				{ id: "06E10000000003E7", icon: { id: "minecraft:oak_door" }, structure: "#shared_ages:idas_calm", type: "structure" }
 				{ id: "06E10000000003E8", icon: { id: "minecraft:lantern" }, structure: "#shared_ages:wda_small", type: "structure" }
 			]
-			x: 0.0d
-			y: 33.0d
+			x: 16.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "minecraft:suspicious_gravel" }
 			id: "06E1000000000144"
@@ -333,10 +350,11 @@
 			tasks: [
 				{ id: "06E10000000003E9", icon: { id: "minecraft:suspicious_gravel" }, structure: "minecraft:trail_ruins", type: "structure" }
 			]
-			x: 2.0d
-			y: 33.0d
+			x: 12.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "minecraft:golden_sword" }
 			id: "06E1000000000145"
@@ -344,8 +362,8 @@
 			tasks: [
 				{ id: "06E10000000003EA", icon: { id: "minecraft:golden_sword" }, advancement: "apotheosis:progression/haven", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 27.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000145"]
@@ -355,10 +373,11 @@
 			tasks: [
 				{ id: "06E10000000003EB", item: { count: 1, id: "apotheosis:gem" }, type: "item" }
 			]
-			x: 2.0d
-			y: 29.0d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "apotheosis:mysterious_scrap_metal" }
 			id: "06E100000000015C"
@@ -366,10 +385,11 @@
 			tasks: [
 				{ id: "06E1000000000405", item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }, count: 4L, type: "item" }
 			]
-			x: 4.0d
-			y: 33.0d
+			x: 16.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126"]
 			icon: { id: "minecraft:red_mushroom_block" }
 			id: "06E1000000000147"
@@ -382,8 +402,8 @@
 				{ id: "06E10000000003EE", icon: { id: "minecraft:jack_o_lantern" }, biome: "#c:is_spooky", type: "biome" }
 				{ id: "06E10000000003EF", icon: { id: "minecraft:glow_berries" }, biome: "minecraft:lush_caves", type: "biome" }
 			]
-			x: 6.0d
-			y: 33.0d
+			x: 12.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000013F"]
@@ -394,10 +414,11 @@
 			tasks: [
 				{ id: "06E10000000003F0", icon: { id: "minecraft:iron_sword" }, structure: "#shared_ages:dungeon_easy", type: "structure" }
 			]
-			x: 2.0d
-			y: 31.0d
+			x: 14.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "create:copper_diving_helmet" }
 			id: "06E1000000000149"
@@ -406,8 +427,8 @@
 				{ id: "06E10000000003F1", item: { count: 1, id: "create:copper_diving_helmet" }, type: "item" }
 				{ id: "06E10000000003F2", item: { count: 1, id: "create:copper_backtank" }, type: "item" }
 			]
-			x: 0.0d
-			y: 36.5d
+			x: 20.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000149"]
@@ -417,8 +438,8 @@
 			tasks: [
 				{ id: "06E10000000003F3", item: { count: 1, id: "create_submarine:pressure_goggles" }, type: "item" }
 			]
-			x: 2.0d
-			y: 36.5d
+			x: 22.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000149"]
@@ -428,10 +449,11 @@
 			tasks: [
 				{ id: "06E10000000003F4", icon: { id: "minecraft:prismarine_bricks" }, structure: "#shared_ages:sunken", type: "structure" }
 			]
-			x: 2.0d
-			y: 38.5d
+			x: 22.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "minecraft:black_banner" }
 			id: "06E100000000014C"
@@ -439,8 +461,8 @@
 			tasks: [
 				{ id: "06E10000000003F5", icon: { id: "minecraft:black_banner" }, structure: "#shared_ages:pirate_ships", type: "structure" }
 			]
-			x: 0.0d
-			y: 44.5d
+			x: 20.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000149"]
@@ -450,10 +472,11 @@
 			tasks: [
 				{ id: "06E10000000003F6", icon: { id: "minecraft:prismarine" }, structure: "minecraft:monument", type: "structure" }
 			]
-			x: 2.0d
-			y: 40.5d
+			x: 22.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "minecraft:nautilus_shell" }
 			id: "06E100000000014E"
@@ -461,10 +484,11 @@
 			tasks: [
 				{ id: "06E10000000003F7", icon: { id: "minecraft:nautilus_shell" }, advancement: "dungeons_arise:find_typhon", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 44.5d
+			x: 24.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "minecraft:heart_of_the_sea" }
 			id: "06E100000000014F"
@@ -472,8 +496,8 @@
 			tasks: [
 				{ id: "06E10000000003F8", item: { count: 1, id: "minecraft:heart_of_the_sea" }, type: "item" }
 			]
-			x: 0.0d
-			y: 38.5d
+			x: 20.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000014F"]
@@ -485,10 +509,11 @@
 			tasks: [
 				{ id: "06E10000000003F9", item: { count: 1, id: "minecraft:conduit" }, type: "item" }
 			]
-			x: 2.0d
-			y: 42.5d
+			x: 22.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "minecraft:axolotl_bucket" }
 			id: "06E1000000000151"
@@ -496,8 +521,8 @@
 			tasks: [
 				{ id: "06E10000000003FA", icon: { id: "minecraft:axolotl_bucket" }, advancement: "minecraft:husbandry/axolotl_in_a_bucket", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 44.5d
+			x: 20.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000014B"]
@@ -507,8 +532,8 @@
 			tasks: [
 				{ id: "06E10000000003FB", item: { count: 1, id: "create_high_seas:music_disc_hidden_between_fluent_waters" }, type: "item" }
 			]
-			x: 4.0d
-			y: 38.5d
+			x: 24.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000014D"]
@@ -519,10 +544,11 @@
 			tasks: [
 				{ id: "06E10000000003FC", icon: { id: "minecraft:trident" }, advancement: "nova_structures:adventure/kill_guardian_boss", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 40.5d
+			x: 24.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:crossbow" }
 			id: "06E1000000000154"
@@ -537,10 +563,11 @@
 				{ id: "06E10000000004DB", icon: { id: "minecraft:brewing_stand" }, structure: "#shared_ages:witch_huts", type: "structure" }
 				{ id: "06E10000000004DC", icon: { id: "minecraft:red_sand" }, structure: "nova_structures:badlands_miner_outpost", type: "structure" }
 			]
-			x: 0.0d
-			y: 54.0d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:dark_oak_log" }
 			id: "06E1000000000155"
@@ -548,10 +575,11 @@
 			tasks: [
 				{ id: "06E10000000003FE", icon: { id: "minecraft:dark_oak_log" }, structure: "#shared_ages:mansions", type: "structure" }
 			]
-			x: 2.0d
-			y: 54.0d
+			x: 28.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:sculk" }
 			id: "06E1000000000156"
@@ -559,8 +587,8 @@
 			tasks: [
 				{ id: "06E10000000003FF", icon: { id: "minecraft:sculk" }, structure: "minecraft:ancient_city", type: "structure" }
 			]
-			x: 0.0d
-			y: 48.0d
+			x: 28.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000156"]
@@ -570,8 +598,8 @@
 			tasks: [
 				{ id: "06E1000000000400", icon: { id: "minecraft:sculk_sensor" }, advancement: "minecraft:adventure/avoid_vibration", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 48.0d
+			x: 30.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000156"]
@@ -581,10 +609,11 @@
 			tasks: [
 				{ id: "06E1000000000401", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 			]
-			x: 2.0d
-			y: 50.0d
+			x: 30.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:packed_ice" }
 			id: "06E1000000000159"
@@ -592,10 +621,11 @@
 			tasks: [
 				{ id: "06E1000000000402", icon: { id: "minecraft:packed_ice" }, structure: "#shared_ages:frozen_forts", type: "structure" }
 			]
-			x: 4.0d
-			y: 54.0d
+			x: 30.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:bookshelf" }
 			id: "06E100000000015A"
@@ -603,10 +633,11 @@
 			tasks: [
 				{ id: "06E1000000000403", icon: { id: "minecraft:bookshelf" }, advancement: "idas:archmages_tower", criterion: "", type: "advancement" }
 			]
-			x: 6.0d
-			y: 54.0d
+			x: 28.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:iron_chestplate" }
 			id: "06E100000000015B"
@@ -614,10 +645,11 @@
 			tasks: [
 				{ id: "06E1000000000404", icon: { id: "minecraft:iron_chestplate" }, advancement: "apotheosis:progression/frontier", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 50.0d
+			x: 28.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128"]
 			icon: { id: "minecraft:iron_axe" }
 			id: "06E100000000015D"
@@ -626,8 +658,8 @@
 			tasks: [
 				{ id: "06E1000000000406", icon: { id: "minecraft:iron_axe" }, structure: "#shared_ages:dungeon_medium", type: "structure" }
 			]
-			x: 0.0d
-			y: 56.0d
+			x: 30.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000015B"]
@@ -638,10 +670,11 @@
 			tasks: [
 				{ id: "06E1000000000407", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/frontier", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 52.0d
+			x: 30.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:gilded_blackstone" }
 			id: "06E100000000015F"
@@ -649,10 +682,11 @@
 			tasks: [
 				{ id: "06E1000000000408", icon: { id: "minecraft:gilded_blackstone" }, advancement: "minecraft:nether/find_bastion", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 59.5d
+			x: 34.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:golden_helmet" }
 			id: "06E1000000000160"
@@ -663,10 +697,11 @@
 				{ id: "06E10000000004DE", icon: { id: "minecraft:crimson_planks" }, structure: "nova_structures:hamlet", type: "structure" }
 				{ id: "06E10000000004DF", icon: { id: "minecraft:gilded_blackstone" }, structure: "nova_structures:piglin_donjon", type: "structure" }
 			]
-			x: 0.0d
-			y: 65.5d
+			x: 34.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:red_nether_bricks" }
 			id: "06E1000000000161"
@@ -674,10 +709,11 @@
 			tasks: [
 				{ id: "06E100000000040A", icon: { id: "minecraft:red_nether_bricks" }, structure: "#shared_ages:nether_strongholds", type: "structure" }
 			]
-			x: 2.0d
-			y: 65.5d
+			x: 34.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:ancient_debris" }
 			id: "06E1000000000162"
@@ -685,10 +721,11 @@
 			tasks: [
 				{ id: "06E100000000040B", icon: { id: "minecraft:ancient_debris" }, advancement: "minecraft:nether/obtain_ancient_debris", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 65.5d
+			x: 36.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:soul_lantern" }
 			id: "06E1000000000163"
@@ -705,10 +742,11 @@
 				{ id: "06E10000000004E5", icon: { id: "minecraft:weeping_vines" }, biome: "incendium:weeping_valley", type: "biome" }
 				{ id: "06E10000000004E6", icon: { id: "minecraft:blackstone" }, biome: "incendium:volcanic_deltas", type: "biome" }
 			]
-			x: 6.0d
-			y: 65.5d
+			x: 34.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:magma_block" }
 			id: "06E1000000000164"
@@ -716,10 +754,11 @@
 			tasks: [
 				{ id: "06E100000000040D", icon: { id: "minecraft:magma_block" }, structure: "#shared_ages:incendium_sites", type: "structure" }
 			]
-			x: 0.0d
-			y: 61.5d
+			x: 34.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:obsidian" }
 			id: "06E1000000000165"
@@ -727,8 +766,8 @@
 			tasks: [
 				{ id: "06E100000000040E", icon: { id: "minecraft:obsidian" }, advancement: "minecraft:nether/fast_travel", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 67.5d
+			x: 36.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000015F"]
@@ -738,8 +777,8 @@
 			tasks: [
 				{ id: "06E100000000040F", item: { count: 1, id: "minecraft:music_disc_pigstep" }, type: "item" }
 			]
-			x: 2.0d
-			y: 59.5d
+			x: 36.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000015F"]
@@ -750,8 +789,8 @@
 			tasks: [
 				{ id: "06E1000000000410", icon: { id: "minecraft:gold_block" }, advancement: "minecraft:nether/loot_bastion", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 61.5d
+			x: 36.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000164"]
@@ -762,10 +801,11 @@
 			tasks: [
 				{ id: "06E1000000000411", icon: { id: "minecraft:blackstone" }, advancement: "incendium:ash_barrens/enter_castle", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 63.5d
+			x: 36.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129"]
 			icon: { id: "minecraft:nether_star" }
 			id: "06E1000000000169"
@@ -776,10 +816,11 @@
 			tasks: [
 				{ id: "06E1000000000412", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 			]
-			x: 2.0d
-			y: 67.5d
+			x: 34.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:ender_eye" }
 			id: "06E100000000016A"
@@ -787,8 +828,8 @@
 			tasks: [
 				{ id: "06E1000000000413", icon: { id: "minecraft:ender_eye" }, advancement: "minecraft:story/follow_ender_eye", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 71.0d
+			x: 40.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000016A"]
@@ -798,10 +839,11 @@
 			tasks: [
 				{ id: "06E1000000000414", item: { count: 1, id: "minecraft:ender_eye" }, count: 12L, type: "item" }
 			]
-			x: 2.0d
-			y: 71.0d
+			x: 42.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:phantom_membrane" }
 			id: "06E100000000016C"
@@ -811,10 +853,11 @@
 			tasks: [
 				{ id: "06E1000000000415", icon: { id: "minecraft:phantom_membrane" }, structure: "#shared_ages:sky_ships", type: "structure" }
 			]
-			x: 0.0d
-			y: 75.0d
+			x: 40.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:scaffolding" }
 			id: "06E100000000016D"
@@ -822,10 +865,11 @@
 			tasks: [
 				{ id: "06E1000000000416", icon: { id: "minecraft:scaffolding" }, structure: "#shared_ages:high_towers", type: "structure" }
 			]
-			x: 2.0d
-			y: 75.0d
+			x: 42.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:stone_bricks" }
 			id: "06E100000000016E"
@@ -833,10 +877,11 @@
 			tasks: [
 				{ id: "06E1000000000417", icon: { id: "minecraft:stone_bricks" }, advancement: "dungeons_arise:find_keep_kayra", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 75.0d
+			x: 40.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:smooth_sandstone" }
 			id: "06E100000000016F"
@@ -844,10 +889,11 @@
 			tasks: [
 				{ id: "06E1000000000418", icon: { id: "minecraft:smooth_sandstone" }, advancement: "dungeons_arise:find_shiraz_palace", criterion: "", type: "advancement" }
 			]
-			x: 6.0d
-			y: 75.0d
+			x: 42.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:cherry_log" }
 			id: "06E1000000000170"
@@ -855,10 +901,11 @@
 			tasks: [
 				{ id: "06E1000000000419", icon: { id: "minecraft:cherry_log" }, advancement: "dungeons_arise:find_kisegi_sanctuary", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 77.0d
+			x: 40.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "enderstorage:ender_pouch" }
 			id: "06E1000000000171"
@@ -866,10 +913,11 @@
 			tasks: [
 				{ id: "06E100000000041A", item: { count: 1, id: "enderstorage:ender_pouch" }, type: "item" }
 			]
-			x: 2.0d
-			y: 77.0d
+			x: 42.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:totem_of_undying" }
 			id: "06E1000000000172"
@@ -877,10 +925,11 @@
 			tasks: [
 				{ id: "06E100000000041B", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }
 			]
-			x: 4.0d
-			y: 77.0d
+			x: 40.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "minecraft:diamond_sword" }
 			id: "06E1000000000173"
@@ -889,8 +938,8 @@
 			tasks: [
 				{ id: "06E100000000041C", icon: { id: "minecraft:diamond_sword" }, advancement: "apotheosis:progression/ascent", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 73.0d
+			x: 40.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E1000000000173"]
@@ -905,10 +954,11 @@
 				{ id: "06E10000000004E7", icon: { id: "minecraft:spider_eye" }, advancement: "nova_structures:adventure/kill_cave_spider_boss", criterion: "", type: "advancement" }
 				{ id: "06E10000000004E8", icon: { id: "minecraft:trident" }, advancement: "nova_structures:adventure/kill_guardian_boss", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 73.0d
+			x: 42.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false }
 			dependencies: ["06E100000000012B"]
 			icon: { id: "minecraft:end_portal_frame" }
 			id: "06E1000000000175"
@@ -916,8 +966,8 @@
 			tasks: [
 				{ id: "06E100000000041E", icon: { id: "minecraft:end_stone" }, dimension: "minecraft:the_end", type: "dimension" }
 			]
-			x: 0.0d
-			y: 80.5d
+			x: 46.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -927,8 +977,8 @@
 			tasks: [
 				{ id: "06E100000000041F", item: { count: 1, id: "minecraft:end_stone" }, count: 16L, type: "item" }
 			]
-			x: 2.0d
-			y: 80.5d
+			x: 48.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -938,8 +988,8 @@
 			tasks: [
 				{ id: "06E1000000000420", icon: { id: "minecraft:spyglass" }, advancement: "minecraft:adventure/spyglass_at_dragon", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 82.5d
+			x: 48.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -952,8 +1002,8 @@
 			tasks: [
 				{ id: "06E1000000000421", icon: { id: "minecraft:dragon_head" }, advancement: "minecraft:end/kill_dragon", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 84.5d
+			x: 48.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -964,8 +1014,8 @@
 			tasks: [
 				{ id: "06E1000000000422", icon: { id: "minecraft:ender_pearl" }, advancement: "minecraft:end/enter_end_gateway", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 86.5d
+			x: 48.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -983,8 +1033,8 @@
 				{ id: "06E10000000004ED", icon: { id: "minecraft:iron_ingot" }, biome: "enderscape:magnia_crags", type: "biome" }
 				{ id: "06E10000000004EE", icon: { id: "minecraft:chorus_fruit" }, biome: "enderscape:veiled_woodlands", type: "biome" }
 			]
-			x: 2.0d
-			y: 88.5d
+			x: 48.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -994,8 +1044,8 @@
 			tasks: [
 				{ id: "06E1000000000424", icon: { id: "enderscape:drift_jelly_bottle" }, advancement: "enderscape:bottle_drift_jelly", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 90.5d
+			x: 48.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -1005,8 +1055,8 @@
 			tasks: [
 				{ id: "06E1000000000425", icon: { id: "enderscape:rustle_bucket" }, advancement: "enderscape:rustle_bucket", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 92.5d
+			x: 50.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -1016,8 +1066,8 @@
 			tasks: [
 				{ id: "06E1000000000426", icon: { id: "enderscape:nebulite" }, advancement: "enderscape:craft_nebulite", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 94.5d
+			x: 50.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000175"]
@@ -1027,10 +1077,11 @@
 			tasks: [
 				{ id: "06E1000000000427", icon: { id: "enderscape:music_disc_decay" }, structure: "enderscape:mirestone_ruins", type: "structure" }
 			]
-			x: 2.0d
-			y: 96.5d
+			x: 50.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false }
 			dependencies: ["06E100000000012C"]
 			icon: { id: "minecraft:purpur_block" }
 			id: "06E100000000017F"
@@ -1038,10 +1089,11 @@
 			tasks: [
 				{ id: "06E1000000000428", icon: { id: "minecraft:purpur_block" }, advancement: "minecraft:end/find_end_city", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 100.0d
+			x: 54.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false }
 			dependencies: ["06E100000000012C"]
 			icon: { id: "minecraft:end_stone_bricks" }
 			id: "06E1000000000180"
@@ -1049,10 +1101,11 @@
 			tasks: [
 				{ id: "06E1000000000429", icon: { id: "minecraft:end_stone_bricks" }, advancement: "nova_structures:end/find_end_castle", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 106.0d
+			x: 54.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false }
 			dependencies: ["06E100000000012C"]
 			icon: { id: "minecraft:end_rod" }
 			id: "06E1000000000181"
@@ -1060,10 +1113,11 @@
 			tasks: [
 				{ id: "06E100000000042A", icon: { id: "minecraft:end_rod" }, advancement: "nova_structures:end/find_end_lighthouse", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 106.0d
+			x: 56.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false }
 			dependencies: ["06E100000000012C"]
 			icon: { id: "enderitemod:enderite_scrap" }
 			id: "06E1000000000182"
@@ -1071,8 +1125,8 @@
 			tasks: [
 				{ id: "06E100000000042B", icon: { id: "enderitemod:enderite_scrap" }, advancement: "enderitemod:enderite_scrap", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 102.0d
+			x: 54.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000182"]
@@ -1084,8 +1138,8 @@
 			tasks: [
 				{ id: "06E100000000042C", icon: { id: "enderitemod:enderite_ingot" }, advancement: "enderitemod:obtain_enderite_ingot", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 102.0d
+			x: 56.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000017F"]
@@ -1096,8 +1150,8 @@
 			tasks: [
 				{ id: "06E100000000042D", icon: { id: "minecraft:elytra" }, advancement: "minecraft:end/elytra", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 100.0d
+			x: 56.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000017F"]
@@ -1108,10 +1162,11 @@
 			tasks: [
 				{ id: "06E100000000042E", icon: { id: "enderscape:end_city_key" }, advancement: "enderscape:unlock_end_vault", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 104.0d
+			x: 56.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "biomesoplenty:music_disc_wanderer" }
 			id: "06E1000000000186"
@@ -1130,10 +1185,11 @@
 				{ id: "06E10000000004F6", icon: { id: "minecraft:pink_petals" }, biome: "biomesoplenty:snowblossom_grove", type: "biome" }
 				{ id: "06E10000000004F7", icon: { id: "minecraft:birch_sapling" }, biome: "biomesoplenty:aspen_glade", type: "biome" }
 			]
-			x: 0.0d
-			y: 109.5d
+			x: 60.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:jukebox" }
 			id: "06E1000000000187"
@@ -1144,10 +1200,11 @@
 				{ id: "06E1000000000432", item: { count: 1, id: "minecraft:music_disc_pigstep" }, type: "item" }
 				{ id: "06E1000000000433", item: { count: 1, id: "enderscape:music_disc_decay" }, type: "item" }
 			]
-			x: 2.0d
-			y: 109.5d
+			x: 60.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:dragon_egg" }
 			id: "06E1000000000188"
@@ -1156,10 +1213,11 @@
 			tasks: [
 				{ id: "06E1000000000434", icon: { id: "minecraft:dragon_egg" }, advancement: "minecraft:end/dragon_egg", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 109.5d
+			x: 60.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:chest_minecart" }
 			id: "06E1000000000189"
@@ -1167,10 +1225,11 @@
 			tasks: [
 				{ id: "06E1000000000435", icon: { id: "minecraft:chest" }, advancement: "lootr:100loot", criterion: "", type: "advancement" }
 			]
-			x: 6.0d
-			y: 109.5d
+			x: 60.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "gateways:gate_pearl" }
 			id: "06E100000000018A"
@@ -1181,10 +1240,11 @@
 			tasks: [
 				{ id: "06E1000000000436", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/pinnacle", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 111.5d
+			x: 60.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:item_frame" }
 			id: "06E100000000018B"
@@ -1193,8 +1253,8 @@
 			tasks: [
 				{ id: "06E1000000000437", type: "checkmark" }
 			]
-			x: 2.0d
-			y: 111.5d
+			x: 60.0d
+			y: 10.0d
 		}
 	]
 }

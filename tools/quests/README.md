@@ -23,6 +23,7 @@ The build stops with a list of `ERROR:` lines when the spec has a mistake, and w
 | `ids.json` | only add, never change | Quest book id of every key. The build adds new keys itself |
 | `colony.json` | only when the colony mods update | MineColonies building names and research ids, with English names, for colony tasks |
 | `out/plan.json` | no | Everything in one file, for review and for the web view |
+| `out/preview.html` | no | Picture of every chapter, made by `preview.py`. Not in git |
 
 The build writes these files. **Never edit them by hand or in the in-game editor:** the next build
 overwrites them.
@@ -361,15 +362,30 @@ ids and tags in `docs/registry/structures.tsv`.
 ## Layout
 
 The build places quests itself:
-- Each path chapter is a ladder of Age bands, Age 1 at the top. Each band starts with a link to
-  its Age quest on the left.
-- In a band, a quest stands one column right of the quest it depends on. Chains stay on one row.
-  Quests without a chain in their band share rows below.
+- Each path chapter reads from left to right: one block of columns per Age, with a link to the
+  Age quest above the block. A chapter has 6 rows.
+- In a block, a quest stands right of the quests it depends on. The build then moves quests
+  between rows until the lines are short, do not cross and do not run behind another quest.
+- Lines that are drawn: a dependency between two quests of the same chapter, at most one Age apart.
+  Hidden: the line to the Age quest (the block shows the Age), a line that another dependency
+  already implies (A -> B -> C hides A -> C), and a line that would span two or more Ages. A hidden
+  line still shows while the mouse is on the quest, and the quest still lists what it needs.
 - Big quests are gears, 1.5 times the size.
 
-To place a quest yourself, give it `x` and `y` (grid units; a column is 2.0, the first band starts at
-y = 0). Fixed quests win: automatic quests move out of their way. Two fixed quests that overlap
-are an error.
+Look at the result without the game:
+
+```
+python -I tools/quests/preview.py            writes tools/quests/out/preview.html
+```
+
+It draws every chapter as the game does and prints, per chapter, how many lines run behind a
+quest and how many cross. Both numbers should stay near 0. If a chapter gets worse after you add
+quests, check their `deps` first: a quest that depends on something three columns away pulls a
+long line through the block.
+
+To place a quest yourself, give it `x` and `y` (grid units: a column is 2.0 wide, a row 2.0 high,
+the first row is y = 0, the first Age block starts at x = 0). Fixed quests win: automatic quests
+move out of their way. Two fixed quests that overlap are an error.
 
 To try a layout in the game: move the quest in the editor, read its X and Y in the editor, write
 them into the spec as `x` and `y`, and build again. Do not keep the game's files.

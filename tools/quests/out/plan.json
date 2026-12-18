@@ -2784,6 +2784,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -2794,7 +2797,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -2818,6 +2821,7 @@
         "06E100000000010C"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -2834,7 +2838,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -2858,6 +2862,7 @@
         "06E100000000010D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -2873,7 +2878,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -2897,6 +2902,7 @@
         "06E100000000010D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -2937,6 +2943,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -2947,8 +2956,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 4.0,
+      "x": 8.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -2972,6 +2981,7 @@
         "06E100000000010E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -2990,7 +3000,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3014,6 +3024,7 @@
         "06E1000000000225"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3054,6 +3065,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3072,7 +3086,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3096,6 +3110,7 @@
         "06E1000000000229"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3107,7 +3122,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3129,6 +3144,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -3142,8 +3160,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 4.0,
+      "x": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3167,6 +3185,7 @@
         "06E1000000000227"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -3181,7 +3200,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3203,6 +3222,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3218,8 +3240,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 7.5,
+      "x": 12.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3243,6 +3265,7 @@
         "06E100000000022D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3267,8 +3290,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 7.5,
+      "x": 14.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3294,6 +3317,7 @@
         "06E100000000022F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -3302,8 +3326,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 7.5,
+      "x": 16.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3325,6 +3349,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3341,8 +3368,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 9.5,
+      "x": 12.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3368,6 +3395,7 @@
         "06E100000000022F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3378,8 +3406,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 9.5,
+      "x": 16.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3403,6 +3431,7 @@
         "06E100000000010F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3413,8 +3442,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 7.5,
+      "x": 18.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3436,6 +3465,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3446,8 +3478,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 13.5,
+      "x": 12.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -3471,6 +3503,7 @@
         "06E100000000022E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3481,8 +3514,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 11.5,
+      "x": 16.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3508,6 +3541,7 @@
         "06E100000000010F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3518,8 +3552,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 11.5,
+      "x": 18.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3543,6 +3577,7 @@
         "06E100000000010F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3553,8 +3588,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 9.5,
+      "x": 18.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3576,6 +3611,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -3590,8 +3628,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 13.5,
+      "x": 12.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3613,6 +3651,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3623,8 +3664,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 17.0,
+      "x": 22.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3646,6 +3687,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3656,8 +3700,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 19.0,
+      "x": 22.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3681,6 +3725,7 @@
         "06E1000000000238"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3698,8 +3743,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 19.0,
+      "x": 24.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3725,6 +3770,7 @@
         "06E1000000000239"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3735,8 +3781,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 17.0,
+      "x": 26.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3760,6 +3806,7 @@
         "06E100000000023A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3770,8 +3817,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 17.0,
+      "x": 28.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3795,6 +3842,7 @@
         "06E100000000023B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "checkmark",
@@ -3803,8 +3851,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 17.0,
+      "x": 30.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3828,6 +3876,7 @@
         "06E100000000023A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3843,8 +3892,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 19.0,
+      "x": 28.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3868,6 +3917,7 @@
         "06E100000000023A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3885,8 +3935,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 21.0,
+      "x": 28.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3910,6 +3960,7 @@
         "06E100000000023B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -3918,8 +3969,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 19.0,
+      "x": 30.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3943,6 +3994,7 @@
         "06E1000000000237"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3953,8 +4005,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 17.0,
+      "x": 24.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3976,6 +4028,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -3991,8 +4046,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 25.0,
+      "x": 26.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4016,6 +4071,7 @@
         "06E100000000023A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4026,8 +4082,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 23.0,
+      "x": 28.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -4049,6 +4105,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4066,8 +4125,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 28.5,
+      "x": 34.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4091,6 +4150,7 @@
         "06E1000000000242"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4109,8 +4169,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 28.5,
+      "x": 36.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4134,6 +4194,7 @@
         "06E1000000000243"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4144,8 +4205,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 28.5,
+      "x": 38.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4169,6 +4230,7 @@
         "06E1000000000243"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4179,8 +4241,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 30.5,
+      "x": 38.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -4202,6 +4264,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4212,8 +4277,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 34.5,
+      "x": 40.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4235,6 +4300,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -4248,8 +4316,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 30.5,
+      "x": 34.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4273,6 +4341,7 @@
         "06E1000000000247"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4286,8 +4355,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 30.5,
+      "x": 36.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4311,6 +4380,7 @@
         "06E1000000000248"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4325,8 +4395,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 32.5,
+      "x": 38.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4350,6 +4420,7 @@
         "06E1000000000249"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4368,8 +4439,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 32.5,
+      "x": 40.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4391,6 +4462,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4401,8 +4475,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 34.5,
+      "x": 34.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -4424,6 +4498,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -4432,8 +4509,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 34.5,
+      "x": 36.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -4455,6 +4532,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -4463,8 +4543,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 38.0,
+      "x": 44.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4488,6 +4568,7 @@
         "06E100000000024D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4496,8 +4577,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 38.0,
+      "x": 46.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4521,6 +4602,7 @@
         "06E100000000024E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4534,8 +4616,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 38.0,
+      "x": 48.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4559,6 +4641,7 @@
         "06E100000000024F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4567,8 +4650,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 38.0,
+      "x": 50.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4592,6 +4675,7 @@
         "06E100000000024F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4600,8 +4684,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 40.0,
+      "x": 50.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4623,6 +4707,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4633,8 +4720,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 40.0,
+      "x": 44.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4658,6 +4745,7 @@
         "06E1000000000252"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4668,8 +4756,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 40.0,
+      "x": 46.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4693,6 +4781,7 @@
         "06E1000000000253"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4703,8 +4792,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 40.0,
+      "x": 48.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4728,6 +4817,7 @@
         "06E1000000000253"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4738,8 +4828,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 42.0,
+      "x": 48.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -4761,6 +4851,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4778,8 +4871,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 42.0,
+      "x": 44.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -4803,6 +4896,7 @@
         "06E1000000000256"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4813,8 +4907,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 42.0,
+      "x": 46.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -4836,6 +4930,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -4846,8 +4943,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 49.5,
+      "x": 54.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4869,6 +4966,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -4877,8 +4977,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 49.5,
+      "x": 58.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -4900,6 +5000,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -4909,8 +5012,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 45.5,
+      "x": 54.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4934,6 +5037,7 @@
         "06E100000000025A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -4942,8 +5046,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 45.5,
+      "x": 56.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4967,6 +5071,7 @@
         "06E100000000025B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -4983,8 +5088,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 45.5,
+      "x": 58.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5008,6 +5113,7 @@
         "06E100000000025A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5016,8 +5122,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 47.5,
+      "x": 56.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5039,6 +5145,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -5049,8 +5158,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 49.5,
+      "x": 54.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5072,6 +5181,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5080,8 +5192,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 49.5,
+      "x": 56.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5103,6 +5215,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5111,8 +5226,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 51.5,
+      "x": 58.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5134,6 +5249,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5147,8 +5265,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 51.5,
+      "x": 54.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -5170,6 +5288,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5178,8 +5299,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 55.0,
+      "x": 62.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5203,6 +5324,7 @@
         "06E1000000000263"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5211,8 +5333,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 55.0,
+      "x": 64.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5234,6 +5356,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5242,8 +5367,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 57.0,
+      "x": 62.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5267,6 +5392,7 @@
         "06E1000000000265"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5280,8 +5406,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 57.0,
+      "x": 64.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5303,6 +5429,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5311,8 +5440,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 59.0,
+      "x": 62.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5336,6 +5465,7 @@
         "06E1000000000267"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5351,8 +5481,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 59.0,
+      "x": 64.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5374,6 +5504,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5382,8 +5515,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 61.0,
+      "x": 62.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -5407,6 +5540,7 @@
         "06E1000000000269"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5415,8 +5549,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 61.0,
+      "x": 64.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -5438,6 +5572,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5446,8 +5583,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 63.0,
+      "x": 62.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -5469,6 +5606,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5482,8 +5622,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 63.0,
+      "x": 64.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -5505,6 +5645,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5513,8 +5656,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 63.0,
+      "x": 62.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -5536,6 +5679,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5545,8 +5691,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 66.5,
+      "x": 68.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5570,6 +5716,7 @@
         "06E100000000026E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -5580,8 +5727,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 66.5,
+      "x": 70.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5605,6 +5752,7 @@
         "06E100000000026F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -5615,8 +5763,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 66.5,
+      "x": 72.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5640,6 +5788,7 @@
         "06E100000000026F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5648,8 +5797,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 68.5,
+      "x": 72.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5673,6 +5822,7 @@
         "06E100000000026F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5682,8 +5832,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 70.5,
+      "x": 72.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5705,6 +5855,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5714,8 +5867,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 74.5,
+      "x": 68.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5737,6 +5890,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5745,8 +5901,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 74.5,
+      "x": 70.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5770,6 +5926,7 @@
         "06E100000000026F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -5780,8 +5937,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 72.5,
+      "x": 72.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -5803,6 +5960,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5811,8 +5971,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 74.5,
+      "x": 68.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5834,6 +5994,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5848,8 +6011,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 74.5,
+      "x": 70.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5871,6 +6034,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -5879,8 +6045,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 78.0,
+      "x": 76.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5904,6 +6070,7 @@
         "06E1000000000278"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5912,8 +6079,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 78.0,
+      "x": 78.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5937,6 +6104,7 @@
         "06E1000000000278"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5945,8 +6113,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 80.0,
+      "x": 78.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5970,6 +6138,7 @@
         "06E1000000000279"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -5983,8 +6152,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 78.0,
+      "x": 80.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6006,6 +6175,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6019,8 +6191,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 82.0,
+      "x": 76.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6042,6 +6214,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6050,8 +6225,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 85.5,
+      "x": 84.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6073,6 +6248,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6081,8 +6259,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 85.5,
+      "x": 86.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6104,6 +6282,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6112,8 +6293,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 85.5,
+      "x": 84.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6135,6 +6316,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -6145,8 +6329,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 85.5,
+      "x": 86.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6168,6 +6352,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -6178,8 +6365,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 87.5,
+      "x": 84.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6201,6 +6388,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -6218,8 +6408,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 87.5,
+      "x": 86.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6241,6 +6431,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6249,8 +6442,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 87.5,
+      "x": 84.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -6272,6 +6465,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6281,7 +6477,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 0.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6303,6 +6499,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6313,7 +6512,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6335,6 +6534,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6354,7 +6556,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6376,6 +6578,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6386,7 +6591,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6410,6 +6615,7 @@
         "06E10000000001D9"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -6419,7 +6625,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 0.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6443,6 +6649,7 @@
         "06E1000000000115"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -6454,7 +6661,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 0.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6478,6 +6685,7 @@
         "06E1000000000116"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -6499,7 +6707,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6523,6 +6731,7 @@
         "06E10000000001DC"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -6544,7 +6753,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 0.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6568,6 +6777,7 @@
         "06E10000000001DD"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -6587,7 +6797,7 @@
       ],
       "rewards": [],
       "x": 10.0,
-      "y": 0.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -6609,6 +6819,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6617,8 +6830,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 11.5,
+      "x": 14.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6643,6 +6856,9 @@
         "06E10000000001DC"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -6663,8 +6879,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 5.5,
+      "x": 14.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6688,6 +6904,7 @@
         "06E10000000001DF"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -6724,8 +6941,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 5.5,
+      "x": 16.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6750,6 +6967,9 @@
         "06E10000000001DC"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -6787,8 +7007,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 11.5,
+      "x": 14.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6812,6 +7032,7 @@
         "06E10000000001DF"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -6832,8 +7053,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 7.5,
+      "x": 16.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6855,6 +7076,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6863,8 +7087,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 7.5,
+      "x": 14.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6888,6 +7112,7 @@
         "06E10000000001E3"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -6902,8 +7127,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 9.5,
+      "x": 16.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6928,6 +7153,9 @@
         "06E10000000001DC"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -6948,8 +7176,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 11.5,
+      "x": 14.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -6974,6 +7202,9 @@
         "06E10000000001DE"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -6992,8 +7223,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 11.5,
+      "x": 14.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -7018,6 +7249,9 @@
         "06E10000000001DF"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7038,8 +7272,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 15.0,
+      "x": 20.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -7063,6 +7297,7 @@
         "06E10000000001E7"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -7083,8 +7318,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 15.0,
+      "x": 22.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -7108,6 +7343,7 @@
         "06E10000000001E7"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -7134,8 +7370,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 17.0,
+      "x": 22.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -7160,6 +7396,9 @@
         "06E10000000001E0"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7196,8 +7435,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 19.0,
+      "x": 20.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -7222,6 +7461,10 @@
         "06E10000000001DA"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126",
+        "06E10000000001DA"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -7232,8 +7475,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 19.0,
+      "x": 20.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -7258,6 +7501,9 @@
         "06E10000000001E1"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7278,8 +7524,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 19.0,
+      "x": 20.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -7304,6 +7550,9 @@
         "06E10000000001E5"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7324,8 +7573,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 19.0,
+      "x": 20.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -7347,6 +7596,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -7355,8 +7607,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 21.0,
+      "x": 22.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -7381,6 +7633,9 @@
         "06E10000000001E6"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7399,8 +7654,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 21.0,
+      "x": 20.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -7425,6 +7680,9 @@
         "06E10000000001E7"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7445,8 +7703,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 24.5,
+      "x": 26.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -7470,6 +7728,7 @@
         "06E10000000001F0"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -7496,8 +7755,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 24.5,
+      "x": 28.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -7522,6 +7781,10 @@
         "06E10000000001E0"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E10000000001E0"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7557,8 +7820,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 26.5,
+      "x": 28.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -7583,6 +7846,9 @@
         "06E10000000001ED"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7603,8 +7869,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 26.5,
+      "x": 26.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -7626,6 +7892,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "observation",
@@ -7643,8 +7912,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 26.5,
+      "x": 28.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -7666,6 +7935,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -7686,8 +7958,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 26.5,
+      "x": 28.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -7712,6 +7984,9 @@
         "06E10000000001E7"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7738,8 +8013,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 28.5,
+      "x": 26.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -7766,6 +8041,10 @@
         "06E10000000001F0"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001E8"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7786,8 +8065,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 32.0,
+      "x": 32.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -7813,6 +8092,7 @@
         "06E10000000001F2"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -7848,8 +8128,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 32.0,
+      "x": 34.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -7874,6 +8154,10 @@
         "06E10000000001E1"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001E1"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7910,8 +8194,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 34.0,
+      "x": 34.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -7936,6 +8220,10 @@
         "06E10000000001EC"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001EC"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -7972,8 +8260,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 34.0,
+      "x": 32.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -7998,6 +8286,9 @@
         "06E10000000001F5"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8018,8 +8309,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 34.0,
+      "x": 32.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -8044,6 +8335,10 @@
         "06E10000000001E9"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001E9"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8070,8 +8365,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 34.0,
+      "x": 34.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8096,6 +8391,10 @@
         "06E10000000001EE"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001EE"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -8104,8 +8403,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 36.0,
+      "x": 32.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -8130,6 +8429,10 @@
         "06E10000000001E4"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001E4"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -8138,8 +8441,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 36.0,
+      "x": 34.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -8164,6 +8467,10 @@
         "06E10000000001EF"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001EF"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8182,8 +8489,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 36.0,
+      "x": 32.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8208,6 +8515,10 @@
         "06E10000000001F0"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E10000000001F0"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8228,8 +8539,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 39.5,
+      "x": 38.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -8255,6 +8566,7 @@
         "06E10000000001F9"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -8275,8 +8587,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 39.5,
+      "x": 40.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -8300,6 +8612,7 @@
         "06E1000000000202"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -8320,8 +8633,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 41.5,
+      "x": 40.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -8346,6 +8659,9 @@
         "06E10000000001FE"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8372,8 +8688,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 45.5,
+      "x": 38.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8398,6 +8714,10 @@
         "06E10000000001EB"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E10000000001EB"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -8447,8 +8767,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 45.5,
+      "x": 38.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -8473,6 +8793,10 @@
         "06E10000000001E0"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E10000000001E0"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8509,8 +8833,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 45.5,
+      "x": 40.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -8535,6 +8859,10 @@
         "06E10000000001E3"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E10000000001E3"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8555,8 +8883,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 45.5,
+      "x": 38.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -8578,6 +8906,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -8597,8 +8928,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 47.5,
+      "x": 40.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8623,6 +8954,9 @@
         "06E10000000001FF"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -8631,8 +8965,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 47.5,
+      "x": 40.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -8657,6 +8991,10 @@
         "06E10000000001EA"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E10000000001EA"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8692,8 +9030,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 41.5,
+      "x": 38.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -8717,6 +9055,7 @@
         "06E10000000001F3"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "colony",
@@ -8737,8 +9076,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 43.5,
+      "x": 40.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -8765,6 +9104,10 @@
         "06E1000000000203"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001FA"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8784,8 +9127,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 53.0,
+      "x": 44.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -8810,6 +9153,9 @@
         "06E1000000000204"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8846,8 +9192,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 53.0,
+      "x": 44.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -8874,6 +9220,10 @@
         "06E1000000000204"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001EA"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8893,8 +9243,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 53.0,
+      "x": 44.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8919,6 +9269,10 @@
         "06E10000000001FC"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001FC"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -8955,8 +9309,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 53.0,
+      "x": 44.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -8981,6 +9335,10 @@
         "06E10000000001FD"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001FD"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9001,8 +9359,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 55.0,
+      "x": 46.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9027,6 +9385,10 @@
         "06E1000000000200"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000200"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9035,8 +9397,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 51.0,
+      "x": 44.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -9060,6 +9422,7 @@
         "06E1000000000210"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -9068,8 +9431,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 51.0,
+      "x": 46.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -9094,6 +9457,10 @@
         "06E1000000000201"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000201"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9112,8 +9479,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 55.0,
+      "x": 46.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -9140,6 +9507,11 @@
         "06E10000000001EA"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E10000000001E9",
+        "06E10000000001EA"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9191,8 +9563,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 60.5,
+      "x": 52.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -9214,6 +9586,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9229,8 +9604,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 58.5,
+      "x": 50.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -9252,6 +9627,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9261,8 +9639,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 60.5,
+      "x": 52.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9286,6 +9664,7 @@
         "06E1000000000214"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -9295,8 +9674,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 58.5,
+      "x": 52.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -9321,6 +9700,10 @@
         "06E10000000001E1"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E10000000001E1"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9341,8 +9724,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 60.5,
+      "x": 50.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9367,6 +9750,10 @@
         "06E10000000001FF"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E10000000001FF"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9375,8 +9762,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 60.5,
+      "x": 50.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -9398,6 +9785,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9418,8 +9808,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 62.5,
+      "x": 52.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -9444,6 +9834,9 @@
         "06E1000000000213"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9453,8 +9846,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 68.0,
+      "x": 56.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -9479,6 +9872,10 @@
         "06E10000000001F3"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E10000000001F3"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9493,8 +9890,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 68.0,
+      "x": 58.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9519,6 +9916,10 @@
         "06E1000000000200"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E1000000000200"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9527,8 +9928,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 66.0,
+      "x": 56.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -9554,6 +9955,9 @@
         "06E100000000021C"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [
+        "06E1000000000211"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9562,8 +9966,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 66.0,
+      "x": 58.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -9588,6 +9992,10 @@
         "06E1000000000207"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E1000000000207"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9608,8 +10016,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 68.0,
+      "x": 56.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9634,6 +10042,10 @@
         "06E1000000000212"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E1000000000212"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9652,8 +10064,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 68.0,
+      "x": 58.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -9680,6 +10092,10 @@
         "06E100000000021A"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E1000000000206"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9734,8 +10150,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 71.5,
+      "x": 62.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -9760,6 +10176,10 @@
         "06E1000000000203"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E1000000000203"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9831,8 +10251,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 71.5,
+      "x": 62.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -9857,6 +10277,9 @@
         "06E100000000021C"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -9865,8 +10288,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 71.5,
+      "x": 62.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -9888,6 +10311,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "checkmark",
@@ -9896,8 +10322,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 71.5,
+      "x": 62.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -9922,6 +10348,9 @@
         "06E100000000021F"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "colony",
@@ -9940,8 +10369,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 73.5,
+      "x": 62.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -9963,6 +10392,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "stat",
@@ -9981,7 +10413,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10003,6 +10435,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10014,7 +10449,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10038,6 +10473,7 @@
         "06E100000000011D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10049,7 +10485,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10073,6 +10509,7 @@
         "06E100000000012E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -10082,7 +10519,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10104,6 +10541,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10115,7 +10555,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -10137,6 +10577,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10148,7 +10591,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -10170,6 +10613,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10180,8 +10626,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 6.0,
+      "x": 0.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -10203,6 +10649,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10213,8 +10662,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 6.0,
+      "x": 2.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -10236,6 +10685,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10268,7 +10720,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 8.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -10290,6 +10742,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -10300,7 +10755,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 4.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -10324,6 +10779,7 @@
         "06E100000000011C"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -10334,7 +10790,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 4.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -10356,6 +10812,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "dimension",
@@ -10366,8 +10825,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 11.5,
+      "x": 6.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10389,6 +10848,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -10399,8 +10861,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 19.5,
+      "x": 6.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -10424,6 +10886,7 @@
         "06E100000000011F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10440,8 +10903,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 11.5,
+      "x": 8.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10465,6 +10928,7 @@
         "06E100000000011F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10475,8 +10939,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 13.5,
+      "x": 8.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -10500,6 +10964,7 @@
         "06E100000000011F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -10510,8 +10975,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 15.5,
+      "x": 8.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10535,6 +11000,7 @@
         "06E100000000011F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10545,8 +11011,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 17.5,
+      "x": 8.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -10568,6 +11034,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -10578,8 +11047,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 19.5,
+      "x": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -10601,6 +11070,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -10611,8 +11083,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 19.5,
+      "x": 6.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -10637,6 +11109,9 @@
         "06E1000000000130"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "biome",
@@ -10676,7 +11151,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 19.5,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10698,6 +11173,9 @@
         "06E0000000000002"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10708,8 +11186,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 21.5,
+      "x": 8.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -10731,6 +11209,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -10739,8 +11220,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 25.0,
+      "x": 12.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10764,6 +11245,7 @@
         "06E100000000013F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10774,8 +11256,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 25.0,
+      "x": 14.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10799,6 +11281,7 @@
         "06E1000000000140"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -10809,8 +11292,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 25.0,
+      "x": 16.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -10834,6 +11317,7 @@
         "06E100000000013F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -10844,8 +11328,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 27.0,
+      "x": 14.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -10867,6 +11351,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10884,8 +11371,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 33.0,
+      "x": 16.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10907,6 +11394,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -10917,8 +11407,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 33.0,
+      "x": 12.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -10940,6 +11430,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -10950,8 +11443,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 27.0,
+      "x": 12.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -10975,6 +11468,7 @@
         "06E1000000000145"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -10983,8 +11477,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 29.0,
+      "x": 14.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11006,6 +11500,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -11015,8 +11512,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 33.0,
+      "x": 16.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11038,6 +11535,9 @@
         "06E1000000000126"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "biome",
@@ -11069,8 +11569,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 33.0,
+      "x": 12.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -11094,6 +11594,7 @@
         "06E100000000013F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -11104,8 +11605,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 31.0,
+      "x": 14.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11127,6 +11628,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -11140,8 +11644,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 36.5,
+      "x": 20.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11165,6 +11669,7 @@
         "06E1000000000149"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -11173,8 +11678,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 36.5,
+      "x": 22.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11198,6 +11703,7 @@
         "06E1000000000149"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -11208,8 +11714,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 38.5,
+      "x": 22.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11231,6 +11737,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11241,8 +11750,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 44.5,
+      "x": 20.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11266,6 +11775,7 @@
         "06E1000000000149"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -11276,8 +11786,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 40.5,
+      "x": 22.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11299,6 +11809,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11309,8 +11822,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 44.5,
+      "x": 24.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11332,6 +11845,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -11340,8 +11856,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 38.5,
+      "x": 20.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11365,6 +11881,7 @@
         "06E100000000014F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -11373,8 +11890,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 42.5,
+      "x": 22.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11396,6 +11913,9 @@
         "06E1000000000127"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11406,8 +11926,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 44.5,
+      "x": 20.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -11431,6 +11951,7 @@
         "06E100000000014B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -11439,8 +11960,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 38.5,
+      "x": 24.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11464,6 +11985,7 @@
         "06E100000000014D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -11474,8 +11996,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 40.5,
+      "x": 24.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11497,6 +12019,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11542,8 +12067,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 54.0,
+      "x": 28.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11565,6 +12090,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11575,8 +12103,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 54.0,
+      "x": 28.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11598,6 +12126,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11608,8 +12139,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 48.0,
+      "x": 28.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11633,6 +12164,7 @@
         "06E1000000000156"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -11643,8 +12175,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 48.0,
+      "x": 30.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11668,6 +12200,7 @@
         "06E1000000000156"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -11676,8 +12209,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 50.0,
+      "x": 30.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11699,6 +12232,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11709,8 +12245,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 54.0,
+      "x": 30.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11732,6 +12268,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11742,8 +12281,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 54.0,
+      "x": 28.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11765,6 +12304,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11775,8 +12317,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 50.0,
+      "x": 28.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -11798,6 +12340,9 @@
         "06E1000000000128"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11808,8 +12353,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 56.0,
+      "x": 30.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -11833,6 +12378,7 @@
         "06E100000000015B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -11843,8 +12389,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 52.0,
+      "x": 30.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -11866,6 +12412,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11876,8 +12425,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 59.5,
+      "x": 34.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -11899,6 +12448,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11930,8 +12482,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 65.5,
+      "x": 34.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -11953,6 +12505,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -11963,8 +12518,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 65.5,
+      "x": 34.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -11986,6 +12541,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -11996,8 +12554,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 65.5,
+      "x": 36.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12019,6 +12577,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "biome",
@@ -12078,8 +12639,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 65.5,
+      "x": 34.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -12101,6 +12662,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -12111,8 +12675,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 61.5,
+      "x": 34.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -12134,6 +12698,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12144,8 +12711,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 67.5,
+      "x": 36.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -12169,6 +12736,7 @@
         "06E100000000015F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -12177,8 +12745,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 59.5,
+      "x": 36.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -12202,6 +12770,7 @@
         "06E100000000015F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12212,8 +12781,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 61.5,
+      "x": 36.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -12237,6 +12806,7 @@
         "06E1000000000164"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12247,8 +12817,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 63.5,
+      "x": 36.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -12270,6 +12840,9 @@
         "06E1000000000129"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -12278,8 +12851,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 67.5,
+      "x": 34.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -12301,6 +12874,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12311,8 +12887,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 71.0,
+      "x": 40.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12336,6 +12912,7 @@
         "06E100000000016A"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -12345,8 +12922,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 71.0,
+      "x": 42.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12368,6 +12945,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -12378,8 +12958,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 75.0,
+      "x": 40.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -12401,6 +12981,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "structure",
@@ -12411,8 +12994,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 75.0,
+      "x": 42.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -12434,6 +13017,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12444,8 +13030,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 75.0,
+      "x": 40.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -12467,6 +13053,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12477,8 +13066,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 75.0,
+      "x": 42.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -12500,6 +13089,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12510,8 +13102,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 77.0,
+      "x": 40.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -12533,6 +13125,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -12541,8 +13136,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 77.0,
+      "x": 42.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -12564,6 +13159,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -12572,8 +13170,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 77.0,
+      "x": 40.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -12595,6 +13193,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -12605,8 +13206,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 73.0,
+      "x": 40.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -12630,6 +13231,7 @@
         "06E1000000000173"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12654,8 +13256,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 73.0,
+      "x": 42.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -12677,6 +13279,9 @@
         "06E100000000012B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "dimension",
@@ -12687,8 +13292,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 80.5,
+      "x": 46.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12712,6 +13317,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -12721,8 +13327,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 80.5,
+      "x": 48.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12746,6 +13352,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12756,8 +13363,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 82.5,
+      "x": 48.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -12781,6 +13388,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12791,8 +13399,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 84.5,
+      "x": 48.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -12816,6 +13424,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12826,8 +13435,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 86.5,
+      "x": 48.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -12851,6 +13460,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "biome",
@@ -12903,8 +13513,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 88.5,
+      "x": 48.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -12928,6 +13538,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12938,8 +13549,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 90.5,
+      "x": 48.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -12963,6 +13574,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -12973,8 +13585,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 92.5,
+      "x": 50.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -12998,6 +13610,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -13008,8 +13621,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 94.5,
+      "x": 50.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13033,6 +13646,7 @@
         "06E1000000000175"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "structure",
@@ -13043,8 +13657,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 96.5,
+      "x": 50.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -13066,6 +13680,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13076,8 +13693,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 100.0,
+      "x": 54.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13099,6 +13716,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13109,8 +13729,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 106.0,
+      "x": 54.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -13132,6 +13752,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13142,8 +13765,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 106.0,
+      "x": 56.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -13165,6 +13788,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13175,8 +13801,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 102.0,
+      "x": 54.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13200,6 +13826,7 @@
         "06E1000000000182"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -13210,8 +13837,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 102.0,
+      "x": 56.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13235,6 +13862,7 @@
         "06E100000000017F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -13245,8 +13873,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 100.0,
+      "x": 56.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13270,6 +13898,7 @@
         "06E100000000017F"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -13280,8 +13909,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 104.0,
+      "x": 56.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13303,6 +13932,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "biome",
@@ -13376,8 +14008,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 109.5,
+      "x": 60.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13399,6 +14031,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -13422,8 +14057,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 109.5,
+      "x": 60.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -13445,6 +14080,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13455,8 +14093,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 109.5,
+      "x": 60.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13478,6 +14116,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13488,8 +14129,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 109.5,
+      "x": 60.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13511,6 +14152,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13521,8 +14165,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 111.5,
+      "x": 60.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -13544,6 +14188,9 @@
         "06E100000000012D"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "checkmark",
@@ -13552,8 +14199,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 111.5,
+      "x": 60.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -13575,6 +14222,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -13590,7 +14240,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13612,6 +14262,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -13626,7 +14279,7 @@
       ],
       "rewards": [],
       "x": 0.0,
-      "y": 2.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13650,6 +14303,7 @@
         "06E100000000018D"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13660,7 +14314,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13684,6 +14338,7 @@
         "06E100000000018C"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13698,7 +14353,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -13722,6 +14377,7 @@
         "06E100000000018E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13742,7 +14398,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -13766,6 +14422,7 @@
         "06E1000000000190"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13795,7 +14452,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13819,6 +14476,7 @@
         "06E100000000018E"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13845,7 +14503,7 @@
       ],
       "rewards": [],
       "x": 4.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -13867,6 +14525,9 @@
         "06E0000000000001"
       ],
       "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -13877,8 +14538,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 4.0,
+      "x": 6.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13903,6 +14564,9 @@
         "06E100000000018C"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -13911,8 +14575,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 11.5,
+      "x": 10.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -13937,6 +14601,9 @@
         "06E1000000000193"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -13945,8 +14612,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 7.5,
+      "x": 10.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -13970,6 +14637,7 @@
         "06E1000000000195"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -13979,8 +14647,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 7.5,
+      "x": 12.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14005,6 +14673,9 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14013,8 +14684,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 11.5,
+      "x": 12.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14039,6 +14710,9 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14053,8 +14727,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 9.5,
+      "x": 10.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14078,6 +14752,7 @@
         "06E1000000000198"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -14093,8 +14768,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 9.5,
+      "x": 12.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14119,6 +14794,9 @@
         "06E1000000000191"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14132,8 +14810,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 11.5,
+      "x": 10.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14158,6 +14836,9 @@
         "06E1000000000191"
       ],
       "dependsOnAge": 2,
+      "hiddenLines": [
+        "06E0000000000002"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14166,8 +14847,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 11.5,
+      "x": 10.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14192,6 +14873,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14200,8 +14885,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 15.0,
+      "x": 16.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14225,6 +14910,7 @@
         "06E100000000019C"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -14233,8 +14919,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 15.0,
+      "x": 18.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14259,6 +14945,9 @@
         "06E1000000000197"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14267,8 +14956,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 17.0,
+      "x": 16.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14293,6 +14982,9 @@
         "06E1000000000194"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14301,8 +14993,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 17.0,
+      "x": 16.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -14327,6 +15019,9 @@
         "06E1000000000197"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14356,8 +15051,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 17.0,
+      "x": 16.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14382,6 +15077,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14395,8 +15094,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 17.0,
+      "x": 18.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14421,6 +15120,9 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14434,8 +15136,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 19.0,
+      "x": 16.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14460,6 +15162,9 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14473,8 +15178,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 19.0,
+      "x": 16.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14499,6 +15204,10 @@
         "06E1000000000196"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E1000000000196"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14507,8 +15216,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 22.5,
+      "x": 22.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14533,6 +15242,10 @@
         "06E1000000000193"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E1000000000193"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14546,8 +15259,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 24.5,
+      "x": 22.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14573,6 +15286,7 @@
         "06E10000000001A5"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -14583,8 +15297,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 22.5,
+      "x": 24.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14609,6 +15323,9 @@
         "06E10000000001A0"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14622,8 +15339,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 26.5,
+      "x": 22.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14649,6 +15366,9 @@
         "06E1000000000192"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [
+        "06E1000000000192"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14662,8 +15382,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 26.5,
+      "x": 24.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14688,6 +15408,10 @@
         "06E100000000019A"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E100000000019A"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -14698,8 +15422,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 28.5,
+      "x": 24.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14724,6 +15448,10 @@
         "06E1000000000191"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E1000000000191"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14737,8 +15465,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 28.5,
+      "x": 22.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14763,6 +15491,10 @@
         "06E1000000000194"
       ],
       "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E1000000000194"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14771,8 +15503,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 28.5,
+      "x": 22.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14797,6 +15529,9 @@
         "06E10000000001A6"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14805,8 +15540,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 34.0,
+      "x": 28.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -14831,6 +15566,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14854,8 +15593,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 34.0,
+      "x": 30.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14880,6 +15619,10 @@
         "06E1000000000194"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E1000000000194"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14893,8 +15636,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 34.0,
+      "x": 30.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14919,6 +15662,10 @@
         "06E10000000001A2"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E10000000001A2"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14927,8 +15674,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 34.0,
+      "x": 28.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14953,6 +15700,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -14971,8 +15722,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 36.0,
+      "x": 28.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14997,6 +15748,10 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 5,
+      "hiddenLines": [
+        "06E1000000000128",
+        "06E1000000000199"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15005,8 +15760,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 32.0,
+      "x": 28.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15032,6 +15787,9 @@
         "06E100000000019B"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [
+        "06E100000000019B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15045,8 +15803,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 32.0,
+      "x": 30.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15071,6 +15829,10 @@
         "06E100000000019B"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E100000000019B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15089,8 +15851,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 41.5,
+      "x": 36.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15115,6 +15877,10 @@
         "06E1000000000191"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E1000000000191"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15133,8 +15899,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 39.5,
+      "x": 34.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -15159,6 +15925,9 @@
         "06E10000000004C2"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15172,8 +15941,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 41.5,
+      "x": 34.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15198,6 +15967,10 @@
         "06E1000000000194"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E1000000000194"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15206,8 +15979,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 41.5,
+      "x": 34.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15232,6 +16005,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15240,8 +16017,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 41.5,
+      "x": 36.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15268,6 +16045,10 @@
         "06E10000000001B2"
       ],
       "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E1000000000194"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15281,8 +16062,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 43.5,
+      "x": 34.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15308,6 +16089,7 @@
         "06E10000000001B5"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -15316,8 +16098,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 39.5,
+      "x": 36.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15339,6 +16121,9 @@
         "06E100000000012A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15367,8 +16152,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 49.0,
+      "x": 40.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15393,6 +16178,10 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000199"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15406,8 +16195,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 49.0,
+      "x": 42.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15432,6 +16221,10 @@
         "06E100000000019A"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E100000000019A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15451,8 +16244,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 49.0,
+      "x": 42.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15477,6 +16270,10 @@
         "06E1000000000190"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000190"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15490,8 +16287,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 49.0,
+      "x": 40.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15516,6 +16313,10 @@
         "06E1000000000194"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000194"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15529,8 +16330,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 51.0,
+      "x": 40.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15557,6 +16358,11 @@
         "06E10000000001B2"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001A1",
+        "06E10000000001B2"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15565,8 +16371,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 51.0,
+      "x": 42.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15591,6 +16397,10 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E1000000000199"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15599,8 +16409,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 51.0,
+      "x": 40.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15625,6 +16435,10 @@
         "06E10000000001A6"
       ],
       "dependsOnAge": 7,
+      "hiddenLines": [
+        "06E100000000012A",
+        "06E10000000001A6"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15633,8 +16447,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 47.0,
+      "x": 40.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -15658,6 +16472,7 @@
         "06E10000000001AC"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -15668,8 +16483,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 47.0,
+      "x": 42.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -15694,6 +16509,10 @@
         "06E1000000000192"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E1000000000192"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15702,8 +16521,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 54.5,
+      "x": 46.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15728,6 +16547,10 @@
         "06E1000000000192"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E1000000000192"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15736,8 +16559,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 58.5,
+      "x": 48.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15761,6 +16584,7 @@
         "06E10000000001C4"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -15776,8 +16600,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 54.5,
+      "x": 48.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15802,6 +16626,10 @@
         "06E10000000001A0"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E10000000001A0"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15815,8 +16643,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 58.5,
+      "x": 46.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -15841,6 +16669,10 @@
         "06E100000000019B"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E100000000019B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15854,8 +16686,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 58.5,
+      "x": 48.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15880,6 +16712,10 @@
         "06E10000000001B1"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B",
+        "06E10000000001B1"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15888,8 +16724,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 58.5,
+      "x": 46.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15914,6 +16750,9 @@
         "06E10000000001AD"
       ],
       "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15922,8 +16761,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 56.5,
+      "x": 46.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15947,6 +16786,7 @@
         "06E10000000001CA"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -15955,8 +16795,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 56.5,
+      "x": 48.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15978,6 +16818,9 @@
         "06E100000000012C"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -15987,8 +16830,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 62.0,
+      "x": 52.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -16012,6 +16855,7 @@
         "06E10000000001CB"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "item",
@@ -16025,8 +16869,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 62.0,
+      "x": 54.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -16050,6 +16894,7 @@
         "06E10000000001CB"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -16060,8 +16905,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 64.0,
+      "x": 54.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -16086,6 +16931,10 @@
         "06E1000000000199"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E1000000000199"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16094,8 +16943,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 66.0,
+      "x": 52.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16120,6 +16969,10 @@
         "06E10000000001AA"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E10000000001AA"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16128,8 +16981,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 66.0,
+      "x": 54.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16155,6 +17008,9 @@
         "06E10000000001A1"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [
+        "06E10000000001A1"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16163,8 +17019,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 62.0,
+      "x": 56.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16189,6 +17045,10 @@
         "06E10000000001BA"
       ],
       "dependsOnAge": 9,
+      "hiddenLines": [
+        "06E100000000012C",
+        "06E10000000001BA"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16197,8 +17057,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 66.0,
+      "x": 52.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -16225,6 +17085,11 @@
         "06E10000000001CA"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E10000000001AD",
+        "06E10000000001CA"
+      ],
       "tasks": [
         {
           "type": "advancement",
@@ -16235,8 +17100,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 69.5,
+      "x": 60.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16262,6 +17127,9 @@
         "06E10000000001AE"
       ],
       "dependsOnAge": null,
+      "hiddenLines": [
+        "06E10000000001AE"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16270,8 +17138,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 69.5,
+      "x": 62.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16296,6 +17164,10 @@
         "06E10000000001A2"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E10000000001A2"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16304,8 +17176,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 71.5,
+      "x": 62.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -16330,6 +17202,9 @@
         "06E10000000001CC"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16338,8 +17213,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 71.5,
+      "x": 60.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -16366,6 +17241,9 @@
         "06E10000000001CC"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16390,8 +17268,8 @@
         }
       ],
       "rewards": [],
-      "x": 4.0,
-      "y": 71.5,
+      "x": 60.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -16416,6 +17294,10 @@
         "06E10000000001BB"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E10000000001BB"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16424,8 +17306,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 71.5,
+      "x": 60.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -16450,6 +17332,10 @@
         "06E10000000001CA"
       ],
       "dependsOnAge": 10,
+      "hiddenLines": [
+        "06E100000000012D",
+        "06E10000000001CA"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -16458,8 +17344,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 73.5,
+      "x": 62.0,
+      "y": 2.0,
       "manualPosition": false
     }
   ],
@@ -16467,169 +17353,329 @@
     "tech": [
       {
         "age": 1,
-        "y": 0.0
+        "x": 0.0,
+        "y": 0.0,
+        "columns": 5,
+        "linkX": 4.0,
+        "linkY": -2.5
       },
       {
         "age": 2,
-        "y": 7.5
+        "x": 12.0,
+        "y": 0.0,
+        "columns": 4,
+        "linkX": 15.0,
+        "linkY": -2.5
       },
       {
         "age": 3,
-        "y": 17.0
+        "x": 22.0,
+        "y": 0.0,
+        "columns": 5,
+        "linkX": 26.0,
+        "linkY": -2.5
       },
       {
         "age": 4,
-        "y": 28.5
+        "x": 34.0,
+        "y": 0.0,
+        "columns": 4,
+        "linkX": 37.0,
+        "linkY": -2.5
       },
       {
         "age": 5,
-        "y": 38.0
+        "x": 44.0,
+        "y": 0.0,
+        "columns": 4,
+        "linkX": 47.0,
+        "linkY": -2.5
       },
       {
         "age": 6,
-        "y": 45.5
+        "x": 54.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 56.0,
+        "linkY": -2.5
       },
       {
         "age": 7,
-        "y": 55.0
+        "x": 62.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 63.0,
+        "linkY": -2.5
       },
       {
         "age": 8,
-        "y": 66.5
+        "x": 68.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 70.0,
+        "linkY": -2.5
       },
       {
         "age": 9,
-        "y": 78.0
+        "x": 76.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 78.0,
+        "linkY": -2.5
       },
       {
         "age": 10,
-        "y": 85.5
+        "x": 84.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 85.0,
+        "linkY": -2.5
       }
     ],
     "settlement": [
       {
         "age": 1,
-        "y": 0.0
+        "x": 0.0,
+        "y": 0.0,
+        "columns": 6,
+        "linkX": 5.0,
+        "linkY": -2.5
       },
       {
         "age": 2,
-        "y": 5.5
+        "x": 14.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 15.0,
+        "linkY": -2.5
       },
       {
         "age": 3,
-        "y": 15.0
+        "x": 20.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 21.0,
+        "linkY": -2.5
       },
       {
         "age": 4,
-        "y": 24.5
+        "x": 26.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 27.0,
+        "linkY": -2.5
       },
       {
         "age": 5,
-        "y": 32.0
+        "x": 32.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 33.0,
+        "linkY": -2.5
       },
       {
         "age": 6,
-        "y": 39.5
+        "x": 38.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 39.0,
+        "linkY": -2.5
       },
       {
         "age": 7,
-        "y": 51.0
+        "x": 44.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 45.0,
+        "linkY": -2.5
       },
       {
         "age": 8,
-        "y": 58.5
+        "x": 50.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 51.0,
+        "linkY": -2.5
       },
       {
         "age": 9,
-        "y": 66.0
+        "x": 56.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 57.0,
+        "linkY": -2.5
       },
       {
         "age": 10,
-        "y": 71.5
+        "x": 62.0,
+        "y": 0.0,
+        "columns": 1,
+        "linkX": 62.0,
+        "linkY": -2.5
       }
     ],
     "adventure": [
       {
         "age": 1,
-        "y": 0.0
+        "x": 0.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 1.0,
+        "linkY": -2.5
       },
       {
         "age": 2,
-        "y": 11.5
+        "x": 6.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 7.0,
+        "linkY": -2.5
       },
       {
         "age": 3,
-        "y": 25.0
+        "x": 12.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 14.0,
+        "linkY": -2.5
       },
       {
         "age": 4,
-        "y": 36.5
+        "x": 20.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 22.0,
+        "linkY": -2.5
       },
       {
         "age": 5,
-        "y": 48.0
+        "x": 28.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 29.0,
+        "linkY": -2.5
       },
       {
         "age": 6,
-        "y": 59.5
+        "x": 34.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 35.0,
+        "linkY": -2.5
       },
       {
         "age": 7,
-        "y": 71.0
+        "x": 40.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 41.0,
+        "linkY": -2.5
       },
       {
         "age": 8,
-        "y": 80.5
+        "x": 46.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 48.0,
+        "linkY": -2.5
       },
       {
         "age": 9,
-        "y": 100.0
+        "x": 54.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 55.0,
+        "linkY": -2.5
       },
       {
         "age": 10,
-        "y": 109.5
+        "x": 60.0,
+        "y": 0.0,
+        "columns": 1,
+        "linkX": 60.0,
+        "linkY": -2.5
       }
     ],
     "magic": [
       {
         "age": 1,
-        "y": 0.0
+        "x": 0.0,
+        "y": 0.0,
+        "columns": 4,
+        "linkX": 3.0,
+        "linkY": -2.5
       },
       {
         "age": 2,
-        "y": 7.5
+        "x": 10.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 11.0,
+        "linkY": -2.5
       },
       {
         "age": 3,
-        "y": 15.0
+        "x": 16.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 17.0,
+        "linkY": -2.5
       },
       {
         "age": 4,
-        "y": 22.5
+        "x": 22.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 23.0,
+        "linkY": -2.5
       },
       {
         "age": 5,
-        "y": 32.0
+        "x": 28.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 29.0,
+        "linkY": -2.5
       },
       {
         "age": 6,
-        "y": 39.5
+        "x": 34.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 35.0,
+        "linkY": -2.5
       },
       {
         "age": 7,
-        "y": 47.0
+        "x": 40.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 41.0,
+        "linkY": -2.5
       },
       {
         "age": 8,
-        "y": 54.5
+        "x": 46.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 47.0,
+        "linkY": -2.5
       },
       {
         "age": 9,
-        "y": 62.0
+        "x": 52.0,
+        "y": 0.0,
+        "columns": 3,
+        "linkX": 54.0,
+        "linkY": -2.5
       },
       {
         "age": 10,
-        "y": 69.5
+        "x": 60.0,
+        "y": 0.0,
+        "columns": 2,
+        "linkX": 61.0,
+        "linkY": -2.5
       }
     ]
   }

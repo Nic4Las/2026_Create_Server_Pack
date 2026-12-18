@@ -35,9 +35,16 @@ INF = 10 ** 9
 # Layout, in quest-book grid units.
 X_STEP = 2.0
 Y_STEP = 2.0
-BAND_GAP = 1.5
-LINK_X = -3.0
+BAND_GAP = 2.0          # extra room between two Age blocks
+LINK_GAP = 2.5          # the Age link stands this far above the first row
 LADDER_STEP = 3.0
+LINE_MAX_AGES = 1       # a dependency line may reach this many Ages back; longer ones are hidden
+LAYOUT_ROWS = 6         # rows of a path chapter
+LAYOUT_PASSES = 12
+LAYOUT_W_BEHIND = 40.0  # a line that runs behind another quest
+LAYOUT_W_CROSS = 8.0    # two lines that cross
+LAYOUT_W_LENGTH = 1.0   # per grid unit a line leaves its row
+LAYOUT_W_CENTRE = 0.3   # per row away from the middle
 SIZES = {'normal': 1.0, 'big': 1.5}
 
 LOCK_LIST_FIELDS = ['items', 'tags', 'mods', 'mod_exceptions', 'recipes', 'dimensions', 'structures']
@@ -1074,75 +1081,228 @@ def boxes_overlap(a, b):
     return abs(ax - bx) < gap and abs(ay - by) < gap
 
 
-def layout_path(path_id, model):
-    """Places the quests of one path chapter. Returns ({key: (x, y)}, [band dicts])."""
-    quests = [q for q in model['quests'] if q['path'] == path_id]
+def _seg_hits_box(p, q, c, half):
+    """True when the segment p-q passes through the square with centre c and half-size half."""
+    t0, t1 = 0.0, 1.0
+    for d, s, lo, hi in ((q[0] - p[0], p[0], c[0] - half, c[0] + half), (q[1] - p[1], p[1], c[1] - half, c[1] + half)):
+        if abs(d) < 1e-9:
+            if s <= lo or s >= hi:
+                return False
+            continue
+        a, b = (lo - s) / d, (hi - s) / d
+        if a > b:
+            a, b = b, a
+        t0, t1 = max(t0, a), min(t1, b)
+        if t0 >= t1:
+            return False
+    return True
+
+
+def _segs_cross(a, b, c, d):
+    def side(p, q, r):
+        v = (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+        return 0 if abs(v) < 1e-9 else (1 if v > 0 else -1)
+    if a == c or a == d or b == c or b == d:
+        return False
+    return side(a, b, c) * side(a, b, d) < 0 and side(c, d, a) * side(c, d, b) < 0
+
+
+def drawn_deps(model):
+    """{quest key: [deps whose line is drawn]}. A line is drawn between two quests of the same
+    chapter, unless another dependency already implies it (A -> B -> C makes A -> C redundant) or it
+    would span more than LINE_MAX_AGES Ages. Hidden lines still show while the mouse is on the quest."""
     by_key = {q['key']: q for q in model['quests']}
+    memo = {}
+
+    def ancestors(k):
+        if k not in memo:
+            memo[k] = set()
+            for d in by_key[k]['deps']:
+                memo[k] |= {d} | ancestors(d)
+        return memo[k]
+    out = {}
+    for q in model['quests']:
+        keep = []
+        for d in q['deps']:
+            dq = by_key[d]
+            if dq['path'] != q['path']:
+                continue
+            if any(d in ancestors(o) for o in q['deps'] if o != d):
+                continue
+            if q['age'] - dq['age'] > LINE_MAX_AGES:
+                continue
+            keep.append(d)
+        out[q['key']] = keep
+    return out
+
+
+def layout_path(path_id, model):
+    """Places the quests of one path chapter. Returns ({key: (x, y)}, [band dicts]).
+
+    The chapter reads from left to right: one block of columns per Age. In a block a quest stands
+    right of the quests it depends on. Only dependencies between quests are drawn (the line to the
+    Age quest is hidden), so the rows are chosen to keep those lines short, free of crossings and
+    never behind another quest.
+    """
+    quests = [q for q in model['quests'] if q['path'] == path_id]
+    by_key = {q['key']: q for q in quests}
+    order_of = {q['key']: i for i, q in enumerate(quests)}
+    size_of = {q['key']: SIZES[q['size']] for q in quests}
     pos = {}
     manual = []
     for q in quests:
         if q['x'] is not None:
             pos[q['key']] = (float(q['x']), float(q['y']))
             manual.append((float(q['x']), float(q['y']), SIZES[q['size']]))
+    drawn = drawn_deps(model)
+    edges = [(d, q['key']) for q in quests for d in drawn[q['key']]]
+    parents = {q['key']: [d for d in q['deps'] if d in by_key] for q in quests}
+    children = {q['key']: [] for q in quests}
+    for a, b in edges:
+        children[a].append(b)
+
+    # --- columns: each Age is a block; a quest is right of its parents of the same Age
     bands = []
-    y0 = 0.0
+    cell = {}      # key -> (band index, column in band, row)
+    taken = {}     # (band index, column, row) -> key
+    x0 = 0.0
+    centre = (LAYOUT_ROWS - 1) / 2
     for age in model['ages']:
         band = [q for q in quests if q['age'] == age['n'] and q['x'] is None]
         if not band and not any(q['age'] == age['n'] for q in quests):
             continue
+        bi = len(bands)
         in_band = {q['key'] for q in band}
-        depth = {}
+        fill = {}
+        col_of = {}
+        blocked = set()   # cells under a manual quest, filled in once the band's x is known
 
-        def get_depth(k):
-            if k not in depth:
-                ds = [get_depth(d) + 1 for d in by_key[k]['deps'] if d in in_band]
-                depth[k] = max(ds) if ds else 0
-            return depth[k]
-        for q in band:
-            get_depth(q['key'])
-        has_child = {d for q in band for d in q['deps'] if d in in_band}
-        order = sorted(range(len(band)), key=lambda i: (depth[band[i]['key']], i))
-        grid = {}  # (row, col) -> key
-        row_of = {}
+        def room(c):
+            return fill.get(c, 0) < LAYOUT_ROWS
 
-        def free(r, c, size):
-            if (r, c) in grid:
-                return False
-            box = (c * X_STEP, y0 + r * Y_STEP, size)
-            return not any(boxes_overlap(box, m) for m in manual)
-
-        chain_quests = [i for i in order if band[i]['key'] in has_child or any(d in in_band for d in band[i]['deps'])]
-        loose = [i for i in order if i not in chain_quests]
-        for i in chain_quests:
-            q = band[i]
-            c = depth[q['key']]
-            size = SIZES[q['size']]
-            parents = [d for d in q['deps'] if d in in_band]
-            r = row_of[parents[0]] if parents else 0
-            while not free(r, c, size):
-                r += 1
-            grid[(r, c)] = q['key']
-            row_of[q['key']] = r
-        # quests without chains share rows below the chains, left to right
-        r = (max((rr for rr, _ in grid), default=-1) + 1)
-        c = 0
-        per_row = max(4, max((cc for _, cc in grid), default=0) + 1)
-        for i in loose:
-            q = band[i]
-            size = SIZES[q['size']]
-            while not free(r, c, size):
+        def topo(k, seen):
+            if k in seen:
+                return
+            seen[k] = True
+            for d in parents[k]:
+                if d in in_band:
+                    topo(d, seen)
+            chain = any(d in in_band for d in parents[k]) or any(c in in_band for c in children[k])
+            if not chain:
+                return
+            c = max((col_of[d] + 1 for d in parents[k] if d in in_band), default=0)
+            while not room(c):
                 c += 1
-                if c >= per_row:
-                    c, r = 0, r + 1
-            grid[(r, c)] = q['key']
-            c += 1
-            if c >= per_row:
-                c, r = 0, r + 1
-        for (rr, cc), k in grid.items():
-            pos[k] = (cc * X_STEP, y0 + rr * Y_STEP)
-        rows = max((rr for rr, _ in grid), default=0) + 1
-        bands.append({'age': age['n'], 'y': y0})
-        y0 += rows * Y_STEP + BAND_GAP
+            col_of[k] = c
+            fill[c] = fill.get(c, 0) + 1
+        seen = {}
+        for q in band:
+            topo(q['key'], seen)
+        loose = [q['key'] for q in band if q['key'] not in col_of]
+        ncols = max(max(col_of.values(), default=-1) + 1, -(-len(band) // LAYOUT_ROWS), 1)
+        for k in loose:
+            # a quest that follows one of an earlier Age stands in the first column, the others fill up
+            cands = sorted(range(ncols), key=lambda c: (fill.get(c, 0) if not parents[k] else c, c))
+            c = next((c for c in cands if room(c)), None)
+            if c is None:
+                c = ncols
+                ncols += 1
+            col_of[k] = c
+            fill[c] = fill.get(c, 0) + 1
+
+        def xy(c, r, x0=x0):
+            return (x0 + c * X_STEP, r * Y_STEP)
+        for c in range(ncols):
+            for r in range(LAYOUT_ROWS):
+                if any(boxes_overlap(xy(c, r) + (1.5,), m) for m in manual):
+                    blocked.add((c, r))
+        # first rows: near the parents, else near the middle
+        for k in sorted(col_of, key=lambda k: (col_of[k], order_of[k])):
+            c = col_of[k]
+            ps = [pos[d][1] / Y_STEP for d in parents[k] if d in pos]
+            want = sum(ps) / len(ps) if ps else centre
+            rows = [r for r in range(LAYOUT_ROWS) if (bi, c, r) not in taken and (c, r) not in blocked]
+            if not rows:   # a manual quest took the room: open a new column
+                c = ncols
+                ncols += 1
+                col_of[k] = c
+                rows = list(range(LAYOUT_ROWS))
+            r = min(rows, key=lambda r: (abs(r - want), r))
+            taken[(bi, c, r)] = k
+            cell[k] = (bi, c, r)
+            pos[k] = xy(c, r)
+        bands.append({'age': age['n'], 'x': x0, 'y': 0.0, 'columns': ncols, 'loose': set(loose), 'blocked': blocked,
+                      'linkX': x0 + (ncols - 1) * X_STEP / 2, 'linkY': -LINK_GAP})
+        x0 += ncols * X_STEP + BAND_GAP
+
+    # --- rows: move and swap quests while that makes the lines better
+    keys = list(cell)
+    half = {k: size_of[k] / 2 + 0.1 for k in pos}
+
+    def local_cost(moved):
+        inc = [e for e in edges if e[0] in moved or e[1] in moved]
+        inc_set = set(inc)
+        cost = 0.0
+        for i, (a, b) in enumerate(inc):
+            pa, pb = pos[a], pos[b]
+            cost += abs(pa[0] - pb[0]) * 0.15 + abs(pa[1] - pb[1]) * LAYOUT_W_LENGTH
+            for k in pos:
+                if k != a and k != b and _seg_hits_box(pa, pb, pos[k], half[k]):
+                    cost += LAYOUT_W_BEHIND
+            for e in edges:
+                if e in inc_set:
+                    continue
+                if _segs_cross(pa, pb, pos[e[0]], pos[e[1]]):
+                    cost += LAYOUT_W_CROSS
+            for e in inc[i + 1:]:
+                if _segs_cross(pa, pb, pos[e[0]], pos[e[1]]):
+                    cost += LAYOUT_W_CROSS
+        for k in moved:
+            cost += abs(cell[k][2] - centre) * LAYOUT_W_CENTRE
+            for e in edges:
+                if e not in inc_set and _seg_hits_box(pos[e[0]], pos[e[1]], pos[k], half[k]):
+                    cost += LAYOUT_W_BEHIND
+        return cost
+
+    def put(k, target):
+        bi, c, r = target
+        cell[k] = target
+        taken[target] = k
+        pos[k] = (bands[bi]['x'] + c * X_STEP, r * Y_STEP)
+
+    for _ in range(LAYOUT_PASSES):
+        improved = False
+        for k in keys:
+            bi, c, r = cell[k]
+            b = bands[bi]
+            cols = range(b['columns']) if k in b['loose'] else [c]
+            for c2 in cols:
+                for r2 in range(LAYOUT_ROWS):
+                    here = cell[k]
+                    target = (bi, c2, r2)
+                    if target == here or (c2, r2) in b['blocked']:
+                        continue
+                    other = taken.get(target)
+                    if other is not None and c2 != here[1] and other not in b['loose']:
+                        continue
+                    moved = {k} if other is None else {k, other}
+                    before = local_cost(moved)
+                    del taken[here]
+                    put(k, target)
+                    if other is not None:
+                        put(other, here)
+                    if local_cost(moved) < before - 1e-6:
+                        improved = True
+                    else:   # undo
+                        if other is None:
+                            del taken[target]
+                        put(k, here)
+                        if other is not None:
+                            put(other, target)
+        if not improved:
+            break
+    for b in bands:
+        del b['loose'], b['blocked']
     return pos, bands
 
 
@@ -1262,7 +1422,7 @@ def render(model, reg, ids):
     for a in model['ages']:
         n = a['n']
         quest = {'icon': {'id': a['icon']}, 'id': age_qid[n], 'shape': 'hexagon', 'size': D(2), 'tasks': [],
-                 'x': D(0), 'y': D((n - 1) * LADDER_STEP)}
+                 'x': D((n - 1) * LADDER_STEP), 'y': D(0), 'hide_dependent_lines': True}
         if n > 1:
             quest['dependencies'] = [age_qid[n - 1]]
             quest['tags'] = ['ages_age', f'age={n}']
@@ -1300,6 +1460,7 @@ def render(model, reg, ids):
     plan_quests = []
     layouts = {}
     by_key = {q['key']: q for q in model['quests']}
+    drawn = drawn_deps(model)
     for idx, p in enumerate(paths):
         pid = p['id']
         cid = ids.get(f'chapter.{pid}')
@@ -1311,7 +1472,7 @@ def render(model, reg, ids):
         for b in bands:
             lid = ids.get(f'link.{pid}.{b["age"]}')
             links.append({'id': lid, 'linked_quest': age_qid[b['age']], 'shape': 'hexagon', 'size': D(1.5),
-                          'x': D(LINK_X), 'y': D(b['y'])})
+                          'x': D(b['linkX']), 'y': D(b['linkY'])})
         quests = sorted((q for q in model['quests'] if q['path'] == pid), key=lambda q: q['age'])
         for q in quests:
             deps = [qid[d] for d in q['deps']]
@@ -1323,6 +1484,11 @@ def render(model, reg, ids):
             entry = {'icon': {'id': q['icon']}, 'id': qid[q['key']], 'tasks': [], 'x': D(x), 'y': D(y)}
             if deps:
                 entry['dependencies'] = deps
+            # The Age is shown by the block the quest stands in; its line would only add clutter.
+            hidden = ([age_qid[q['age']]] if auto_age_dep else []) + [
+                qid[d] for d in q['deps'] if by_key[d]['path'] == pid and d not in drawn[q['key']]]
+            if hidden:
+                entry['dep_line_visibility'] = {h: False for h in hidden}
             if q['size'] == 'big':
                 entry['shape'] = 'gear'
                 entry['size'] = D(SIZES['big'])
@@ -1359,6 +1525,7 @@ def render(model, reg, ids):
                 'goal': q['goal'], 'howto': q['howto'], 'note': q['note'], 'points': q['points'], 'icon': q['icon'],
                 'size': q['size'], 'optional': q['optional'], 'start': q['start'],
                 'deps': q['deps'], 'dependencyIds': deps, 'dependsOnAge': q['age'] if auto_age_dep else None,
+                'hiddenLines': hidden,
                 'tasks': [dict({k: v for k, v in t.items() if k != 'key' and not k.startswith('_')}, id=tid,
                                **({'tags': t['_tags'], 'maxProgress': t['_max'], 'defaultTitle': t['_title']}
                                   if t['type'] == 'colony' else {}))

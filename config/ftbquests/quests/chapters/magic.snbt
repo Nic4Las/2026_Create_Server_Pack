@@ -7,19 +7,20 @@
 	id: "06E1000000000438"
 	order_index: 4
 	quest_links: [
-		{ id: "06E1000000000439", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: -3.0d, y: 0.0d }
-		{ id: "06E100000000043A", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: -3.0d, y: 7.5d }
-		{ id: "06E100000000043B", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: -3.0d, y: 15.0d }
-		{ id: "06E100000000043C", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: -3.0d, y: 22.5d }
-		{ id: "06E100000000043D", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: -3.0d, y: 32.0d }
-		{ id: "06E100000000043E", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: -3.0d, y: 39.5d }
-		{ id: "06E100000000043F", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: -3.0d, y: 47.0d }
-		{ id: "06E1000000000440", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: -3.0d, y: 54.5d }
-		{ id: "06E1000000000441", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: -3.0d, y: 62.0d }
-		{ id: "06E1000000000442", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: -3.0d, y: 69.5d }
+		{ id: "06E1000000000439", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: 3.0d, y: -2.5d }
+		{ id: "06E100000000043A", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: 11.0d, y: -2.5d }
+		{ id: "06E100000000043B", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: 17.0d, y: -2.5d }
+		{ id: "06E100000000043C", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: 23.0d, y: -2.5d }
+		{ id: "06E100000000043D", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: 29.0d, y: -2.5d }
+		{ id: "06E100000000043E", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: 35.0d, y: -2.5d }
+		{ id: "06E100000000043F", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: 41.0d, y: -2.5d }
+		{ id: "06E1000000000440", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: 47.0d, y: -2.5d }
+		{ id: "06E1000000000441", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: 54.0d, y: -2.5d }
+		{ id: "06E1000000000442", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: 61.0d, y: -2.5d }
 	]
 	quests: [
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "ars_nouveau:imbuement_chamber" }
 			id: "06E100000000018D"
@@ -31,9 +32,10 @@
 				{ id: "06E1000000000446", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 4L, type: "item" }
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "ars_nouveau:novice_spell_book" }
 			id: "06E100000000018C"
@@ -43,7 +45,7 @@
 				{ id: "06E1000000000444", item: { count: 1, id: "ars_nouveau:novice_spell_book" }, type: "item" }
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000018D"]
@@ -54,7 +56,7 @@
 				{ id: "06E1000000000447", item: { count: 1, id: "ars_nouveau:source_jar" }, count: 2L, type: "item" }
 			]
 			x: 2.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000018C"]
@@ -66,7 +68,7 @@
 				{ id: "06E1000000000449", item: { count: 1, id: "ars_nouveau:glyph_light" }, type: "item" }
 			]
 			x: 2.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000018E"]
@@ -79,7 +81,7 @@
 				{ id: "06E100000000044C", item: { count: 1, id: "ars_nouveau:arcane_pedestal" }, count: 3L, type: "item" }
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000190"]
@@ -94,7 +96,7 @@
 				{ id: "06E1000000000451", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, type: "item" }
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000018E"]
@@ -110,9 +112,10 @@
 				{ id: "06E1000000000455", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 16L, type: "item" }
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:enchanting_table" }
 			id: "06E1000000000193"
@@ -120,10 +123,11 @@
 			tasks: [
 				{ id: "06E1000000000456", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:30ench", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 4.0d
+			x: 6.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E100000000018C"]
 			icon: { id: "ars_nouveau:apprentice_spell_book" }
 			id: "06E1000000000194"
@@ -131,10 +135,11 @@
 			tasks: [
 				{ id: "06E1000000000457", item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }, type: "item" }
 			]
-			x: 0.0d
-			y: 11.5d
+			x: 10.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000193"]
 			icon: { id: "apothic_enchanting:hellshelf" }
 			id: "06E1000000000195"
@@ -142,8 +147,8 @@
 			tasks: [
 				{ id: "06E1000000000458", item: { count: 1, id: "apothic_enchanting:hellshelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 7.5d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000195"]
@@ -155,10 +160,11 @@
 			tasks: [
 				{ id: "06E1000000000459", item: { count: 1, id: "apothic_enchanting:hellshelf" }, count: 4L, type: "item" }
 			]
-			x: 2.0d
-			y: 7.5d
+			x: 12.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000190"]
 			icon: { id: "ars_nouveau:starbuncle_charm" }
 			id: "06E1000000000197"
@@ -166,10 +172,11 @@
 			tasks: [
 				{ id: "06E100000000045A", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }
 			]
-			x: 2.0d
-			y: 11.5d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000190"]
 			icon: { id: "ars_nouveau:magebloom_fiber" }
 			id: "06E1000000000198"
@@ -178,8 +185,8 @@
 				{ id: "06E100000000045B", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, count: 16L, type: "item" }
 				{ id: "06E100000000045C", item: { count: 1, id: "ars_nouveau:arcanist_robes" }, type: "item" }
 			]
-			x: 0.0d
-			y: 9.5d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000198"]
@@ -190,10 +197,11 @@
 				{ id: "06E100000000045D", item: { count: 1, id: "ars_nouveau:ritual_brazier" }, type: "item" }
 				{ id: "06E100000000045E", icon: { id: "ars_nouveau:familiar_starbuncle" }, advancement: "ars_nouveau:familiar", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 9.5d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000191"]
 			icon: { id: "ars_nouveau:wixie_charm" }
 			id: "06E100000000019A"
@@ -202,10 +210,11 @@
 				{ id: "06E100000000045F", item: { count: 1, id: "ars_nouveau:glyph_dispel" }, type: "item" }
 				{ id: "06E1000000000460", item: { count: 1, id: "ars_nouveau:wixie_charm" }, type: "item" }
 			]
-			x: 4.0d
-			y: 11.5d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002" "06E1000000000191"]
 			icon: { id: "ars_elemental:lesser_fire_focus" }
 			id: "06E100000000019B"
@@ -213,10 +222,11 @@
 			tasks: [
 				{ id: "06E1000000000461", item: { count: 1, id: "ars_elemental:lesser_fire_focus" }, type: "item" }
 			]
-			x: 6.0d
-			y: 11.5d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false, 06E1000000000190: false }
 			dependencies: ["06E1000000000126" "06E1000000000190"]
 			icon: { id: "ars_technica:calibrated_precision_mechanism" }
 			id: "06E100000000019C"
@@ -224,8 +234,8 @@
 			tasks: [
 				{ id: "06E1000000000462", item: { count: 1, id: "ars_technica:calibrated_precision_mechanism" }, type: "item" }
 			]
-			x: 0.0d
-			y: 15.0d
+			x: 16.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000019C"]
@@ -235,10 +245,11 @@
 			tasks: [
 				{ id: "06E1000000000463", item: { count: 1, id: "ars_technica:source_motor" }, type: "item" }
 			]
-			x: 2.0d
-			y: 15.0d
+			x: 18.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126" "06E1000000000197"]
 			icon: { id: "ars_creo:starbuncle_wheel" }
 			id: "06E100000000019E"
@@ -246,10 +257,11 @@
 			tasks: [
 				{ id: "06E1000000000464", item: { count: 1, id: "ars_creo:starbuncle_wheel" }, type: "item" }
 			]
-			x: 0.0d
-			y: 17.0d
+			x: 16.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126" "06E1000000000194"]
 			icon: { id: "ars_technica:glyph_press" }
 			id: "06E100000000019F"
@@ -257,10 +269,11 @@
 			tasks: [
 				{ id: "06E1000000000465", item: { count: 1, id: "ars_technica:glyph_press" }, type: "item" }
 			]
-			x: 2.0d
-			y: 17.0d
+			x: 16.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126" "06E1000000000197"]
 			icon: { id: "ars_nouveau:dominion_wand" }
 			id: "06E10000000001A0"
@@ -273,10 +286,11 @@
 				{ id: "06E1000000000468", item: { count: 1, id: "ars_nouveau:allow_scroll" }, count: 4L, type: "item" }
 				{ id: "06E10000000004F8", icon: { id: "ars_nouveau:starbuncle_charm" }, observation_type: "entity_type", timer: 40L, to_observe: "ars_nouveau:starbuncle", type: "observation" }
 			]
-			x: 4.0d
-			y: 17.0d
+			x: 16.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false, 06E1000000000190: false }
 			dependencies: ["06E1000000000126" "06E1000000000190"]
 			icon: { id: "ars_nouveau:drygmy_charm" }
 			id: "06E10000000001A1"
@@ -286,10 +300,11 @@
 				{ id: "06E1000000000469", item: { count: 1, id: "ars_nouveau:drygmy_charm" }, type: "item" }
 				{ id: "06E100000000046A", item: { count: 1, id: "ars_nouveau:mob_jar" }, type: "item" }
 			]
-			x: 6.0d
-			y: 17.0d
+			x: 18.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126" "06E1000000000199"]
 			icon: { id: "ars_nouveau:storage_lectern" }
 			id: "06E10000000001A2"
@@ -298,10 +313,11 @@
 				{ id: "06E100000000046B", item: { count: 1, id: "ars_nouveau:storage_lectern" }, type: "item" }
 				{ id: "06E100000000046C", item: { count: 1, id: "ars_nouveau:bookwyrm_charm" }, type: "item" }
 			]
-			x: 0.0d
-			y: 19.0d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
 			dependencies: ["06E1000000000126" "06E1000000000199"]
 			icon: { id: "ars_nouveau:ritual_scrying" }
 			id: "06E10000000001A3"
@@ -310,10 +326,11 @@
 				{ id: "06E100000000046D", item: { count: 1, id: "ars_nouveau:ritual_scrying" }, type: "item" }
 				{ id: "06E100000000046E", item: { count: 1, id: "ars_additions:ritual_locate_structure" }, type: "item" }
 			]
-			x: 2.0d
-			y: 19.0d
+			x: 16.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false, 06E1000000000196: false }
 			dependencies: ["06E1000000000127" "06E1000000000196"]
 			icon: { id: "apothic_enchanting:infused_hellshelf" }
 			id: "06E10000000001A4"
@@ -321,10 +338,11 @@
 			tasks: [
 				{ id: "06E100000000046F", item: { count: 1, id: "apothic_enchanting:infused_hellshelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 22.5d
+			x: 22.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false, 06E1000000000193: false }
 			dependencies: ["06E1000000000127" "06E1000000000193"]
 			icon: { id: "apothic_enchanting:seashelf" }
 			id: "06E10000000001A5"
@@ -333,8 +351,8 @@
 				{ id: "06E1000000000470", item: { count: 1, id: "apothic_enchanting:seashelf" }, type: "item" }
 				{ id: "06E1000000000471", item: { count: 1, id: "apothic_enchanting:infused_seashelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 24.5d
+			x: 22.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E10000000001A4" "06E10000000001A5"]
@@ -346,10 +364,11 @@
 			tasks: [
 				{ id: "06E1000000000472", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:60ench", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 22.5d
+			x: 24.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127" "06E10000000001A0"]
 			icon: { id: "starbunclemania:star_bucket" }
 			id: "06E10000000001A7"
@@ -358,10 +377,11 @@
 				{ id: "06E1000000000473", item: { count: 1, id: "starbunclemania:fluid_jar" }, type: "item" }
 				{ id: "06E1000000000474", item: { count: 1, id: "starbunclemania:star_bucket" }, type: "item" }
 			]
-			x: 0.0d
-			y: 26.5d
+			x: 22.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000192: false }
 			dependencies: ["06E10000000001A7" "06E1000000000192"]
 			icon: { id: "starbunclemania:fluid_sourcelink" }
 			id: "06E10000000001A8"
@@ -370,10 +390,11 @@
 				{ id: "06E1000000000475", item: { count: 1, id: "starbunclemania:source_condenser" }, type: "item" }
 				{ id: "06E1000000000476", item: { count: 1, id: "starbunclemania:fluid_sourcelink" }, type: "item" }
 			]
-			x: 2.0d
-			y: 26.5d
+			x: 24.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false, 06E100000000019A: false }
 			dependencies: ["06E1000000000127" "06E100000000019A"]
 			icon: { id: "starbunclemania:cooking_pot_wixie_cauldron" }
 			id: "06E10000000001A9"
@@ -381,10 +402,11 @@
 			tasks: [
 				{ id: "06E1000000000477", icon: { id: "ars_nouveau:wixie_charm" }, advancement: "ars_nouveau:wixie_cook", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 28.5d
+			x: 24.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false, 06E1000000000191: false }
 			dependencies: ["06E1000000000127" "06E1000000000191"]
 			icon: { id: "ars_nouveau:glyph_leap" }
 			id: "06E10000000001AA"
@@ -394,10 +416,11 @@
 				{ id: "06E1000000000478", item: { count: 1, id: "ars_nouveau:glyph_leap" }, type: "item" }
 				{ id: "06E1000000000479", item: { count: 1, id: "ars_nouveau:glyph_launch" }, type: "item" }
 			]
-			x: 2.0d
-			y: 28.5d
+			x: 22.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000127: false, 06E1000000000194: false }
 			dependencies: ["06E1000000000127" "06E1000000000194"]
 			icon: { id: "minecraft:ender_chest" }
 			id: "06E10000000001AB"
@@ -405,10 +428,11 @@
 			tasks: [
 				{ id: "06E100000000047A", item: { count: 1, id: "ars_nouveau:glyph_ender_inventory" }, type: "item" }
 			]
-			x: 4.0d
-			y: 28.5d
+			x: 22.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false }
 			dependencies: ["06E1000000000128" "06E10000000001A6"]
 			icon: { id: "apothic_enchanting:library" }
 			id: "06E10000000001AE"
@@ -416,10 +440,11 @@
 			tasks: [
 				{ id: "06E100000000047D", item: { count: 1, id: "apothic_enchanting:library" }, type: "item" }
 			]
-			x: 0.0d
-			y: 34.0d
+			x: 28.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false, 06E1000000000190: false }
 			dependencies: ["06E1000000000128" "06E1000000000190"]
 			icon: { id: "ars_nouveau:basic_spell_turret" }
 			id: "06E10000000004C2"
@@ -431,10 +456,11 @@
 				{ id: "06E10000000004FA", item: { count: 1, id: "ars_nouveau:timer_spell_turret" }, type: "item" }
 				{ id: "06E10000000004FB", icon: { id: "ars_nouveau:timer_spell_turret" }, observation_type: "block", timer: 20L, to_observe: "ars_nouveau:timer_spell_turret", type: "observation" }
 			]
-			x: 2.0d
-			y: 34.0d
+			x: 30.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false, 06E1000000000194: false }
 			dependencies: ["06E1000000000128" "06E1000000000194"]
 			icon: { id: "ars_nouveau:glyph_crush" }
 			id: "06E10000000004C3"
@@ -443,10 +469,11 @@
 				{ id: "06E10000000004FC", item: { count: 1, id: "ars_nouveau:glyph_crush" }, type: "item" }
 				{ id: "06E10000000004FD", item: { count: 1, id: "ars_nouveau:glyph_smelt" }, type: "item" }
 			]
-			x: 4.0d
-			y: 34.0d
+			x: 30.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001A2: false }
 			dependencies: ["06E1000000000128" "06E10000000001A2"]
 			icon: { id: "ars_nouveau:amethyst_golem_charm" }
 			id: "06E10000000001BD"
@@ -454,10 +481,11 @@
 			tasks: [
 				{ id: "06E100000000049C", item: { count: 1, id: "ars_nouveau:amethyst_golem_charm" }, type: "item" }
 			]
-			x: 6.0d
-			y: 34.0d
+			x: 28.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false, 06E1000000000190: false }
 			dependencies: ["06E1000000000128" "06E1000000000190"]
 			icon: { id: "ars_additions:fire_resistance_charm" }
 			id: "06E10000000001B1"
@@ -467,10 +495,11 @@
 				{ id: "06E1000000000483", item: { count: 1, id: "ars_additions:water_breathing_charm" }, type: "item" }
 				{ id: "06E1000000000484", item: { count: 1, id: "ars_additions:fire_resistance_charm" }, type: "item" }
 			]
-			x: 0.0d
-			y: 36.0d
+			x: 28.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000128: false, 06E1000000000199: false }
 			dependencies: ["06E1000000000128" "06E1000000000199"]
 			icon: { id: "ars_nouveau:wilden_tribute" }
 			id: "06E10000000001B2"
@@ -479,10 +508,11 @@
 			tasks: [
 				{ id: "06E1000000000485", item: { count: 1, id: "ars_nouveau:wilden_tribute" }, type: "item" }
 			]
-			x: 0.0d
-			y: 32.0d
+			x: 28.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000019B: false }
 			dependencies: ["06E10000000001B2" "06E100000000019B"]
 			icon: { id: "ars_elemental:mark_of_mastery" }
 			id: "06E10000000001B3"
@@ -492,10 +522,11 @@
 				{ id: "06E1000000000486", item: { count: 1, id: "ars_elemental:mark_of_mastery" }, type: "item" }
 				{ id: "06E1000000000487", item: { count: 1, id: "ars_elemental:fire_focus" }, type: "item" }
 			]
-			x: 2.0d
-			y: 32.0d
+			x: 30.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false, 06E100000000019B: false }
 			dependencies: ["06E1000000000129" "06E100000000019B"]
 			icon: { id: "ars_elemental:lesser_air_focus" }
 			id: "06E10000000001B4"
@@ -507,10 +538,11 @@
 				{ id: "06E1000000000489", item: { count: 1, id: "ars_elemental:lesser_water_focus" }, type: "item" }
 				{ id: "06E100000000048A", item: { count: 1, id: "ars_elemental:lesser_earth_focus" }, type: "item" }
 			]
-			x: 0.0d
-			y: 41.5d
+			x: 36.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false, 06E1000000000191: false }
 			dependencies: ["06E1000000000129" "06E1000000000191"]
 			icon: { id: "ars_elemancy:lava_essence" }
 			id: "06E10000000001B5"
@@ -520,10 +552,11 @@
 				{ id: "06E100000000048D", item: { count: 1, id: "ars_elemancy:vapor_essence" }, type: "item" }
 				{ id: "06E100000000048E", item: { count: 1, id: "ars_elemancy:mire_essence" }, type: "item" }
 			]
-			x: 0.0d
-			y: 39.5d
+			x: 34.0d
+			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false }
 			dependencies: ["06E1000000000129" "06E10000000004C2"]
 			icon: { id: "ars_nouveau:enchanters_mirror" }
 			id: "06E10000000004C4"
@@ -532,10 +565,11 @@
 				{ id: "06E10000000004FE", item: { count: 1, id: "ars_nouveau:enchanters_mirror" }, type: "item" }
 				{ id: "06E10000000004FF", item: { count: 1, id: "ars_nouveau:spell_prism" }, type: "item" }
 			]
-			x: 2.0d
-			y: 41.5d
+			x: 34.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false, 06E1000000000194: false }
 			dependencies: ["06E1000000000129" "06E1000000000194"]
 			icon: { id: "ars_zero:mage_spell_staff" }
 			id: "06E10000000001B8"
@@ -543,10 +577,11 @@
 			tasks: [
 				{ id: "06E1000000000492", item: { count: 1, id: "ars_zero:mage_spell_staff" }, type: "item" }
 			]
-			x: 4.0d
-			y: 41.5d
+			x: 34.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false, 06E1000000000190: false }
 			dependencies: ["06E1000000000129" "06E1000000000190"]
 			icon: { id: "not_enough_glyphs:spell_binder" }
 			id: "06E10000000001B9"
@@ -554,10 +589,11 @@
 			tasks: [
 				{ id: "06E1000000000493", item: { count: 1, id: "not_enough_glyphs:spell_binder" }, type: "item" }
 			]
-			x: 6.0d
-			y: 41.5d
+			x: 36.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000129: false, 06E1000000000194: false }
 			dependencies: ["06E1000000000129" "06E1000000000194" "06E10000000001B2"]
 			icon: { id: "ars_nouveau:archmage_spell_book" }
 			id: "06E10000000001BA"
@@ -567,8 +603,8 @@
 				{ id: "06E1000000000494", item: { count: 1, id: "ars_nouveau:archmage_spell_book" }, type: "item" }
 				{ id: "06E1000000000495", item: { count: 1, id: "ars_nouveau:glyph_blink" }, type: "item" }
 			]
-			x: 0.0d
-			y: 43.5d
+			x: 34.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E10000000001B3" "06E10000000001B5"]
@@ -579,10 +615,11 @@
 			tasks: [
 				{ id: "06E1000000000496", item: { count: 1, id: "ars_elemancy:lava_focus" }, type: "item" }
 			]
-			x: 2.0d
-			y: 39.5d
+			x: 36.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false }
 			dependencies: ["06E100000000012A"]
 			icon: { id: "ars_nouveau:ritual_sunrise" }
 			id: "06E10000000001BC"
@@ -596,10 +633,11 @@
 				{ id: "06E100000000049A", item: { count: 1, id: "ars_nouveau:ritual_overgrowth" }, type: "item" }
 				{ id: "06E100000000049B", item: { count: 1, id: "ars_nouveau:ritual_conjure_island_plains" }, type: "item" }
 			]
-			x: 0.0d
-			y: 49.0d
+			x: 40.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000199: false }
 			dependencies: ["06E100000000012A" "06E1000000000199"]
 			icon: { id: "ars_elemental:firenando_charm" }
 			id: "06E10000000001BE"
@@ -608,10 +646,11 @@
 				{ id: "06E100000000049D", item: { count: 1, id: "ars_elemental:firenando_charm" }, type: "item" }
 				{ id: "06E100000000049E", item: { count: 1, id: "ars_elemental:firenando_familiar" }, type: "item" }
 			]
-			x: 2.0d
-			y: 49.0d
+			x: 42.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E100000000019A: false }
 			dependencies: ["06E100000000012A" "06E100000000019A"]
 			icon: { id: "ars_nouveau:potion_melder" }
 			id: "06E10000000001BF"
@@ -621,10 +660,11 @@
 				{ id: "06E10000000004A0", item: { count: 1, id: "ars_nouveau:potion_jar" }, count: 2L, type: "item" }
 				{ id: "06E10000000004A1", item: { count: 1, id: "ars_nouveau:alchemical_sourcelink" }, type: "item" }
 			]
-			x: 4.0d
-			y: 49.0d
+			x: 42.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000190: false }
 			dependencies: ["06E100000000012A" "06E1000000000190"]
 			icon: { id: "ars_nouveau:amulet_of_mana_boost" }
 			id: "06E10000000001C0"
@@ -633,10 +673,11 @@
 				{ id: "06E10000000004A2", item: { count: 1, id: "ars_nouveau:amulet_of_mana_boost" }, type: "item" }
 				{ id: "06E10000000004A3", item: { count: 1, id: "ars_nouveau:amulet_of_mana_regen" }, type: "item" }
 			]
-			x: 6.0d
-			y: 49.0d
+			x: 40.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000194: false }
 			dependencies: ["06E100000000012A" "06E1000000000194"]
 			icon: { id: "ars_controle:glyph_precise_delay" }
 			id: "06E10000000001C1"
@@ -645,10 +686,11 @@
 				{ id: "06E10000000004A4", item: { count: 1, id: "ars_controle:glyph_filter_not" }, type: "item" }
 				{ id: "06E10000000004A5", item: { count: 1, id: "ars_controle:glyph_precise_delay" }, type: "item" }
 			]
-			x: 0.0d
-			y: 51.0d
+			x: 40.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E10000000001A1: false, 06E10000000001B2: false }
 			dependencies: ["06E100000000012A" "06E10000000001A1" "06E10000000001B2"]
 			icon: { id: "ars_additions:source_spawner" }
 			id: "06E10000000001C2"
@@ -657,10 +699,11 @@
 			tasks: [
 				{ id: "06E10000000004A6", item: { count: 1, id: "ars_additions:source_spawner" }, type: "item" }
 			]
-			x: 2.0d
-			y: 51.0d
+			x: 42.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000199: false }
 			dependencies: ["06E100000000012A" "06E1000000000199"]
 			icon: { id: "ars_additions:ritual_chunk_loading" }
 			id: "06E10000000001C3"
@@ -669,10 +712,11 @@
 			tasks: [
 				{ id: "06E10000000004A7", item: { count: 1, id: "ars_additions:ritual_chunk_loading" }, type: "item" }
 			]
-			x: 4.0d
-			y: 51.0d
+			x: 40.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012A: false, 06E10000000001A6: false }
 			dependencies: ["06E100000000012A" "06E10000000001A6"]
 			icon: { id: "apothic_enchanting:deepshelf" }
 			id: "06E10000000001AC"
@@ -680,8 +724,8 @@
 			tasks: [
 				{ id: "06E100000000047B", item: { count: 1, id: "apothic_enchanting:deepshelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 47.0d
+			x: 40.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E10000000001AC"]
@@ -693,10 +737,11 @@
 			tasks: [
 				{ id: "06E100000000047C", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:80ench", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 47.0d
+			x: 42.0d
+			y: 10.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false, 06E1000000000192: false }
 			dependencies: ["06E100000000012B" "06E1000000000192"]
 			icon: { id: "ars_additions:ender_source_jar" }
 			id: "06E10000000001C4"
@@ -704,10 +749,11 @@
 			tasks: [
 				{ id: "06E10000000004A8", item: { count: 1, id: "ars_additions:ender_source_jar" }, type: "item" }
 			]
-			x: 0.0d
-			y: 54.5d
+			x: 46.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false, 06E1000000000192: false }
 			dependencies: ["06E100000000012B" "06E1000000000192"]
 			icon: { id: "ars_nouveau:relay_warp" }
 			id: "06E10000000001C5"
@@ -715,8 +761,8 @@
 			tasks: [
 				{ id: "06E10000000004A9", item: { count: 1, id: "ars_nouveau:relay_warp" }, type: "item" }
 			]
-			x: 0.0d
-			y: 58.5d
+			x: 48.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E10000000001C4"]
@@ -729,10 +775,11 @@
 				{ id: "06E10000000004AB", item: { count: 1, id: "ars_additions:ender_source_jar" }, count: 4L, type: "item" }
 				{ id: "06E10000000004AC", item: { count: 1, id: "ars_nouveau:source_gem_block" }, count: 16L, type: "item" }
 			]
-			x: 2.0d
-			y: 54.5d
+			x: 48.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000001A0: false }
 			dependencies: ["06E100000000012B" "06E10000000001A0"]
 			icon: { id: "ars_controle:remote" }
 			id: "06E10000000001C7"
@@ -741,10 +788,11 @@
 				{ id: "06E10000000004AD", item: { count: 1, id: "ars_controle:remote" }, type: "item" }
 				{ id: "06E10000000004AE", item: { count: 1, id: "ars_controle:scryers_linkage" }, type: "item" }
 			]
-			x: 2.0d
-			y: 58.5d
+			x: 46.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false, 06E100000000019B: false }
 			dependencies: ["06E100000000012B" "06E100000000019B"]
 			icon: { id: "ars_elemental:fire_bangle" }
 			id: "06E10000000001C8"
@@ -753,10 +801,11 @@
 				{ id: "06E10000000004AF", item: { count: 1, id: "ars_elemental:base_bangle" }, type: "item" }
 				{ id: "06E10000000004B0", item: { count: 1, id: "ars_elemental:fire_bangle" }, type: "item" }
 			]
-			x: 4.0d
-			y: 58.5d
+			x: 48.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000001B1: false }
 			dependencies: ["06E100000000012B" "06E10000000001B1"]
 			icon: { id: "ars_additions:ender_mask_charm" }
 			id: "06E10000000001C9"
@@ -764,10 +813,11 @@
 			tasks: [
 				{ id: "06E10000000004B1", item: { count: 1, id: "ars_additions:ender_mask_charm" }, type: "item" }
 			]
-			x: 6.0d
-			y: 58.5d
+			x: 46.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012B: false }
 			dependencies: ["06E100000000012B" "06E10000000001AD"]
 			icon: { id: "apothic_enchanting:endshelf" }
 			id: "06E10000000001CA"
@@ -776,8 +826,8 @@
 			tasks: [
 				{ id: "06E10000000004B2", item: { count: 1, id: "apothic_enchanting:endshelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 56.5d
+			x: 46.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E10000000001CA"]
@@ -788,10 +838,11 @@
 			tasks: [
 				{ id: "06E100000000048F", item: { count: 1, id: "create_enchantment_industry:brass_bookshelf" }, type: "item" }
 			]
-			x: 2.0d
-			y: 56.5d
+			x: 48.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false }
 			dependencies: ["06E100000000012C"]
 			icon: { id: "ars_nouveau:warp_scroll" }
 			id: "06E10000000001CB"
@@ -799,8 +850,8 @@
 			tasks: [
 				{ id: "06E10000000004B3", item: { count: 1, id: "ars_nouveau:warp_scroll" }, count: 2L, type: "item" }
 			]
-			x: 0.0d
-			y: 62.0d
+			x: 52.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E10000000001CB"]
@@ -811,8 +862,8 @@
 				{ id: "06E10000000004B4", item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }, type: "item" }
 				{ id: "06E10000000004B5", item: { count: 1, id: "ars_controle:scroll_holder" }, type: "item" }
 			]
-			x: 2.0d
-			y: 62.0d
+			x: 54.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E10000000001CB"]
@@ -824,10 +875,11 @@
 			tasks: [
 				{ id: "06E10000000004B6", icon: { id: "ars_nouveau:warp_scroll" }, advancement: "ars_nouveau:create_portal", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 64.0d
+			x: 54.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000199: false }
 			dependencies: ["06E100000000012C" "06E1000000000199"]
 			icon: { id: "ars_nouveau:ritual_flight" }
 			id: "06E10000000001CE"
@@ -836,10 +888,11 @@
 			tasks: [
 				{ id: "06E10000000004B7", item: { count: 1, id: "ars_nouveau:ritual_flight" }, type: "item" }
 			]
-			x: 0.0d
-			y: 66.0d
+			x: 52.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false, 06E10000000001AA: false }
 			dependencies: ["06E100000000012C" "06E10000000001AA"]
 			icon: { id: "ars_nouveau:jump_ring" }
 			id: "06E10000000001CF"
@@ -848,10 +901,11 @@
 			tasks: [
 				{ id: "06E10000000004B8", item: { count: 1, id: "ars_nouveau:jump_ring" }, type: "item" }
 			]
-			x: 2.0d
-			y: 66.0d
+			x: 54.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E10000000001A1: false }
 			dependencies: ["06E10000000001CC" "06E10000000001A1"]
 			icon: { id: "ars_nouveau:planarium" }
 			id: "06E10000000001D0"
@@ -860,10 +914,11 @@
 			tasks: [
 				{ id: "06E10000000004B9", item: { count: 1, id: "ars_nouveau:planarium" }, type: "item" }
 			]
-			x: 4.0d
-			y: 62.0d
+			x: 56.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012C: false, 06E10000000001BA: false }
 			dependencies: ["06E100000000012C" "06E10000000001BA"]
 			icon: { id: "ars_nouveau:glyph_glide" }
 			id: "06E10000000001D1"
@@ -872,10 +927,11 @@
 			tasks: [
 				{ id: "06E10000000004BA", item: { count: 1, id: "ars_nouveau:glyph_glide" }, type: "item" }
 			]
-			x: 4.0d
-			y: 66.0d
+			x: 52.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false, 06E10000000001AD: false, 06E10000000001CA: false }
 			dependencies: ["06E100000000012D" "06E10000000001AD" "06E10000000001CA"]
 			icon: { id: "create_enchantment_industry:brass_bookshelf" }
 			id: "06E10000000001D2"
@@ -886,10 +942,11 @@
 			tasks: [
 				{ id: "06E10000000004BB", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:100ench", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 69.5d
+			x: 60.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E10000000001AE: false }
 			dependencies: ["06E10000000001D2" "06E10000000001AE"]
 			icon: { id: "apothic_enchanting:ender_library" }
 			id: "06E10000000001D3"
@@ -898,10 +955,11 @@
 			tasks: [
 				{ id: "06E10000000004BC", item: { count: 1, id: "apothic_enchanting:ender_library" }, type: "item" }
 			]
-			x: 2.0d
-			y: 69.5d
+			x: 62.0d
+			y: 6.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false, 06E10000000001A2: false }
 			dependencies: ["06E100000000012D" "06E10000000001A2"]
 			icon: { id: "ars_additions:warp_index" }
 			id: "06E10000000001D4"
@@ -909,10 +967,11 @@
 			tasks: [
 				{ id: "06E10000000004BD", item: { count: 1, id: "ars_additions:warp_index" }, type: "item" }
 			]
-			x: 0.0d
-			y: 71.5d
+			x: 62.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D" "06E10000000001CC"]
 			icon: { id: "ars_additions:warp_nexus" }
 			id: "06E10000000001D5"
@@ -920,10 +979,11 @@
 			tasks: [
 				{ id: "06E10000000004BE", item: { count: 1, id: "ars_additions:warp_nexus" }, type: "item" }
 			]
-			x: 2.0d
-			y: 71.5d
+			x: 60.0d
+			y: 4.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D" "06E10000000001CD" "06E10000000001CC"]
 			icon: { id: "ars_nouveau:sourcestone" }
 			id: "06E10000000004C5"
@@ -935,10 +995,11 @@
 				{ id: "06E1000000000501", item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }, count: 4L, type: "item" }
 				{ id: "06E1000000000502", icon: { id: "ars_nouveau:warp_scroll" }, observation_type: "block", timer: 20L, to_observe: "ars_nouveau:portal", type: "observation" }
 			]
-			x: 4.0d
-			y: 71.5d
+			x: 60.0d
+			y: 2.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false, 06E10000000001BB: false }
 			dependencies: ["06E100000000012D" "06E10000000001BB"]
 			icon: { id: "ars_elemancy:elemancer_focus" }
 			id: "06E10000000001D7"
@@ -947,10 +1008,11 @@
 			tasks: [
 				{ id: "06E10000000004C0", item: { count: 1, id: "ars_elemancy:elemancer_focus" }, type: "item" }
 			]
-			x: 6.0d
-			y: 71.5d
+			x: 60.0d
+			y: 8.0d
 		}
 		{
+			dep_line_visibility: { 06E100000000012D: false, 06E10000000001CA: false }
 			dependencies: ["06E100000000012D" "06E10000000001CA"]
 			icon: { id: "apothic_enchanting:draconic_endshelf" }
 			id: "06E10000000001D8"
@@ -959,8 +1021,8 @@
 			tasks: [
 				{ id: "06E10000000004C1", item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }, type: "item" }
 			]
-			x: 0.0d
-			y: 73.5d
+			x: 62.0d
+			y: 2.0d
 		}
 	]
 }

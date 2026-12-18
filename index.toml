@@ -6,23 +6,23 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "6f8ffc9adcd99515a259cb31bbc8d17e62cd957649472f72dbe8a7d121a40efa"
+hash = "e1dd74ffbe78521deac4a42ee22f785b45096b33af1f05c934d2fd9efe5a0d5a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
-hash = "6d3776e13ec6f25041143378f9de496c94a0721ae9a169adbbaf6664468b1c6d"
+hash = "fff0d82af4d25cc8d3d77d907dfe8ce3323347dcbf0b876bed57c36654006f0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "e5f6f4cd224545bbc45684d3ae3c5137ed3a2e2b1ab1d277c4dfeef2b4451936"
+hash = "340aa0cbf330c9af62264c5a5531cc2001c19279800b6784b4e47999a5dff717"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
-hash = "f1771d4dc1f47b02b3893d23ac420987bcc1ed1a37a43ef40d09c942634e453d"
+hash = "ee4a645cfcbe4ba990d235a99eba62add7087f453e3a15691ff71c3ec0f471a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech.snbt"
-hash = "5d7c053d48cb0760dabdb493b1fcf54e974d311636e5b93ce3189e7259acd9ae"
+hash = "f5b684788c8bda9e6bae54fd7c72dcdf96af144b114ff72162c53bc3912d20fe"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

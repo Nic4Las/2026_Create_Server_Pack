@@ -9,6 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			hide_dependent_lines: true
 			icon: { id: "minecraft:campfire" }
 			id: "06E0000000000001"
 			shape: "hexagon"
@@ -21,6 +22,7 @@
 		}
 		{
 			dependencies: ["06E0000000000001"]
+			hide_dependent_lines: true
 			icon: { id: "create:blaze_burner" }
 			id: "06E0000000000002"
 			shape: "hexagon"
@@ -34,11 +36,12 @@
 				{ consume_items: true, count: 8L, id: "06E1000000000284", item: { count: 1, id: "minecraft:leather" }, tags: ["ages_donation" "age=2" "key=leather"], type: "item" }
 				{ consume_items: true, count: 8L, id: "06E1000000000285", item: { count: 1, id: "ars_nouveau:source_gem" }, tags: ["ages_donation" "age=2" "key=source_gem"], type: "item" }
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E0000000000002"]
+			hide_dependent_lines: true
 			icon: { id: "create:precision_mechanism" }
 			id: "06E1000000000126"
 			shape: "hexagon"
@@ -52,11 +55,12 @@
 				{ consume_items: true, count: 32L, id: "06E100000000028A", item: { count: 1, id: "minecraft:quartz" }, tags: ["ages_donation" "age=3" "key=quartz"], type: "item" }
 				{ consume_items: true, count: 16L, id: "06E10000000004C8", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, tags: ["ages_donation" "age=3" "key=magebloom"], type: "item" }
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000126"]
+			hide_dependent_lines: true
 			icon: { id: "createaddition:tesla_coil" }
 			id: "06E1000000000127"
 			shape: "hexagon"
@@ -70,11 +74,12 @@
 				{ consume_items: true, count: 8L, id: "06E1000000000290", item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }, tags: ["ages_donation" "age=4" "key=scrap_metal"], type: "item" }
 				{ consume_items: true, count: 4L, id: "06E10000000004CA", item: { count: 1, id: "ars_nouveau:fire_essence" }, tags: ["ages_donation" "age=4" "key=fire_essence"], type: "item" }
 			]
-			x: 0.0d
-			y: 9.0d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000127"]
+			hide_dependent_lines: true
 			icon: { id: "createoreexcavation:drilling_machine" }
 			id: "06E1000000000128"
 			shape: "hexagon"
@@ -88,11 +93,12 @@
 				{ consume_items: true, count: 32L, id: "06E10000000004CC", item: { count: 1, id: "minecraft:kelp" }, tags: ["ages_donation" "age=5" "key=kelp"], type: "item" }
 				{ consume_items: true, count: 4L, id: "06E1000000000297", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, tags: ["ages_donation" "age=5" "key=manipulation"], type: "item" }
 			]
-			x: 0.0d
-			y: 12.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000128"]
+			hide_dependent_lines: true
 			icon: { id: "minecraft:netherite_ingot" }
 			id: "06E1000000000129"
 			shape: "hexagon"
@@ -106,11 +112,12 @@
 				{ consume_items: true, count: 16L, id: "06E10000000004CF", item: { count: 1, id: "minecraft:emerald" }, tags: ["ages_donation" "age=6" "key=emerald"], type: "item" }
 				{ consume_items: true, count: 4L, id: "06E10000000004D0", item: { count: 1, id: "ars_nouveau:source_gem_block" }, tags: ["ages_donation" "age=6" "key=source_block"], type: "item" }
 			]
-			x: 0.0d
-			y: 15.0d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000129"]
+			hide_dependent_lines: true
 			icon: { id: "enderstorage:ender_chest" }
 			id: "06E100000000012A"
 			shape: "hexagon"
@@ -124,11 +131,12 @@
 				{ consume_items: true, count: 4L, id: "06E10000000002A2", item: { count: 1, id: "minecraft:ancient_debris" }, tags: ["ages_donation" "age=7" "key=ancient_debris"], type: "item" }
 				{ consume_items: true, count: 32L, id: "06E10000000002A3", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, tags: ["ages_donation" "age=7" "key=magebloom"], type: "item" }
 			]
-			x: 0.0d
-			y: 18.0d
+			x: 18.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000012A"]
+			hide_dependent_lines: true
 			icon: { id: "minecraft:dragon_head" }
 			id: "06E100000000012B"
 			shape: "hexagon"
@@ -142,11 +150,12 @@
 				{ consume_items: true, count: 4L, id: "06E10000000002A6", item: { count: 1, id: "minecraft:ender_eye" }, tags: ["ages_donation" "age=8" "key=ender_eye"], type: "item" }
 				{ consume_items: true, count: 8L, id: "06E10000000002A9", item: { count: 1, id: "ars_nouveau:source_gem_block" }, tags: ["ages_donation" "age=8" "key=source_block"], type: "item" }
 			]
-			x: 0.0d
-			y: 21.0d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000012B"]
+			hide_dependent_lines: true
 			icon: { id: "minecraft:elytra" }
 			id: "06E100000000012C"
 			shape: "hexagon"
@@ -160,11 +169,12 @@
 				{ consume_items: true, count: 4L, id: "06E1000000000506", item: { count: 1, id: "minecraft:spyglass" }, tags: ["ages_donation" "age=9" "key=spyglass"], type: "item" }
 				{ consume_items: true, count: 4L, id: "06E1000000000507", item: { count: 1, id: "ars_nouveau:source_jar" }, tags: ["ages_donation" "age=9" "key=source_jar"], type: "item" }
 			]
-			x: 0.0d
-			y: 24.0d
+			x: 24.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000012C"]
+			hide_dependent_lines: true
 			icon: { id: "minecraft:beacon" }
 			id: "06E100000000012D"
 			shape: "hexagon"
@@ -178,8 +188,8 @@
 				{ consume_items: true, count: 16L, id: "06E1000000000509", item: { count: 1, id: "minecraft:end_rod" }, tags: ["ages_donation" "age=10" "key=end_rod"], type: "item" }
 				{ consume_items: true, count: 16L, id: "06E100000000050A", item: { count: 1, id: "ars_nouveau:magelight_torch" }, tags: ["ages_donation" "age=10" "key=magelight"], type: "item" }
 			]
-			x: 0.0d
-			y: 27.0d
+			x: 27.0d
+			y: 0.0d
 		}
 	]
 }
