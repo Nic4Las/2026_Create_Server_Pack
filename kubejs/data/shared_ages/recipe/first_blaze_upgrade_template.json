@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BNB",
+    "NCN",
+    "BNB"
+  ],
+  "key": {
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "N": {
+      "item": "minecraft:netherrack"
+    },
+    "C": {
+      "item": "create:blaze_cake"
+    }
+  },
+  "result": {
+    "id": "create_dragons_plus:blaze_upgrade_smithing_template",
+    "count": 1
+  }
+}

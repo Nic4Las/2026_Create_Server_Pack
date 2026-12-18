@@ -11,6 +11,9 @@
     { "id": "idas:castle", "required": false },
     { "id": "idas:ruined_fort", "required": false },
     { "id": "idas:haunted_manor", "required": false },
-    "#betterdungeons:better_dungeons"
+    "#betterdungeons:better_dungeons",
+    { "id": "minecraft:jungle_pyramid", "required": false },
+    { "id": "idas:abandonedhouse", "required": false },
+    { "id": "biomeswevegone:bog_trial", "required": false }
   ]
 }

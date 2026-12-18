@@ -16,6 +16,11 @@
     { "id": "dungeons_arise:bandit_towers", "required": false },
     { "id": "idas:apothecary_abode", "required": false },
     { "id": "idas:ancient_mines", "required": false },
-    { "id": "idas:ruins_of_the_deep", "required": false }
+    { "id": "idas:ruins_of_the_deep", "required": false },
+    { "id": "biomeswevegone:aspen_manor_1", "required": false },
+    { "id": "biomeswevegone:aspen_manor_2", "required": false },
+    { "id": "dungeons_arise:illager_fort", "required": false },
+    { "id": "idas:pillager_fortress", "required": false },
+    { "id": "idas:labyrinth", "required": false }
   ]
 }

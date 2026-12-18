@@ -1,0 +1,12 @@
+{
+  "values": [
+    { "id": "dungeons_arise:foundry", "required": false },
+    { "id": "dungeons_arise:infested_temple", "required": false },
+    { "id": "dungeons_arise:plague_asylum", "required": false },
+    { "id": "dungeons_arise:mining_complex", "required": false },
+    { "id": "dungeons_arise:ceryneian_hind", "required": false },
+    { "id": "dungeons_arise:illager_fort", "required": false },
+    { "id": "dungeons_arise:monastery", "required": false },
+    { "id": "dungeons_arise:coliseum", "required": false }
+  ]
+}

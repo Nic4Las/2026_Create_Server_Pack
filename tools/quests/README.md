@@ -10,6 +10,19 @@ python -I tools/quests/build.py --check      check the spec only, write nothing
 python -I tools/quests/build.py --selftest   test the checker itself
 ```
 
+Two more tools read `out/plan.json` after a build:
+
+```
+python -I tools/quests/preview.py            draw every chapter as the game does (out/preview.html)
+python -I tools/quests/deadlock.py           find quests, hand-ins and unlocks that cannot be made in their Age
+python -I tools/quests/deadlock.py --explain create:brass_ingot --age 1
+```
+
+`deadlock.py` reads the recipes from the jars in `build/test-server/mods`. Its hand-written
+tables are `deadlock_stations.json` (machine per recipe type), `deadlock_sources.json` (raw
+materials and where they come from) and `deadlock_allow.json` (findings checked by hand, each with
+a reason). How it works and its limits: `docs/research/pass2/deadlocks.md`.
+
 The build stops with a list of `ERROR:` lines when the spec has a mistake, and writes nothing.
 `warning:` lines do not stop it, but read them.
 

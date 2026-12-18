@@ -7,6 +7,12 @@
     "#nova_structures:remnants",
     { "id": "minecraft:trail_ruins", "required": false },
     { "id": "idas:ruined_well", "required": false },
-    { "id": "create_structures_arise:createoldruine", "required": false }
+    { "id": "create_structures_arise:createoldruine", "required": false },
+    { "id": "idas:desert_ruins", "required": false },
+    { "id": "idas:ruined_church", "required": false },
+    { "id": "idas:dig_site/dig_site", "required": false },
+    { "id": "idas:dig_site/dig_site_desert", "required": false },
+    { "id": "create_structures_arise:create_ruined_castle", "required": false },
+    { "id": "minecraft:jungle_pyramid", "required": false }
   ]
 }

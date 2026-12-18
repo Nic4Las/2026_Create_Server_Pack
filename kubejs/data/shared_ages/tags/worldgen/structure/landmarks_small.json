@@ -17,6 +17,8 @@
     { "id": "biomeswevegone:dripstone_arch", "required": false },
     { "id": "biomeswevegone:lush_arch", "required": false },
     { "id": "biomeswevegone:red_rock_arch", "required": false },
-    { "id": "biomeswevegone:rugged_fossil", "required": false }
+    { "id": "biomeswevegone:rugged_fossil", "required": false },
+    { "id": "supplementaries:road_sign", "required": false },
+    { "id": "minecraft:igloo", "required": false }
   ]
 }

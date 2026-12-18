@@ -1,0 +1,161 @@
+{
+ "_comment": "Findings that were checked by hand and are fine. level, where and what must match the finding (* is a wildcard); reason is shown in the report.",
+ "accepted": [
+  {
+   "level": "soft",
+   "where": "adventure.brush",
+   "what": "minecraft:*_pottery_sherd",
+   "reason": "any sherd counts; the quest is about brushing for it"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.trial_key",
+   "what": "minecraft:trial_key",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.treasure",
+   "what": "minecraft:heart_of_the_sea",
+   "reason": "the quest is about finding this; loot is the goal; each player has an own copy of the chest"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.conduit",
+   "what": "minecraft:conduit",
+   "reason": "follows adventure.treasure, which gives the Heart of the Sea"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.echo",
+   "what": "minecraft:echo_shard",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.pigstep",
+   "what": "minecraft:music_disc_pigstep",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.totem",
+   "what": "minecraft:totem_of_undying",
+   "reason": "loot and evokers both give it; the quest is about dungeons"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.elytra",
+   "what": "minecraft:elytra",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.end_vault",
+   "what": "enderscape:end_city_key",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.jukebox",
+   "what": "*music_disc_*",
+   "reason": "the quest is about finding this; loot is the goal"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.spyglass_dragon",
+   "what": "entity:minecraft:ender_dragon",
+   "reason": "the task only needs a look at the dragon, not a fight"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.centrifuge",
+   "what": "productivebees:wax",
+   "reason": "bees are the content of this path; wax comes from any honeycomb"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.modular_hive",
+   "what": "modularbees:modular_beehive_core",
+   "reason": "bees are the content of this path"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.draconic_hives",
+   "what": "productivelib:upgrade_productivity",
+   "reason": "bees are the content of this path; the Draconic Bee spawns at an obsidian nest in the End"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.great_centrifuge",
+   "what": "modularbees:modular_centrifuge_core",
+   "reason": "bees are the content of this path; it needs the same Draconic Bee"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.omega_hives",
+   "what": "productivelib:upgrade_productivity_4",
+   "reason": "optional, and bees are the content of this path"
+  },
+  {
+   "level": "soft",
+   "where": "magic.glide",
+   "what": "ars_nouveau:glyph_glide",
+   "reason": "optional; it needs the elytra of adventure.elytra in the same Age"
+  },
+  {
+   "level": "soft",
+   "where": "magic.draconic",
+   "what": "apothic_enchanting:draconic_endshelf",
+   "reason": "optional; the how-to tells where dragon heads hang"
+  },
+  {
+   "level": "soft",
+   "where": "tech.lava_suit",
+   "what": "*netherite_*",
+   "reason": "the how-to names the Netherite Upgrade Template or the piece; bastion treasure chests always hold one, and it can be copied"
+  },
+  {
+   "level": "soft",
+   "where": "tech.netherite_drill",
+   "what": "createoreexcavation:netherite_drill",
+   "reason": "the how-to names the Netherite Upgrade Template or the piece; bastion treasure chests always hold one, and it can be copied"
+  },
+  {
+   "level": "soft",
+   "where": "tech.celebration",
+   "what": "create_connected:music_disc_elevator",
+   "reason": "any music disc works; the tool picked this one"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.lost_and_found",
+   "what": "entity:productivebees:collector_bee",
+   "reason": "hopper on a normal bee, no luck needed"
+  },
+  {
+   "level": "soft",
+   "where": "settlement.live_exhibits",
+   "what": "entity:productivebees:*",
+   "reason": "a crafted nest and a Honey Treat attract the bee, only waiting is needed"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.fossil_nursery",
+   "what": "minecraft:sniffer_egg",
+   "reason": "optional, and the quest is about brushing for it"
+  },
+  {
+   "level": "soft",
+   "where": "magic.warp_nexus",
+   "what": "ars_additions:warp_nexus",
+   "reason": "the quest is about finding a Nexus Tower; the how-to says there is no recipe"
+  },
+  {
+   "level": "soft",
+   "where": "adventure.pinnacle_gate",
+   "what": "*",
+   "reason": "optional boss event; the how-to names the Sigil of Malice"
+  }
+ ]
+}

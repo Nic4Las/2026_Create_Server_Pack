@@ -37,7 +37,9 @@
     "biomeswevegone:dripstone_arch",
     "biomeswevegone:lush_arch",
     "biomeswevegone:red_rock_arch",
-    "biomeswevegone:rugged_fossil"
+    "biomeswevegone:rugged_fossil",
+    "supplementaries:road_sign",
+    "minecraft:igloo"
   ],
   "old_ruins": [
     "nova_structures:desert_ruins",
@@ -47,7 +49,13 @@
     "#nova_structures:remnants",
     "minecraft:trail_ruins",
     "idas:ruined_well",
-    "create_structures_arise:createoldruine"
+    "create_structures_arise:createoldruine",
+    "idas:desert_ruins",
+    "idas:ruined_church",
+    "idas:dig_site/dig_site",
+    "idas:dig_site/dig_site_desert",
+    "create_structures_arise:create_ruined_castle",
+    "minecraft:jungle_pyramid"
   ],
   "create_relics": [
     "create_structures_arise:windmill",
@@ -71,8 +79,9 @@
     "idas:nether_pump_camp",
     "idas:animal_den/foxhound_den",
     "idas:ancient_portal/nether_ancient_portal",
-    "betterdungeons:small_nether_dungeon",
-    "minecraft:ruined_portal_nether"
+    "minecraft:ruined_portal_nether",
+    "create_structures_arise:deadlordshouse",
+    "create_structures_arise:obsidiantemple"
   ],
   "idas_calm": [
     "idas:wizard_tower",
@@ -91,7 +100,10 @@
     "idas:redhorn_guild",
     "idas:winter_wagon",
     "idas:abandoned_vineyard",
-    "idas:abandoned_lighthouse"
+    "idas:abandoned_lighthouse",
+    "idas:hermits_hollow",
+    "biomeswevegone:prairie_house",
+    "biomeswevegone:abandoned_prairie_house"
   ],
   "idas_landmarks": [
     "idas:collectors_museum",
@@ -109,7 +121,6 @@
     "dungeons_arise:fishing_hut",
     "dungeons_arise:wishing_well",
     "dungeons_arise:greenwood_pub",
-    "dungeons_arise:giant_mushroom",
     "dungeons_arise:merchant_campsite",
     "dungeons_arise:mushroom_house",
     "dungeons_arise:mushroom_village",
@@ -128,7 +139,10 @@
     "idas:castle",
     "idas:ruined_fort",
     "idas:haunted_manor",
-    "#betterdungeons:better_dungeons"
+    "#betterdungeons:better_dungeons",
+    "minecraft:jungle_pyramid",
+    "idas:abandonedhouse",
+    "biomeswevegone:bog_trial"
   ],
   "dungeon_medium": [
     "nova_structures:stray_fort",
@@ -147,7 +161,12 @@
     "dungeons_arise:bandit_towers",
     "idas:apothecary_abode",
     "idas:ancient_mines",
-    "idas:ruins_of_the_deep"
+    "idas:ruins_of_the_deep",
+    "biomeswevegone:aspen_manor_1",
+    "biomeswevegone:aspen_manor_2",
+    "dungeons_arise:illager_fort",
+    "idas:pillager_fortress",
+    "idas:labyrinth"
   ],
   "sunken": [
     "#minecraft:shipwreck",
@@ -174,7 +193,9 @@
   ],
   "witch_huts": [
     "minecraft:swamp_hut",
-    "nova_structures:mangrove_witch_hut"
+    "nova_structures:mangrove_witch_hut",
+    "create_structures_arise:createwitchhut",
+    "idas:witches_treestump"
   ],
   "frozen_forts": [
     "nova_structures:lone_citadel",
@@ -193,7 +214,8 @@
     "incendium:ruined_lab",
     "incendium:quartz_kitchen",
     "incendium:abandoned_tower",
-    "incendium:piglin_village"
+    "incendium:piglin_village",
+    "incendium:infernal_altar"
   ],
   "sky_ships": [
     "dungeons_arise:heavenly_challenger",
@@ -205,5 +227,59 @@
     "dungeons_arise:thornborn_towers",
     "dungeons_arise:bandit_towers",
     "dungeons_arise:mechanical_nest"
+  ],
+  "outposts": [
+    "minecraft:pillager_outpost",
+    "#ctov:pillager_outpost"
+  ],
+  "illager_camps": [
+    "nova_structures:illager_camp",
+    "dungeons_arise:illager_campsite",
+    "idas:pillager_camp"
+  ],
+  "illager_bases": [
+    "nova_structures:illager_hideout",
+    "dungeons_arise:illager_fort",
+    "dungeons_arise:illager_windmill",
+    "idas:pillager_fortress"
+  ],
+  "piglin_holds": [
+    "nova_structures:piglin_donjon",
+    "minecraft:bastion_remnant",
+    "create_structures_arise:create_bastion"
+  ],
+  "monuments": [
+    "minecraft:monument",
+    "nova_structures:trident_trial_monument"
+  ],
+  "tome_towers": [
+    "apotheosis:tower_leaf",
+    "apotheosis:tower_main",
+    "apotheosis:tower_sand",
+    "apotheosis:tower_spruce"
+  ],
+  "nether_builds": [
+    "create_structures_arise:darkcastle",
+    "create_structures_arise:create_bastion",
+    "create_structures_arise:obsidiantemple",
+    "create_structures_arise:deadlordshouse",
+    "idas:necromancers_spire"
+  ],
+  "wonders": [
+    "dungeons_arise:foundry",
+    "dungeons_arise:infested_temple",
+    "dungeons_arise:plague_asylum",
+    "dungeons_arise:mining_complex",
+    "dungeons_arise:ceryneian_hind",
+    "dungeons_arise:illager_fort",
+    "dungeons_arise:monastery",
+    "dungeons_arise:coliseum"
+  ],
+  "idas_great": [
+    "idas:labyrinth",
+    "idas:desert_pyramid",
+    "idas:tinkers_citadel",
+    "idas:nexus",
+    "idas:pillager_fortress"
   ]
 }

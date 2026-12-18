@@ -16,6 +16,9 @@
     { "id": "idas:redhorn_guild", "required": false },
     { "id": "idas:winter_wagon", "required": false },
     { "id": "idas:abandoned_vineyard", "required": false },
-    { "id": "idas:abandoned_lighthouse", "required": false }
+    { "id": "idas:abandoned_lighthouse", "required": false },
+    { "id": "idas:hermits_hollow", "required": false },
+    { "id": "biomeswevegone:prairie_house", "required": false },
+    { "id": "biomeswevegone:abandoned_prairie_house", "required": false }
   ]
 }

@@ -40,10 +40,10 @@ LINK_GAP = 2.5          # the Age link stands this far above the first row
 LADDER_STEP = 3.0
 LINE_MAX_AGES = 1       # a dependency line may reach this many Ages back; longer ones are hidden
 LAYOUT_ROWS = 6         # rows of a path chapter
-LAYOUT_PASSES = 12
+LAYOUT_PASSES = 30
 LAYOUT_W_BEHIND = 40.0  # a line that runs behind another quest
-LAYOUT_W_CROSS = 8.0    # two lines that cross
-LAYOUT_W_LENGTH = 1.0   # per grid unit a line leaves its row
+LAYOUT_W_CROSS = 14.0   # two lines that cross
+LAYOUT_W_LENGTH = 2.0   # per grid unit a line leaves its row
 LAYOUT_W_CENTRE = 0.3   # per row away from the middle
 SIZES = {'normal': 1.0, 'big': 1.5}
 
@@ -1237,7 +1237,7 @@ def layout_path(path_id, model):
 
     # --- rows: move and swap quests while that makes the lines better
     keys = list(cell)
-    half = {k: size_of[k] / 2 + 0.1 for k in pos}
+    half = {k: size_of[k] / 2 + 0.15 for k in pos}
 
     def local_cost(moved):
         inc = [e for e in edges if e[0] in moved or e[1] in moved]
@@ -1270,35 +1270,69 @@ def layout_path(path_id, model):
         taken[target] = k
         pos[k] = (bands[bi]['x'] + c * X_STEP, r * Y_STEP)
 
+    def try_move(k, target, accept):
+        """Moves k to the cell (swapping with a quest that is there). accept(delta) decides."""
+        here = cell[k]
+        b = bands[here[0]]
+        if target == here or (target[1], target[2]) in b['blocked']:
+            return None
+        other = taken.get(target)
+        if other is not None and target[1] != here[1] and (other not in b['loose'] or k not in b['loose']):
+            return None
+        moved = {k} if other is None else {k, other}
+        before = local_cost(moved)
+        del taken[here]
+        put(k, target)
+        if other is not None:
+            put(other, here)
+        delta = local_cost(moved) - before
+        if accept(delta):
+            return delta
+        if other is None:
+            del taken[target]
+        put(k, here)
+        if other is not None:
+            put(other, target)
+        return None
+
+    def cells_for(k):
+        bi, c, r = cell[k]
+        cols = range(bands[bi]['columns']) if k in bands[bi]['loose'] else [c]
+        return [(bi, c2, r2) for c2 in cols for r2 in range(LAYOUT_ROWS)]
+
     for _ in range(LAYOUT_PASSES):
         improved = False
         for k in keys:
-            bi, c, r = cell[k]
-            b = bands[bi]
-            cols = range(b['columns']) if k in b['loose'] else [c]
-            for c2 in cols:
-                for r2 in range(LAYOUT_ROWS):
-                    here = cell[k]
-                    target = (bi, c2, r2)
-                    if target == here or (c2, r2) in b['blocked']:
+            for target in cells_for(k):
+                if try_move(k, target, lambda delta: delta < -1e-6) is not None:
+                    improved = True
+        # swap two whole rows of an Age block: untangles what single moves cannot
+        for bi, b in enumerate(bands):
+            if b['blocked']:
+                continue
+            for r1 in range(LAYOUT_ROWS):
+                for r2 in range(r1 + 1, LAYOUT_ROWS):
+                    row1 = [(c, taken[(bi, c, r1)]) for c in range(b['columns']) if (bi, c, r1) in taken]
+                    row2 = [(c, taken[(bi, c, r2)]) for c in range(b['columns']) if (bi, c, r2) in taken]
+                    moved = {k for _, k in row1 + row2}
+                    if not moved:
                         continue
-                    other = taken.get(target)
-                    if other is not None and c2 != here[1] and other not in b['loose']:
-                        continue
-                    moved = {k} if other is None else {k, other}
+
+                    def swap(a, ra, c_, rb):
+                        for c, k in a:
+                            del taken[(bi, c, ra)]
+                        for c, k in c_:
+                            del taken[(bi, c, rb)]
+                        for c, k in a:
+                            put(k, (bi, c, rb))
+                        for c, k in c_:
+                            put(k, (bi, c, ra))
                     before = local_cost(moved)
-                    del taken[here]
-                    put(k, target)
-                    if other is not None:
-                        put(other, here)
+                    swap(row1, r1, row2, r2)
                     if local_cost(moved) < before - 1e-6:
                         improved = True
-                    else:   # undo
-                        if other is None:
-                            del taken[target]
-                        put(k, here)
-                        if other is not None:
-                            put(other, target)
+                    else:
+                        swap(row2, r1, row1, r2)
         if not improved:
             break
     for b in bands:

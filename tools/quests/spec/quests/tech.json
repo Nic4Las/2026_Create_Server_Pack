@@ -100,11 +100,12 @@
       "age": 1,
       "title": "Post Production",
       "goal": "send a package with a Packager and catch it with a Frogport.",
-      "howto": "put a Packager on a chest and give it a redstone pulse to pack the items. Hang a Chain Conveyor between two large cogwheels and put a Frogport on it. The frog takes packages from the packager and drops them at an address.",
+      "howto": "put a Packager on a chest and give it a redstone pulse to pack the items. Place two Chain Conveyors, power one and click both with chains to connect them. Click a conveyor with a Frogport and place it near a second chest. Set an address on the packager and the same one on the frog.",
       "points": 20,
       "icon": "create:packager",
       "deps": [
-        "tech.belts_and_fans"
+        "tech.belts_and_fans",
+        "tech.mixer_and_cardboard"
       ],
       "tasks": [
         {"type": "advancement", "advancement": "create:packager", "title": "Pack a package", "icon": "create:packager"},
@@ -116,7 +117,7 @@
       "age": 1,
       "size": "big",
       "title": "Head in the Clouds",
-      "goal": "lift a hot-air balloon off the ground.",
+      "goal": "fill a balloon envelope with hot air.",
       "howto": "craft a Physics Assembler and some Envelopes. Build a closed envelope dome over a small deck. Put a Hot Air Burner under the opening and feed it a coal block. Click the assembler and climb aboard.",
       "note": "&7Build it together: one player farms wool, one makes the burner, one builds the deck.",
       "points": 40,
@@ -124,7 +125,7 @@
       "deps": [],
       "tasks": [
         {"type": "advancement", "advancement": "simulated:applied_kinematics", "title": "Craft a Physics Assembler", "icon": "simulated:physics_assembler"},
-        {"type": "advancement", "advancement": "aeronautics:head_in_the_clouds", "title": "Fly a balloon", "icon": "aeronautics:adjustable_burner"}
+        {"type": "advancement", "advancement": "aeronautics:head_in_the_clouds", "title": "Fill an envelope with hot air", "icon": "aeronautics:adjustable_burner"}
       ]
     },
     {
@@ -173,11 +174,270 @@
       ]
     },
     {
+      "key": "tech.goggles_and_wrench",
+      "age": 1,
+      "title": "Kitted Out",
+      "goal": "craft Engineer's Goggles and a Wrench.",
+      "howto": "both need gold sheets: press gold ingots. Wear the goggles and look at a machine to see its speed and stress. Use the wrench to turn blocks, or sneak and use it to pick them up.",
+      "points": 10,
+      "icon": "create:goggles",
+      "deps": [
+        "tech.mechanical_press"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:wrench_goggles", "title": "Goggles and a wrench", "icon": "create:goggles"}
+      ]
+    },
+    {
+      "key": "tech.gears_and_stress",
+      "age": 1,
+      "title": "Stress for Nerds",
+      "goal": "change a speed with cogwheels and read the stress of your network.",
+      "howto": "let a large cogwheel turn a small one: the small one turns twice as fast. Put a Stressometer in the shaft line and look at it with your goggles. When the stress is over the limit, everything stops: add another water wheel.",
+      "points": 20,
+      "icon": "create:stressometer",
+      "deps": [
+        "tech.goggles_and_wrench"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:shifting_gears", "title": "Connect a large and a small cogwheel", "icon": "create:large_cogwheel"},
+        {"type": "advancement", "advancement": "create:stressometer", "title": "Read a Stressometer", "icon": "create:stressometer"}
+      ]
+    },
+    {
+      "key": "tech.mixer_and_cardboard",
+      "age": 1,
+      "title": "Pulp Fiction",
+      "goal": "run a Mechanical Mixer and make 16 Cardboard.",
+      "howto": "craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four sugar cane, bamboo or saplings with a little water into pulp. Press the pulp into cardboard.",
+      "points": 20,
+      "icon": "create:mechanical_mixer",
+      "deps": [
+        "tech.mechanical_press"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:mechanical_mixer", "title": "Mix in a basin", "icon": "create:mechanical_mixer"},
+        {"type": "item", "item": "create:cardboard", "count": 16}
+      ]
+    },
+    {
+      "key": "tech.funnels_and_chutes",
+      "age": 1,
+      "title": "Mind the Gap",
+      "goal": "move items with a Funnel and a Chute.",
+      "howto": "put a funnel on a chest to pull items onto a belt, or at the end of a belt to fill the chest. Use the wrench to switch its direction. A chute drops items down, and a fan under it pushes them up.",
+      "points": 10,
+      "icon": "create:andesite_funnel",
+      "deps": [
+        "tech.belts_and_fans"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:funnel", "title": "Move items with a funnel", "icon": "create:andesite_funnel"},
+        {"type": "advancement", "advancement": "create:chute", "title": "Move items through a chute", "icon": "create:chute"}
+      ]
+    },
+    {
+      "key": "tech.plumbing",
+      "age": 1,
+      "title": "Under Pressure",
+      "goal": "pump a fluid through pipes.",
+      "howto": "put a Mechanical Pump between two pipes and turn it with a cogwheel. The arrow shows the flow. Use a wrench on a straight pipe that holds fluid: it becomes a window.",
+      "points": 20,
+      "icon": "create:mechanical_pump",
+      "deps": [
+        "tech.copper_works",
+        "tech.goggles_and_wrench"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:mechanical_pump_0", "title": "Power a pump", "icon": "create:mechanical_pump"},
+        {"type": "advancement", "advancement": "create:glass_pipe", "title": "Look into a pipe", "icon": "create:fluid_pipe"}
+      ]
+    },
+    {
+      "key": "tech.windmill",
+      "age": 1,
+      "title": "A Mild Breeze",
+      "goal": "generate power with a windmill.",
+      "howto": "put a Windmill Bearing where it has room. Glue sails or wool to a frame on its front, at least 8 sail blocks. Click the bearing to start it. More sails give more power.",
+      "points": 20,
+      "icon": "create:windmill_bearing",
+      "deps": [
+        "tech.water_wheel"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:windmill", "title": "Start a windmill", "icon": "create:windmill_bearing"}
+      ]
+    },
+    {
+      "key": "tech.ship_controls",
+      "age": 1,
+      "title": "I Declare Thee...",
+      "goal": "steer an airship, name it and read its diagram.",
+      "howto": "put a Steering Wheel on the ship, hold right click and move the mouse to turn it. Place a Nameplate and write the ship's name. Use a Contraption Diagram on the ship to see its mass and lift.",
+      "points": 20,
+      "icon": "simulated:steering_wheel",
+      "deps": [
+        "tech.first_balloon"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "simulated:unpowered_steering", "title": "Spin a Steering Wheel", "icon": "simulated:steering_wheel"},
+        {"type": "advancement", "advancement": "simulated:i_declare_thee", "title": "Name a ship", "icon": "simulated:white_nameplate"},
+        {"type": "advancement", "advancement": "simulated:measure_once_build_twice", "title": "Read a Contraption Diagram", "icon": "simulated:contraption_diagram"}
+      ]
+    },
+    {
+      "key": "tech.millstone",
+      "age": 1,
+      "optional": true,
+      "title": "Grist for the Mill",
+      "goal": "grind something in a Millstone.",
+      "howto": "power a Millstone from below or with a cogwheel beside it and drop wheat in from above. It also makes dyes from flowers.",
+      "points": 10,
+      "icon": "create:millstone",
+      "deps": [
+        "tech.water_wheel"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:millstone", "title": "Use a Millstone", "icon": "create:millstone"}
+      ]
+    },
+    {
+      "key": "tech.hose_pulley",
+      "age": 1,
+      "optional": true,
+      "title": "Industrial Spillage",
+      "goal": "drain or fill a pool with a Hose Pulley.",
+      "howto": "place a Hose Pulley above a pool, pipe it to a pump and a tank, and turn its shaft to lower the hose.",
+      "points": 10,
+      "icon": "create:hose_pulley",
+      "deps": [
+        "tech.plumbing"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:hose_pulley", "title": "Lower a Hose Pulley", "icon": "create:hose_pulley"}
+      ]
+    },
+    {
+      "key": "tech.moving_storage",
+      "age": 1,
+      "optional": true,
+      "title": "Drive-by Exchange",
+      "goal": "unload a moving contraption with a Portable Storage Interface.",
+      "howto": "put one interface on the contraption next to its chest and one on the ground facing it. They link when they pass close by each other.",
+      "points": 10,
+      "icon": "create:portable_storage_interface",
+      "deps": [
+        "tech.contraption_actors",
+        "tech.funnels_and_chutes"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:portable_storage_interface", "title": "Unload a contraption", "icon": "create:portable_storage_interface"}
+      ]
+    },
+    {
+      "key": "tech.ropes",
+      "age": 1,
+      "optional": true,
+      "title": "Learning the Ropes",
+      "goal": "tie two things together with rope.",
+      "howto": "place two Rope Connectors, or a Rope Winch and a connector, and link them with a Rope Coupling. Use it to moor a ship or to lift cargo.",
+      "points": 10,
+      "icon": "simulated:rope_connector",
+      "deps": [
+        "tech.first_balloon"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "simulated:learning_the_ropes", "title": "Connect a rope", "icon": "simulated:rope_connector"}
+      ]
+    },
+    {
+      "key": "tech.schematics",
+      "age": 1,
+      "optional": true,
+      "title": "Copy, Paste, Build",
+      "goal": "craft a Schematic Table and a Schematicannon.",
+      "howto": "save a building with an Empty Schematic turned into a Schematic and Quill. Load the file at the table. Give the cannon the schematic, gunpowder and the blocks, and it builds for you.",
+      "points": 20,
+      "icon": "create:schematicannon",
+      "deps": [
+        "tech.funnels_and_chutes"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:schematic_table"},
+        {"type": "item", "item": "create:schematicannon"}
+      ]
+    },
+    {
+      "key": "tech.toolbox",
+      "age": 1,
+      "optional": true,
+      "title": "Pocket Workshop",
+      "goal": "craft a Toolbox.",
+      "howto": "put it near your building site and fill it. Open the toolbox wheel with its key to link items to your hotbar.",
+      "points": 10,
+      "icon": "create:brown_toolbox",
+      "deps": [
+        "tech.goggles_and_wrench"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:brown_toolbox"}
+      ]
+    },
+    {
+      "key": "tech.package_shop",
+      "age": 1,
+      "optional": true,
+      "title": "Open for Business",
+      "goal": "put goods up for sale on a Table Cloth.",
+      "howto": "link a Stock Ticker and a Table Cloth to your storage network and set a price. Seat a villager in front of the ticker as the stock keeper. Friends take the goods from the cloth and pay there.",
+      "points": 20,
+      "icon": "create:white_table_cloth",
+      "deps": [
+        "tech.packages"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:table_cloth_shop", "title": "Set up a shop", "icon": "create:white_table_cloth"}
+      ]
+    },
+    {
+      "key": "tech.remote_control",
+      "age": 1,
+      "optional": true,
+      "title": "Remote Activation",
+      "goal": "switch a Redstone Link with a Linked Controller.",
+      "howto": "place a Redstone Link as receiver and set its two frequency items. Bind the same frequency to a button of the controller, then use the controller and press that key.",
+      "points": 10,
+      "icon": "create:linked_controller",
+      "deps": [
+        "tech.contraption_actors"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:linked_controller", "title": "Use a Linked Controller", "icon": "create:linked_controller"}
+      ]
+    },
+    {
+      "key": "tech.post_basket",
+      "age": 1,
+      "optional": true,
+      "title": "Nothing but Post",
+      "goal": "throw a package into an open chute.",
+      "howto": "put a chest on the ground and a Chute on top of it. Pack a package with a Packager. Hold it, hold right click to aim and let go: it must land in the top of the chute.",
+      "note": "&7Move the throwing line back after every hit.",
+      "points": 10,
+      "icon": "create:cardboard_package_12x12",
+      "deps": [
+        "tech.packages"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:package_chute_throw", "title": "Score with a package", "icon": "create:chute"}
+      ]
+    },
+    {
       "key": "tech.blaze_burner",
       "age": 2,
       "title": "Hot Cargo",
       "goal": "bring home a lit Blaze Burner.",
-      "howto": "craft an Empty Blaze Burner from netherrack and iron sheets. Take it to a Nether fortress. Use it on a blaze or a blaze spawner, then carry it home and place it.",
+      "howto": "craft an Empty Blaze Burner from netherrack and iron sheets. Take it to a Nether fortress. Use it on a blaze or a blaze spawner, then carry it home and place it. Feed it coal or logs: only a fed burner heats.",
       "points": 20,
       "icon": "create:blaze_burner",
       "deps": [],
@@ -191,7 +451,7 @@
       "age": 2,
       "title": "Real Alloys",
       "goal": "mix your first Brass and make Brass Casing.",
-      "howto": "put a Basin on a lit Blaze Burner and a Mechanical Mixer above the basin. Drop in copper and zinc ingots. Use a brass ingot on stripped logs for Brass Casing.",
+      "howto": "put a Basin on a Blaze Burner and feed the burner coal or logs. Put a Mechanical Mixer above the basin with one empty block between them. Drop in copper and zinc ingots. Use a brass ingot on stripped logs for Brass Casing.",
       "points": 20,
       "icon": "create:brass_ingot",
       "deps": [
@@ -255,7 +515,7 @@
       "age": 2,
       "title": "Wheels of Destruction",
       "goal": "run a pair of Crushing Wheels.",
-      "howto": "build two Crushing Wheels on Mechanical Crafters. Place them side by side with a one-block gap above. Power them so they turn toward each other. Drop ores in from above for extra output.",
+      "howto": "build two Crushing Wheels on Mechanical Crafters. Place them side by side with exactly one empty block between them. Power them so they turn toward each other. Drop ores into the gap from above for extra output.",
       "points": 20,
       "icon": "create:crushing_wheel",
       "deps": [
@@ -270,7 +530,7 @@
       "age": 2,
       "title": "The Powerhouse",
       "goal": "run a Steam Engine.",
-      "howto": "place a Fluid Tank on a lit Blaze Burner. Pump water into the tank. Put a Steam Engine on the side of the tank and a shaft on the engine. Feed the burner coal or logs.",
+      "howto": "stack at least 4 Fluid Tank blocks, such as 2 by 2, on Blaze Burners. Pump water into the tank. Put a Steam Engine on the side of the tank and a shaft in front of it. Keep the burners fed with coal or logs.",
       "points": 20,
       "icon": "create:steam_engine",
       "deps": [],
@@ -316,7 +576,7 @@
       "age": 2,
       "title": "Thruster? A Thruster",
       "goal": "build a Thruster.",
-      "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Feed it fuel through pipes and give it a redstone signal. It pushes a ship without propellers.",
+      "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Pipe in lava, bioethanol or another fuel and give it a redstone signal. It pushes a ship without propellers.",
       "points": 20,
       "icon": "createthrusters:thruster",
       "deps": [
@@ -338,6 +598,106 @@
       "tasks": [
         {"type": "item", "item": "storagedrawers:controller"},
         {"type": "item", "item": "create:item_vault", "count": 4}
+      ]
+    },
+    {
+      "key": "tech.brass_sorting",
+      "age": 2,
+      "title": "Sorting Office",
+      "goal": "craft a Brass Tunnel, a Brass Funnel and an Attribute Filter.",
+      "howto": "put filters on the funnel and the tunnel to send each item down its own belt. The Attribute Filter sorts by type, for example all things that can be smelted.",
+      "points": 10,
+      "icon": "create:brass_tunnel",
+      "deps": [
+        "tech.brass",
+        "tech.electron_tube"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:brass_tunnel"},
+        {"type": "item", "item": "create:brass_funnel"},
+        {"type": "item", "item": "create:attribute_filter"}
+      ]
+    },
+    {
+      "key": "tech.gyroscope",
+      "age": 2,
+      "title": "The Definition of Up",
+      "goal": "make a Gyroscopic Mechanism and place a Gimbal Sensor.",
+      "howto": "run an iron sheet under Deployers that add a cogwheel, a shaft and a brass nugget, five times in a row. Build a Gimbal Sensor from it. On a ship the sensor gives a redstone signal when the ship tilts, so engines can level it.",
+      "points": 20,
+      "icon": "simulated:gimbal_sensor",
+      "deps": [
+        "tech.deployer"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "simulated:convoluted_circumvolutions", "title": "Make a Gyroscopic Mechanism", "icon": "simulated:gyroscopic_mechanism"},
+        {"type": "advancement", "advancement": "simulated:the_definition_of_up", "title": "Place a Gimbal Sensor", "icon": "simulated:gimbal_sensor"}
+      ]
+    },
+    {
+      "key": "tech.blaze_cake",
+      "age": 2,
+      "optional": true,
+      "title": "Let Them Eat Cake",
+      "goal": "bake a Blaze Cake.",
+      "howto": "crush netherrack into cinder flour. Press the flour with sugar and an egg in a basin to get the cake base, then fill the base with lava under a Spout. Feed the cake to a Blaze Burner for superheating.",
+      "points": 20,
+      "icon": "create:blaze_cake",
+      "deps": [
+        "tech.blaze_burner",
+        "tech.crushing_wheel"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:blaze_cake"}
+      ]
+    },
+    {
+      "key": "tech.elevator",
+      "age": 2,
+      "optional": true,
+      "title": "Going Up",
+      "goal": "craft an Elevator Pulley.",
+      "howto": "glue a cabin under the pulley and put a Redstone Contact on its side. Place a contact at each floor, facing the one on the cabin, and give each floor a name. Put Contraption Controls in the cabin to pick a floor.",
+      "points": 10,
+      "icon": "create:elevator_pulley",
+      "deps": [
+        "tech.brass"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:elevator_pulley"}
+      ]
+    },
+    {
+      "key": "tech.handshake",
+      "age": 2,
+      "optional": true,
+      "title": "Union Meeting",
+      "goal": "make two Deployers bump fists.",
+      "howto": "place two Deployers face to face with one to three empty blocks between them. Leave both hands empty. Use a wrench on the hand of each until it makes a fist. Then power both.",
+      "points": 10,
+      "icon": "create:brass_hand",
+      "deps": [
+        "tech.deployer"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:fist_bump", "title": "Pound it!", "icon": "create:deployer"}
+      ]
+    },
+    {
+      "key": "tech.shift_whistle",
+      "age": 2,
+      "title": "Lunch Is Loud",
+      "goal": "sound a Steam Whistle and place a Cooking Pot.",
+      "howto": "put a Steam Whistle on the tank of your steam engine and give it a redstone signal: it sounds when the boiler is hot. Put a lever or button for it next to the cook. Then look at the Cooking Pot in the kitchen.",
+      "note": "&7Agree on a signal: one long whistle means soup is ready.",
+      "points": 20,
+      "icon": "create:steam_whistle",
+      "deps": [
+        "tech.steam_engine"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:steam_whistle", "title": "Sound a Steam Whistle", "icon": "create:steam_whistle"},
+        {"type": "observation", "observe": "block", "target": "farmersdelight:cooking_pot", "ticks": 20, "title": "Look at the Cooking Pot", "icon": "farmersdelight:cooking_pot"}
       ]
     },
     {
@@ -389,7 +749,7 @@
       "size": "big",
       "title": "All Aboard!",
       "goal": "assemble and drive your first train.",
-      "howto": "place a Train Station next to a straight track. Use the station to put a bogey on the track. Build a cab on it with Train Controls and glue it all with Super Glue. Click the station to assemble, then sit and drive.",
+      "howto": "place a Train Station next to a straight track. Open it, start assembly mode and use Train Casing on the track to place a bogey. Build a cab on it with Train Controls and glue it all with Super Glue. Finish the assembly at the station, then sit at the controls and drive.",
       "points": 40,
       "icon": "create:controls",
       "deps": [
@@ -469,7 +829,7 @@
       "age": 3,
       "title": "Thank You for Traveling",
       "goal": "craft a Railways Navigator.",
-      "howto": "open the Navigator and search a trip between two stations. It shows the trains and changes, like a real timetable app.",
+      "howto": "build it on Mechanical Crafters with a Precision Mechanism, sheets and glass. Open it and search a trip between two stations. It shows the trains and changes, like a real timetable app.",
       "points": 10,
       "icon": "createrailwaysnavigator:navigator",
       "deps": [
@@ -509,34 +869,112 @@
       ]
     },
     {
-      "key": "tech.rail_line",
+      "key": "tech.speed_controller",
       "age": 3,
-      "size": "big",
-      "title": "Two Stops, No Road",
-      "goal": "ride a train more than 5000 blocks away from where you boarded.",
-      "howto": "lay a long line between two bases or out to a far village. Put a station at each end. Sit in a seat and ride the whole way.",
-      "note": "&7Split the work: one crew makes track on a deployer line, one lays it, one builds the stations.",
-      "points": 40,
-      "icon": "create:track",
+      "title": "Engineers Hate This Simple Trick",
+      "goal": "set an exact speed with a Rotation Speed Controller.",
+      "howto": "craft it from a Precision Mechanism and Brass Casing. Put a large cogwheel on top, power the controller from the side and set the speed on its front.",
+      "points": 10,
+      "icon": "create:rotation_speed_controller",
+      "deps": [
+        "tech.precision_mechanism"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:speed_controller", "title": "Set a speed", "icon": "create:rotation_speed_controller"}
+      ]
+    },
+    {
+      "key": "tech.train_whistle",
+      "age": 3,
+      "title": "Choo Choo!",
+      "goal": "sound a whistle on a moving train.",
+      "howto": "put a Steam Whistle on the train before you assemble it. Hold the sprint key while you drive.",
+      "points": 10,
+      "icon": "create:steam_whistle",
       "deps": [
         "tech.first_train"
       ],
       "tasks": [
-        {"type": "advancement", "advancement": "create:long_travel", "title": "Ride a long way", "icon": "create:track_station"}
+        {"type": "advancement", "advancement": "create:train_whistle", "title": "Sound the whistle", "icon": "create:steam_whistle"}
+      ]
+    },
+    {
+      "key": "tech.postbox",
+      "age": 3,
+      "title": "Red Takes Orders, Blue Sends Returns",
+      "goal": "place a red Postbox at one station and a blue one at another.",
+      "howto": "craft both from a barrel, andesite alloy and dye. Right-click a Train Station with a Postbox, then place it nearby and give it an address. Trains that stop there drop off packages for that address and pick up the others. Look at both boxes.",
+      "note": "&7Two crews, two stops: a raised flag means mail is waiting.",
+      "points": 20,
+      "icon": "create:red_postbox",
+      "deps": [
+        "tech.first_train",
+        "tech.packages"
+      ],
+      "tasks": [
+        {"type": "observation", "observe": "block", "target": "create:red_postbox", "ticks": 20, "title": "Look at the red Postbox", "icon": "create:red_postbox"},
+        {"type": "observation", "observe": "block", "target": "create:blue_postbox", "ticks": 20, "title": "Look at the blue Postbox", "icon": "create:blue_postbox"}
+      ]
+    },
+    {
+      "key": "tech.arm_stoker",
+      "age": 3,
+      "optional": true,
+      "title": "Combust-o-Tron",
+      "goal": "let a Mechanical Arm feed a Blaze Burner.",
+      "howto": "hold the arm before you place it. Click a depot with coal as input and a lit Blaze Burner as output. Then place and power the arm.",
+      "points": 10,
+      "icon": "create:mechanical_arm",
+      "deps": [
+        "tech.mechanical_arm"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:arm_blaze_burner", "title": "An arm feeds a burner", "icon": "create:mechanical_arm"}
+      ]
+    },
+    {
+      "key": "tech.train_portal",
+      "age": 3,
+      "optional": true,
+      "title": "Dimensional Commuter",
+      "goal": "ride a train through a Nether portal.",
+      "howto": "lay track straight into the portal. Track appears on the other side. Keep the train slow the first time.",
+      "points": 20,
+      "icon": "minecraft:obsidian",
+      "deps": [
+        "tech.first_train"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:train_portal", "title": "Ride through a portal", "icon": "create:track"}
+      ]
+    },
+    {
+      "key": "tech.typewriter",
+      "age": 3,
+      "optional": true,
+      "title": "Flight Keyboard",
+      "goal": "craft a Linked Typewriter.",
+      "howto": "build it on Mechanical Crafters from buttons, a precision mechanism, transmitters and gold sheets. Put it at the pilot's seat and bind keys to Redstone Link frequencies: one key for each engine or rudder.",
+      "points": 10,
+      "icon": "simulated:linked_typewriter",
+      "deps": [
+        "tech.precision_mechanism"
+      ],
+      "tasks": [
+        {"type": "item", "item": "simulated:linked_typewriter"}
       ]
     },
     {
       "key": "tech.electrical_age",
       "age": 4,
       "title": "The Electrical Age",
-      "goal": "make Conductive Casing and a Magnet.",
-      "howto": "use a zinc ingot on andesite casing for Conductive Casing. Magnetize andesite alloy as Power Grid shows in EMI.",
+      "goal": "make Conductive Casing.",
+      "howto": "use a zinc ingot on andesite casing for Conductive Casing. It is the base of nearly every Power Grid machine.",
       "points": 10,
       "icon": "powergrid:conductive_casing",
       "deps": [],
       "tasks": [
-        {"type": "advancement", "advancement": "powergrid:conductive_casing", "title": "The Electrical Age", "icon": "powergrid:conductive_casing"},
-        {"type": "advancement", "advancement": "powergrid:magnet", "title": "Magic Metal", "icon": "powergrid:magnet"}
+        {"type": "advancement", "advancement": "powergrid:conductive_casing", "title": "The Electrical Age", "icon": "powergrid:conductive_casing"}
       ]
     },
     {
@@ -544,7 +982,7 @@
       "age": 4,
       "title": "Spin to Win",
       "goal": "build the parts of a Power Grid generator.",
-      "howto": "craft a Generator Housing, a Commutator and an Induction Rotor. Put them together and turn the rotor with a shaft. It makes electricity for wires.",
+      "howto": "build a Generator Housing, a Commutator and an Induction Rotor, the last two on Mechanical Crafters. Line them up on one shaft and wind copper coils in the housing. Follow the Ponder scene of the housing step by step. The rotor needs a small start current, for example from a battery.",
       "points": 20,
       "icon": "powergrid:generator_housing",
       "deps": [
@@ -560,15 +998,16 @@
       "key": "tech.grid_motor",
       "age": 4,
       "title": "Stress through Wires",
-      "goal": "run an Electric Motor from a generator.",
-      "howto": "craft the motor on Mechanical Crafters. Run wires from your generator to the motor. The motor turns shafts far away from the power source.",
+      "goal": "make a Magnet and run an Electric Motor from a generator.",
+      "howto": "wire an Electromagnet to your generator and put andesite alloy under it on a depot: it becomes a Magnet. Craft the motor with magnets on Mechanical Crafters. Run wires from the generator to the motor: it turns shafts far away from the power source.",
       "points": 20,
       "icon": "powergrid:electric_motor",
       "deps": [
         "tech.generator"
       ],
       "tasks": [
-        {"type": "advancement", "advancement": "powergrid:electric_motor", "title": "Stress through Wires", "icon": "powergrid:electric_motor"}
+        {"type": "advancement", "advancement": "powergrid:electric_motor", "title": "Stress through Wires", "icon": "powergrid:electric_motor"},
+        {"type": "advancement", "advancement": "powergrid:magnet", "title": "Magic Metal", "icon": "powergrid:magnet"}
       ]
     },
     {
@@ -604,7 +1043,7 @@
       "age": 4,
       "title": "Wired Up",
       "goal": "make a Rolling Mill and a Copper Spool.",
-      "howto": "craft a Rolling Mill and power it. Put copper ingots in to get rods and wire. Wind the wire onto an empty spool. Spools carry wire between connectors.",
+      "howto": "craft a Rolling Mill and power it. Copper ingots become rods and copper sheets become wire. Wind the wire onto an empty spool. Spools carry wire between connectors.",
       "points": 10,
       "icon": "createaddition:copper_spool",
       "deps": [],
@@ -650,8 +1089,8 @@
       "age": 4,
       "size": "big",
       "title": "Power Plant",
-      "goal": "build a bank of 8 Accumulators and place it.",
-      "howto": "craft Accumulators from brass casing, capacitors and electrum wire. Place them together as one big battery, charge it from your generators and run the base from it.",
+      "goal": "build a bank of 8 Accumulators with an Alternator and an Electric Motor.",
+      "howto": "craft Accumulators from brass casing, capacitors and electrum wire. Place them together as one big battery. Charge it from an Alternator and let it run an Electric Motor. Look at all three. Then stop the alternator and see which machines keep turning.",
       "note": "&7A shared power plant: everyone can wire their machines to the same bank.",
       "points": 40,
       "icon": "createaddition:modular_accumulator",
@@ -660,7 +1099,9 @@
       ],
       "tasks": [
         {"type": "item", "item": "createaddition:modular_accumulator", "count": 8},
-        {"type": "observation", "observe": "block", "target": "createaddition:modular_accumulator", "ticks": 20, "title": "Look at the placed bank", "icon": "createaddition:modular_accumulator"}
+        {"type": "observation", "observe": "block", "target": "createaddition:modular_accumulator", "ticks": 20, "title": "Look at the placed bank", "icon": "createaddition:modular_accumulator"},
+        {"type": "observation", "observe": "block", "target": "createaddition:alternator", "ticks": 20, "title": "Look at the placed Alternator", "icon": "createaddition:alternator"},
+        {"type": "observation", "observe": "block", "target": "createaddition:electric_motor", "ticks": 20, "title": "Look at the placed Electric Motor", "icon": "createaddition:electric_motor"}
       ]
     },
     {
@@ -668,7 +1109,7 @@
       "age": 4,
       "title": "Fully Charged",
       "goal": "fill a Kinetic Battery.",
-      "howto": "craft a Kinetic Battery and put it on a turning shaft until it is full. Later it gives the rotation back when the power is off.",
+      "howto": "craft a Kinetic Battery and put it on a turning shaft until it is full. Give it a redstone signal later: it then turns the shaft by itself.",
       "points": 20,
       "icon": "create_connected:kinetic_battery",
       "deps": [],
@@ -690,11 +1131,59 @@
       ]
     },
     {
+      "key": "tech.basin_heater",
+      "age": 4,
+      "title": "Heat without Fire",
+      "goal": "craft a Basin Heater.",
+      "howto": "wind four iron wires on a stick for a Resistive Coil. Build the heater on Mechanical Crafters from resistive coils, copper sheets and Conductive Casing. Wire it to your generator and put a Basin on top.",
+      "points": 20,
+      "icon": "powergrid:basin_heater",
+      "deps": [
+        "tech.generator",
+        "tech.wire_spool"
+      ],
+      "tasks": [
+        {"type": "item", "item": "powergrid:basin_heater"}
+      ]
+    },
+    {
+      "key": "tech.fe_inverter",
+      "age": 4,
+      "title": "Two Grids, One Server",
+      "goal": "craft an FE Inverter.",
+      "howto": "make an Electrical Gizmo on a sequenced line. Craft the inverter from it with a copper coil, cardboard and pins. It links Power Grid wires to the FE machines of your Tesla Coil and accumulators.",
+      "points": 20,
+      "icon": "powergrid:fe_inverter",
+      "deps": [
+        "tech.transformer"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "powergrid:fe_inverter", "title": "Craft an FE Inverter", "icon": "powergrid:fe_inverter"}
+      ]
+    },
+    {
+      "key": "tech.alphabet",
+      "age": 4,
+      "optional": true,
+      "title": "Every Key Is Important",
+      "goal": "bind 26 keys on a Linked Typewriter.",
+      "howto": "open the Linked Typewriter and give at least 26 keys a Redstone Link frequency. Put a Redstone Link with the same frequency at each machine you want to switch.",
+      "note": "&7Give every friend one key with an absurdly small job.",
+      "points": 10,
+      "icon": "simulated:linked_typewriter",
+      "deps": [
+        "tech.typewriter"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "simulated:i_paid_for_the_whole_typewriter", "title": "Bind 26 keys", "icon": "simulated:linked_typewriter"}
+      ]
+    },
+    {
       "key": "tech.vein_finder",
       "age": 5,
       "title": "Prospector",
       "goal": "craft an Ore Vein Finder.",
-      "howto": "craft it from amethyst, redstone ore, a stick and an eye of ender. Use it on the ground: it reports ore veins in the chunks close to you. If it finds none, move a few hundred blocks and try again. Veins hold far more ore than normal ore blocks.",
+      "howto": "craft it from amethyst, a redstone ore block, a stick and an eye of ender. Mine the ore block with Silk Touch. Use the finder on the ground: it reports ore veins around you. If the ore you want is missing, travel about 800 blocks and try again.",
       "points": 10,
       "icon": "createoreexcavation:vein_finder",
       "deps": [],
@@ -707,7 +1196,7 @@
       "age": 5,
       "title": "Core Sample",
       "goal": "craft a Sample Drill.",
-      "howto": "build it from a mechanical drill, brass casing, a precision mechanism and a sturdy sheet. Place it on a vein to see what ore it holds.",
+      "howto": "build it on Mechanical Crafters from a mechanical drill, brass casing, a precision mechanism and a sturdy sheet. Place it on a vein and put a filled Copper Backtank on top. When it is done, click it with an Ore Vein Atlas to store the sample.",
       "points": 10,
       "icon": "createoreexcavation:sample_drill",
       "deps": [
@@ -724,7 +1213,7 @@
       "title": "Strike a Vein",
       "goal": "build a Drilling Machine with an Iron Drill.",
       "howto": "craft the Drilling Machine and an Iron Drill. Place the machine over an ore vein and put the drill in. Power it with strong rotation and send the output into a chest or drawers.",
-      "note": "&7The rig needs a brass block, precision mechanisms and a sturdy sheet: pool them as a team. Age 6 asks the server for 32 Raw Redstone, so look for a redstone vein.",
+      "note": "&7The rig needs a brass block, precision mechanisms and a sturdy sheet: pool them as a team. A redstone vein helps with the Age 6 hand-in.",
       "points": 40,
       "icon": "createoreexcavation:drilling_machine",
       "deps": [
@@ -755,7 +1244,7 @@
       "age": 5,
       "title": "Well, Well, Well",
       "goal": "craft a Fluid Well Extractor.",
-      "howto": "build it from a hose pulley, a pump, a drill and brass parts. Place it on a fluid vein found with the vein finder. It pumps without end.",
+      "howto": "build it from a hose pulley, a pump, a drill and brass parts. Place it on a water vein found with the vein finder and put a drill in it. It pumps water without end.",
       "points": 20,
       "icon": "createoreexcavation:extractor",
       "deps": [
@@ -775,7 +1264,8 @@
       "icon": "create_enchantment_industry:mechanical_grindstone",
       "deps": [],
       "tasks": [
-        {"type": "advancement", "advancement": "create_enchantment_industry:experienced_engineer", "title": "Experienced Engineer", "icon": "create_enchantment_industry:mechanical_grindstone"}
+        {"type": "advancement", "advancement": "create_enchantment_industry:experienced_engineer", "title": "Experienced Engineer", "icon": "create_enchantment_industry:mechanical_grindstone"},
+        {"type": "item", "item": "create_enchantment_industry:mechanical_grindstone"}
       ]
     },
     {
@@ -783,7 +1273,7 @@
       "age": 5,
       "title": "Blaze Enchantry",
       "goal": "make a Blaze Enchanter.",
-      "howto": "upgrade a Blaze Burner with a blaze upgrade smithing template and an enchanting table in a smithing table.",
+      "howto": "put a Blaze Burner, an enchanting table and a Blaze Upgrade Smithing Template in a smithing table. Look for one in Nether fortress and bastion chests, or craft the first one as EMI shows. Then copy the template with 7 blaze rods and netherrack.",
       "points": 20,
       "icon": "create_enchantment_industry:blaze_enchanter",
       "deps": [
@@ -798,7 +1288,7 @@
       "age": 5,
       "title": "Blazing Enchantment",
       "goal": "enchant an item with the Blaze Enchanter.",
-      "howto": "pipe liquid experience into the Blaze Enchanter. Give it an enchanting template and put the item in. It enchants without lapis.",
+      "howto": "pipe liquid experience into the Blaze Enchanter and set the level on its panel. Put in an item without enchantments. It enchants without lapis.",
       "points": 20,
       "icon": "create_enchantment_industry:enchanting_template",
       "deps": [
@@ -813,7 +1303,7 @@
       "age": 5,
       "title": "Born Talent of Fire",
       "goal": "make a Blaze Forger.",
-      "howto": "upgrade a Blaze Burner with a blaze upgrade smithing template and an anvil in a smithing table. It forges enchantments onto items.",
+      "howto": "put a Blaze Burner, an anvil and a Blaze Upgrade Smithing Template in a smithing table. It moves enchantments from books and templates to items. Find or craft the template as for the Blaze Enchanter.",
       "points": 10,
       "icon": "create_enchantment_industry:blaze_forger",
       "deps": [
@@ -855,11 +1345,75 @@
       ]
     },
     {
+      "key": "tech.rail_line",
+      "age": 5,
+      "size": "big",
+      "title": "Two Stops, No Road",
+      "goal": "ride a train more than 5000 blocks away from where you boarded.",
+      "howto": "lay a long line between two bases or out to a far village. Put a station at each end. Sit in a seat, ride the whole way and get up at the end: the distance counts then.",
+      "note": "&7Split the work: one crew makes track on a deployer line, one lays it, one builds the stations.",
+      "points": 40,
+      "icon": "create:track",
+      "deps": [
+        "tech.first_train",
+        "tech.track_factory"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:long_travel", "title": "Ride a long way", "icon": "create:track_station"}
+      ]
+    },
+    {
+      "key": "tech.experience_hatch",
+      "age": 5,
+      "title": "Spirit-Taking",
+      "goal": "store your own experience in a tank.",
+      "howto": "make an Experience Hatch: use a Block of Experience on a Fluid Hatch. Put it on a Fluid Tank and use it to pour your levels in. The tank now feeds your enchanting machines.",
+      "points": 10,
+      "icon": "create_enchantment_industry:experience_hatch",
+      "deps": [
+        "tech.grindstone"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create_enchantment_industry:spirit_taking", "title": "Store your experience", "icon": "create_enchantment_industry:experience_hatch"}
+      ]
+    },
+    {
+      "key": "tech.printer",
+      "age": 5,
+      "title": "Copiable Mystery",
+      "goal": "copy an enchanted book with a Printer.",
+      "howto": "craft the Printer from a Spout, a brass sheet and an iron block. Set an enchanted book in its filter slot, pipe in liquid experience and send plain books under it.",
+      "points": 20,
+      "icon": "create_enchantment_industry:printer",
+      "deps": [
+        "tech.experience_hatch"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create_enchantment_industry:copiable_mystery", "title": "Copy an enchanted book", "icon": "create_enchantment_industry:printer"}
+      ]
+    },
+    {
+      "key": "tech.vein_atlas",
+      "age": 5,
+      "optional": true,
+      "title": "Atlas of the Deep",
+      "goal": "craft an Ore Vein Atlas.",
+      "howto": "craft it from a map, a book and quill, a chest and an amethyst shard. It remembers the veins you find and shows them to you.",
+      "points": 10,
+      "icon": "createoreexcavation:vein_atlas",
+      "deps": [
+        "tech.vein_finder"
+      ],
+      "tasks": [
+        {"type": "item", "item": "createoreexcavation:vein_atlas"}
+      ]
+    },
+    {
       "key": "tech.lava_suit",
       "age": 6,
       "title": "Swimming with the Striders",
       "goal": "swim in lava in a netherite diving suit.",
-      "howto": "upgrade the copper diving helmet and backtank with netherite in a smithing table. Fill the backtank with air from a powered compressor. Jump into lava.",
+      "howto": "upgrade the copper diving helmet, the backtank and the diving boots with netherite in a smithing table, and wear netherite leggings. Each upgrade uses one Netherite Upgrade Template. Place the backtank on a powered shaft to fill it with air. Wear all four pieces before you jump into lava.",
       "points": 20,
       "icon": "create:netherite_backtank",
       "deps": [],
@@ -872,7 +1426,7 @@
       "age": 6,
       "title": "Hardened Bit",
       "goal": "upgrade to a Netherite Drill.",
-      "howto": "put a Diamond Drill and a netherite ingot in a smithing table. It drills the hardest veins.",
+      "howto": "put a Diamond Drill, a netherite ingot and a Netherite Upgrade Template in a smithing table. It drills the hardest veins.",
       "points": 20,
       "icon": "createoreexcavation:netherite_drill",
       "deps": [],
@@ -955,29 +1509,17 @@
       ]
     },
     {
-      "key": "tech.affix_template",
-      "age": 6,
-      "title": "Brand Registry",
-      "goal": "make a Brass Affix Template.",
-      "howto": "salvage Apotheosis gear for Mysterious Scrap Metal. Run it with copper sheets and paper through a sequenced line. The template copies affixes to gear in the Blaze Forger.",
-      "points": 20,
-      "icon": "create_enchantment_industry:brass_affix_template",
-      "deps": [],
-      "tasks": [
-        {"type": "item", "item": "create_enchantment_industry:brass_affix_template"}
-      ]
-    },
-    {
       "key": "tech.avionics",
       "age": 6,
       "title": "Glass Cockpit",
-      "goal": "build an Avionics Controller.",
-      "howto": "craft it from brass casing, a precision mechanism, an electron tube and a CC wired modem. Connect it to a computer on your ship to read and fly it by program.",
-      "points": 10,
+      "goal": "build an Avionics Controller and place a Velocity Sensor.",
+      "howto": "craft the controller from brass casing, a precision mechanism, an electron tube and a CC wired modem. Connect it to a computer on your ship to read and fly it by program. Add a Velocity Sensor, made from a propeller, a barrel and andesite casing, to measure your speed.",
+      "points": 20,
       "icon": "create_avionics:avionics_controller",
       "deps": [],
       "tasks": [
-        {"type": "item", "item": "create_avionics:avionics_controller"}
+        {"type": "item", "item": "create_avionics:avionics_controller"},
+        {"type": "advancement", "advancement": "simulated:speed_is_key", "title": "Place a Velocity Sensor", "icon": "simulated:velocity_sensor"}
       ]
     },
     {
@@ -992,6 +1534,55 @@
       "tasks": [
         {"type": "item", "item": "computercraft:computer_advanced"},
         {"type": "item", "item": "computercraft:turtle_advanced"}
+      ]
+    },
+    {
+      "key": "tech.sigils",
+      "age": 6,
+      "title": "Sigil Casting",
+      "goal": "write an enchantment on a template and stamp it on an item.",
+      "howto": "press a Block of Experience into an Enchanting Template. Put it in the Blaze Enchanter to add an enchantment. Then put the template and the item in the Blaze Forger: it moves the enchantment to the item.",
+      "points": 20,
+      "icon": "create_enchantment_industry:enchanting_template",
+      "deps": [
+        "tech.blazing_enchantment",
+        "tech.blaze_forger"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "create_enchantment_industry:sigil_forging", "title": "Enchant a template", "icon": "create_enchantment_industry:enchanting_template"},
+        {"type": "advancement", "advancement": "create_enchantment_industry:sigil_casting", "title": "Apply a template", "icon": "create_enchantment_industry:blaze_forger"}
+      ]
+    },
+    {
+      "key": "tech.exhaust_smelter",
+      "age": 6,
+      "optional": true,
+      "title": "Waste Not, Want Not",
+      "goal": "craft a Tier 1 Smelting upgrade for a thruster.",
+      "howto": "craft it from blackstone alloy, a furnace, brass sheets and andesite alloy. Fit it to a thruster: the exhaust then smelts items in front of it.",
+      "points": 10,
+      "icon": "createthrusters:processing_upgrade_smelting_t1",
+      "deps": [
+        "tech.blackstone_alloy"
+      ],
+      "tasks": [
+        {"type": "item", "item": "createthrusters:processing_upgrade_smelting_t1"}
+      ]
+    },
+    {
+      "key": "tech.control_room",
+      "age": 6,
+      "optional": true,
+      "title": "Control Room",
+      "goal": "craft 6 Advanced Monitors.",
+      "howto": "put them in a wall next to a computer: they join into one big colour screen. Show the state of your factory on it.",
+      "points": 10,
+      "icon": "computercraft:monitor_advanced",
+      "deps": [
+        "tech.advanced_computer"
+      ],
+      "tasks": [
+        {"type": "item", "item": "computercraft:monitor_advanced", "count": 6}
       ]
     },
     {
@@ -1069,8 +1660,8 @@
       "age": 7,
       "size": "big",
       "title": "Pneumatic Post for People",
-      "goal": "have 256 Hypertubes and 4 Accelerators.",
-      "howto": "lay a tube line between two bases. Put an accelerator every so often to keep speed. Add a Hypertube Splitter where lines meet.",
+      "goal": "build a tube line with 256 Hypertubes, an Accelerator, a Splitter and a station.",
+      "howto": "craft 256 Hypertubes and lay a line between two bases. Put an Accelerator every so often to keep speed. Add a Hypertube Splitter where lines meet and end one line at a Train Station. Look at the three placed blocks.",
       "note": "&7Connect every base to one hub, and the server becomes a small city.",
       "points": 40,
       "icon": "create_hypertube:hypertube",
@@ -1079,7 +1670,9 @@
       ],
       "tasks": [
         {"type": "item", "item": "create_hypertube:hypertube", "count": 256},
-        {"type": "item", "item": "create_hypertube:hypertube_accelerator", "count": 4}
+        {"type": "observation", "observe": "block", "target": "create_hypertube:hypertube_accelerator", "ticks": 20, "title": "Look at a placed Accelerator", "icon": "create_hypertube:hypertube_accelerator"},
+        {"type": "observation", "observe": "block", "target": "create_hypertube:hypertube_junction", "ticks": 20, "title": "Look at a placed Splitter", "icon": "create_hypertube:hypertube_junction"},
+        {"type": "observation", "observe": "block", "target": "create:track_station", "ticks": 20, "title": "Look at the Train Station", "icon": "create:track_station"}
       ]
     },
     {
@@ -1155,7 +1748,7 @@
       "age": 8,
       "title": "Moon Dust",
       "goal": "make 64 End Stone Powder.",
-      "howto": "bring end stone home from the End. Crush it in a Millstone or Crushing Wheels.",
+      "howto": "bring end stone home from the End. Crush it in Crushing Wheels: a Millstone does not work.",
       "points": 10,
       "icon": "aeronautics:end_stone_powder",
       "deps": [],
@@ -1168,7 +1761,7 @@
       "age": 8,
       "title": "Unidentified Floating Object",
       "goal": "make Levitite.",
-      "howto": "mix end stone powder, zinc nuggets and water in a Basin on a lit Blaze Burner. Pour the Levitite Blend into the world and let it set. Levitite floats and lifts ships without balloons.",
+      "howto": "mix 4 end stone powder, 2 zinc nuggets and half a bucket of water in a Basin on a lit Blaze Burner. Pour the blend exactly where you want it and put a torch, a campfire or a magma block beside it: heat makes it set. Set levitite cannot be picked up, so plan first.",
       "points": 20,
       "icon": "aeronautics:levitite",
       "deps": [
@@ -1183,7 +1776,7 @@
       "age": 8,
       "title": "Now Available in Pink: Pearlescent Levitite",
       "goal": "make Pearlescent Levitite.",
-      "howto": "pour more Levitite Blend into the world. Now and then the blend sets as pink Pearlescent Levitite instead of the normal kind. Keep pouring until one does.",
+      "howto": "pour Levitite Blend next to a soul torch, a soul campfire or soul fire. Soul heat sets it as pink Pearlescent Levitite. Normal heat always gives the normal kind.",
       "points": 10,
       "icon": "aeronautics:pearlescent_levitite",
       "deps": [
@@ -1213,16 +1806,16 @@
       "age": 8,
       "size": "big",
       "title": "Floating Fortress",
-      "goal": "gather 64 Levitite for a floating ship.",
-      "howto": "set up a blend line: crushed end stone and zinc into a heated mixer, out to a pour area. Build a ship hull that floats on levitite alone.",
+      "goal": "pour 64 Levitite Blend into fragile tanks for a floating ship.",
+      "howto": "set up a blend line: crushed end stone, zinc nuggets and water into a heated mixer. Fill 64 Levitite Fragile Fluid Tanks, 8 from each bucket. Empty them where the hull must be: set levitite cannot be picked up again.",
       "note": "&7A group goal: one crew mines end stone, one runs the mixer, one builds the hull.",
       "points": 40,
-      "icon": "aeronautics:levitite",
+      "icon": "create_dragons_plus:levitite_fragile_fluid_tank",
       "deps": [
-        "tech.levitite"
+        "tech.levitite_tank"
       ],
       "tasks": [
-        {"type": "item", "item": "aeronautics:levitite", "count": 64}
+        {"type": "item", "item": "create_dragons_plus:levitite_fragile_fluid_tank", "count": 64}
       ]
     },
     {
@@ -1230,7 +1823,7 @@
       "age": 8,
       "title": "Ender Track",
       "goal": "make 64 Ender Track.",
-      "howto": "make it like normal track, with end stone brick slabs, iron nuggets and zinc nuggets on a deployer line.",
+      "howto": "make it like normal track: end stone brick slabs go through five rounds of nuggets and pressing. One track takes 10 iron or zinc nuggets, so let a deployer line do it.",
       "points": 10,
       "icon": "railways:track_ender",
       "deps": [],
@@ -1256,7 +1849,7 @@
       "age": 8,
       "title": "Can We Get Much Higher?",
       "goal": "fly a ship to the top of the sky.",
-      "howto": "put an Altitude Sensor on a ship with levitite or big balloons. Climb until the sensor reads no air pressure.",
+      "howto": "put an Altitude Sensor on a ship with levitite or big balloons. Climb until there is no air pressure left, then look at the sensor through your goggles.",
       "points": 20,
       "icon": "simulated:altitude_sensor",
       "deps": [
@@ -1272,7 +1865,7 @@
       "optional": true,
       "title": "Dragon's Breath Industry",
       "goal": "make a bucket of Infused Dragon's Breath.",
-      "howto": "bottle dragon's breath at the dragon fight, or find bottles in ancient city chests. Infuse it with liquid experience as EMI shows. It is the top fluid for machine enchanting.",
+      "howto": "bottle dragon's breath at the dragon fight, or find bottles in ancient city chests. Infuse it at an enchanting table with Eterna 80, Arcana 60 and Quanta 15 or more, for example with 16 Endshelves.",
       "note": "&7Optional: the breath comes from the dragon fight or from ancient city chests.",
       "points": 20,
       "icon": "create_enchantment_industry:infused_dragon_breath_bucket",
@@ -1286,7 +1879,7 @@
       "age": 8,
       "title": "Endless Stone",
       "goal": "build a Mechanical Brass Extruder and have 256 end stone.",
-      "howto": "craft the extruder from brass casing and parts. Put one end stone block next to it as the pattern. It makes more end stone without trips to the End.",
+      "howto": "craft the extruder from brass casing and parts. Put lava on one side, blue ice on the other and one end stone below it as the pattern. The lava is used up, so pump in more.",
       "points": 20,
       "icon": "create_mechanical_extruder:mechanical_brass_extruder",
       "deps": [],
@@ -1329,7 +1922,7 @@
       "age": 9,
       "title": "Fill 'Er Up",
       "goal": "build a Large Fueling Tank.",
-      "howto": "place it where the crew lands. Pipe in the fluid your jetpack uses. Stand next to it to refill.",
+      "howto": "fill it with lava. A Fueling Tank in your inventory refills the jetpack with fuel, and a Filling Tank does the same with water. Keep spare tanks in a chest where the crew lands.",
       "points": 10,
       "icon": "create_sa:large_fueling_tank",
       "deps": [
@@ -1345,7 +1938,7 @@
       "size": "big",
       "title": "Jetpack Squadron",
       "goal": "craft a Netherite Jetpack and a Back Jetpack.",
-      "howto": "upgrade a brass jetpack with netherite. Build a Back Jetpack too, so a pilot can wear armor. Share them with the crew.",
+      "howto": "put a brass jetpack, a netherite ingot and a Create Fluid Tank in a smithing table. Build a Back Jetpack on a sequenced line too: it works about every second time. It goes in a back slot, so a pilot can wear armor.",
       "points": 40,
       "icon": "create_sa:netherite_jetpack_chestplate",
       "deps": [
@@ -1368,6 +1961,69 @@
       "tasks": [
         {"type": "item", "item": "create_sa:brass_drone_item"},
         {"type": "item", "item": "create_sa:drone_controller"}
+      ]
+    },
+    {
+      "key": "tech.super_experience",
+      "age": 9,
+      "title": "Lightning Catalysis",
+      "goal": "charge Blocks of Experience with lightning.",
+      "howto": "put a Lightning Rod on top of a Block of Experience under open sky and place more blocks around it. Wait for a thunderstorm. A strike turns the block under the rod into Super Experience, and often some of its neighbours. You need it for the Super Enchanting Template in Age 10.",
+      "points": 20,
+      "icon": "create_enchantment_industry:super_experience_block",
+      "deps": [],
+      "tasks": [
+        {"type": "advancement", "advancement": "create_enchantment_industry:lightning_catalysis", "title": "Make Super Experience", "icon": "create_enchantment_industry:super_experience_block"}
+      ]
+    },
+    {
+      "key": "tech.strong_breeze",
+      "age": 9,
+      "optional": true,
+      "title": "A Strong Breeze",
+      "goal": "run a windmill at maximum strength.",
+      "howto": "add sails to a Windmill Bearing until the goggles show no more gain. Build it high up, where nobody flies.",
+      "points": 10,
+      "icon": "create:windmill_bearing",
+      "deps": [],
+      "tasks": [
+        {"type": "advancement", "advancement": "create:windmill_maxed", "title": "Max out a windmill", "icon": "create:windmill_bearing"}
+      ]
+    },
+    {
+      "key": "tech.flight_school",
+      "age": 9,
+      "title": "Six Landings, One Roof",
+      "goal": "mark a runway and grab a Handle.",
+      "howto": "lay stripes of red and white concrete on a roof or a field and put a Target in the middle. Look at each of the three blocks. Craft a Handle from andesite alloy and an iron nugget, place it and hold on to it with right click.",
+      "note": "&7Hold a landing contest: the ground crew scores who lands closest to the target.",
+      "points": 20,
+      "icon": "minecraft:target",
+      "deps": [
+        "tech.fuel_station"
+      ],
+      "tasks": [
+        {"type": "observation", "observe": "block", "target": "minecraft:red_concrete", "ticks": 20, "title": "Look at the red stripe", "icon": "minecraft:red_concrete"},
+        {"type": "observation", "observe": "block", "target": "minecraft:white_concrete", "ticks": 20, "title": "Look at the white stripe", "icon": "minecraft:white_concrete"},
+        {"type": "observation", "observe": "block", "target": "minecraft:target", "ticks": 20, "title": "Look at the Target", "icon": "minecraft:target"},
+        {"type": "advancement", "advancement": "simulated:get_a_grip", "title": "Grab a Handle", "icon": "simulated:iron_handle"}
+      ]
+    },
+    {
+      "key": "tech.cloud_record",
+      "age": 9,
+      "optional": true,
+      "title": "The Sky Takes Requests",
+      "goal": "get the music disc Cloud Skipper.",
+      "howto": "take a spare music disc up to the height of the clouds and drop it into a cloud. It turns into Cloud Skipper. Catch it before it falls too far.",
+      "note": "&7The old disc is gone afterwards, so use one you have twice.",
+      "points": 20,
+      "icon": "aeronautics:music_disc_cloud_skipper",
+      "deps": [
+        "tech.copper_jetpack"
+      ],
+      "tasks": [
+        {"type": "advancement", "advancement": "aeronautics:song_of_the_sky", "title": "Song of the Sky", "icon": "aeronautics:music_disc_cloud_skipper"}
       ]
     },
     {
@@ -1406,7 +2062,7 @@
       "optional": true,
       "title": "Affix Augmentor",
       "goal": "craft an Affix Augmentor.",
-      "howto": "craft it from a nether star, a godforged pearl, a nixie tube, brass sheets and amethyst. It improves the affixes on your gear.",
+      "howto": "craft it from a nether star, a godforged pearl, a nixie tube, brass sheets and amethyst. The pearl comes from salvaging mythic affix gear. It improves the affixes on your gear.",
       "note": "&7Optional: it needs a Nether Star from the Wither, a hard fight.",
       "points": 20,
       "icon": "create_enchantment_industry:affix_augmentor",
@@ -1420,10 +2076,12 @@
       "age": 10,
       "title": "Transcendent Overclock",
       "goal": "enchant an item past the normal level cap by machine.",
-      "howto": "use a Super Enchanting Template in the Blaze Enchanter with plenty of liquid experience.",
+      "howto": "feed a Cake o' Enchanting to the Blaze Forger: it switches to super mode. Give it a Super Enchanting Template and your item and go above the normal level cap. Keep a Lightning Rod nearby under open sky.",
       "points": 20,
       "icon": "create_enchantment_industry:super_enchanting_template",
-      "deps": [],
+      "deps": [
+        "tech.super_experience"
+      ],
       "tasks": [
         {"type": "advancement", "advancement": "create_enchantment_industry:transcendent_overclock", "title": "Transcendent Overclock", "icon": "create_enchantment_industry:super_enchanting_template"}
       ]
@@ -1432,12 +2090,11 @@
       "key": "tech.experienced_recycler",
       "age": 10,
       "optional": true,
-      "size": "big",
       "title": "Experienced Recycler",
       "goal": "make 1,000,000 mB of liquid experience with grindstones.",
       "howto": "build a large line of Mechanical Grindstones fed by a mob farm or the drilling rig. Drain the experience into tanks.",
       "note": "&7Optional: nobody has timed this yet. Treat it as a long side project.",
-      "points": 40,
+      "points": 20,
       "icon": "create_enchantment_industry:experience_bucket",
       "deps": [],
       "tasks": [
@@ -1463,14 +2120,35 @@
     {
       "key": "tech.celebration",
       "age": 10,
-      "title": "Station Fair: Celebration Thruster",
-      "goal": "craft a Celebration Thruster.",
-      "howto": "build it on Mechanical Crafters from gold, a fluid tank and an empty blaze burner. Fire it over the station when the server meets for the fair and the tour.",
-      "points": 10,
+      "size": "big",
+      "title": "Station Fair: The Twelve-Note Salute",
+      "goal": "craft a Celebration Thruster, build a 12-note whistle organ and let an arm play a record.",
+      "howto": "build the thruster on Mechanical Crafters from gold, a fluid tank and an empty blaze burner. Put 12 Steam Whistles on one Fluid Tank, each with its own pitch: use more whistles on one to make it longer, or a wrench to change its size. Then let a powered Mechanical Arm take a disc from a depot and put it in a Jukebox.",
+      "note": "&7Build the organ in pairs. Fire the thruster and play the salute when the server meets for the fair and the tour.",
+      "points": 40,
       "icon": "createthrusters:celebration_thruster",
       "deps": [],
       "tasks": [
-        {"type": "item", "item": "createthrusters:celebration_thruster"}
+        {"type": "item", "item": "createthrusters:celebration_thruster"},
+        {"type": "advancement", "advancement": "create:pipe_organ", "title": "Attach 12 whistles with different pitches", "icon": "create:steam_whistle"},
+        {"type": "advancement", "advancement": "create:musical_arm", "title": "Let an arm play a record", "icon": "minecraft:jukebox"}
+      ]
+    },
+    {
+      "key": "tech.affix_template",
+      "age": 10,
+      "optional": true,
+      "title": "Brand Registry",
+      "goal": "make a Brass Affix Template.",
+      "howto": "salvage Apotheosis gear for Mysterious Scrap Metal. Run it with copper sheets and paper through a sequenced line. The template works in the Blaze Composer, which needs an Affix Augmentor.",
+      "note": "&7Optional: the Blaze Composer needs an Affix Augmentor and so a Nether Star.",
+      "points": 20,
+      "icon": "create_enchantment_industry:brass_affix_template",
+      "deps": [
+        "tech.affix_augmentor"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_enchantment_industry:brass_affix_template"}
       ]
     }
   ]

@@ -1,0 +1,8 @@
+{
+  "values": [
+    { "id": "nova_structures:illager_hideout", "required": false },
+    { "id": "dungeons_arise:illager_fort", "required": false },
+    { "id": "dungeons_arise:illager_windmill", "required": false },
+    { "id": "idas:pillager_fortress", "required": false }
+  ]
+}

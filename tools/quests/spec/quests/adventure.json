@@ -61,7 +61,7 @@
       "age": 1,
       "title": "A pint at the tavern",
       "goal": "visit a tavern or an inn.",
-      "howto": "taverns stand alone near roads and in forests. Walk inside. The innkeeper sells maps, so bring some emeralds.",
+      "howto": "taverns stand alone near roads and in forests. Walk inside. Some have a cartographer who sells maps to dungeons, so bring some emeralds.",
       "points": 10,
       "icon": "minecraft:barrel",
       "deps": [],
@@ -100,7 +100,7 @@
       "age": 1,
       "title": "Shipwrecked",
       "goal": "find a shipwreck.",
-      "howto": "craft a boat and follow the coast. Wrecks lie on beaches and in shallow water. Swim down to the hull, then come up for air.",
+      "howto": "craft a boat and follow the coast. Wrecks lie on beaches, in shallow water and sometimes on dry land. Touch the hull. If it is under water, come up for air.",
       "points": 10,
       "icon": "minecraft:oak_boat",
       "deps": [],
@@ -185,7 +185,7 @@
       "age": 2,
       "title": "Red postcard",
       "goal": "visit a strange Nether biome and bring back 16 Nether Quartz.",
-      "howto": "Incendium biomes are ash plains, quartz flats and burning dunes. Mark your path with torches. Mine the white quartz ore in the walls and walk back to the portal.",
+      "howto": "Incendium biomes are ash plains, quartz flats and burning dunes. Toxic Heap does not count. Mark your path with torches. Mine the white quartz ore in the walls and walk back to the portal.",
       "points": 20,
       "icon": "minecraft:quartz",
       "deps": ["adventure.nether"],
@@ -238,7 +238,7 @@
       "age": 2,
       "title": "Handle with care",
       "goal": "brush a pottery sherd out of a suspicious block.",
-      "howto": "craft a brush. Find suspicious sand or gravel in ocean ruins, desert wells or trail ruins. Hold right-click on it until the item pops out. Bring air and leave before dark.",
+      "howto": "craft a brush. Find suspicious sand or gravel in ocean ruins, desert wells or trail ruins: other ruins do not count for this quest. Hold right-click until the item pops out. Not every block holds a sherd, so brush them all.",
       "points": 20,
       "icon": "minecraft:brush",
       "deps": [],
@@ -278,6 +278,19 @@
       ]
     },
     {
+      "key": "adventure.tome_tower",
+      "age": 2,
+      "title": "Tower of old books",
+      "goal": "find one of the old stone towers.",
+      "howto": "these lone towers are the most common big landmark: about one every 400 blocks on land. Look over the treetops from a hill. The chest on top holds enchanted books and sometimes a gem. Step inside and the quest is done.",
+      "points": 20,
+      "icon": "minecraft:chiseled_bookshelf",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:tome_towers", "title": "Find an old tower", "icon": "minecraft:chiseled_bookshelf" }
+      ]
+    },
+    {
       "key": "adventure.yung_dungeon",
       "age": 2,
       "optional": true,
@@ -297,7 +310,7 @@
       "age": 3,
       "title": "Needle with a plan",
       "goal": "craft a Structure Compass.",
-      "howto": "find the recipe in EMI. Right-click to pick a structure, then follow the needle. Most quests in this chapter get easier with it.",
+      "howto": "the recipe needs blocks from many biomes: snow, terracotta, sandstone, dark oak and mossy cobblestone. Let each traveller bring one. Right-click to pick a structure, then follow the needle. Most quests in this chapter get easier with it.",
       "points": 10,
       "icon": "structurecompass:structure_compass",
       "deps": [],
@@ -310,7 +323,7 @@
       "age": 3,
       "title": "Trial and error",
       "goal": "step into a trial chamber.",
-      "howto": "trial chambers are copper rooms deep underground. Use the Structure Compass, dig down to them and step inside. The quest is done at the door. You do not have to fight.",
+      "howto": "trial chambers are copper rooms inside the rock. Use the Structure Compass, dig to them and step inside. The quest is done at the door. You do not have to fight.",
       "points": 20,
       "icon": "minecraft:trial_key",
       "deps": ["adventure.structure_compass"],
@@ -350,7 +363,7 @@
       "age": 3,
       "title": "Knock knock",
       "goal": "visit a lived-in house and a small roadside site.",
-      "howto": "houses are wizard towers, farmhouses, cabins and cafes. Roadside sites are lighthouses, pubs, wells and giant mushrooms. Both are calm. Say hello and look around.",
+      "howto": "houses are wizard towers, farmhouses, cabins and cafes. Roadside sites are lighthouses, pubs, wells and mushroom houses. Pick one in the Structure Compass. Both kinds are calm. Say hello and look around.",
       "points": 20,
       "icon": "minecraft:oak_door",
       "deps": [],
@@ -390,7 +403,7 @@
       "age": 3,
       "title": "Gem in the rough",
       "goal": "find a gem.",
-      "howto": "about one chest in five holds an Apotheosis gem. Open many chests in many places. Keep the gem for a socket later.",
+      "howto": "about one chest in five holds an Apotheosis gem. Open many chests in many places. Keep good gems for a socket. Cheap ones can be crushed to Gem Dust under a falling anvil.",
       "points": 20,
       "icon": "minecraft:diamond",
       "deps": ["adventure.haven"],
@@ -403,11 +416,11 @@
       "age": 3,
       "title": "Rags to riches: salvaging",
       "goal": "salvage gear into 4 Mysterious Scrap Metal.",
-      "howto": "craft a Salvaging Table. Put affixed gear you do not need into it: common (white-named) pieces give 1 to 4 scrap each.",
+      "howto": "first drop a gem and let an anvil fall on it: that makes Gem Dust. Craft a Salvaging Table with 2 Gem Dust and a bucket of lava (recipe in EMI) and put affixed gear you do not need into it. Common pieces give 1 to 4 scrap each.",
       "note": "&7Age 4 asks the server for 8 Mysterious Scrap Metal.",
       "points": 10,
       "icon": "apotheosis:mysterious_scrap_metal",
-      "deps": [],
+      "deps": ["adventure.gem"],
       "tasks": [
         { "type": "item", "item": "apotheosis:mysterious_scrap_metal", "count": 4 }
       ]
@@ -418,7 +431,7 @@
       "size": "big",
       "title": "Far horizons",
       "goal": "as a group, stand on a mushroom island, in a magical biome, in a spooky biome and in a lush cave.",
-      "howto": "use the Nature's Compass. Mushroom islands are far out at sea: take a boat and a bed. Magical and spooky forests are rare: ask on chat who has seen one. Lush caves are under azalea trees.",
+      "howto": "pick each biome in the Nature's Compass. A glowing mushroom cave counts as well as a mushroom island. Dark forests count as spooky. Lush caves are under azalea trees.",
       "points": 40,
       "icon": "minecraft:red_mushroom_block",
       "deps": [],
@@ -427,6 +440,19 @@
         { "type": "biome", "biome": "#c:is_magical", "title": "A magical biome", "icon": "minecraft:amethyst_shard" },
         { "type": "biome", "biome": "#c:is_spooky", "title": "A spooky biome", "icon": "minecraft:jack_o_lantern" },
         { "type": "biome", "biome": "minecraft:lush_caves", "title": "A lush cave", "icon": "minecraft:glow_berries" }
+      ]
+    },
+    {
+      "key": "adventure.four_sides",
+      "age": 3,
+      "title": "Four sides to this story",
+      "goal": "craft a Decorated Pot from four pottery sherds.",
+      "howto": "let four people bring one sherd each: brush ocean ruins, desert wells and trail ruins. Place the sherds in a crafting grid: top, left, right and bottom. Use no bricks. The same sherd twice is fine. Put the pot on show at home.",
+      "points": 20,
+      "icon": "minecraft:decorated_pot",
+      "deps": ["adventure.brush"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:adventure/craft_decorated_pot_using_only_sherds", "title": "Craft a pot from four sherds", "icon": "minecraft:decorated_pot" }
       ]
     },
     {
@@ -448,14 +474,15 @@
       "key": "adventure.suit_up",
       "age": 4,
       "title": "Suit up",
-      "goal": "have a Copper Diving Helmet and a Copper Backtank.",
-      "howto": "craft both, put on the helmet and wear the backtank on your chest. Fill the backtank by placing it next to a turning shaft. Now you can breathe under water.",
+      "goal": "put on a Copper Diving Helmet and a Copper Backtank and go into the water.",
+      "howto": "craft both, put on the helmet and wear the backtank on your chest. Fill the backtank by placing it next to a turning shaft. Then jump into a pond with both on: now you can breathe under water.",
       "points": 10,
       "icon": "create:copper_diving_helmet",
       "deps": [],
       "tasks": [
         { "type": "item", "item": "create:copper_diving_helmet" },
-        { "type": "item", "item": "create:copper_backtank" }
+        { "type": "item", "item": "create:copper_backtank" },
+        { "type": "advancement", "advancement": "create:diving_suit", "title": "Dive in with both on", "icon": "create:copper_backtank" }
       ]
     },
     {
@@ -476,7 +503,7 @@
       "age": 4,
       "title": "Down among the wrecks",
       "goal": "find a sunken ship or ocean ruins.",
-      "howto": "sail over deep ocean and look down. Dive with your diving gear and touch the wreck. Drowned are slow: swim away from them.",
+      "howto": "look on the sea floor of deep oceans, or pick an ocean ruin in the Structure Compass. Some stand on land. Wear your diving gear and touch the site. Drowned are slow: swim away from them.",
       "points": 20,
       "icon": "minecraft:prismarine_bricks",
       "deps": ["adventure.suit_up"],
@@ -489,7 +516,7 @@
       "age": 4,
       "title": "The harbour master's chart",
       "goal": "find a pirate ship or a war galley at sea.",
-      "howto": "pick a ship in the Structure Compass and sail there by boat or by ship. Come alongside until the quest is done. Boarding is up to you.",
+      "howto": "pick a ship in the Structure Compass and go there by boat or by ship. Some ships lie on an island. Come alongside until the quest is done. Boarding is up to you.",
       "points": 20,
       "icon": "minecraft:black_banner",
       "deps": [],
@@ -502,12 +529,12 @@
       "age": 4,
       "title": "Glass houses under the sea",
       "goal": "reach an ocean monument.",
-      "howto": "find it with the Structure Compass. Wear your diving gear and swim down to its roof. Guardians shoot lasers, so touch the roof and swim back up.",
+      "howto": "monuments stand only in deep oceans. Find one with the Structure Compass. Wear your diving gear and touch its roof. Guardians shoot lasers, so leave at once.",
       "points": 20,
       "icon": "minecraft:prismarine",
       "deps": ["adventure.suit_up"],
       "tasks": [
-        { "type": "structure", "structure": "minecraft:monument", "title": "Reach an ocean monument", "icon": "minecraft:prismarine" }
+        { "type": "structure", "structure": "#shared_ages:monuments", "title": "Reach an ocean monument", "icon": "minecraft:prismarine" }
       ]
     },
     {
@@ -568,7 +595,7 @@
       "age": 4,
       "title": "Songs from the deep",
       "goal": "find the music disc Hidden Between Fluent Waters.",
-      "howto": "it turns up in old chests by the sea. Open chests in shipwrecks and sunken ruins.",
+      "howto": "this disc is rare in sea chests, so craft it: 4 Prismarine Shards, 4 Prismarine Crystals and a Nautilus Shell. Guardians near a monument drop the first two.",
       "points": 10,
       "icon": "create_high_seas:music_disc_hidden_between_fluent_waters",
       "deps": ["adventure.sunken"],
@@ -582,12 +609,54 @@
       "optional": true,
       "title": "Trident trial",
       "goal": "defeat the guardian boss of a trident trial monument.",
-      "howto": "these monuments stand near ocean monuments. Go as a group, with diving gear, potions of water breathing and good armor.",
+      "howto": "these monuments are rare: find one with the Structure Compass. Go as a group, with diving gear, potions of water breathing and good armor.",
       "points": 20,
       "icon": "minecraft:trident",
       "deps": ["adventure.monument"],
       "tasks": [
         { "type": "advancement", "advancement": "nova_structures:adventure/kill_guardian_boss", "title": "Defeat the guardian boss", "icon": "minecraft:trident" }
+      ]
+    },
+    {
+      "key": "adventure.sea_miles",
+      "age": 4,
+      "optional": true,
+      "title": "Sea miles",
+      "goal": "travel 3000 blocks by boat.",
+      "howto": "all boat trips of one player count together. Follow a coast, keep land in sight and note wrecks on your map. Bring a bed and food.",
+      "points": 10,
+      "icon": "minecraft:oak_boat",
+      "deps": [],
+      "tasks": [
+        { "type": "stat", "stat": "minecraft:boat_one_cm", "value": 300000, "title": "Sail 3000 blocks", "icon": "minecraft:oak_boat" }
+      ]
+    },
+    {
+      "key": "adventure.gem_cutting",
+      "age": 4,
+      "optional": true,
+      "title": "Cutting corners",
+      "goal": "craft a Gem Cutting Table.",
+      "howto": "you need 1 Gem Dust, Shears, 2 Smooth Stone and 4 planks. Put in two equal gems, Gem Dust and salvaged materials such as scrap metal: they become one better gem.",
+      "points": 10,
+      "icon": "apotheosis:gem_cutting_table",
+      "deps": ["adventure.salvager"],
+      "tasks": [
+        { "type": "item", "item": "apotheosis:gem_cutting_table" }
+      ]
+    },
+    {
+      "key": "adventure.fossil_nursery",
+      "age": 4,
+      "optional": true,
+      "title": "The omelette is cancelled",
+      "goal": "find a Sniffer Egg.",
+      "howto": "brush suspicious sand in the ocean ruins of warm and lukewarm seas. About one block in fifteen holds an egg. Place the egg on a moss block at home: it hatches in about ten minutes. Build a pen first.",
+      "points": 20,
+      "icon": "minecraft:sniffer_egg",
+      "deps": ["adventure.brush", "adventure.suit_up"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:husbandry/obtain_sniffer_egg", "title": "Find a Sniffer Egg", "icon": "minecraft:sniffer_egg" }
       ]
     },
 
@@ -597,14 +666,14 @@
       "size": "big",
       "title": "Wanted posters",
       "goal": "find six kinds of illager and witch homes.",
-      "howto": "split up: each find counts for the whole team. Use the Structure Compass and the trains. Touch the edge of each site and leave. Never fight a crowd alone.",
+      "howto": "split up: each find counts for the whole team. The cartographer in a tavern sells maps to the hideout, the villa and the miner outpost. Witches live in swamps, miners in badlands. Use the Structure Compass for the rest. Touch the edge and leave.",
       "points": 40,
       "icon": "minecraft:crossbow",
       "deps": [],
       "tasks": [
-        { "type": "structure", "structure": "minecraft:pillager_outpost", "title": "A pillager outpost", "icon": "minecraft:crossbow" },
-        { "type": "structure", "structure": "nova_structures:illager_camp", "title": "An illager camp", "icon": "minecraft:campfire" },
-        { "type": "structure", "structure": "nova_structures:illager_hideout", "title": "An illager hideout", "icon": "minecraft:iron_axe" },
+        { "type": "structure", "structure": "#shared_ages:outposts", "title": "A pillager outpost", "icon": "minecraft:crossbow" },
+        { "type": "structure", "structure": "#shared_ages:illager_camps", "title": "An illager camp", "icon": "minecraft:campfire" },
+        { "type": "structure", "structure": "#shared_ages:illager_bases", "title": "An illager base", "icon": "minecraft:iron_axe" },
         { "type": "structure", "structure": "nova_structures:witch_villa", "title": "A witch villa", "icon": "minecraft:cauldron" },
         { "type": "structure", "structure": "#shared_ages:witch_huts", "title": "A witch hut", "icon": "minecraft:brewing_stand" },
         { "type": "structure", "structure": "nova_structures:badlands_miner_outpost", "title": "A badlands miner outpost", "icon": "minecraft:red_sand" }
@@ -615,7 +684,7 @@
       "age": 5,
       "title": "The big house",
       "goal": "find a woodland mansion or an illager manor.",
-      "howto": "buy a woodland explorer map from a cartographer villager, or use the Structure Compass. Dark forests are a long way off: take the train or an airship. Step through the front door and back out.",
+      "howto": "buy a woodland explorer map from a cartographer villager, or a manor map from the cartographer in a tavern. The Structure Compass works too. Dark forests are a long way off: take the train or an airship. Step through the front door and back out.",
       "points": 20,
       "icon": "minecraft:dark_oak_log",
       "deps": [],
@@ -702,6 +771,19 @@
       ]
     },
     {
+      "key": "adventure.reforge",
+      "age": 5,
+      "title": "A second roll",
+      "goal": "craft a Simple Reforging Table.",
+      "howto": "make Gem Dust: drop a gem and let an anvil fall on it. Craft the table from 2 dust, an Enchanting Table, an iron ingot and 3 Smooth Stone. Put in plain gear, Gem Dust and scrap metal, and pay 2 levels: the gear gets bonuses without a fight.",
+      "points": 10,
+      "icon": "apotheosis:simple_reforging_table",
+      "deps": ["adventure.gem"],
+      "tasks": [
+        { "type": "item", "item": "apotheosis:simple_reforging_table" }
+      ]
+    },
+    {
       "key": "adventure.medium_dungeon",
       "age": 5,
       "optional": true,
@@ -729,6 +811,34 @@
         { "type": "advancement", "advancement": "apotheosis:gateways/frontier", "title": "Complete a Frontier Gateway", "icon": "gateways:gate_pearl" }
       ]
     },
+    {
+      "key": "adventure.sockets",
+      "age": 5,
+      "optional": true,
+      "title": "Room for a gem",
+      "goal": "craft 3 Sigils of Socketing.",
+      "howto": "first make Gem-Fused Slate from 8 Deepslate and 1 Gem Dust. Then craft 3 sigils from 3 slate, 4 Gem Dust, Gunpowder and an Amethyst Shard. Use a sigil and gear in a Smithing Table to add a socket, then put a gem into it.",
+      "points": 10,
+      "icon": "apotheosis:sigil_of_socketing",
+      "deps": ["adventure.gem"],
+      "tasks": [
+        { "type": "item", "item": "apotheosis:sigil_of_socketing", "count": 3 }
+      ]
+    },
+    {
+      "key": "adventure.move_spawner",
+      "age": 5,
+      "optional": true,
+      "title": "Moving house: the spawner",
+      "goal": "carry a spawner home.",
+      "howto": "enchant a pickaxe with Silk Touch. Find a spawner in a dungeon or mineshaft, light the room until nothing spawns, then mine the spawner. It costs 100 durability, so use a fresh diamond pickaxe. The monster farm at home saves many night walks.",
+      "points": 20,
+      "icon": "minecraft:spawner",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "minecraft:spawner" }
+      ]
+    },
 
     {
       "key": "adventure.bastion",
@@ -747,8 +857,8 @@
       "key": "adventure.piglins",
       "age": 6,
       "title": "Gold on, eyes down",
-      "goal": "find the four kinds of piglin home: a camp, an outstation, a hamlet and the donjon.",
-      "howto": "wear gold armor all the time. Search crimson forests and Nether wastes. Each find counts for the whole team, so split up. Touch the edge and leave.",
+      "goal": "find four kinds of piglin home: a camp, an outstation, a hamlet and a stronghold.",
+      "howto": "wear gold armor all the time. Search crimson forests and Nether wastes with the Structure Compass. A bastion counts as a piglin stronghold. Each find counts for the whole team, so split up. Touch the edge and leave.",
       "points": 20,
       "icon": "minecraft:golden_helmet",
       "deps": [],
@@ -756,7 +866,7 @@
         { "type": "structure", "structure": "nova_structures:piglin_camp", "title": "A piglin camp", "icon": "minecraft:gold_nugget" },
         { "type": "structure", "structure": "nova_structures:piglin_outstation", "title": "A piglin outstation", "icon": "minecraft:golden_helmet" },
         { "type": "structure", "structure": "nova_structures:hamlet", "title": "A piglin hamlet", "icon": "minecraft:crimson_planks" },
-        { "type": "structure", "structure": "nova_structures:piglin_donjon", "title": "The piglin donjon", "icon": "minecraft:gilded_blackstone" }
+        { "type": "structure", "structure": "#shared_ages:piglin_holds", "title": "A piglin stronghold", "icon": "minecraft:gilded_blackstone" }
       ]
     },
     {
@@ -764,7 +874,7 @@
       "age": 6,
       "title": "Port and keep",
       "goal": "find a Nether keep or a Nether port.",
-      "howto": "they stand near fortresses. Use the Structure Compass. Bring fire resistance. The quest is done at the outer wall.",
+      "howto": "they can stand in any Nether biome, far apart. Pick Nether Keep or Nether Port in the Structure Compass. Bring fire resistance and blocks for bridges. The quest is done at the outer wall.",
       "points": 20,
       "icon": "minecraft:red_nether_bricks",
       "deps": [],
@@ -846,6 +956,19 @@
       ]
     },
     {
+      "key": "adventure.north_again",
+      "age": 6,
+      "title": "Where did we park the portal?",
+      "goal": "bind a compass to a Lodestone.",
+      "howto": "craft a Lodestone from 8 Chiseled Stone Bricks and a Netherite Ingot (4 scrap from Ancient Debris and 4 gold). Place it beside your Nether portal and right-click it with a compass. The needle now points home. Make one for every friend.",
+      "points": 20,
+      "icon": "minecraft:lodestone",
+      "deps": ["adventure.debris"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:nether/use_lodestone", "title": "Use a compass on a Lodestone", "icon": "minecraft:lodestone" }
+      ]
+    },
+    {
       "key": "adventure.loot_bastion",
       "age": 6,
       "optional": true,
@@ -888,13 +1011,27 @@
         { "type": "item", "item": "minecraft:nether_star" }
       ]
     },
+    {
+      "key": "adventure.nether_builds",
+      "age": 6,
+      "optional": true,
+      "title": "Strange builders of the Nether",
+      "goal": "find a machine castle in the Nether.",
+      "howto": "search with the Structure Compass for Dark Castle, Create Bastion, Dead Lords House or Necromancers Spire. Bring fire resistance and touch the wall only: spawners run inside.",
+      "points": 20,
+      "icon": "create:fluid_tank",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:nether_builds", "title": "Find a strange building", "icon": "create:fluid_tank" }
+      ]
+    },
 
     {
       "key": "adventure.follow_eye",
       "age": 7,
       "title": "Mind the gap",
       "goal": "follow an Eye of Ender into a stronghold.",
-      "howto": "throw an Eye of Ender and walk where it flies. Where it goes down, dig down with care. Mark a safe entrance for the rail crew.",
+      "howto": "throw an Eye of Ender and walk where it flies. Where it no longer flies on, the stronghold is close: look for stone bricks and dig with care. Mark a safe entrance for the rail crew.",
       "points": 20,
       "icon": "minecraft:ender_eye",
       "deps": [],
@@ -949,7 +1086,7 @@
       "age": 7,
       "title": "Spot the keep",
       "goal": "find Keep Kayra.",
-      "howto": "it is a huge castle in swamps and forests. Use the Structure Compass. Stand at the edge, take a screenshot and leave.",
+      "howto": "it is a huge castle in swamps. Use the Structure Compass. Stand at the edge, take a screenshot and leave.",
       "note": "&7Risky even from outside: the crew attacks when you come close. Go as two and turn back early.",
       "points": 20,
       "icon": "minecraft:stone_bricks",
@@ -1004,12 +1141,40 @@
       "age": 7,
       "title": "Second chance",
       "goal": "have a Totem of Undying.",
-      "howto": "big dungeons and tombs hold totems in their chests. Carry it in your off hand on dangerous trips.",
+      "howto": "woodland mansions and the Great Pyramid in the desert hold totems in their chests. Evokers always drop one. Carry it in your off hand on dangerous trips.",
       "points": 10,
       "icon": "minecraft:totem_of_undying",
       "deps": [],
       "tasks": [
         { "type": "item", "item": "minecraft:totem_of_undying" }
+      ]
+    },
+    {
+      "key": "adventure.goat_ferry",
+      "age": 7,
+      "title": "The passenger refused the airship",
+      "goal": "share a boat with a goat.",
+      "howto": "goats live on snowy slopes and on jagged or frozen peaks: find them with the Nature's Compass. Place a boat next to a goat and push the goat in. Then get in yourself. Boats work on land too.",
+      "points": 20,
+      "icon": "minecraft:goat_horn",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:husbandry/ride_a_boat_with_a_goat", "title": "Ride a boat with a goat", "icon": "minecraft:oak_boat" }
+      ]
+    },
+    {
+      "key": "adventure.last_safe_stop",
+      "age": 7,
+      "title": "This side for beds",
+      "goal": "set up a safe room at the End portal: look at the portal frame, a white bed and a barrel.",
+      "howto": "wall off a room in the stronghold near the portal and light it. Place a White Bed and a Barrel with food and spare tools. Look at each of them for a second. Everyone sleeps here before the trip to the End.",
+      "points": 20,
+      "icon": "minecraft:white_bed",
+      "deps": ["adventure.follow_eye"],
+      "tasks": [
+        { "type": "observation", "observe": "block", "target": "minecraft:end_portal_frame", "ticks": 20, "title": "Look at an End Portal Frame", "icon": "minecraft:end_portal_frame" },
+        { "type": "observation", "observe": "block", "target": "minecraft:white_bed", "ticks": 20, "title": "Look at the White Bed", "icon": "minecraft:white_bed" },
+        { "type": "observation", "observe": "block", "target": "minecraft:barrel", "ticks": 20, "title": "Look at the supply Barrel", "icon": "minecraft:barrel" }
       ]
     },
     {
@@ -1041,6 +1206,20 @@
         { "type": "advancement", "advancement": "nova_structures:adventure/kill_breeze_boss", "title": "Defeat the Breeze boss", "icon": "minecraft:breeze_rod" },
         { "type": "advancement", "advancement": "nova_structures:adventure/kill_cave_spider_boss", "title": "Defeat the cave spider boss", "icon": "minecraft:spider_eye" },
         { "type": "advancement", "advancement": "nova_structures:adventure/kill_guardian_boss", "title": "Defeat the guardian boss", "icon": "minecraft:trident" }
+      ]
+    },
+    {
+      "key": "adventure.sky_view",
+      "age": 7,
+      "optional": true,
+      "title": "Is it a plane?",
+      "goal": "look at a ghast through a spyglass.",
+      "howto": "craft a spyglass from 2 copper ingots and an amethyst shard. Stand behind a wall in the Nether, zoom in on a ghast and step back.",
+      "points": 10,
+      "icon": "minecraft:spyglass",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:adventure/spyglass_at_ghast", "title": "Spy on a ghast", "icon": "minecraft:spyglass" }
       ]
     },
 
@@ -1164,7 +1343,7 @@
       "age": 8,
       "title": "Starstuff",
       "goal": "craft Nebulite.",
-      "howto": "mine nebulite ore on the outer islands and craft the shards together.",
+      "howto": "mine nebulite ore on the outer islands and craft 4 shards into one Nebulite. Do not smelt the ore: only crafting counts for this quest.",
       "points": 20,
       "icon": "enderscape:nebulite",
       "deps": ["adventure.the_end"],
@@ -1177,12 +1356,53 @@
       "age": 8,
       "title": "End of the line",
       "goal": "find mirestone ruins in the End.",
-      "howto": "look for dark grey stone ruins on the outer islands. Walk into them and open the chest. It may hold a music disc.",
+      "howto": "they stand only in the Corrupt Barrens: find that biome with the Nature's Compass. Look for dark grey stone, walk into it and open the chest. It may hold a music disc.",
       "points": 10,
       "icon": "enderscape:music_disc_decay",
       "deps": ["adventure.the_end"],
       "tasks": [
         { "type": "structure", "structure": "enderscape:mirestone_ruins", "title": "Find mirestone ruins", "icon": "enderscape:music_disc_decay" }
+      ]
+    },
+    {
+      "key": "adventure.wonders",
+      "age": 8,
+      "title": "Wonders of home",
+      "goal": "find one of the giant buildings of the Overworld.",
+      "howto": "the End is not for everyone. Pick a Foundry, Monastery, Coliseum, Mining Complex, Plague Asylum, Infested Temple, Illager Fort or Ceryneian Hind in the Structure Compass and go there by train or airship. The quest is done at the edge. Guards live inside: look and leave.",
+      "points": 20,
+      "icon": "minecraft:filled_map",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:wonders", "title": "See a giant building", "icon": "minecraft:filled_map" }
+      ]
+    },
+    {
+      "key": "adventure.botanical_return",
+      "age": 8,
+      "optional": true,
+      "title": "What grew while we were gone?",
+      "goal": "plant a seed that a sniffer dug up.",
+      "howto": "a grown sniffer digs up Torchflower Seeds and Pitcher Pods in grass or dirt. Breed or lead it with Torchflower Seeds. Plant one on farmland. A good job for friends who stay home while the others are in the End.",
+      "points": 20,
+      "icon": "minecraft:torchflower",
+      "deps": ["adventure.fossil_nursery"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:husbandry/plant_any_sniffer_seed", "title": "Plant a sniffer seed", "icon": "minecraft:pitcher_pod" }
+      ]
+    },
+    {
+      "key": "adventure.reach_test",
+      "age": 8,
+      "optional": true,
+      "title": "Don't lean out",
+      "goal": "pull a dropped item with a Magnia Attractor.",
+      "howto": "pick both kinds of Magnia Sprout in the Magnia Crags and smelt 4 Shadoline Ingots from ore on the outer islands. Craft the attractor and fuel it with Nebulite. Test it on a cheap item, far from the edge.",
+      "points": 20,
+      "icon": "enderscape:magnia_attractor",
+      "deps": ["adventure.nebulite"],
+      "tasks": [
+        { "type": "advancement", "advancement": "enderscape:pull_item_with_attractor", "title": "Pull an item with the attractor", "icon": "enderscape:magnia_attractor" }
       ]
     },
 
@@ -1229,8 +1449,8 @@
       "key": "adventure.enderite_scrap",
       "age": 9,
       "title": "Hidden in the void",
-      "goal": "mine Enderite Scrap.",
-      "howto": "Enderite ore hides deep inside the End islands. Tunnel through the islands with a netherite pickaxe. Stay on solid ground.",
+      "goal": "get Enderite Scrap.",
+      "howto": "Enderite ore hides deep in the End islands, at height 8 to 32. A pickaxe alone gives nothing: first blow the ore up with TNT, then mine the cracked ore with a netherite pickaxe. Cook it in a Blast Furnace, not a normal furnace.",
       "points": 20,
       "icon": "enderitemod:enderite_scrap",
       "deps": [],
@@ -1258,7 +1478,7 @@
       "optional": true,
       "title": "Wings",
       "goal": "wear an Elytra.",
-      "howto": "End ships float near End cities. Each player gets their own elytra in the ship's item frame. Go with a friend, bring milk and kill the shulkers from below.",
+      "howto": "End ships float beside some End cities. The elytra is in a locked End vault on the ship, and every player can open it once. The key comes from the trial spawners in the city, so go as a group with milk and good armor.",
       "points": 20,
       "icon": "minecraft:elytra",
       "deps": ["adventure.end_city"],
@@ -1272,12 +1492,41 @@
       "optional": true,
       "title": "Vault of the city",
       "goal": "unlock an End city vault.",
-      "howto": "get an End City Key from the city's spawners or chests, and use it on the vault.",
+      "howto": "the End City Key drops from the trial spawners inside an End city. Beat one as a group, then use the key on a vault. The vault pays every player once.",
       "points": 20,
       "icon": "enderscape:end_city_key",
       "deps": ["adventure.end_city"],
       "tasks": [
         { "type": "advancement", "advancement": "enderscape:unlock_end_vault", "title": "Unlock an End vault", "icon": "enderscape:end_city_key" }
+      ]
+    },
+    {
+      "key": "adventure.end_ship",
+      "age": 9,
+      "optional": true,
+      "title": "Ships in the void",
+      "goal": "find a ship of the End fleet.",
+      "howto": "these ships float over the outer islands. Use the Structure Compass and fly beside one. The quest is done at the hull, so nobody has to board.",
+      "points": 20,
+      "icon": "minecraft:purpur_pillar",
+      "deps": ["adventure.end_castle"],
+      "tasks": [
+        { "type": "structure", "structure": "nova_structures:end_ship", "title": "Find an End ship", "icon": "minecraft:purpur_pillar" }
+      ]
+    },
+    {
+      "key": "adventure.summit_gate",
+      "age": 9,
+      "optional": true,
+      "size": "big",
+      "title": "Reach the summit",
+      "goal": "as a group, complete a Summit Gateway.",
+      "howto": "craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group.",
+      "points": 40,
+      "icon": "gateways:gate_pearl",
+      "deps": ["adventure.gateway"],
+      "tasks": [
+        { "type": "advancement", "advancement": "apotheosis:gateways/summit", "title": "Complete a Summit Gateway", "icon": "gateways:gate_pearl" }
       ]
     },
 
@@ -1309,7 +1558,7 @@
       "age": 10,
       "title": "Jukebox hero",
       "goal": "collect four music discs from four corners of the world.",
-      "howto": "Otherside comes from house chests, Relic from desert ruins and brushing, Pigstep from bastions and hamlets, Decay from mirestone ruins in the End.",
+      "howto": "Otherside comes from ancient city chests, Relic from desert ruins and trail ruins, Pigstep from piglin hamlets, outstations and bastions, Decay from mirestone ruins in the Corrupt Barrens.",
       "points": 20,
       "icon": "minecraft:jukebox",
       "deps": [],
@@ -1349,13 +1598,39 @@
       ]
     },
     {
+      "key": "adventure.great_builders",
+      "age": 10,
+      "title": "The great builders",
+      "goal": "find one of the rarest buildings.",
+      "howto": "use the Structure Compass. The Labyrinth and the Great Pyramid are in deserts, the Tinkers Citadel and the Pillager Fortress stand in the open, the Nexus lies underground. Touch the outer wall, take a screenshot and leave.",
+      "points": 20,
+      "icon": "minecraft:chiseled_sandstone",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:idas_great", "title": "Find a rare building", "icon": "minecraft:chiseled_sandstone" }
+      ]
+    },
+    {
+      "key": "adventure.encore",
+      "age": 10,
+      "title": "One night only",
+      "goal": "play a music disc in a meadow.",
+      "howto": "carry a Jukebox and any music disc to a meadow: find one with the Nature's Compass. Place the jukebox and use the disc on it. Bring cake and friends, and let everyone pick one song.",
+      "points": 20,
+      "icon": "minecraft:note_block",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:adventure/play_jukebox_in_meadows", "title": "Play a disc in a meadow", "icon": "minecraft:jukebox" }
+      ]
+    },
+    {
       "key": "adventure.pinnacle_gate",
       "age": 10,
       "optional": true,
       "size": "big",
       "title": "Pinnacle gate",
       "goal": "as a group, complete a Pinnacle Gateway.",
-      "howto": "craft the Pinnacle gate pearl. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it the last server event.",
+      "howto": "craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it the last server event.",
       "points": 40,
       "icon": "gateways:gate_pearl",
       "deps": [],

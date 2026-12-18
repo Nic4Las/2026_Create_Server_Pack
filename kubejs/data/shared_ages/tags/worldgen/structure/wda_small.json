@@ -4,7 +4,6 @@
     { "id": "dungeons_arise:fishing_hut", "required": false },
     { "id": "dungeons_arise:wishing_well", "required": false },
     { "id": "dungeons_arise:greenwood_pub", "required": false },
-    { "id": "dungeons_arise:giant_mushroom", "required": false },
     { "id": "dungeons_arise:merchant_campsite", "required": false },
     { "id": "dungeons_arise:mushroom_house", "required": false },
     { "id": "dungeons_arise:mushroom_village", "required": false },

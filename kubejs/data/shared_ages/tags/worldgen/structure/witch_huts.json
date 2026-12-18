@@ -1,6 +1,8 @@
 {
   "values": [
     { "id": "minecraft:swamp_hut", "required": false },
-    { "id": "nova_structures:mangrove_witch_hut", "required": false }
+    { "id": "nova_structures:mangrove_witch_hut", "required": false },
+    { "id": "create_structures_arise:createwitchhut", "required": false },
+    { "id": "idas:witches_treestump", "required": false }
   ]
 }

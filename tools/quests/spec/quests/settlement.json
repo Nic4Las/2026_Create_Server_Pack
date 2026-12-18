@@ -34,21 +34,37 @@
       "key": "settlement.kitchen",
       "age": 1,
       "title": "Pots and boards",
-      "goal": "set up a Farmer's Delight kitchen and cook a Vegetable Soup.",
-      "howto": "craft a Cutting Board and a Cooking Pot (press R on them for the recipes). Place the pot on top of a Campfire or Stove. Put carrots, potatoes, beetroot or cabbage into the pot with a bowl and wait. Villages and wild crops give you the vegetables.",
+      "goal": "cut something on a Cutting Board, place a Cooking Pot and cook a Vegetable Soup.",
+      "howto": "craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with a carrot or a cabbage, then with the knife. Place the pot on top of a Campfire or Stove. Put a carrot, a potato, a beetroot and a cabbage leaf into the pot with a bowl and wait. One player can chop while another cooks. Villages and wild crops give you the vegetables.",
       "note": "&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it.",
       "points": 20,
       "icon": "farmersdelight:cooking_pot",
       "deps": [],
       "tasks": [
-        { "type": "item", "item": "farmersdelight:cutting_board" },
-        { "type": "item", "item": "farmersdelight:cooking_pot" },
+        { "type": "advancement", "advancement": "farmersdelight:main/use_cutting_board", "title": "Cut something on a Cutting Board", "icon": "farmersdelight:cutting_board" },
+        { "type": "advancement", "advancement": "farmersdelight:main/place_cooking_pot", "title": "Place a Cooking Pot", "icon": "farmersdelight:cooking_pot" },
         { "type": "item", "item": "farmersdelight:vegetable_soup" }
+      ]
+    },
+    {
+      "key": "settlement.straw_and_steel",
+      "age": 1,
+      "optional": true,
+      "title": "Straw and steel",
+      "goal": "craft a knife and cut straw with it.",
+      "howto": "craft a Flint Knife from one flint and one stick. Cut tall grass with the knife in your hand: it drops Straw. Straw makes rope, baskets and compost. The knife also works on the Cutting Board.",
+      "points": 10,
+      "icon": "farmersdelight:flint_knife",
+      "deps": ["settlement.kitchen"],
+      "tasks": [
+        { "type": "advancement", "advancement": "farmersdelight:main/craft_knife", "title": "Craft a knife", "icon": "farmersdelight:flint_knife" },
+        { "type": "advancement", "advancement": "farmersdelight:main/harvest_straw", "title": "Cut straw", "icon": "farmersdelight:straw" }
       ]
     },
     {
       "key": "settlement.drawers",
       "age": 1,
+      "optional": true,
       "title": "A place for everything",
       "goal": "craft 4 Oak Drawers.",
       "howto": "craft Oak Drawers from oak planks around a chest. Place one and right-click it with an item: a drawer holds many stacks of one item. Build a wall of them for the camp. Later they stand next to the colony Warehouse.",
@@ -96,6 +112,62 @@
       "deps": ["settlement.town_hall"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "builder", "value": 1, "title": "Builder's Hut level 1", "icon": "minecolonies:blockhutbuilder" }
+      ]
+    },
+    {
+      "key": "settlement.town_hall_1",
+      "age": 1,
+      "title": "Cut the ribbon",
+      "goal": "have the Town Hall at level 1.",
+      "howto": "placing the Town Hall only founds the colony: the building itself must still be built. Right-click the Town Hall block and press Build. The builder needs a finished Builder's Hut first. Level 1 opens the first research, so do not skip it.",
+      "points": 20,
+      "icon": "minecolonies:blockhuttownhall",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "townhall", "value": 1, "title": "Town Hall level 1", "icon": "minecolonies:blockhuttownhall" }
+      ]
+    },
+    {
+      "key": "settlement.first_farm",
+      "age": 1,
+      "optional": true,
+      "title": "Field work",
+      "goal": "have a Farm at level 1.",
+      "howto": "craft a Farm hut (planks, a Build Tool and a wooden hoe) and build it. Craft a Field (a hay bale, leather and sticks), place it on open land next to water and right-click it to choose the crop and the size. Then pick the Field in the Farm window. The farmer asks for a hoe and seeds.",
+      "points": 20,
+      "icon": "minecolonies:blockhutfarmer",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "farmer", "value": 1, "title": "Farm level 1", "icon": "minecolonies:blockhutfarmer" }
+      ]
+    },
+    {
+      "key": "settlement.first_jobs",
+      "age": 1,
+      "optional": true,
+      "title": "Help wanted",
+      "goal": "have a Forester's Hut and a Fisher's Hut at level 1.",
+      "howto": "craft both huts (press R on them) and build them: the Forester's Hut near trees, the Fisher's Hut at a lake or river. The forester plants new trees by himself. Hand both workers a tool when they ask for one. Now logs and fish arrive without you.",
+      "points": 20,
+      "icon": "minecolonies:blockhutlumberjack",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "lumberjack", "value": 1, "title": "Forester's Hut level 1", "icon": "minecolonies:blockhutlumberjack" },
+        { "type": "colony", "metric": "building", "building": "fisherman", "value": 1, "title": "Fisher's Hut level 1", "icon": "minecolonies:blockhutfisherman" }
+      ]
+    },
+    {
+      "key": "settlement.odd_jobs",
+      "age": 1,
+      "optional": true,
+      "title": "You wanted how many stairs?",
+      "goal": "fulfill one request of a citizen.",
+      "howto": "right-click the builder and open the list of requests, or open it in the Builder's Hut. Find or craft what is missing and carry it with you. Open the request and press Fulfill. Any player with the Officer rank can do this, so it is a good first job for a new friend.",
+      "points": 10,
+      "icon": "minecolonies:resourcescroll",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecolonies:minecolonies/fulfill_request", "title": "Press Fulfill on a request", "icon": "minecolonies:resourcescroll" }
       ]
     },
     {
@@ -156,10 +228,10 @@
       "age": 2,
       "title": "School of thought",
       "goal": "build a University and finish the First Aid research.",
-      "howto": "craft a University hut (planks, a Build Tool and two books) and build it. A citizen becomes the researcher. Open the University window, pick the Civilian tree and start First Aid. Research costs are taken from your inventory when you start: here 8 hay bales.",
+      "howto": "first make sure that the Town Hall is built to level 1: First Aid needs it. Craft a University hut (planks, a Build Tool and two books) and build it. A citizen becomes the researcher. Open the University window, pick the Civilian tree and start First Aid. Research costs are taken from your inventory when you start: here 8 hay bales.",
       "points": 20,
       "icon": "minecolonies:blockhutuniversity",
-      "deps": ["settlement.builder_2"],
+      "deps": ["settlement.builder_2", "settlement.town_hall_1"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "university", "value": 1, "title": "University level 1", "icon": "minecolonies:blockhutuniversity" },
         { "type": "colony", "metric": "research", "research": "minecolonies:civilian/firstaid", "title": "Research First Aid", "icon": "minecraft:hay_block" }
@@ -206,6 +278,21 @@
       ]
     },
     {
+      "key": "settlement.honey_harvest",
+      "age": 2,
+      "optional": true,
+      "title": "Smoke and honey",
+      "goal": "take honey from a hive without making the bees angry, and craft a Bee Cage.",
+      "howto": "put a lit Campfire under a full hive and right-click the hive with a glass bottle: the smoke keeps the bees calm. Craft a Bee Cage from the honey bottle and planks (press R on it). Right-click a bee with the cage to carry it home.",
+      "points": 10,
+      "icon": "minecraft:honey_bottle",
+      "deps": ["settlement.bee_hive"],
+      "tasks": [
+        { "type": "advancement", "advancement": "minecraft:husbandry/safely_harvest_honey", "title": "Take honey over smoke", "icon": "minecraft:honey_bottle" },
+        { "type": "item", "item": "productivebees:bee_cage" }
+      ]
+    },
+    {
       "key": "settlement.centrifuge",
       "age": 2,
       "title": "Spin cycle",
@@ -247,6 +334,50 @@
       ]
     },
     {
+      "key": "settlement.town_tools",
+      "age": 2,
+      "optional": true,
+      "title": "The mayor's desk",
+      "goal": "craft a Clipboard and a Resource Scroll.",
+      "howto": "each needs a Build Tool, sticks and leather. Right-click the Town Hall with the Clipboard: it then lists every open request of the colony. Right-click a Builder's Hut with the Resource Scroll: it then lists what that builder still needs. Keep both in your backpack.",
+      "points": 10,
+      "icon": "minecolonies:clipboard",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "item", "item": "minecolonies:clipboard" },
+        { "type": "item", "item": "minecolonies:resourcescroll" }
+      ]
+    },
+    {
+      "key": "settlement.night_watch",
+      "age": 2,
+      "optional": true,
+      "title": "First on the wall",
+      "goal": "have a Guard Tower at level 1.",
+      "howto": "craft a Guard Tower hut (planks, a Build Tool and a bow) and build it at the edge of town. The guard fights the monsters and raiders, so you do not have to. Open the hut window to choose a knight or an archer and to set the patrol.",
+      "points": 20,
+      "icon": "minecolonies:blockhutguardtower",
+      "deps": ["settlement.builder"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "guardtower", "value": 1, "title": "Guard Tower level 1", "icon": "minecolonies:blockhutguardtower" }
+      ]
+    },
+    {
+      "key": "settlement.up_and_down",
+      "age": 2,
+      "optional": true,
+      "title": "One up, one down",
+      "goal": "harvest a tomato from a rope and plant rice in water.",
+      "howto": "find wild tomatoes and wild rice on your trips. Plant tomato seeds on farmland and hang Rope (two straw) above the plant: the vine climbs it. Right-click the ripe tomatoes on the rope. Plant rice grains on dirt under water that is one block deep. Two gardeners can take one crop each.",
+      "points": 20,
+      "icon": "farmersdelight:tomato",
+      "deps": ["settlement.bread"],
+      "tasks": [
+        { "type": "advancement", "advancement": "farmersdelight:main/harvest_ropelogged_tomato", "title": "Harvest a tomato from a rope", "icon": "farmersdelight:tomato" },
+        { "type": "advancement", "advancement": "farmersdelight:main/plant_rice", "title": "Plant rice in shallow water", "icon": "farmersdelight:rice" }
+      ]
+    },
+    {
       "key": "settlement.builder_3",
       "age": 3,
       "title": "Scaffolding season",
@@ -277,8 +408,8 @@
       "key": "settlement.sugary_bread",
       "age": 3,
       "title": "Sweet loaves",
-      "goal": "have a Bakery at level 3 and 8 Sugary Bread.",
-      "howto": "build a Bakery and upgrade it to level 3. The baker takes wheat, sugar and other ingredients from the Warehouse. At level 3 he bakes Sugary Bread: take it from his hut. Only the colony can make it.",
+      "goal": "have a Bakery at level 3 and 8 Sweet Bread.",
+      "howto": "build a Bakery and upgrade it to level 3. Stock Durum and honey bottles in the Warehouse: 8 durum and 1 honey bottle make 4 loaves. Find durum seeds by breaking tall grass with a hoe in your hand, and let the Farm grow it. Take the Sweet Bread from the baker's hut. Only the colony can make it.",
       "points": 20,
       "icon": "minecolonies:sugary_bread",
       "deps": ["settlement.builder_3"],
@@ -345,7 +476,7 @@
       "age": 3,
       "title": "Gilded pantry",
       "goal": "craft a Gold Chest from Sophisticated Storage.",
-      "howto": "craft a Sophisticated Storage chest, then upgrade it with gold ingots (press R on the Gold Chest). To upgrade a chest that is already placed, craft a tier upgrade and right-click the chest with it: the items stay inside.",
+      "howto": "craft a Sophisticated Storage chest, upgrade it to an Iron Chest, then to a Gold Chest with 8 gold ingots (press R on each). To upgrade a chest that is already placed, craft the tier upgrades in the same order and right-click the chest with them: the items stay inside.",
       "points": 10,
       "icon": "sophisticatedstorage:gold_chest",
       "deps": [],
@@ -365,6 +496,35 @@
       "deps": ["settlement.fifteen_citizens"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 25, "title": "25 citizens", "icon": "minecolonies:blockhutcitizen" }
+      ]
+    },
+    {
+      "key": "settlement.black_gold",
+      "age": 3,
+      "optional": true,
+      "title": "Black gold",
+      "goal": "make Rich Soil.",
+      "howto": "craft Organic Compost from dirt, straw, bone meal and either rotten flesh or tree bark (press R on it). Place it next to water and mushrooms and wait: it turns into Rich Soil. Dig it up with a shovel. Crops grow faster on it, and mushrooms become whole colonies.",
+      "points": 10,
+      "icon": "farmersdelight:rich_soil",
+      "deps": ["settlement.straw_and_steel"],
+      "tasks": [
+        { "type": "advancement", "advancement": "farmersdelight:main/get_rich_soil", "title": "Get Rich Soil", "icon": "farmersdelight:rich_soil" }
+      ]
+    },
+    {
+      "key": "settlement.hospital",
+      "age": 3,
+      "optional": true,
+      "title": "House calls",
+      "goal": "finish the research Stamina and have a Hospital at level 1.",
+      "howto": "in the University, Civilian tree, start Stamina: it costs one carrot. Craft the Hospital hut (planks, a Build Tool and a carrot) and build it. The healer treats hurt and sick citizens and asks for the cures. Sick citizens do not work, so build it before the town grows.",
+      "points": 20,
+      "icon": "minecolonies:blockhuthospital",
+      "deps": ["settlement.university"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/stamina", "title": "Research Stamina", "icon": "minecraft:carrot" },
+        { "type": "colony", "metric": "building", "building": "hospital", "value": 1, "title": "Hospital level 1", "icon": "minecolonies:blockhuthospital" }
       ]
     },
     {
@@ -396,14 +556,28 @@
       ]
     },
     {
+      "key": "settlement.beef_line",
+      "age": 4,
+      "title": "The beef line",
+      "goal": "have a Cowhand's Hut at level 2 and 64 Steaks.",
+      "howto": "craft a Cowhand's Hut (planks, a Build Tool and raw beef) and build it. Lead two cows into the pen and stock wheat: the cowhand breeds them. Cook the beef in a smoker or with a Create fan over fire. The charter research eats beef: 64 for Outpost, 128 for Hamlet, 256 for Village and 512 for City.",
+      "points": 20,
+      "icon": "minecraft:cooked_beef",
+      "deps": ["settlement.builder_3"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "cowboy", "value": 2, "title": "Cowhand's Hut level 2", "icon": "minecolonies:blockhutcowboy" },
+        { "type": "item", "item": "minecraft:cooked_beef", "count": 64 }
+      ]
+    },
+    {
       "key": "settlement.room_to_grow",
       "age": 4,
       "title": "Room to grow",
       "goal": "finish the researches Keen and Outpost.",
-      "howto": "upgrade a Residence to level 3 and research Keen in the Civilian tree (3 books). Upgrade a Residence to level 4 and research Outpost: 64 Cooked Beef. Outpost is the first step to the Village and City charters.",
+      "howto": "upgrade a Residence to level 3 and research Keen in the Civilian tree (3 books). Upgrade the University to level 2 and a Residence to level 4, then research Outpost: 64 Steak, which the quest The beef line prepares. Outpost raises the limit from 25 to 50 citizens. Without it the town stops growing.",
       "points": 20,
       "icon": "minecraft:cooked_beef",
-      "deps": ["settlement.university"],
+      "deps": ["settlement.university", "settlement.builder_4"],
       "tasks": [
         { "type": "colony", "metric": "research", "research": "minecolonies:civilian/keen", "title": "Research Keen", "icon": "minecraft:book" },
         { "type": "colony", "metric": "research", "research": "minecolonies:civilian/outpost", "title": "Research Outpost", "icon": "minecraft:cooked_beef" }
@@ -426,13 +600,13 @@
       "key": "settlement.trading_depot",
       "age": 4,
       "title": "Shop by machine",
-      "goal": "craft a Trading Depot and set it up at a villager.",
-      "howto": "craft it from a Depot and two electron tubes. Place it next to a villager's job block and feed it the items for a trade: the villager trades by himself. Belts or funnels can feed and empty the depot.",
+      "goal": "craft a Trading Depot and let it make one trade.",
+      "howto": "craft it from a Depot and two electron tubes. Place it yourself next to a villager's job block and feed it the items for a trade: the villager trades by himself during his working hours. Belts or funnels can feed and empty the depot. Stay near it until the first trade is done.",
       "points": 20,
       "icon": "trading_floor:trading_depot",
       "deps": [],
       "tasks": [
-        { "type": "observation", "observe": "block", "target": "trading_floor:trading_depot", "ticks": 20, "title": "Look at a placed Trading Depot", "icon": "trading_floor:trading_depot" },
+        { "type": "advancement", "advancement": "trading_floor:money_money_money", "title": "Make a trade with a Trading Depot", "icon": "minecraft:emerald" },
         { "type": "item", "item": "trading_floor:trading_depot" }
       ]
     },
@@ -440,15 +614,15 @@
       "key": "settlement.market_street",
       "age": 4,
       "title": "Market street",
-      "goal": "craft market stall pieces: 4 Red Striped Awnings, 32 cobblestone paving and a Mason Table.",
-      "howto": "Macaw's mods add roofs, awnings, paths, bridges and windows: press R on each piece for its recipe. The Chipped Mason Table turns one stone block into many styles. Build a market street with stalls between the colony huts.",
+      "goal": "set up a shop front: a Red Striped Awning, an Architect's Cutter and a glowing sign.",
+      "howto": "craft the awning from red and white carpet and hang it over a stall. Craft an Architect's Cutter from an iron ingot, stone slabs and logs: it cuts doors, shingles and trims from two blocks of your choice. Place a sign, write the shop's name and right-click it with a Glow Ink Sac. Glow squid drop it, or blow a fan through soul fire at ink sacs. Look at the awning and the cutter to tick them off.",
       "points": 10,
       "icon": "mcwroofs:red_striped_awning",
       "deps": [],
       "tasks": [
-        { "type": "item", "item": "mcwroofs:red_striped_awning", "count": 4 },
-        { "type": "item", "item": "mcwpaths:cobblestone_basket_weave_paving", "count": 32 },
-        { "type": "item", "item": "chipped:mason_table" }
+        { "type": "observation", "observe": "block", "target": "mcwroofs:red_striped_awning", "ticks": 20, "title": "Look at a Red Striped Awning", "icon": "mcwroofs:red_striped_awning" },
+        { "type": "observation", "observe": "block", "target": "domum_ornamentum:architectscutter", "ticks": 20, "title": "Look at an Architect's Cutter", "icon": "domum_ornamentum:architectscutter" },
+        { "type": "advancement", "advancement": "minecraft:husbandry/make_a_sign_glow", "title": "Make a sign glow", "icon": "minecraft:glow_ink_sac" }
       ]
     },
     {
@@ -468,6 +642,52 @@
       ]
     },
     {
+      "key": "settlement.school",
+      "age": 4,
+      "title": "First day of school",
+      "goal": "finish the researches Higher Learning and More Books and have a School.",
+      "howto": "upgrade a Residence to level 3 and research Higher Learning in the Civilian tree (3 books). Build the School. With the University at level 2, research More Books (6 books). Do not start Nurture: you can only take one of the two, and the way to the Master research goes through More Books.",
+      "points": 20,
+      "icon": "minecolonies:blockhutschool",
+      "deps": ["settlement.university", "settlement.builder_3"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/higherlearning", "title": "Research Higher Learning", "icon": "minecraft:book" },
+        { "type": "colony", "metric": "building", "building": "school", "value": 1, "title": "School level 1", "icon": "minecolonies:blockhutschool" },
+        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/morebooks", "title": "Research More Books", "icon": "minecraft:bookshelf" }
+      ]
+    },
+    {
+      "key": "settlement.crafters_row",
+      "age": 4,
+      "optional": true,
+      "title": "Crafters' row",
+      "goal": "have a Sawmill and a Blacksmith's Hut.",
+      "howto": "with a Forester's Hut at level 3, research Woodwork (64 planks) and build the Sawmill. With a Mine at level 3, research Hitting Iron (one anvil) and build the Blacksmith's Hut. Teach them recipes in the hut window: they then craft planks, tools and parts whenever the builder asks.",
+      "points": 20,
+      "icon": "minecolonies:blockhutsawmill",
+      "deps": ["settlement.hot_research"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "sawmill", "value": 1, "title": "Sawmill level 1", "icon": "minecolonies:blockhutsawmill" },
+        { "type": "colony", "metric": "building", "building": "blacksmith", "value": 1, "title": "Blacksmith's Hut level 1", "icon": "minecolonies:blockhutblacksmith" }
+      ]
+    },
+    {
+      "key": "settlement.post_office",
+      "age": 4,
+      "optional": true,
+      "title": "Parcels in, leftovers out",
+      "goal": "put up a colony Postbox, a Stash and a red Create Postbox.",
+      "howto": "craft the Postbox and the Stash from chests, planks and a Build Tool and place them inside the colony. At the Postbox you order items from the Warehouse and a courier brings them. Whatever you put into the Stash is carried back to the Warehouse. Put a Red Postbox (a barrel, Andesite Alloy and red dye) at the train station: it is for Create packages only. Add signs so that visitors use the right box, then look at all three.",
+      "points": 20,
+      "icon": "minecolonies:blockpostbox",
+      "deps": ["settlement.warehouse"],
+      "tasks": [
+        { "type": "observation", "observe": "block", "target": "minecolonies:blockpostbox", "ticks": 20, "title": "Look at a colony Postbox", "icon": "minecolonies:blockpostbox" },
+        { "type": "observation", "observe": "block", "target": "minecolonies:blockstash", "ticks": 20, "title": "Look at a Stash", "icon": "minecolonies:blockstash" },
+        { "type": "observation", "observe": "block", "target": "create:red_postbox", "ticks": 20, "title": "Look at a Red Postbox", "icon": "create:red_postbox" }
+      ]
+    },
+    {
       "key": "settlement.town_hall_4",
       "age": 5,
       "title": "Hall of fame",
@@ -478,21 +698,6 @@
       "deps": ["settlement.town_hall_3", "settlement.builder_4"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "townhall", "value": 4, "title": "Town Hall level 4", "icon": "minecolonies:blockhuttownhall" }
-      ]
-    },
-    {
-      "key": "settlement.village_charter",
-      "age": 5,
-      "size": "big",
-      "title": "Village charter",
-      "goal": "finish the researches Hamlet and Village.",
-      "howto": "upgrade a Residence to level 5 and research Hamlet. Upgrade the University to level 4. With the Town Hall at level 4, research Village: 256 Cooked Beef. Ask everyone to bring beef; a Cowhand's Hut and a Create smoker line help.",
-      "points": 40,
-      "icon": "minecraft:cooked_beef",
-      "deps": ["settlement.town_hall_4", "settlement.room_to_grow"],
-      "tasks": [
-        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/hamlet", "title": "Research Hamlet", "icon": "minecolonies:blockhutcitizen" },
-        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/village", "title": "Research Village", "icon": "minecraft:cooked_beef" }
       ]
     },
     {
@@ -528,7 +733,7 @@
       "age": 5,
       "title": "Clockwork workers",
       "goal": "build a Precision Mechanism Factory in the colony.",
-      "howto": "craft the hut from a Deployer, a Builder's Hut and a Mechanical Press, and build it. Its worker assembles Precision Mechanisms and keeps a stock in the hut. Stock the Warehouse with gold sheets, cogwheels and shafts.",
+      "howto": "craft the hut from a Deployer, a Builder's Hut and a Mechanical Press, and build it. Its worker assembles Precision Mechanisms and keeps a stock in the hut. Stock the Warehouse with gold sheets, cogwheels, large cogwheels and iron nuggets.",
       "points": 20,
       "icon": "coloniescreate:blockhutprecisionfactory",
       "deps": ["settlement.brass_factory"],
@@ -555,7 +760,7 @@
       "age": 5,
       "title": "Diamond vault",
       "goal": "craft a Diamond Chest from Sophisticated Storage.",
-      "howto": "upgrade a Gold Chest with diamonds (press R on the Diamond Chest), or right-click a placed chest with a tier upgrade. Put it in the town's storage room for bulk goods.",
+      "howto": "upgrade a Gold Chest with diamonds (press R on the Diamond Chest), or right-click a placed Gold Chest with a gold-to-diamond tier upgrade. Put it in the town's storage room for bulk goods.",
       "points": 10,
       "icon": "sophisticatedstorage:diamond_chest",
       "deps": ["settlement.gold_storage"],
@@ -567,8 +772,8 @@
       "key": "settlement.busy_bees",
       "age": 5,
       "title": "Busy bees",
-      "goal": "craft a Time upgrade for a beehive.",
-      "howto": "craft an Upgrade Base from sticks, emeralds, a diamond and a honeycomb. Craft a Time upgrade from the base, clocks and honeycomb blocks. Right-click an Advanced Beehive to open it and put the upgrade in: the bees work faster.",
+      "goal": "craft an \"Upgrade: Speed\" for a beehive.",
+      "howto": "craft an Upgrade Base from sticks, emeralds, a diamond and a honeycomb. Craft \"Upgrade: Speed\" from the base, clocks and honeycomb blocks. Right-click an Advanced Beehive to open it and put the upgrade in: the bees work faster.",
       "points": 20,
       "icon": "productivelib:upgrade_time",
       "deps": ["settlement.centrifuge"],
@@ -582,12 +787,103 @@
       "size": "big",
       "title": "Fifty and counting",
       "goal": "grow the colony to 50 citizens.",
-      "howto": "Residences at level 5 and the Village research give more room. More people need more food: upgrade the Farm and add herders. Trains or packages can bring food from other bases to the Freight Depot.",
+      "howto": "the research Outpost raises the limit to 50. Residences at level 4 give four beds each, so you need about twelve. More people need more food: upgrade the Farm and add herders. Trains or packages can bring food from other bases to the Freight Depot.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.twenty_five_citizens"],
+      "deps": ["settlement.twenty_five_citizens", "settlement.room_to_grow"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 50, "title": "50 citizens", "icon": "minecolonies:blockhutcitizen" }
+      ]
+    },
+    {
+      "key": "settlement.town_square",
+      "age": 5,
+      "title": "Town square",
+      "goal": "craft a Notice Board, a White Flag and 8 Framed Cubes for the town square.",
+      "howto": "a Notice Board shows a book or a map to everyone who walks by. Dye the Flag with banner patterns. A Framed Cube takes the look of any block: right-click it with that block. Use them to build a square where everyone meets.",
+      "points": 20,
+      "icon": "supplementaries:notice_board",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "supplementaries:notice_board" },
+        { "type": "item", "item": "supplementaries:flag_white" },
+        { "type": "item", "item": "framedblocks:framed_cube", "count": 8 }
+      ]
+    },
+    {
+      "key": "settlement.barnyard",
+      "age": 5,
+      "optional": true,
+      "title": "The whole barnyard",
+      "goal": "have a hut for sheep, cows, chickens, pigs and rabbits.",
+      "howto": "build a Shepherd's Hut, a Cowhand's Hut, a Chicken Farmer's Hut, a Swineherd's Hut and a Rabbit Hutch. Bring two animals into each pen and stock their feed in the Warehouse. The town then has wool, leather, eggs, feathers and meat of its own.",
+      "points": 20,
+      "icon": "minecolonies:blockhutshepherd",
+      "deps": ["settlement.beef_line"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "shepherd", "value": 1, "title": "Shepherd's Hut level 1", "icon": "minecolonies:blockhutshepherd" },
+        { "type": "colony", "metric": "building", "building": "cowboy", "value": 1, "title": "Cowhand's Hut level 1", "icon": "minecolonies:blockhutcowboy" },
+        { "type": "colony", "metric": "building", "building": "chickenherder", "value": 1, "title": "Chicken Farmer's Hut level 1", "icon": "minecolonies:blockhutchickenherder" },
+        { "type": "colony", "metric": "building", "building": "swineherder", "value": 1, "title": "Swineherd's Hut level 1", "icon": "minecolonies:blockhutswineherder" },
+        { "type": "colony", "metric": "building", "building": "rabbithutch", "value": 1, "title": "Rabbit Hutch level 1", "icon": "minecolonies:blockhutrabbithutch" }
+      ]
+    },
+    {
+      "key": "settlement.compost_heap",
+      "age": 5,
+      "optional": true,
+      "title": "Nothing goes to waste",
+      "goal": "finish the research Biodegradable and have a Composter's Hut.",
+      "howto": "with a Farm at level 3, research Biodegradable in the Technology tree: 64 bone meal. Build the Composter's Hut. The worker turns spare food and plants into compost, which helps the farmer. This is also the first step to the Fertilizer research of Age 7.",
+      "points": 20,
+      "icon": "minecolonies:blockhutcomposter",
+      "deps": ["settlement.first_farm", "settlement.university"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:technology/biodegradable", "title": "Research Biodegradable", "icon": "minecraft:bone_meal" },
+        { "type": "colony", "metric": "building", "building": "composter", "value": 1, "title": "Composter's Hut level 1", "icon": "minecolonies:blockhutcomposter" }
+      ]
+    },
+    {
+      "key": "settlement.smelter",
+      "age": 5,
+      "optional": true,
+      "title": "Molten core",
+      "goal": "have a Smeltery at level 3.",
+      "howto": "the research Hot! unlocks the Smeltery. Craft the hut (planks, a Build Tool and an iron ingot), build it and upgrade it to level 3. Couriers bring it ore and fuel. The Fertilizer and Glassblower research ask for this level.",
+      "points": 20,
+      "icon": "minecolonies:blockhutsmeltery",
+      "deps": ["settlement.hot_research"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "smeltery", "value": 3, "title": "Smeltery level 3", "icon": "minecolonies:blockhutsmeltery" }
+      ]
+    },
+    {
+      "key": "settlement.create_farm",
+      "age": 5,
+      "optional": true,
+      "title": "Harvest by machine",
+      "goal": "have a Create Farm and a Create Tree Farm in the colony.",
+      "howto": "craft the Create Farm hut (Andesite Casing, planks and a wooden hoe) and the Create Tree Farm hut (a Mechanical Saw, Andesite Casing, planks and a sapling). Build both. The workers run Create harvesters and saws and fill the Warehouse with crops and logs.",
+      "points": 20,
+      "icon": "coloniescreate:blockhutcreatefarm",
+      "deps": ["settlement.cobble_factory"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "createfarm", "value": 1, "title": "Create Farm level 1", "icon": "coloniescreate:blockhutcreatefarm" },
+        { "type": "colony", "metric": "building", "building": "treefarm", "value": 1, "title": "Create Tree Farm level 1", "icon": "coloniescreate:blockhuttreefarm" }
+      ]
+    },
+    {
+      "key": "settlement.lost_and_found",
+      "age": 5,
+      "optional": true,
+      "title": "Who took my shovel?",
+      "goal": "turn a bee into a Collector Bee and look at it.",
+      "howto": "right-click a normal bee with a hopper: it turns into a Collector Bee. Give it an Advanced Beehive nearby. It picks up items that lie on the ground and stores them in its hive. Drop something cheap and let a visitor guess where it went. Look at the bee to tick this off.",
+      "points": 20,
+      "icon": "minecraft:hopper",
+      "deps": ["settlement.bee_hive"],
+      "tasks": [
+        { "type": "observation", "observe": "entity_type", "target": "productivebees:collector_bee", "ticks": 20, "title": "Look at a Collector Bee", "icon": "minecraft:hopper" }
       ]
     },
     {
@@ -601,6 +897,21 @@
       "deps": ["settlement.builder_4"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "builder", "value": 5, "title": "Builder's Hut level 5", "icon": "minecolonies:blockhutbuilder" }
+      ]
+    },
+    {
+      "key": "settlement.village_charter",
+      "age": 6,
+      "size": "big",
+      "title": "Village charter",
+      "goal": "finish the researches Hamlet and Village.",
+      "howto": "with the Builder's Hut at level 5, upgrade a Residence to level 5 and the University to level 3. Research Hamlet: 128 Steak. It raises the limit to 100 citizens. With the Town Hall and the University at level 4, research Village: 256 Steak, for 150 citizens. A Cowhand's Hut and a Create smoker line help.",
+      "points": 40,
+      "icon": "minecraft:cooked_beef",
+      "deps": ["settlement.room_to_grow", "settlement.builder_5"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/hamlet", "title": "Research Hamlet", "icon": "minecolonies:blockhutcitizen" },
+        { "type": "colony", "metric": "research", "research": "minecolonies:civilian/village", "title": "Research Village", "icon": "minecraft:cooked_beef" }
       ]
     },
     {
@@ -693,26 +1004,11 @@
       ]
     },
     {
-      "key": "settlement.town_square",
-      "age": 6,
-      "title": "Town square",
-      "goal": "craft a Notice Board, a White Flag and 8 Framed Cubes for the town square.",
-      "howto": "a Notice Board shows a book or a map to everyone who walks by. Dye the Flag with banner patterns. A Framed Cube takes the look of any block: right-click it with that block. Use them to build a square where everyone meets.",
-      "points": 20,
-      "icon": "supplementaries:notice_board",
-      "deps": [],
-      "tasks": [
-        { "type": "item", "item": "supplementaries:notice_board" },
-        { "type": "item", "item": "supplementaries:flag_white" },
-        { "type": "item", "item": "framedblocks:framed_cube", "count": 8 }
-      ]
-    },
-    {
       "key": "settlement.netherite_storage",
       "age": 6,
       "title": "Fireproof pantry",
       "goal": "craft a Netherite Barrel from Sophisticated Storage.",
-      "howto": "upgrade a Diamond Barrel with a netherite ingot at the smithing table, or right-click a placed barrel with a tier upgrade (press R on the Netherite Barrel). It holds the most of all tiers.",
+      "howto": "a barrel goes through every tier: iron, gold, diamond, then netherite. Upgrade a Diamond Barrel with a netherite ingot (press R on the Netherite Barrel), or right-click a placed Diamond Barrel with the netherite tier upgrade. It holds the most of all tiers.",
       "points": 10,
       "icon": "sophisticatedstorage:netherite_barrel",
       "deps": ["settlement.diamond_storage"],
@@ -726,8 +1022,8 @@
       "optional": true,
       "title": "Into the red",
       "goal": "finish the researches More Scrolls and Open the Nether.",
-      "howto": "build an Enchanter's Tower at level 3. Research More Scrolls: 64 paper, 64 lapis and an Ancient Tome. Then research Open the Nether: 3 Gilded Blackstone.",
-      "note": "&7Optional: the Ancient Tome drops only from raiders that attack the colony, and Gilded Blackstone comes from bastions. Go as a group and leave fast.",
+      "howto": "build an Enchanter's Tower at level 3. Research More Scrolls: 64 paper, 64 lapis and an Ancient Tome. Raiders drop the tome; you can also craft it (press R on it). Then research Open the Nether: 3 Gilded Blackstone, from bastions or crafted.",
+      "note": "&7Optional: the Ancient Tome drops from raiders that attack the colony, or craft it. Gilded Blackstone comes from bastions, or craft it.",
       "points": 20,
       "icon": "minecraft:gilded_blackstone",
       "deps": ["settlement.hot_research"],
@@ -752,11 +1048,56 @@
       ]
     },
     {
+      "key": "settlement.drop_shipper",
+      "age": 6,
+      "optional": true,
+      "title": "Emerald machine",
+      "goal": "earn 64 emeralds with one Trading Depot.",
+      "howto": "place the Trading Depot yourself next to a villager's job block and feed it by belt with something your factory makes too much of. Take the emeralds out with a funnel. The game counts for the player who placed the depot, so stay near it until the message appears.",
+      "points": 20,
+      "icon": "minecraft:emerald",
+      "deps": ["settlement.trading_depot"],
+      "tasks": [
+        { "type": "advancement", "advancement": "trading_floor:drop_shipper", "title": "Earn 64 emeralds with one depot", "icon": "minecraft:emerald" }
+      ]
+    },
+    {
+      "key": "settlement.barracks",
+      "age": 6,
+      "optional": true,
+      "title": "Call to arms",
+      "goal": "finish the research Tactic Training and have Barracks at level 1.",
+      "howto": "upgrade a Guard Tower to level 3 and research Tactic Training in the Combat tree: 3 iron blocks. Build the Barracks with their towers on flat land. More guards mean that raids end without your help. Feed the guards and give them armour.",
+      "points": 20,
+      "icon": "minecolonies:blockhutbarracks",
+      "deps": ["settlement.night_watch", "settlement.university"],
+      "tasks": [
+        { "type": "colony", "metric": "research", "research": "minecolonies:combat/tactictraining", "title": "Research Tactic Training", "icon": "minecraft:iron_block" },
+        { "type": "colony", "metric": "building", "building": "barracks", "value": 1, "title": "Barracks level 1", "icon": "minecolonies:blockhutbarracks" }
+      ]
+    },
+    {
+      "key": "settlement.pie_vote",
+      "age": 6,
+      "optional": true,
+      "title": "The crust is settled",
+      "goal": "put an Apple Pie, a Chocolate Pie and a Sweet Berry Cheesecake on the table.",
+      "howto": "craft a Pie Crust from wheat and milk for each pie, then add the filling: apples, cocoa beans or sweet berries (press R on each). Three bakers can take one pie each. Place the pies on a table in the town square, look at each one, then let everyone taste a slice and vote.",
+      "points": 20,
+      "icon": "farmersdelight:apple_pie",
+      "deps": ["settlement.first_feast"],
+      "tasks": [
+        { "type": "observation", "observe": "block", "target": "farmersdelight:apple_pie", "ticks": 20, "title": "Look at an Apple Pie", "icon": "farmersdelight:apple_pie" },
+        { "type": "observation", "observe": "block", "target": "farmersdelight:chocolate_pie", "ticks": 20, "title": "Look at a Chocolate Pie", "icon": "farmersdelight:chocolate_pie" },
+        { "type": "observation", "observe": "block", "target": "farmersdelight:sweet_berry_cheesecake", "ticks": 20, "title": "Look at a Sweet Berry Cheesecake", "icon": "farmersdelight:sweet_berry_cheesecake" }
+      ]
+    },
+    {
       "key": "settlement.city_charter",
       "age": 7,
       "title": "City rights",
       "goal": "finish the research City.",
-      "howto": "with the Town Hall and the University at level 5, research City in the Civilian tree: 512 Cooked Beef. Set up a cow farm and a smoker line early, and ask everyone to bring beef.",
+      "howto": "with the Town Hall and the University at level 5, research City in the Civilian tree: 512 Steak. It raises the limit to 250 citizens. Set up a cow farm and a smoker line early, and ask everyone to bring beef.",
       "points": 20,
       "icon": "minecraft:cooked_beef",
       "deps": ["settlement.village_charter", "settlement.town_hall_5"],
@@ -769,10 +1110,10 @@
       "age": 7,
       "title": "Teaching masters",
       "goal": "have a Library at level 5 and finish the research Master.",
-      "howto": "build the Library (Keen unlocks it) and upgrade it to level 5. Research Bookworm and Bachelor, then Master: 32 bookshelves. Citizens who study in the Library learn faster.",
+      "howto": "each step needs the one before it. More Books comes from the School quest. Upgrade the School to level 3 and research Bookworm (6 bookshelves). Build the Library (Keen unlocks it), upgrade it to level 3 and research Bachelor (12 bookshelves). With the Library at level 5, research Master: 32 bookshelves.",
       "points": 20,
       "icon": "minecraft:bookshelf",
-      "deps": ["settlement.university_5"],
+      "deps": ["settlement.university_5", "settlement.school"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "library", "value": 5, "title": "Library level 5", "icon": "minecolonies:blockhutlibrary" },
         { "type": "colony", "metric": "research", "research": "minecolonies:civilian/master", "title": "Research Master", "icon": "minecraft:bookshelf" }
@@ -783,7 +1124,7 @@
       "age": 7,
       "title": "Fertile ground",
       "goal": "finish the research Fertilizer.",
-      "howto": "upgrade the Farm to level 5, then research Dung and Compost in the Technology tree. With a Smeltery at level 3 and the University at level 5, research Fertilizer: 512 wheat seeds.",
+      "howto": "five steps in the Technology tree, one after the other. Biodegradable (64 bone meal) and Bonemeal (64 wheat seeds) need a Farm at level 3, Dung needs level 4 and Compost needs level 5. With a Smeltery at level 3 and the University at level 5, research Fertilizer: 512 wheat seeds. The University window shows the cost of each step.",
       "points": 20,
       "icon": "minecraft:wheat_seeds",
       "deps": ["settlement.hot_research", "settlement.university_5"],
@@ -819,11 +1160,25 @@
       ]
     },
     {
+      "key": "settlement.steam_quarter",
+      "age": 7,
+      "optional": true,
+      "title": "Steam quarter",
+      "goal": "have a Steam Power Plant at level 3.",
+      "howto": "craft the Steam Power Plant hut from a Steam Engine, a Builder's Hut, a Fluid Tank and planks. Build it near water and upgrade it to level 3. Its worker keeps the boiler running. It makes a great skyline next to the Industrial Complex.",
+      "points": 20,
+      "icon": "coloniescreate:blockhutsteamplant",
+      "deps": ["settlement.industrial_complex"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "steamplant", "value": 3, "title": "Steam Power Plant level 3", "icon": "coloniescreate:blockhutsteamplant" }
+      ]
+    },
+    {
       "key": "settlement.simulator",
       "age": 7,
       "title": "Bees that stay home",
       "goal": "craft a Simulator upgrade.",
-      "howto": "craft an Anti-Teleport upgrade from an Upgrade Base, ender pearls and honeycomb blocks. Then craft the Simulator from it, ender pearls, blaze rods and honeycomb blocks. Bees in a simulated hive work without flying out.",
+      "howto": "craft \"Upgrade: Anti-Teleportation\" from an Upgrade Base, ender pearls and honeycomb blocks. Then craft \"Upgrade: Simulator\" from it, ender pearls, blaze rods and honeycomb blocks. Bees in a simulated hive work without flying out.",
       "points": 20,
       "icon": "productivelib:upgrade_simulator",
       "deps": ["settlement.busy_bees"],
@@ -837,7 +1192,7 @@
       "size": "big",
       "title": "The bee yard",
       "goal": "craft a Modular Beehive core.",
-      "howto": "craft an Adult upgrade (a Child upgrade from a base, flowers and honeycomb blocks, crafted again). Craft Scented Planks from wax, Honey Jelly and planks. Combine the Simulator, the Adult upgrade, iron bars, an Advanced Beehive and Scented Planks into the core. EMI shows the hive shape.",
+      "howto": "craft \"Upgrade: BaBee\" from an Upgrade Base, flowers and honeycomb blocks, and turn it into \"Upgrade: AdultBee\". Craft Scented Planks from wax, Honey Jelly and planks. Combine the Simulator, the AdultBee upgrade, iron bars, an Advanced Beehive and Scented Planks into the core. EMI shows the hive shape.",
       "points": 40,
       "icon": "modularbees:modular_beehive_core",
       "deps": ["settlement.simulator"],
@@ -851,12 +1206,28 @@
       "size": "big",
       "title": "A capital city",
       "goal": "grow the colony to 75 citizens.",
-      "howto": "the City research and Residences at level 5 give room. Keep every kitchen supplied and the Mystical Site upgraded so people stay happy. Watch the Town Hall window for unhappy citizens.",
+      "howto": "the research Hamlet raises the limit to 100. Residences at level 5 give five beds each, so you need about fifteen. Keep every kitchen supplied and the Mystical Site upgraded so people stay happy. Watch the Town Hall window for unhappy citizens.",
       "points": 40,
       "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.fifty_citizens"],
+      "deps": ["settlement.fifty_citizens", "settlement.village_charter"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 75, "title": "75 citizens", "icon": "minecolonies:blockhutcitizen" }
+      ]
+    },
+    {
+      "key": "settlement.live_exhibits",
+      "age": 7,
+      "optional": true,
+      "title": "Before they vanish indoors",
+      "goal": "look at a Mason Bee, a Reed Bee and a Sweat Bee.",
+      "howto": "wild bees live in small nests. Mason and Reed Bees both use a Reed Nest, found on sugar cane. Sweat Bees use a Snow Nest in a snowy biome. You can also craft a nest from a wooden sword and sugar cane or a snow block. Place it, right-click it with a Honey Treat (honeycomb and a honey bottle) and wait about a day. Build a small bee garden with a sign for each kind.",
+      "points": 20,
+      "icon": "productivebees:sugar_cane_nest",
+      "deps": ["settlement.busy_bees"],
+      "tasks": [
+        { "type": "observation", "observe": "entity_type", "target": "productivebees:mason_bee", "ticks": 20, "title": "Look at a Mason Bee", "icon": "productivebees:sugar_cane_nest" },
+        { "type": "observation", "observe": "entity_type", "target": "productivebees:reed_bee", "ticks": 20, "title": "Look at a Reed Bee", "icon": "minecraft:sugar_cane" },
+        { "type": "observation", "observe": "entity_type", "target": "productivebees:sweat_bee", "ticks": 20, "title": "Look at a Sweat Bee", "icon": "productivebees:snow_nest" }
       ]
     },
     {
@@ -865,7 +1236,7 @@
       "size": "big",
       "title": "Knowledge of the End",
       "goal": "finish the research Know the End.",
-      "howto": "with a Mine at level 3, research Stone Cake and build a Stonemason. Research The Flintstones. With a Bakery at level 3, research Know the End: 64 Chorus Fruit from the End islands. It teaches the baker Chorus Bread, which opens in Age 9.",
+      "howto": "with a Mine at level 3, research Stone Cake (64 Chiseled Stone Bricks) and build a Stonemason's Hut. Research The Flintstones (64 bricks). With a Bakery at level 3 and the University at level 3, research Know the End: 64 Chorus Fruit from the End islands. It teaches the baker Chorus Bread, which opens in Age 9.",
       "points": 40,
       "icon": "minecraft:chorus_fruit",
       "deps": ["settlement.sugary_bread", "settlement.hot_research"],
@@ -958,6 +1329,21 @@
       ]
     },
     {
+      "key": "settlement.dock_and_stable",
+      "age": 8,
+      "optional": true,
+      "title": "All aboard, all astride",
+      "goal": "have a Dock and a Horse Station in the colony.",
+      "howto": "craft the Dock hut (a Builder's Hut, a barrel, a boat and planks) and build it at the water. Craft the Horse Station hut (a Builder's Hut, a hay bale, a lead and planks) and build it at the main road. Both have only one level.",
+      "points": 20,
+      "icon": "coloniescreate:blockhutdock",
+      "deps": ["settlement.harbour"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "dock", "value": 1, "title": "Dock level 1", "icon": "coloniescreate:blockhutdock" },
+        { "type": "colony", "metric": "building", "building": "horsestation", "value": 1, "title": "Horse Station level 1", "icon": "coloniescreate:blockhuthorsestation" }
+      ]
+    },
+    {
       "key": "settlement.chorus_bread",
       "age": 9,
       "title": "Bread from the void",
@@ -973,14 +1359,12 @@
     {
       "key": "settlement.home_scrolls",
       "age": 9,
-      "optional": true,
       "title": "Home by post",
       "goal": "have 4 Colony Teleport Scrolls and 1 Area Teleport Scroll.",
-      "howto": "the Enchanter's Tower writes teleport scrolls (the area scroll needs level 2). Order them in the hut's crafting list and supply what its request asks for. Read a scroll to travel to the Town Hall; the area scroll takes friends next to you along.",
-      "note": "&7Optional: the Enchanter's Tower needs the More Scrolls research, which needs raid loot.",
+      "howto": "build an Enchanter's Tower and upgrade it to level 2. Order the scrolls in the hut's crafting list: three teleport scrolls need 3 paper, a compass and a Build Tool, and the area scroll is made from 3 teleport scrolls. Read a scroll to travel to the Town Hall; the area scroll takes friends next to you along.",
       "points": 20,
       "icon": "minecolonies:scroll_tp",
-      "deps": ["settlement.open_nether"],
+      "deps": ["settlement.builder_5"],
       "tasks": [
         { "type": "item", "item": "minecolonies:scroll_tp", "count": 4 },
         { "type": "item", "item": "minecolonies:scroll_area_tp" }
@@ -1005,7 +1389,7 @@
       "size": "big",
       "title": "The great centrifuge",
       "goal": "craft a Modular Centrifuge core.",
-      "howto": "craft an Inactive Dragon Egg from 8 Draconic Chunks around an egg. Craft an Entity Filter upgrade. Combine 4 netherite ingots, the filter, the egg, a Centrifuge and 2 wax blocks into the core. Build it next to the bee yard and feed it combs by belt.",
+      "howto": "craft an Inactive Dragon Egg from 8 Draconic Chunks around an egg. Craft \"Upgrade: Filter\". Combine 4 netherite ingots, the filter, the egg, a Centrifuge and 2 wax blocks into the core. Build it next to the bee yard and feed it combs by belt.",
       "points": 40,
       "icon": "modularbees:modular_centrifuge_core",
       "deps": ["settlement.modular_hive", "settlement.draconic_hives"],
@@ -1043,14 +1427,40 @@
       ]
     },
     {
+      "key": "settlement.town_lift",
+      "age": 9,
+      "title": "Going up",
+      "goal": "have a Colony Elevator.",
+      "howto": "craft the Colony Elevator hut from an Elevator Pulley, a Builder's Hut, Andesite Casing and planks, and let the builder build it. Place it where the town meets the sky port, so that crews and guests ride up to the airships.",
+      "points": 20,
+      "icon": "coloniescreate:blockhutelevator",
+      "deps": ["settlement.builder_5"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "elevator", "value": 1, "title": "Colony Elevator level 1", "icon": "coloniescreate:blockhutelevator" }
+      ]
+    },
+    {
+      "key": "settlement.paving_samples",
+      "age": 9,
+      "title": "Three worlds underfoot",
+      "goal": "lay Gray Ballast, Nether Ballast and Purpur Ballast.",
+      "howto": "mix each one in a basin with a Mechanical Mixer, no heat needed. All three start with gravel. Gray needs cobblestone, charcoal and water. Nether needs a magma block, a nether brick and lava. Purpur needs end stone, a chorus flower and water. Lay one stripe of each under the railway or on the main street, then look at all three.",
+      "points": 20,
+      "icon": "cclogistics:purpur_ballast",
+      "deps": ["settlement.chorus_garden"],
+      "tasks": [
+        { "type": "observation", "observe": "block", "target": "cclogistics:gray_ballast", "ticks": 20, "title": "Look at Gray Ballast", "icon": "cclogistics:gray_ballast" },
+        { "type": "observation", "observe": "block", "target": "cclogistics:nether_ballast", "ticks": 20, "title": "Look at Nether Ballast", "icon": "cclogistics:nether_ballast" },
+        { "type": "observation", "observe": "block", "target": "cclogistics:purpur_ballast", "ticks": 20, "title": "Look at Purpur Ballast", "icon": "cclogistics:purpur_ballast" }
+      ]
+    },
+    {
       "key": "settlement.station_fair",
       "age": 10,
-      "optional": true,
       "size": "big",
       "title": "The station fair",
       "goal": "lay out the fair: 4 each of six colony dishes and three Farmer's Delight feasts.",
       "howto": "the Bakery and the Chef's Kitchen cook the colony dishes; press R on each to stock the Warehouse with the ingredients. Players cook the feasts in Cooking Pots. Each task is done when one player holds the full amount. Then set up stalls at the station and invite everyone.",
-      "note": "&7Optional: a menu for visitors. The tour of Homecoming does not need it.",
       "points": 40,
       "icon": "minecolonies:golden_bread",
       "deps": ["settlement.server_feast", "settlement.chorus_bread"],
@@ -1074,7 +1484,7 @@
       "howto": "press Upgrade at each hut block. The builder can do two at once if you have two Builder's Huts. Fill the Warehouse before you start.",
       "points": 20,
       "icon": "minecolonies:blockhutcitizen",
-      "deps": ["settlement.town_hall_5"],
+      "deps": ["settlement.town_hall_5", "settlement.hot_research"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "residence", "value": 5, "title": "Residence level 5", "icon": "minecolonies:blockhutcitizen" },
         { "type": "colony", "metric": "building", "building": "kitchen", "value": 5, "title": "Chef's Kitchen level 5", "icon": "minecolonies:blockhutkitchen" },
@@ -1123,9 +1533,87 @@
       "note": "&7Optional: the last stretch for a server that loves its town.",
       "points": 40,
       "icon": "minecolonies:blockhuttownhall",
-      "deps": ["settlement.hundred_citizens"],
+      "deps": ["settlement.hundred_citizens", "settlement.village_charter"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 120, "title": "120 citizens", "icon": "minecolonies:blockhutcitizen" }
+      ]
+    },
+    {
+      "key": "settlement.work_for_all",
+      "age": 10,
+      "title": "Work for all",
+      "goal": "have a Farm, a Forester's Hut, a Mine and a Cowhand's Hut at level 5.",
+      "howto": "press Upgrade at each hut block. A level 5 Farm works more fields and a level 5 Mine digs at full depth. Put glass, stone and planks into the Warehouse first, and let two builders share the list.",
+      "points": 20,
+      "icon": "minecolonies:blockhutfarmer",
+      "deps": ["settlement.builder_5", "settlement.beef_line"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "farmer", "value": 5, "title": "Farm level 5", "icon": "minecolonies:blockhutfarmer" },
+        { "type": "colony", "metric": "building", "building": "lumberjack", "value": 5, "title": "Forester's Hut level 5", "icon": "minecolonies:blockhutlumberjack" },
+        { "type": "colony", "metric": "building", "building": "miner", "value": 5, "title": "Mine level 5", "icon": "minecolonies:blockhutminer" },
+        { "type": "colony", "metric": "building", "building": "cowboy", "value": 5, "title": "Cowhand's Hut level 5", "icon": "minecolonies:blockhutcowboy" }
+      ]
+    },
+    {
+      "key": "settlement.full_pantry",
+      "age": 10,
+      "title": "The full pantry",
+      "goal": "store 4 crates each of carrots, potatoes, beetroot, cabbage, tomatoes and onions and 4 Bags of Rice.",
+      "howto": "craft 9 of one crop into a crate or a bag. Split the crops in chat: each task is done when one player holds all 4. Then stack the crates in the market hall: they are also good decoration.",
+      "points": 20,
+      "icon": "farmersdelight:tomato_crate",
+      "deps": ["settlement.server_feast"],
+      "tasks": [
+        { "type": "item", "item": "farmersdelight:carrot_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:potato_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:beetroot_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:cabbage_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:tomato_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:onion_crate", "count": 4 },
+        { "type": "item", "item": "farmersdelight:rice_bag", "count": 4 }
+      ]
+    },
+    {
+      "key": "settlement.old_school",
+      "age": 10,
+      "title": "Class reunion",
+      "goal": "have a School and a Hospital at level 5.",
+      "howto": "the Hospital needs the research Stamina first (one carrot). Press Upgrade at both hut blocks. At level 5 the School teaches the most children at once and the Hospital has the most beds. Then the town looks after itself while the server celebrates.",
+      "points": 20,
+      "icon": "minecolonies:blockhutschool",
+      "deps": ["settlement.school", "settlement.builder_5"],
+      "tasks": [
+        { "type": "colony", "metric": "building", "building": "school", "value": 5, "title": "School level 5", "icon": "minecolonies:blockhutschool" },
+        { "type": "colony", "metric": "building", "building": "hospital", "value": 5, "title": "Hospital level 5", "icon": "minecolonies:blockhuthospital" }
+      ]
+    },
+    {
+      "key": "settlement.master_chef",
+      "age": 10,
+      "optional": true,
+      "size": "big",
+      "title": "Master chef",
+      "goal": "eat every Farmer's Delight meal.",
+      "howto": "one player must eat all 27 meals. Open the advancement \"Master Chef\" in the Farmer's Delight tab to see which ones are missing. Most are cooked in the Cooking Pot; five are servings from feast blocks. Share leftovers with your friends.",
+      "points": 40,
+      "icon": "farmersdelight:pasta_with_meatballs",
+      "deps": ["settlement.server_feast"],
+      "tasks": [
+        { "type": "advancement", "advancement": "farmersdelight:main/master_chef", "title": "Eat every meal", "icon": "farmersdelight:pasta_with_meatballs" }
+      ]
+    },
+    {
+      "key": "settlement.emerald_empire",
+      "age": 10,
+      "optional": true,
+      "title": "Emerald empire",
+      "goal": "earn 1000 emeralds with one Trading Depot.",
+      "howto": "use the same depot as before and keep it fed: the counter runs on. Two depots at one villager handle trades that need two items. Stay near it when it passes 1000.",
+      "points": 20,
+      "icon": "minecraft:emerald_block",
+      "deps": ["settlement.drop_shipper"],
+      "tasks": [
+        { "type": "advancement", "advancement": "trading_floor:happy_jeff", "title": "Earn 1000 emeralds with one depot", "icon": "minecraft:emerald_block" }
       ]
     }
   ]

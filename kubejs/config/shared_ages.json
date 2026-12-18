@@ -18,9 +18,9 @@
       ],
       "name": "Age 2: Red Horizon",
       "quest": "06E0000000000002",
-      "points": 150,
+      "points": 200,
       "paths": 2,
-      "minPathPoints": 20,
+      "minPathPoints": 30,
       "donations": {
         "alloy": {
           "item": "create:andesite_alloy",
@@ -47,9 +47,9 @@
       ],
       "name": "Age 3: The Night Mail",
       "quest": "06E1000000000126",
-      "points": 370,
+      "points": 460,
       "paths": 2,
-      "minPathPoints": 50,
+      "minPathPoints": 60,
       "donations": {
         "brass": {
           "item": "create:brass_ingot",
@@ -76,9 +76,9 @@
       ],
       "name": "Age 4: Live Wires",
       "quest": "06E1000000000127",
-      "points": 670,
+      "points": 790,
       "paths": 2,
-      "minPathPoints": 90,
+      "minPathPoints": 110,
       "donations": {
         "precision": {
           "item": "create:precision_mechanism",
@@ -105,9 +105,9 @@
       ],
       "name": "Age 5: Deep Drill",
       "quest": "06E1000000000128",
-      "points": 1040,
+      "points": 1200,
       "paths": 3,
-      "minPathPoints": 140,
+      "minPathPoints": 160,
       "donations": {
         "electrum": {
           "item": "createaddition:electrum_ingot",
@@ -134,12 +134,12 @@
       ],
       "name": "Age 6: Deep Fire",
       "quest": "06E1000000000129",
-      "points": 1480,
+      "points": 1710,
       "paths": 3,
-      "minPathPoints": 190,
+      "minPathPoints": 220,
       "donations": {
-        "raw_redstone": {
-          "item": "createoreexcavation:raw_redstone",
+        "redstone": {
+          "item": "minecraft:redstone_block",
           "goal": 32
         },
         "beef_stew": {
@@ -163,9 +163,9 @@
       ],
       "name": "Age 7: The Long Reach",
       "quest": "06E100000000012A",
-      "points": 1990,
+      "points": 2310,
       "paths": 3,
-      "minPathPoints": 260,
+      "minPathPoints": 300,
       "donations": {
         "blackstone_alloy": {
           "item": "createthrusters:blackstone_alloy",
@@ -192,9 +192,9 @@
       ],
       "name": "Age 8: Far Shore",
       "quest": "06E100000000012B",
-      "points": 2600,
+      "points": 2960,
       "paths": 3,
-      "minPathPoints": 340,
+      "minPathPoints": 390,
       "donations": {
         "track": {
           "item": "create:track",
@@ -222,9 +222,9 @@
       ],
       "name": "Age 9: Open Skies",
       "quest": "06E100000000012C",
-      "points": 3100,
+      "points": 3530,
       "paths": 3,
-      "minPathPoints": 400,
+      "minPathPoints": 460,
       "donations": {
         "end_stone_powder": {
           "item": "aeronautics:end_stone_powder",
@@ -251,12 +251,12 @@
       ],
       "name": "Age 10: Homecoming",
       "quest": "06E100000000012D",
-      "points": 3550,
+      "points": 4130,
       "paths": 3,
-      "minPathPoints": 460,
+      "minPathPoints": 530,
       "donations": {
         "levitite": {
-          "item": "aeronautics:levitite",
+          "item": "create_dragons_plus:levitite_fragile_fluid_tank",
           "goal": 16
         },
         "cake": {

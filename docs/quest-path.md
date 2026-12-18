@@ -23,6 +23,10 @@ is the format contract. Sources: `docs/research/paths/*.md` (one report per path
 - **The End opens in Age 8. Personal flight and teleport open in Age 9** (stage `age_end`).
 - **Combat is never required.** Every Age of every path has enough points without a boss or a
   hard dungeon. Hard fights are `optional: true` quests.
+- **Datapack and loot changes** that the quests rely on live in `kubejs/data/` and
+  `kubejs/server_scripts/shared_ages_loot.js`: the Apotheosis world tiers no longer cap Eterna
+  (our shelf locks gate enchanting), the two flight affixes are removed, and there are recipes for
+  the Ancient Tome, Gilded Blackstone, the first Blaze Upgrade Template and the Explorer's Warp Scroll.
 - **No new mod is assumed.** Mod ideas are proposals for the owner (see the plan page).
 
 ## The ladder
@@ -72,8 +76,13 @@ The exact locks are in `tools/quests/spec/ages.json`. Rules for locks:
 
 - Follow the quest candidates of your path's research report. Its ids are verified. Check every
   other id in `docs/registry/`.
-- Quests per Age and path: tech 9-11, settlement 7-9, adventure 9-11, magic 6-8. Ages 9 and 10
-  may have fewer (5-7).
+- Core quests per Age and path: tech 9-14, settlement 7-9, adventure 9-11, magic 8-10. Ages 9 and 10
+  may have fewer (5-7). Optional side quests come on top; mark them `optional: true`.
+- Keep the book readable: at most 2 `deps` per quest, from the same Age or the Age before. After a
+  change, run `python -I tools/quests/preview.py` and look at the picture.
+- After the build, run `python -I tools/quests/deadlock.py`. It follows recipes, machines and
+  dimensions through the locks and must report 0 hard deadlocks. The second-pass reviews that
+  led to the current book are in `docs/research/pass2/`.
 - Each path has exactly one `start: true` quest in Age 1, `size: "big"`.
 - Each Age band of a path has one or two `size: "big"` quests worth 40: a goal for the group.
   Take the signature quests of `ideation-astra.md` where they can be detected.

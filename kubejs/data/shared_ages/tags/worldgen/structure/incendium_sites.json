@@ -7,6 +7,7 @@
     { "id": "incendium:ruined_lab", "required": false },
     { "id": "incendium:quartz_kitchen", "required": false },
     { "id": "incendium:abandoned_tower", "required": false },
-    { "id": "incendium:piglin_village", "required": false }
+    { "id": "incendium:piglin_village", "required": false },
+    { "id": "incendium:infernal_altar", "required": false }
   ]
 }

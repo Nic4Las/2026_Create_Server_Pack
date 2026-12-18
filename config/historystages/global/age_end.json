@@ -50,6 +50,7 @@
     { "id": "ars_additions:unstable_reliquary", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_additions:nexus_warp_scroll", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:void_protection_charm", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_controle:scroll_holder", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_controle:warping_spell_prism", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_zero:staff_switcheroo", "unlock_actions": ["pickup", "loot"] },

@@ -107,7 +107,7 @@
 			tasks: [
 				{ id: "06E1000000000298", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=6" "kind=points"], type: "custom" }
 				{ id: "06E1000000000299", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=6" "kind=paths"], type: "custom" }
-				{ consume_items: true, count: 32L, id: "06E10000000004CD", item: { count: 1, id: "createoreexcavation:raw_redstone" }, tags: ["ages_donation" "age=6" "key=raw_redstone"], type: "item" }
+				{ consume_items: true, count: 32L, id: "06E1000000000586", item: { count: 1, id: "minecraft:redstone_block" }, tags: ["ages_donation" "age=6" "key=redstone"], type: "item" }
 				{ consume_items: true, count: 8L, id: "06E10000000004CE", item: { count: 1, id: "farmersdelight:beef_stew" }, tags: ["ages_donation" "age=6" "key=beef_stew"], type: "item" }
 				{ consume_items: true, count: 16L, id: "06E10000000004CF", item: { count: 1, id: "minecraft:emerald" }, tags: ["ages_donation" "age=6" "key=emerald"], type: "item" }
 				{ consume_items: true, count: 4L, id: "06E10000000004D0", item: { count: 1, id: "ars_nouveau:source_gem_block" }, tags: ["ages_donation" "age=6" "key=source_block"], type: "item" }
@@ -183,7 +183,7 @@
 			tasks: [
 				{ id: "06E10000000002B0", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=10" "kind=points"], type: "custom" }
 				{ id: "06E10000000002B1", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=10" "kind=paths"], type: "custom" }
-				{ consume_items: true, count: 16L, id: "06E10000000002B2", item: { count: 1, id: "aeronautics:levitite" }, tags: ["ages_donation" "age=10" "key=levitite"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E10000000002B2", item: { count: 1, id: "create_dragons_plus:levitite_fragile_fluid_tank" }, tags: ["ages_donation" "age=10" "key=levitite"], type: "item" }
 				{ consume_items: true, count: 8L, id: "06E1000000000508", item: { count: 1, id: "minecraft:cake" }, tags: ["ages_donation" "age=10" "key=cake"], type: "item" }
 				{ consume_items: true, count: 16L, id: "06E1000000000509", item: { count: 1, id: "minecraft:end_rod" }, tags: ["ages_donation" "age=10" "key=end_rod"], type: "item" }
 				{ consume_items: true, count: 16L, id: "06E100000000050A", item: { count: 1, id: "ars_nouveau:magelight_torch" }, tags: ["ages_donation" "age=10" "key=magelight"], type: "item" }

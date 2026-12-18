@@ -1,0 +1,1246 @@
+{
+ "_comment": "Facts that no data file holds. biome_dimensions: biomes without a dimension tag (others count as Overworld). loot_tables: first match gives the dimension of a chest table (default Overworld). bosses: warn when a quest cannot be done without this fight. shelves: enchanting stats set in code, [max eterna, eterna, quanta, arcana] for each variant. loot_blocks: blocks in the world that hold loot. dimension_materials: raw materials that belong to a dimension; the report tells when another route opens earlier. world_tiers: what opens each Apotheosis world tier (advancement progression/<tier>); its Eterna cap is read from tier_augments. items: token -> from: alternative routes, each a list of groups (a group is an id, or a list of options). only: ignore what the data files say. tier: 1 loot, 2 luck.",
+ "biome_dimensions": {
+  "incendium:*": "minecraft:the_nether",
+  "enderscape:*": "minecraft:the_end"
+ },
+ "loot_tables": {
+  "*elytra*": "minecraft:the_end",
+  "incendium:*": "minecraft:the_nether",
+  "enderscape:*": "minecraft:the_end",
+  "*nether*": "minecraft:the_nether",
+  "*piglin*": "minecraft:the_nether",
+  "*bastion*": "minecraft:the_nether",
+  "*end_city*": "minecraft:the_end",
+  "*end_castle*": "minecraft:the_end",
+  "*end_ship*": "minecraft:the_end",
+  "*/end/*": "minecraft:the_end"
+ },
+ "bosses": {
+  "entity:minecraft:wither": "the Wither",
+  "entity:minecraft:ender_dragon": "the Ender Dragon",
+  "entity:minecraft:warden": "the Warden",
+  "entity:ars_nouveau:wilden_boss": "the Wilden Chimera",
+  "entity:minecraft:elder_guardian": "an Elder Guardian"
+ },
+ "items": {
+  "fluid:minecraft:water": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "rivers and oceans"
+  },
+  "fluid:minecraft:lava": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "lava lakes underground"
+  },
+  "fluid:minecraft:milk": {
+   "from": [
+    [
+     "entity:minecraft:cow"
+    ]
+   ],
+   "why": "milk a cow"
+  },
+  "minecraft:milk_bucket": {
+   "from": [
+    [
+     "minecraft:bucket",
+     "entity:minecraft:cow"
+    ]
+   ],
+   "why": "milk a cow"
+  },
+  "block:minecraft:wheat": {
+   "from": [
+    [
+     "minecraft:wheat_seeds",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:carrots": {
+   "from": [
+    [
+     "minecraft:carrot",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:potatoes": {
+   "from": [
+    [
+     "minecraft:potato",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:beetroots": {
+   "from": [
+    [
+     "minecraft:beetroot_seeds",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:pumpkin": {
+   "from": [
+    [
+     "minecraft:pumpkin_seeds",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:melon": {
+   "from": [
+    [
+     "minecraft:melon_seeds",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:sugar_cane": {
+   "from": [
+    [
+     "minecraft:sugar_cane",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:nether_wart": {
+   "from": [
+    [
+     "minecraft:nether_wart",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:cocoa": {
+   "from": [
+    [
+     "minecraft:cocoa_beans",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:sweet_berry_bush": {
+   "from": [
+    [
+     "minecraft:sweet_berries",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:torchflower": {
+   "from": [
+    [
+     "minecraft:torchflower_seeds",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:minecraft:pitcher_crop": {
+   "from": [
+    [
+     "minecraft:pitcher_pod",
+     "dim:minecraft:overworld"
+    ],
+    [
+     "minecraft:pitcher_pod"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:ars_nouveau:magebloom_crop": {
+   "from": [
+    [
+     "ars_nouveau:magebloom_crop",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "block:ars_nouveau:sourceberry_bush": {
+   "from": [
+    [
+     "ars_nouveau:sourceberry_bush",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "crop grown from its seed"
+  },
+  "minecraft:egg": {
+   "from": [
+    [
+     "entity:minecraft:chicken"
+    ]
+   ],
+   "why": "a chicken lays it"
+  },
+  "minecraft:honeycomb": {
+   "from": [
+    [
+     "minecraft:shears",
+     "block:minecraft:bee_nest"
+    ]
+   ],
+   "why": "shears on a full bee nest (wild in the Overworld)"
+  },
+  "minecraft:honey_bottle": {
+   "from": [
+    [
+     "minecraft:glass_bottle",
+     "block:minecraft:bee_nest"
+    ]
+   ],
+   "why": "glass bottle on a full bee nest (wild in the Overworld)"
+  },
+  "block:minecraft:bee_nest": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "wild in the Overworld"
+  },
+  "entity:minecraft:bee": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "wild in the Overworld"
+  },
+  "minecraft:axolotl_bucket": {
+   "from": [
+    [
+     "minecraft:water_bucket",
+     "entity:minecraft:axolotl"
+    ]
+   ],
+   "why": "bucket on the animal"
+  },
+  "minecraft:potion": {
+   "from": [
+    [
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "fill a bottle with water"
+  },
+  "potion:minecraft:water": {
+   "from": [
+    [
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "fill a bottle with water"
+  },
+  "block:minecraft:obsidian": {
+   "from": [
+    [
+     "fluid:minecraft:lava",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "lava meets water"
+  },
+  "block:minecraft:cobblestone": {
+   "from": [
+    [
+     "fluid:minecraft:lava",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "lava meets water"
+  },
+  "block:minecraft:stone": {
+   "from": [
+    [
+     "fluid:minecraft:lava",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "lava meets water"
+  },
+  "entity:minecraft:wither": {
+   "from": [
+    [
+     [
+      "minecraft:soul_sand",
+      "minecraft:soul_soil"
+     ],
+     "minecraft:wither_skeleton_skull"
+    ]
+   ],
+   "why": "build it from soul sand and three skulls"
+  },
+  "entity:minecraft:ender_dragon": {
+   "from": [
+    [
+     "dim:minecraft:the_end"
+    ]
+   ],
+   "why": "the End island"
+  },
+  "minecraft:dragon_egg": {
+   "from": [
+    [
+     "entity:minecraft:ender_dragon"
+    ]
+   ],
+   "why": "the fight at the exit portal"
+  },
+  "minecraft:dragon_breath": {
+   "from": [
+    [
+     "minecraft:glass_bottle",
+     "entity:minecraft:ender_dragon"
+    ]
+   ],
+   "why": "the fight at the exit portal"
+  },
+  "entity:minecraft:elder_guardian": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "ocean monument, also in the trident trial monument"
+  },
+  "entity:minecraft:guardian": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "ocean monument"
+  },
+  "entity:minecraft:warden": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "a sculk shrieker in an ancient city"
+  },
+  "entity:minecraft:shulker": {
+   "from": [
+    [
+     "dim:minecraft:the_end"
+    ]
+   ],
+   "why": "end city"
+  },
+  "entity:minecraft:player": {
+   "from": [
+    []
+   ],
+   "why": "a player"
+  },
+  "entity:minecraft:evoker": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "raid or woodland mansion"
+  },
+  "entity:minecraft:vindicator": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "raid or woodland mansion"
+  },
+  "entity:minecraft:pillager": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "raid or woodland mansion"
+  },
+  "entity:minecraft:villager": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "village"
+  },
+  "entity:minecraft:blaze": {
+   "from": [
+    [
+     "dim:minecraft:the_nether"
+    ]
+   ],
+   "why": "nether fortress"
+  },
+  "entity:minecraft:wither_skeleton": {
+   "from": [
+    [
+     "dim:minecraft:the_nether"
+    ]
+   ],
+   "why": "nether fortress"
+  },
+  "entity:minecraft:iron_golem": {
+   "from": [
+    [
+     "minecraft:iron_block",
+     "minecraft:carved_pumpkin"
+    ]
+   ],
+   "why": "build it"
+  },
+  "entity:minecraft:snow_golem": {
+   "from": [
+    [
+     "minecraft:snow_block",
+     "minecraft:carved_pumpkin"
+    ]
+   ],
+   "why": "build it"
+  },
+  "create:blaze_burner": {
+   "from": [
+    [
+     "create:empty_blaze_burner",
+     "entity:minecraft:blaze"
+    ]
+   ],
+   "why": "right-click a blaze, or its spawner, with the empty burner"
+  },
+  "block:createaddition:liquid_blaze_burner": {
+   "from": [
+    [
+     "create:blaze_burner",
+     "createaddition:straw"
+    ]
+   ],
+   "why": "straw on a blaze burner"
+  },
+  "create_dragons_plus:blaze_upgrade_smithing_template": {
+   "from": [
+    [
+     "dim:minecraft:the_nether"
+    ]
+   ],
+   "why": "loot of nether fortress and bastion chests (CDPLoots in Create: Dragons Plus); afterwards it can be copied",
+   "tier": 1
+  },
+  "aeronautics:levitite": {
+   "from": [
+    [
+     "fluid:aeronautics:levitite_blend",
+     [
+      "minecraft:torch",
+      "minecraft:campfire",
+      "minecraft:lantern",
+      "minecraft:fire_charge",
+      "minecraft:flint_and_steel"
+     ]
+    ]
+   ],
+   "why": "levitite blend hardens next to a heat source"
+  },
+  "aeronautics:pearlescent_levitite": {
+   "from": [
+    [
+     "fluid:aeronautics:levitite_blend",
+     [
+      "minecraft:soul_torch",
+      "minecraft:soul_campfire",
+      "minecraft:soul_lantern",
+      "minecraft:soul_sand",
+      "minecraft:soul_soil"
+     ]
+    ]
+   ],
+   "why": "levitite blend hardens next to a soul fire source"
+  },
+  "ars_nouveau:starbuncle_shards": {
+   "from": [
+    [
+     "entity:ars_nouveau:starbuncle",
+     "minecraft:gold_nugget"
+    ]
+   ],
+   "why": "gold nugget on a wild starbuncle"
+  },
+  "ars_nouveau:drygmy_shard": {
+   "from": [
+    [
+     "entity:ars_nouveau:drygmy",
+     "ars_nouveau:wilden_horn"
+    ]
+   ],
+   "why": "wilden horn on a wild drygmy"
+  },
+  "ars_nouveau:wixie_shards": {
+   "from": [
+    [
+     "entity:minecraft:witch",
+     "ars_nouveau:glyph_dispel"
+    ]
+   ],
+   "why": "dispel on a witch"
+  },
+  "ars_nouveau:whirlisprig_shards": {
+   "from": [
+    [
+     "entity:ars_nouveau:whirlisprig"
+    ]
+   ],
+   "why": "grow a tree near a wild whirlisprig"
+  },
+  "ars_nouveau:bookwyrm_charm": {
+   "from": [
+    [
+     "ars_nouveau:ritual_awakening",
+     "ars_nouveau:ritual_brazier",
+     "minecraft:writable_book"
+    ]
+   ],
+   "why": "ritual of awakening on a writable book lying at the brazier"
+  },
+  "ars_nouveau:amethyst_golem_charm": {
+   "from": [
+    [
+     "ars_nouveau:ritual_awakening",
+     "ars_nouveau:ritual_brazier",
+     "block:minecraft:budding_amethyst"
+    ]
+   ],
+   "why": "ritual of awakening next to budding amethyst"
+  },
+  "entity:ars_nouveau:wilden_boss": {
+   "from": [
+    [
+     "ars_nouveau:ritual_wilden_summon",
+     "ars_nouveau:ritual_brazier",
+     "ars_nouveau:wilden_spike",
+     "ars_nouveau:wilden_horn",
+     "ars_nouveau:wilden_wing"
+    ]
+   ],
+   "why": "ritual of wilden summoning with spike, horn and wing"
+  },
+  "ars_nouveau:wilden_tribute": {
+   "from": [
+    [
+     "entity:ars_nouveau:wilden_boss"
+    ]
+   ],
+   "why": "drop of the Wilden Chimera"
+  },
+  "ars_elemental:firenando_familiar": {
+   "from": [
+    [
+     "ars_nouveau:ritual_binding",
+     "ars_nouveau:ritual_brazier",
+     "ars_elemental:firenando_charm"
+    ]
+   ],
+   "why": "ritual of binding on the placed firenando"
+  },
+  "block:ars_nouveau:portal": {
+   "from": [
+    [
+     "ars_nouveau:sourcestone",
+     "ars_nouveau:warp_scroll",
+     "ars_nouveau:source_jar"
+    ]
+   ],
+   "why": "warp scroll thrown into a sourcestone frame with source"
+  },
+  "sauce:source_fluid_bucket": {
+   "from": [
+    [
+     "starbunclemania:source_condenser",
+     "ars_nouveau:source_jar",
+     "minecraft:bucket"
+    ]
+   ],
+   "why": "source condenser turns source into the fluid; the jar or a bucket takes it"
+  },
+  "ars_additions:warp_nexus": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "stands in the Nexus Tower (Overworld) and drops itself",
+   "tier": 1
+  },
+  "enderscape:drift_jelly_bottle": {
+   "from": [
+    [
+     "minecraft:glass_bottle",
+     "entity:enderscape:drifter"
+    ]
+   ],
+   "why": "glass bottle on a drifter"
+  },
+  "affix:apotheosis:common": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "affix gear: loot and mob drops in every dimension"
+  },
+  "affix:apotheosis:uncommon": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "affix gear: loot and mob drops in every dimension"
+  },
+  "affix:apotheosis:rare": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "affix gear: loot and mob drops in every dimension"
+  },
+  "affix:apotheosis:epic": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "affix gear: loot and mob drops in every dimension"
+  },
+  "affix:apotheosis:mythic": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "affix gear: loot and mob drops in every dimension"
+  },
+  "apotheosis:gem": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "gem: loot and mob drops in every dimension"
+  },
+  "potion:minecraft:regeneration": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:ghast_tear"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:long_regeneration": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:ghast_tear",
+     "minecraft:redstone"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:strong_regeneration": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:ghast_tear",
+     "minecraft:glowstone_dust"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:healing": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:glistering_melon_slice"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:strong_healing": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:glistering_melon_slice",
+     "minecraft:glowstone_dust"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:night_vision": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:golden_carrot"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:long_night_vision": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:golden_carrot",
+     "minecraft:redstone"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:strength": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:swiftness": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:sugar"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:leaping": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:rabbit_foot"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:fire_resistance": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:magma_cream"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:long_fire_resistance": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:magma_cream",
+     "minecraft:redstone"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:poison": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:spider_eye"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:slow_falling": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:phantom_membrane"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:invisibility": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:golden_carrot",
+     "minecraft:fermented_spider_eye"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:water_breathing": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:pufferfish"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "potion:minecraft:long_water_breathing": {
+   "from": [
+    [
+     "minecraft:brewing_stand",
+     "minecraft:blaze_powder",
+     "minecraft:nether_wart",
+     "minecraft:glass_bottle",
+     "fluid:minecraft:water",
+     "minecraft:pufferfish",
+     "minecraft:redstone"
+    ]
+   ],
+   "why": "brewing stand"
+  },
+  "apotheosis:gem_dust": {
+   "from": [
+    [
+     "apotheosis:gem",
+     "minecraft:anvil"
+    ]
+   ],
+   "why": "a gem thrown on the ground, crushed by a falling anvil"
+  },
+  "apothic_enchanting:warden_tendril": {
+   "from": [
+    [
+     "entity:minecraft:warden"
+    ]
+   ],
+   "why": "drop of the Warden (WardenLootModifier in Apothic Enchanting)"
+  },
+  "block:enderitemod:cracked_enderite_ore": {
+   "from": [
+    [
+     "block:enderitemod:enderite_ore",
+     "minecraft:tnt"
+    ]
+   ],
+   "why": "enderite ore cannot be broken by hand (strength -1); an explosion turns it into cracked ore (EnderiteOre.wasExploded)"
+  },
+  "create_enchantment_industry:super_experience_block": {
+   "from": [
+    [
+     "create:experience_block",
+     "minecraft:lightning_rod"
+    ]
+   ],
+   "why": "lightning on a block of experience next to a lightning rod"
+  },
+  "minecolonies:large_milk_bottle": {
+   "from": [
+    [
+     "minecolonies:large_empty_bottle",
+     "entity:minecraft:cow"
+    ]
+   ],
+   "why": "large bottle on a cow"
+  },
+  "block:ars_nouveau:blue_archwood_log": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:blue_archwood_leaves": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:red_archwood_log": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:red_archwood_leaves": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:green_archwood_log": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:green_archwood_leaves": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:purple_archwood_log": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:ars_nouveau:purple_archwood_leaves": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "archwood trees of the Overworld"
+  },
+  "block:minecraft:chorus_plant": {
+   "from": [
+    [
+     "dim:minecraft:the_end"
+    ]
+   ],
+   "why": "chorus trees on the outer End islands"
+  },
+  "block:minecraft:chorus_flower": {
+   "from": [
+    [
+     "dim:minecraft:the_end"
+    ]
+   ],
+   "why": "chorus trees on the outer End islands"
+  },
+  "minecraft:dragon_head": {
+   "from": [
+    [
+     "dim:minecraft:the_end"
+    ]
+   ],
+   "why": "hangs on the bow of an End ship",
+   "tier": 1
+  },
+  "bee:minecraft:bee": {
+   "from": [
+    [
+     "entity:minecraft:bee"
+    ]
+   ],
+   "why": "wild in the Overworld"
+  },
+  "entity:minecraft:goat": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "wild in the Overworld"
+  },
+  "block:minecraft:end_portal_frame": {
+   "from": [
+    [
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "strongholds of the Overworld"
+  },
+  "minecraft:spawner": {
+   "from": [
+    [
+     "dim:minecraft:overworld",
+     "minecraft:enchanting_table",
+     "minecraft:diamond_pickaxe"
+    ]
+   ],
+   "why": "Silk Touch on a spawner of an Overworld dungeon (Apothic Spawners)"
+  },
+  "aeronautics:music_disc_cloud_skipper": {
+   "from": [
+    [
+     "#c:music_discs",
+     "dim:minecraft:overworld"
+    ]
+   ],
+   "why": "a music disc thrown into the clouds"
+  },
+  "ars_nouveau:spell_parchment": {
+   "from": [
+    [
+     "ars_nouveau:blank_parchment",
+     "ars_nouveau:scribes_table",
+     "ars_nouveau:novice_spell_book"
+    ]
+   ],
+   "why": "write a spell at the Scribes Table"
+  },
+  "entity:ars_nouveau:amethyst_golem": {
+   "from": [
+    [
+     "ars_nouveau:amethyst_golem_charm"
+    ]
+   ],
+   "why": "ritual of awakening next to budding amethyst"
+  },
+  "block:ars_additions:enchanting_wixie_cauldron": {
+   "from": [
+    [
+     "ars_nouveau:wixie_charm",
+     "ars_nouveau:enchanting_apparatus"
+    ]
+   ],
+   "why": "wixie charm on an enchanting apparatus"
+  },
+  "block:minecraft:torchflower_crop": {
+   "from": [
+    [
+     "minecraft:torchflower_seeds"
+    ]
+   ],
+   "why": "planted seed"
+  },
+  "minecraft:torchflower_seeds": {
+   "from": [
+    [
+     "minecraft:sniffer_egg"
+    ]
+   ],
+   "why": "a grown sniffer digs it up",
+   "tier": 1
+  },
+  "minecraft:pitcher_pod": {
+   "from": [
+    [
+     "minecraft:sniffer_egg"
+    ]
+   ],
+   "why": "a grown sniffer digs it up",
+   "tier": 1
+  },
+  "farmersdelight:roast_chicken": {
+   "from": [
+    [
+     "farmersdelight:roast_chicken_block",
+     "minecraft:bowl"
+    ]
+   ],
+   "why": "a serving from the placed feast block"
+  },
+  "farmersdelight:stuffed_pumpkin": {
+   "from": [
+    [
+     "farmersdelight:stuffed_pumpkin_block",
+     "minecraft:bowl"
+    ]
+   ],
+   "why": "a serving from the placed feast block"
+  },
+  "farmersdelight:honey_glazed_ham": {
+   "from": [
+    [
+     "farmersdelight:honey_glazed_ham_block",
+     "minecraft:bowl"
+    ]
+   ],
+   "why": "a serving from the placed feast block"
+  },
+  "farmersdelight:shepherds_pie": {
+   "from": [
+    [
+     "farmersdelight:shepherds_pie_block",
+     "minecraft:bowl"
+    ]
+   ],
+   "why": "a serving from the placed feast block"
+  },
+  "farmersdelight:gleaming_salad": {
+   "from": [
+    [
+     "farmersdelight:gleaming_salad_block",
+     "minecraft:bowl"
+    ]
+   ],
+   "why": "a serving from the placed feast block"
+  },
+  "ars_nouveau:scryer_scroll": {
+   "from": [
+    [
+     "ars_nouveau:blank_parchment",
+     "ars_nouveau:scryers_crystal"
+    ]
+   ],
+   "why": "blank parchment on a placed Scry Crystal"
+  }
+ },
+ "shelves": {
+  "create_enchantment_industry:brass_bookshelf": [
+   [
+    100,
+    25,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    25,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    25
+   ]
+  ]
+ },
+ "loot_blocks": [
+  "supplementaries:urn"
+ ],
+ "dimension_materials": {
+  "minecraft:the_nether": [
+   "minecraft:ancient_debris",
+   "minecraft:blackstone",
+   "minecraft:blaze_rod",
+   "minecraft:crimson_fungus",
+   "minecraft:crimson_stem",
+   "minecraft:ghast_tear",
+   "minecraft:glowstone",
+   "minecraft:glowstone_dust",
+   "minecraft:magma_cream",
+   "minecraft:nether_wart",
+   "minecraft:netherite_scrap",
+   "minecraft:netherrack",
+   "minecraft:quartz",
+   "minecraft:shroomlight",
+   "minecraft:soul_sand",
+   "minecraft:soul_soil",
+   "minecraft:warped_fungus",
+   "minecraft:warped_stem",
+   "minecraft:wither_skeleton_skull",
+   "minecraft:nether_star"
+  ],
+  "minecraft:the_end": [
+   "minecraft:chorus_flower",
+   "minecraft:chorus_fruit",
+   "minecraft:dragon_breath",
+   "minecraft:dragon_egg",
+   "minecraft:dragon_head",
+   "minecraft:elytra",
+   "minecraft:end_stone",
+   "minecraft:popped_chorus_fruit",
+   "minecraft:shulker_shell",
+   "enderitemod:enderite_scrap",
+   "enderscape:nebulite_shards"
+  ]
+ },
+ "world_tiers": {
+  "haven": [],
+  "frontier": [
+   "affix:apotheosis:common"
+  ],
+  "ascent": [
+   "affix:apotheosis:common",
+   "affix:apotheosis:uncommon",
+   "dim:minecraft:overworld"
+  ],
+  "summit": [
+   "affix:apotheosis:rare",
+   "entity:minecraft:wither"
+  ],
+  "pinnacle": [
+   "affix:apotheosis:epic",
+   "entity:minecraft:ender_dragon"
+  ]
+ }
+}
