@@ -1,0 +1,11 @@
+_version = 6
+
+# Distant Horizons' own generators never run the carver step that cuts the floating islands,
+# so they would draw solid normal terrain in the distance. Only use chunks that really exist.
+[common.worldGenerator]
+	generatorPlan = "CHUNKS_ONLY"
+	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+
+# The pack manages the mod version.
+[client.advanced.autoUpdater]
+	enableAutoUpdater = false
