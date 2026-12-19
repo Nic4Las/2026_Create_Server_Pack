@@ -1,0 +1,9 @@
+{
+  "values": [
+    { "id": "create_structures_arise:darkcastle", "required": false },
+    { "id": "create_structures_arise:create_bastion", "required": false },
+    { "id": "create_structures_arise:obsidiantemple", "required": false },
+    { "id": "create_structures_arise:deadlordshouse", "required": false },
+    { "id": "idas:necromancers_spire", "required": false }
+  ]
+}

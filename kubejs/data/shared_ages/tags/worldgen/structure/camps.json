@@ -1,0 +1,7 @@
+{
+  "values": [
+    "#minecraft:abandoned_camp",
+    "#idas:campsites",
+    { "id": "dungeons_arise:merchant_campsite", "required": false }
+  ]
+}

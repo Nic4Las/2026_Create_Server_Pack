@@ -1,0 +1,18 @@
+{
+  "values": [
+    { "id": "nova_structures:desert_ruins", "required": false },
+    { "id": "nova_structures:jungle_ruins", "required": false },
+    { "id": "nova_structures:creeping_crypt", "required": false },
+    { "id": "nova_structures:undead_crypt", "required": false },
+    { "id": "dungeons_arise:jungle_tree_house", "required": false },
+    { "id": "dungeons_arise:abandoned_temple", "required": false },
+    { "id": "dungeons_arise:illager_campsite", "required": false },
+    { "id": "nova_structures:illager_camp", "required": false },
+    { "id": "idas:castle", "required": false },
+    { "id": "idas:ruined_fort", "required": false },
+    { "id": "idas:haunted_manor", "required": false },
+    "#betterdungeons:better_dungeons",
+    { "id": "minecraft:jungle_pyramid", "required": false },
+    { "id": "idas:abandonedhouse", "required": false }
+  ]
+}

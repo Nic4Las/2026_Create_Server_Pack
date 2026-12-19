@@ -1,0 +1,25 @@
+{
+  "display_name": "Age 4: Live Wires",
+  "icon": "createaddition:tesla_coil",
+  "mode": "external",
+  "notify": false,
+  "items": [
+    { "id": "createaddition:electric_motor", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createaddition:alternator", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createaddition:tesla_coil", "unlock_actions": ["pickup", "loot"] },
+    { "id": "powergrid:electric_motor", "unlock_actions": ["pickup", "loot"] },
+    { "id": "powergrid:generator_commutator", "unlock_actions": ["pickup", "loot"] },
+    { "id": "powergrid:generator_induction_rotor", "unlock_actions": ["pickup", "loot"] },
+    { "id": "powergrid:solar_panel", "unlock_actions": ["pickup", "loot"] },
+    { "id": "powergrid:basin_heater", "unlock_actions": ["pickup", "loot"] },
+    { "id": "coloniescreate:blockhutbrassfactory", "unlock_actions": ["pickup", "loot"] },
+    { "id": "trading_floor:trading_depot", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:glyph_leap", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:glyph_launch", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:glyph_slowfall", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:glyph_ender_inventory", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:infused_hellshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:infused_seashelf", "unlock_actions": ["pickup", "loot"] }
+  ]
+}

@@ -6,44 +6,234 @@
 	icon: { id: "minecraft:bell" }
 	id: "06E0000000000012"
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{ id: "06E1000000000122", linked_quest: "06E0000000000001", shape: "hexagon", size: 1.5d, x: 5.0d, y: -2.5d }
+		{ id: "06E1000000000123", linked_quest: "06E0000000000002", shape: "hexagon", size: 1.5d, x: 16.0d, y: -2.5d }
+		{ id: "06E100000000033E", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: 23.0d, y: -2.5d }
+		{ id: "06E100000000033F", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: 29.0d, y: -2.5d }
+		{ id: "06E1000000000340", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: 36.0d, y: -2.5d }
+		{ id: "06E1000000000341", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: 44.0d, y: -2.5d }
+		{ id: "06E1000000000342", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: 51.0d, y: -2.5d }
+		{ id: "06E1000000000343", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: 57.0d, y: -2.5d }
+		{ id: "06E1000000000344", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: 63.0d, y: -2.5d }
+		{ id: "06E1000000000345", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: 69.0d, y: -2.5d }
+	]
 	quests: [
 		{
+			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
-			icon: { id: "minecraft:bread" }
-			id: "06E1000000000114"
+			icon: { id: "minecraft:campfire" }
+			id: "06E10000000001D9"
+			rewards: [
+				{ id: "06E1000000000679", item: { count: 1, id: "paraglider:paraglider" }, team_reward: false, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
-				{ id: "06E1000000000110", item: { count: 1, id: "minecraft:bread" }, count: 16L, type: "item" }
+				{ id: "06E1000000000346", item: { count: 1, id: "minecraft:campfire" }, type: "item" }
+				{ id: "06E1000000000347", icon: { id: "minecraft:campfire" }, tags: ["ages_script" "check=gather" "value=1"], type: "custom" }
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["06E1000000000114"]
+			dep_line_visibility: { 06E0000000000001: false }
+			dependencies: ["06E0000000000001"]
+			icon: { id: "minecraft:bread" }
+			id: "06E1000000000114"
+			rewards: [
+				{ id: "06E100000000067A", item: { count: 1, id: "minecraft:bone_meal" }, count: 8, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000110", item: { count: 1, id: "minecraft:bread" }, count: 16L, type: "item" }
+			]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000001: false }
+			dependencies: ["06E0000000000001"]
+			icon: { id: "farmersdelight:cooking_pot" }
+			id: "06E10000000001DA"
+			rewards: [
+				{ id: "06E100000000067B", item: { count: 1, id: "farmersdelight:vegetable_soup" }, team_reward: false, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000349", icon: { id: "farmersdelight:cutting_board" }, advancement: "farmersdelight:main/use_cutting_board", criterion: "", type: "advancement" }
+				{ id: "06E100000000034A", icon: { id: "farmersdelight:cooking_pot" }, advancement: "farmersdelight:main/place_cooking_pot", criterion: "", type: "advancement" }
+				{ id: "06E100000000034B", item: { count: 1, id: "farmersdelight:bone_broth" }, type: "item" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06E10000000001DA"]
+			icon: { id: "farmersdelight:flint_knife" }
+			id: "06E100000000053C"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000005C9", icon: { id: "farmersdelight:flint_knife" }, advancement: "farmersdelight:main/craft_knife", criterion: "", type: "advancement" }
+				{ id: "06E10000000005CA", icon: { id: "farmersdelight:straw" }, advancement: "farmersdelight:main/harvest_straw", criterion: "", type: "advancement" }
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000001: false }
+			dependencies: ["06E0000000000001"]
+			icon: { id: "storagedrawers:oak_full_drawers_1" }
+			id: "06E10000000001DB"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E100000000034C", item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }, count: 4L, type: "item" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06E10000000001D9"]
+			icon: { id: "simulated:rope_connector" }
+			id: "06E1000000000663"
+			optional: true
+			rewards: [
+				{ id: "06E100000000067D", item: { count: 1, id: "minecraft:rail" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E100000000067C", item: { count: 1, id: "simulated:rope_connector" }, count: 2L, type: "item" }
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001D9"]
 			icon: { id: "minecolonies:supplycampdeployer" }
 			id: "06E1000000000115"
-			tags: ["ages_points" "path=settlement" "points=20"]
+			rewards: [
+				{ id: "06E100000000067E", item: { count: 1, id: "minecraft:torch" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=10"]
 			tasks: [
 				{ id: "06E1000000000111", item: { count: 1, id: "minecolonies:supplycampdeployer" }, type: "item" }
 			]
-			x: 2.5d
-			y: 0.0d
+			x: 2.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["06E1000000000114"]
+			dependencies: ["06E1000000000115"]
 			icon: { id: "minecolonies:blockhuttownhall" }
 			id: "06E1000000000116"
+			rewards: [
+				{ id: "06E100000000067F", item: { count: 1, id: "minecraft:oak_planks" }, count: 32, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
-				{ id: "06E1000000000112", item: { count: 1, id: "minecolonies:blockhuttownhall" }, type: "item" }
+				{ id: "06E1000000000112", icon: { id: "minecolonies:blockhuttownhall" }, advancement: "minecolonies:minecolonies/place_townhall", criterion: "", type: "advancement" }
 			]
-			x: 5.0d
-			y: 0.0d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
+			dependencies: ["06E1000000000116"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "06E10000000001DC"
+			rewards: [
+				{ id: "06E1000000000680", item: { count: 1, id: "minecraft:cobblestone" }, count: 32, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000034D", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=1"], type: "custom" }
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06E10000000001DC"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "06E100000000053D"
+			rewards: [
+				{ id: "06E1000000000681", item: { count: 1, id: "minecraft:bread" }, count: 8, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005CB", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=building" "building=minecolonies:townhall" "value=1"], type: "custom" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06E10000000001DC"]
+			icon: { id: "minecolonies:blockhutfarmer" }
+			id: "06E100000000053E"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005CC", icon: { id: "minecolonies:blockhutfarmer" }, tags: ["ages_colony" "metric=building" "building=minecolonies:farmer" "value=1"], type: "custom" }
+			]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["06E10000000001DC"]
+			icon: { id: "minecolonies:blockhutlumberjack" }
+			id: "06E100000000053F"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005CD", icon: { id: "minecolonies:blockhutlumberjack" }, tags: ["ages_colony" "metric=building" "building=minecolonies:lumberjack" "value=1"], type: "custom" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001DC"]
+			icon: { id: "minecolonies:resourcescroll" }
+			id: "06E1000000000540"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000005CF", icon: { id: "minecolonies:resourcescroll" }, advancement: "minecolonies:minecolonies/fulfill_request", criterion: "", type: "advancement" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06E10000000001DC"]
+			icon: { id: "minecolonies:blockhuttavern" }
+			id: "06E10000000001DD"
+			rewards: [
+				{ id: "06E1000000000682", item: { count: 1, id: "minecraft:bread" }, count: 8, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000034E", icon: { id: "minecolonies:blockhuttavern" }, tags: ["ages_colony" "metric=building" "building=minecolonies:tavern" "value=1"], type: "custom" }
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06E10000000001DD"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E10000000001DE"
+			rewards: [
+				{ id: "06E1000000000683", item: { count: 1, id: "minecraft:golden_carrot" }, count: 4, team_reward: false, type: "item" }
+			]
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000034F", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=10"], type: "custom" }
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "sophisticatedbackpacks:iron_backpack" }
 			id: "06E1000000000117"
@@ -51,8 +241,1312 @@
 			tasks: [
 				{ id: "06E1000000000113", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }, type: "item" }
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DC"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "06E10000000001DF"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000350", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=2"], type: "custom" }
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001DF" "06E100000000053D"]
+			icon: { id: "minecolonies:blockhutuniversity" }
+			id: "06E10000000001E0"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000351", icon: { id: "minecolonies:blockhutuniversity" }, tags: ["ages_colony" "metric=building" "building=minecolonies:university" "value=1"], type: "custom" }
+				{ id: "06E1000000000352", icon: { id: "minecraft:hay_block" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/firstaid" "value=1"], type: "custom" }
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DC"]
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			id: "06E10000000001E1"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000353", icon: { id: "minecolonies:blockhutwarehouse" }, tags: ["ages_colony" "metric=building" "building=minecolonies:warehouse" "value=1"], type: "custom" }
+				{ id: "06E1000000000354", icon: { id: "minecolonies:blockhutdeliveryman" }, tags: ["ages_colony" "metric=building" "building=minecolonies:deliveryman" "value=1"], type: "custom" }
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E10000000001DF"]
+			icon: { id: "minecolonies:blockhutcook" }
+			id: "06E10000000001E2"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000355", icon: { id: "minecolonies:blockhutcook" }, tags: ["ages_colony" "metric=building" "building=minecolonies:cook" "value=1"], type: "custom" }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002"]
+			icon: { id: "productivebees:advanced_oak_beehive" }
+			id: "06E10000000001E3"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E1000000000356", item: { count: 1, id: "productivebees:advanced_oak_beehive" }, type: "item" }
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06E10000000001E3"]
+			icon: { id: "minecraft:honey_bottle" }
+			id: "06E1000000000541"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000005D0", icon: { id: "minecraft:honey_bottle" }, advancement: "minecraft:husbandry/safely_harvest_honey", criterion: "", type: "advancement" }
+				{ id: "06E10000000005D1", item: { count: 1, id: "productivebees:bee_cage" }, type: "item" }
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06E10000000001E3"]
+			icon: { id: "productivebees:centrifuge" }
+			id: "06E10000000001E4"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000357", item: { count: 1, id: "productivebees:centrifuge" }, type: "item" }
+				{ id: "06E1000000000358", item: { count: 1, id: "productivebees:wax" }, count: 8L, type: "item" }
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DC"]
+			icon: { id: "coloniescreate:blockhutwindmill" }
+			id: "06E10000000001E5"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000359", icon: { id: "coloniescreate:blockhutwindmill" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:windmill" "value=1"], type: "custom" }
+			]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DE"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E10000000001E6"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000035A", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=15"], type: "custom" }
+			]
+			x: 18.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DC"]
+			icon: { id: "minecolonies:clipboard" }
+			id: "06E1000000000542"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000005D2", item: { count: 1, id: "minecolonies:clipboard" }, type: "item" }
+				{ id: "06E10000000005D3", item: { count: 1, id: "minecolonies:resourcescroll" }, type: "item" }
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E10000000001DC"]
+			icon: { id: "minecolonies:blockhutguardtower" }
+			id: "06E1000000000543"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005D4", icon: { id: "minecolonies:blockhutguardtower" }, tags: ["ages_colony" "metric=building" "building=minecolonies:guardtower" "value=1"], type: "custom" }
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000002: false }
+			dependencies: ["06E0000000000002" "06E1000000000114"]
+			icon: { id: "farmersdelight:tomato" }
+			id: "06E1000000000544"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005D5", icon: { id: "farmersdelight:tomato" }, advancement: "farmersdelight:main/harvest_ropelogged_tomato", criterion: "", type: "advancement" }
+				{ id: "06E10000000005D6", icon: { id: "farmersdelight:rice" }, advancement: "farmersdelight:main/plant_rice", criterion: "", type: "advancement" }
+			]
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001DF"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "06E10000000001E7"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000035B", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=3"], type: "custom" }
+			]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001E7"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "06E10000000001E8"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000035C", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=building" "building=minecolonies:townhall" "value=3"], type: "custom" }
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E10000000001E7"]
+			icon: { id: "minecolonies:sugary_bread" }
+			id: "06E10000000001E9"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000035D", icon: { id: "minecolonies:blockhutbaker" }, tags: ["ages_colony" "metric=building" "building=minecolonies:baker" "value=3"], type: "custom" }
+				{ id: "06E100000000035E", item: { count: 1, id: "minecolonies:sugary_bread" }, count: 8L, type: "item" }
+			]
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001E0"]
+			icon: { id: "minecraft:lava_bucket" }
+			id: "06E10000000001EA"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000035F", icon: { id: "minecolonies:blockhutminer" }, tags: ["ages_colony" "metric=building" "building=minecolonies:miner" "value=2"], type: "custom" }
+				{ id: "06E1000000000360", icon: { id: "minecraft:lava_bucket" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/hot" "value=1"], type: "custom" }
+			]
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false, 06E10000000001DA: false }
+			dependencies: ["06E1000000000126" "06E10000000001DA"]
+			icon: { id: "farmersdelight:roast_chicken_block" }
+			id: "06E10000000001EB"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000361", icon: { id: "farmersdelight:roast_chicken_block" }, advancement: "farmersdelight:main/place_feast", criterion: "", type: "advancement" }
+			]
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001E1"]
+			icon: { id: "cclogistics:freight_depot" }
+			id: "06E10000000001EC"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000362", icon: { id: "cclogistics:freight_depot" }, tags: ["ages_colony" "metric=building" "building=cclogistics:freight_depot" "value=1"], type: "custom" }
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001E5"]
+			icon: { id: "coloniescreate:blockhutcobblefactory" }
+			id: "06E10000000001ED"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000363", icon: { id: "coloniescreate:blockhutcobblefactory" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:cobblefactory" "value=1"], type: "custom" }
+			]
+			x: 22.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126"]
+			icon: { id: "sophisticatedstorage:gold_chest" }
+			id: "06E10000000001EE"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E1000000000364", item: { count: 1, id: "sophisticatedstorage:gold_chest" }, type: "item" }
+			]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001E6"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E10000000001EF"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000365", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=25"], type: "custom" }
+			]
+			x: 22.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false, 06E100000000053C: false }
+			dependencies: ["06E1000000000126" "06E100000000053C"]
+			icon: { id: "farmersdelight:rich_soil" }
+			id: "06E1000000000545"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000005D7", icon: { id: "farmersdelight:rich_soil" }, advancement: "farmersdelight:main/get_rich_soil", criterion: "", type: "advancement" }
+			]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126" "06E10000000001E0"]
+			icon: { id: "minecolonies:blockhuthospital" }
+			id: "06E1000000000546"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005D8", icon: { id: "minecraft:carrot" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/stamina" "value=1"], type: "custom" }
+				{ id: "06E10000000005D9", icon: { id: "minecolonies:blockhuthospital" }, tags: ["ages_colony" "metric=building" "building=minecolonies:hospital" "value=1"], type: "custom" }
+			]
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127" "06E10000000001E7"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "06E10000000001F0"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000366", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=4"], type: "custom" }
+			]
+			x: 28.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001F0"]
+			icon: { id: "minecolonies:steak_dinner" }
+			id: "06E10000000001F1"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000367", icon: { id: "minecolonies:blockhutkitchen" }, tags: ["ages_colony" "metric=building" "building=minecolonies:kitchen" "value=4"], type: "custom" }
+				{ id: "06E1000000000368", item: { count: 1, id: "minecolonies:steak_dinner" }, count: 4L, type: "item" }
+			]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127" "06E10000000001E7"]
+			icon: { id: "minecraft:cooked_beef" }
+			id: "06E1000000000547"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005DA", icon: { id: "minecolonies:blockhutcowboy" }, tags: ["ages_colony" "metric=building" "building=minecolonies:cowboy" "value=2"], type: "custom" }
+				{ id: "06E10000000005DB", item: { count: 1, id: "minecraft:cooked_beef" }, count: 64L, type: "item" }
+			]
+			x: 28.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E10000000001E0: false }
+			dependencies: ["06E10000000001E0" "06E10000000001F0"]
+			icon: { id: "minecraft:cooked_beef" }
+			id: "06E10000000001F2"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000369", icon: { id: "minecraft:book" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/keen" "value=1"], type: "custom" }
+				{ id: "06E100000000036A", icon: { id: "minecraft:cooked_beef" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/outpost" "value=1"], type: "custom" }
+			]
+			x: 30.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127" "06E10000000001ED"]
+			icon: { id: "coloniescreate:blockhutbrassfactory" }
+			id: "06E10000000001F5"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000036E", icon: { id: "coloniescreate:blockhutbrassfactory" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:brassfactory" "value=1"], type: "custom" }
+			]
+			x: 28.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127"]
+			icon: { id: "trading_floor:trading_depot" }
+			id: "06E10000000001F6"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000036F", icon: { id: "minecraft:emerald" }, advancement: "trading_floor:money_money_money", criterion: "", type: "advancement" }
+				{ id: "06E1000000000370", item: { count: 1, id: "trading_floor:trading_depot" }, type: "item" }
+			]
+			x: 30.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127"]
+			icon: { id: "mcwroofs:red_striped_awning" }
+			id: "06E10000000001F7"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E1000000000371", icon: { id: "mcwroofs:red_striped_awning" }, observation_type: "block", timer: 20L, to_observe: "mcwroofs:red_striped_awning", type: "observation" }
+				{ id: "06E1000000000372", icon: { id: "domum_ornamentum:architectscutter" }, observation_type: "block", timer: 20L, to_observe: "domum_ornamentum:architectscutter", type: "observation" }
+				{ id: "06E1000000000373", icon: { id: "minecraft:glow_ink_sac" }, advancement: "minecraft:husbandry/make_a_sign_glow", criterion: "", type: "advancement" }
+			]
+			x: 28.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127" "06E10000000001E7"]
+			icon: { id: "minecolonies:blockhutfisherman" }
+			id: "06E10000000004C6"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000004D3", icon: { id: "minecolonies:blockhutfisherman" }, tags: ["ages_colony" "metric=building" "building=minecolonies:fisherman" "value=3"], type: "custom" }
+				{ id: "06E10000000004D4", item: { count: 1, id: "minecraft:oak_boat" }, count: 4L, type: "item" }
+			]
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false, 06E10000000001E0: false }
+			dependencies: ["06E1000000000127" "06E10000000001E0" "06E10000000001E7"]
+			icon: { id: "minecolonies:blockhutschool" }
+			id: "06E1000000000548"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005DC", icon: { id: "minecraft:book" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/higherlearning" "value=1"], type: "custom" }
+				{ id: "06E10000000005DD", icon: { id: "minecolonies:blockhutschool" }, tags: ["ages_colony" "metric=building" "building=minecolonies:school" "value=1"], type: "custom" }
+				{ id: "06E10000000005DE", icon: { id: "minecraft:bookshelf" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/morebooks" "value=1"], type: "custom" }
+			]
+			x: 30.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false }
+			dependencies: ["06E1000000000127" "06E10000000001EA"]
+			icon: { id: "minecolonies:blockhutsawmill" }
+			id: "06E1000000000549"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005DF", icon: { id: "minecolonies:blockhutsawmill" }, tags: ["ages_colony" "metric=building" "building=minecolonies:sawmill" "value=1"], type: "custom" }
+				{ id: "06E10000000005E0", icon: { id: "minecolonies:blockhutblacksmith" }, tags: ["ages_colony" "metric=building" "building=minecolonies:blacksmith" "value=1"], type: "custom" }
+			]
+			x: 28.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false, 06E10000000001E1: false }
+			dependencies: ["06E1000000000127" "06E10000000001E1"]
+			icon: { id: "minecolonies:blockpostbox" }
+			id: "06E100000000054A"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005E1", icon: { id: "minecolonies:blockpostbox" }, observation_type: "block", timer: 20L, to_observe: "minecolonies:blockpostbox", type: "observation" }
+				{ id: "06E10000000005E2", icon: { id: "minecolonies:blockstash" }, observation_type: "block", timer: 20L, to_observe: "minecolonies:blockstash", type: "observation" }
+				{ id: "06E10000000005E3", icon: { id: "create:red_postbox" }, observation_type: "block", timer: 20L, to_observe: "create:red_postbox", type: "observation" }
+			]
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001E8: false }
+			dependencies: ["06E1000000000128" "06E10000000001E8" "06E10000000001F0"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "06E10000000001F9"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000375", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=building" "building=minecolonies:townhall" "value=4"], type: "custom" }
+			]
+			x: 36.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001E1: false }
+			dependencies: ["06E1000000000128" "06E10000000001E1"]
+			icon: { id: "minecraft:rail" }
+			id: "06E10000000001FB"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000378", icon: { id: "minecolonies:blockhutdeliveryman" }, tags: ["ages_colony" "metric=building" "building=minecolonies:deliveryman" "value=3"], type: "custom" }
+				{ id: "06E1000000000379", icon: { id: "minecraft:rail" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/rails" "value=1"], type: "custom" }
+			]
+			x: 36.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001EC: false }
+			dependencies: ["06E1000000000128" "06E10000000001EC"]
+			icon: { id: "create:precision_mechanism" }
+			id: "06E10000000001FC"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000037A", icon: { id: "cclogistics:freight_depot" }, tags: ["ages_colony" "metric=building" "building=cclogistics:freight_depot" "value=3"], type: "custom" }
+				{ id: "06E100000000037B", icon: { id: "create:precision_mechanism" }, tags: ["ages_colony" "metric=research" "research=cclogistics:logistics/stock_tablets" "value=1"], type: "custom" }
+			]
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false }
+			dependencies: ["06E1000000000128" "06E10000000001F5"]
+			icon: { id: "coloniescreate:blockhutprecisionfactory" }
+			id: "06E10000000001FD"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000037C", icon: { id: "coloniescreate:blockhutprecisionfactory" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:precisionfactory" "value=1"], type: "custom" }
+			]
+			x: 34.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001E9: false }
+			dependencies: ["06E1000000000128" "06E10000000001E9"]
+			icon: { id: "minecolonies:mushroom_pizza" }
+			id: "06E10000000001FE"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000037D", icon: { id: "minecolonies:blockhutbaker" }, tags: ["ages_colony" "metric=building" "building=minecolonies:baker" "value=4"], type: "custom" }
+				{ id: "06E100000000037E", item: { count: 1, id: "minecolonies:mushroom_pizza" }, count: 4L, type: "item" }
+			]
+			x: 38.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001EE: false }
+			dependencies: ["06E1000000000128" "06E10000000001EE"]
+			icon: { id: "sophisticatedstorage:diamond_chest" }
+			id: "06E10000000001FF"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E100000000037F", item: { count: 1, id: "sophisticatedstorage:diamond_chest" }, type: "item" }
+			]
+			x: 38.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001E4: false }
+			dependencies: ["06E1000000000128" "06E10000000001E4"]
+			icon: { id: "productivelib:upgrade_time" }
+			id: "06E1000000000200"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000380", item: { count: 1, id: "productivelib:upgrade_time" }, type: "item" }
+			]
+			x: 38.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001EF: false }
+			dependencies: ["06E1000000000128" "06E10000000001EF" "06E10000000001F2"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E1000000000201"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000381", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=50"], type: "custom" }
+			]
+			x: 34.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false }
+			dependencies: ["06E1000000000128"]
+			icon: { id: "supplementaries:notice_board" }
+			id: "06E1000000000209"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000392", item: { count: 1, id: "supplementaries:notice_board" }, type: "item" }
+				{ id: "06E1000000000393", item: { count: 1, id: "supplementaries:flag_white" }, type: "item" }
+				{ id: "06E1000000000394", item: { count: 1, id: "framedblocks:framed_cube" }, count: 8L, type: "item" }
+			]
+			x: 38.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false }
+			dependencies: ["06E1000000000128" "06E1000000000547"]
+			icon: { id: "minecolonies:blockhutshepherd" }
+			id: "06E100000000054B"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005E4", icon: { id: "minecolonies:blockhutshepherd" }, tags: ["ages_colony" "metric=building" "building=minecolonies:shepherd" "value=1"], type: "custom" }
+				{ id: "06E10000000005E5", icon: { id: "minecolonies:blockhutcowboy" }, tags: ["ages_colony" "metric=building" "building=minecolonies:cowboy" "value=1"], type: "custom" }
+				{ id: "06E10000000005E6", icon: { id: "minecolonies:blockhutchickenherder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:chickenherder" "value=1"], type: "custom" }
+				{ id: "06E10000000005E7", icon: { id: "minecolonies:blockhutswineherder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:swineherder" "value=1"], type: "custom" }
+				{ id: "06E10000000005E8", icon: { id: "minecolonies:blockhutrabbithutch" }, tags: ["ages_colony" "metric=building" "building=minecolonies:rabbithutch" "value=1"], type: "custom" }
+			]
+			x: 36.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E100000000053E: false, 06E10000000001E0: false }
+			dependencies: ["06E1000000000128" "06E100000000053E" "06E10000000001E0"]
+			icon: { id: "minecolonies:blockhutcomposter" }
+			id: "06E100000000054C"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005E9", icon: { id: "minecraft:bone_meal" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/biodegradable" "value=1"], type: "custom" }
+				{ id: "06E10000000005EA", icon: { id: "minecolonies:blockhutcomposter" }, tags: ["ages_colony" "metric=building" "building=minecolonies:composter" "value=1"], type: "custom" }
+			]
+			x: 36.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001EA: false }
+			dependencies: ["06E1000000000128" "06E10000000001EA"]
+			icon: { id: "minecolonies:blockhutsmeltery" }
+			id: "06E100000000054D"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005EB", icon: { id: "minecolonies:blockhutsmeltery" }, tags: ["ages_colony" "metric=building" "building=minecolonies:smeltery" "value=3"], type: "custom" }
+			]
+			x: 34.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001ED: false }
+			dependencies: ["06E1000000000128" "06E10000000001ED"]
+			icon: { id: "coloniescreate:blockhutcreatefarm" }
+			id: "06E100000000054E"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005EC", icon: { id: "coloniescreate:blockhutcreatefarm" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:createfarm" "value=1"], type: "custom" }
+				{ id: "06E10000000005ED", icon: { id: "coloniescreate:blockhuttreefarm" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:treefarm" "value=1"], type: "custom" }
+			]
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000128: false, 06E10000000001E3: false }
+			dependencies: ["06E1000000000128" "06E10000000001E3"]
+			icon: { id: "minecraft:hopper" }
+			id: "06E100000000054F"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005EE", icon: { id: "minecraft:hopper" }, observation_type: "entity_type", timer: 20L, to_observe: "productivebees:collector_bee", type: "observation" }
+			]
+			x: 34.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001F0: false }
+			dependencies: ["06E1000000000129" "06E10000000001F0"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "06E1000000000202"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000382", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=5"], type: "custom" }
+			]
+			x: 42.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E10000000001F2: false }
+			dependencies: ["06E10000000001F2" "06E1000000000202"]
+			icon: { id: "minecraft:cooked_beef" }
+			id: "06E10000000001FA"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000376", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/hamlet" "value=1"], type: "custom" }
+				{ id: "06E1000000000377", icon: { id: "minecraft:cooked_beef" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/village" "value=1"], type: "custom" }
+			]
+			x: 44.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E1000000000202" "06E10000000001F9"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "06E1000000000203"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000383", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=building" "building=minecolonies:townhall" "value=5"], type: "custom" }
+			]
+			x: 44.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E1000000000202"]
+			icon: { id: "minecolonies:blockhutuniversity" }
+			id: "06E1000000000204"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000384", icon: { id: "minecolonies:blockhutuniversity" }, tags: ["ages_colony" "metric=building" "building=minecolonies:university" "value=5"], type: "custom" }
+			]
+			x: 44.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false }
+			dependencies: ["06E1000000000129" "06E10000000001FE"]
+			icon: { id: "minecolonies:golden_bread" }
+			id: "06E1000000000205"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000385", icon: { id: "minecolonies:blockhutbaker" }, tags: ["ages_colony" "metric=building" "building=minecolonies:baker" "value=5"], type: "custom" }
+				{ id: "06E1000000000386", item: { count: 1, id: "minecolonies:golden_bread" }, count: 8L, type: "item" }
+			]
+			x: 42.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001EB: false }
+			dependencies: ["06E1000000000129" "06E10000000001EB"]
+			icon: { id: "farmersdelight:honey_glazed_ham_block" }
+			id: "06E1000000000206"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E1000000000387", item: { count: 1, id: "farmersdelight:beef_stew" }, count: 4L, type: "item" }
+				{ id: "06E1000000000388", item: { count: 1, id: "farmersdelight:fish_stew" }, count: 4L, type: "item" }
+				{ id: "06E1000000000389", item: { count: 1, id: "farmersdelight:ratatouille" }, count: 4L, type: "item" }
+				{ id: "06E100000000038A", item: { count: 1, id: "farmersdelight:mushroom_rice" }, count: 4L, type: "item" }
+				{ id: "06E100000000038B", item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }, count: 4L, type: "item" }
+				{ id: "06E100000000038C", item: { count: 1, id: "farmersdelight:vegetable_noodles" }, count: 4L, type: "item" }
+				{ id: "06E100000000038D", item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }, type: "item" }
+				{ id: "06E100000000038E", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, type: "item" }
+			]
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001E0: false }
+			dependencies: ["06E1000000000129" "06E10000000001E0"]
+			icon: { id: "minecolonies:blockhutmysticalsite" }
+			id: "06E1000000000207"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000038F", icon: { id: "minecraft:diamond" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/ambition" "value=1"], type: "custom" }
+				{ id: "06E1000000000390", icon: { id: "minecolonies:blockhutmysticalsite" }, tags: ["ages_colony" "metric=building" "building=minecolonies:mysticalsite" "value=3"], type: "custom" }
+			]
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001E3: false }
+			dependencies: ["06E1000000000129" "06E10000000001E3"]
+			icon: { id: "coloniescreate:blockhutbeefarm" }
+			id: "06E1000000000208"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000391", icon: { id: "coloniescreate:blockhutbeefarm" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:beefarm" "value=1"], type: "custom" }
+			]
+			x: 42.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false }
+			dependencies: ["06E1000000000129" "06E10000000001FF"]
+			icon: { id: "sophisticatedstorage:netherite_barrel" }
+			id: "06E100000000020A"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E1000000000395", item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }, type: "item" }
+			]
+			x: 42.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001EA: false }
+			dependencies: ["06E1000000000129" "06E10000000001EA"]
+			icon: { id: "minecraft:gilded_blackstone" }
+			id: "06E10000000001F3"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000036B", icon: { id: "minecolonies:ancienttome" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/morescrolls" "value=1"], type: "custom" }
+				{ id: "06E100000000036C", icon: { id: "minecraft:gilded_blackstone" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/opennether" "value=1"], type: "custom" }
+			]
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06E10000000001F3"]
+			icon: { id: "minecolonies:blockhutnetherworker" }
+			id: "06E10000000001F4"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000036D", icon: { id: "minecolonies:blockhutnetherworker" }, tags: ["ages_colony" "metric=building" "building=minecolonies:netherworker" "value=1"], type: "custom" }
+			]
+			x: 44.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001F6: false }
+			dependencies: ["06E1000000000129" "06E10000000001F6"]
+			icon: { id: "minecraft:emerald" }
+			id: "06E1000000000550"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005EF", icon: { id: "minecraft:emerald" }, advancement: "trading_floor:drop_shipper", criterion: "", type: "advancement" }
+			]
+			x: 44.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E1000000000543: false, 06E10000000001E0: false }
+			dependencies: ["06E1000000000129" "06E1000000000543" "06E10000000001E0"]
+			icon: { id: "minecolonies:blockhutbarracks" }
+			id: "06E1000000000551"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005F0", icon: { id: "minecraft:iron_block" }, tags: ["ages_colony" "metric=research" "research=minecolonies:combat/tactictraining" "value=1"], type: "custom" }
+				{ id: "06E10000000005F1", icon: { id: "minecolonies:blockhutbarracks" }, tags: ["ages_colony" "metric=building" "building=minecolonies:barracks" "value=1"], type: "custom" }
+			]
+			x: 44.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false, 06E10000000001EB: false }
+			dependencies: ["06E1000000000129" "06E10000000001EB"]
+			icon: { id: "farmersdelight:apple_pie" }
+			id: "06E1000000000552"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005F2", icon: { id: "farmersdelight:apple_pie" }, observation_type: "block", timer: 20L, to_observe: "farmersdelight:apple_pie", type: "observation" }
+				{ id: "06E10000000005F3", icon: { id: "farmersdelight:chocolate_pie" }, observation_type: "block", timer: 20L, to_observe: "farmersdelight:chocolate_pie", type: "observation" }
+				{ id: "06E10000000005F4", icon: { id: "farmersdelight:sweet_berry_cheesecake" }, observation_type: "block", timer: 20L, to_observe: "farmersdelight:sweet_berry_cheesecake", type: "observation" }
+			]
+			x: 46.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false }
+			dependencies: ["06E100000000012A" "06E10000000001FA" "06E1000000000203"]
+			icon: { id: "minecraft:cooked_beef" }
+			id: "06E100000000020B"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000396", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/city" "value=1"], type: "custom" }
+			]
+			x: 50.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000548: false }
+			dependencies: ["06E100000000012A" "06E1000000000204" "06E1000000000548"]
+			icon: { id: "minecraft:bookshelf" }
+			id: "06E100000000020C"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000397", icon: { id: "minecolonies:blockhutlibrary" }, tags: ["ages_colony" "metric=building" "building=minecolonies:library" "value=5"], type: "custom" }
+				{ id: "06E1000000000398", icon: { id: "minecraft:bookshelf" }, tags: ["ages_colony" "metric=research" "research=minecolonies:civilian/master" "value=1"], type: "custom" }
+			]
+			x: 50.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E10000000001EA: false }
+			dependencies: ["06E100000000012A" "06E10000000001EA" "06E1000000000204"]
+			icon: { id: "minecraft:wheat_seeds" }
+			id: "06E100000000020D"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000399", icon: { id: "minecraft:wheat_seeds" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/fertilizer" "value=1"], type: "custom" }
+			]
+			x: 50.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E10000000001FC: false }
+			dependencies: ["06E100000000012A" "06E10000000001FC"]
+			icon: { id: "cclogistics:foremens_hut" }
+			id: "06E100000000020E"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000039A", icon: { id: "create:packager" }, tags: ["ages_colony" "metric=research" "research=cclogistics:logistics/call_a_friend" "value=1"], type: "custom" }
+				{ id: "06E100000000039B", icon: { id: "cclogistics:foremens_hut" }, tags: ["ages_colony" "metric=building" "building=cclogistics:foremens_hut" "value=1"], type: "custom" }
+			]
+			x: 52.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E10000000001FD: false }
+			dependencies: ["06E100000000012A" "06E10000000001FD"]
+			icon: { id: "coloniescreate:blockhutindustrialcomplex" }
+			id: "06E100000000020F"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000039C", icon: { id: "coloniescreate:blockhutindustrialcomplex" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:industrialcomplex" "value=3"], type: "custom" }
+			]
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06E100000000020F"]
+			icon: { id: "coloniescreate:blockhutsteamplant" }
+			id: "06E1000000000553"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005F5", icon: { id: "coloniescreate:blockhutsteamplant" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:steamplant" "value=3"], type: "custom" }
+			]
+			x: 52.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000200: false }
+			dependencies: ["06E100000000012A" "06E1000000000200"]
+			icon: { id: "productivelib:upgrade_simulator" }
+			id: "06E1000000000210"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000039D", item: { count: 1, id: "productivelib:upgrade_simulator" }, type: "item" }
+			]
+			x: 50.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["06E1000000000210"]
+			icon: { id: "modularbees:modular_beehive_core" }
+			id: "06E1000000000211"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000039E", item: { count: 1, id: "modularbees:modular_beehive_core" }, type: "item" }
+			]
+			x: 52.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000201: false }
+			dependencies: ["06E100000000012A" "06E1000000000201" "06E10000000001FA"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E1000000000212"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000039F", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=75"], type: "custom" }
+			]
+			x: 50.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012A: false, 06E1000000000200: false }
+			dependencies: ["06E100000000012A" "06E1000000000200"]
+			icon: { id: "productivebees:sugar_cane_nest" }
+			id: "06E1000000000554"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005F6", icon: { id: "productivebees:sugar_cane_nest" }, observation_type: "entity_type", timer: 20L, to_observe: "productivebees:mason_bee", type: "observation" }
+				{ id: "06E10000000005F7", icon: { id: "minecraft:sugar_cane" }, observation_type: "entity_type", timer: 20L, to_observe: "productivebees:reed_bee", type: "observation" }
+				{ id: "06E10000000005F8", icon: { id: "productivebees:snow_nest" }, observation_type: "entity_type", timer: 20L, to_observe: "productivebees:sweat_bee", type: "observation" }
+			]
+			x: 52.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000001E9: false, 06E10000000001EA: false }
+			dependencies: ["06E100000000012B" "06E10000000001E9" "06E10000000001EA"]
+			icon: { id: "minecraft:chorus_fruit" }
+			id: "06E1000000000213"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000003A0", icon: { id: "minecolonies:blockhutstonemason" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/stonecake" "value=1"], type: "custom" }
+				{ id: "06E10000000003A1", icon: { id: "minecraft:brick" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/theflintstones" "value=1"], type: "custom" }
+				{ id: "06E10000000003A2", icon: { id: "minecraft:chorus_fruit" }, tags: ["ages_colony" "metric=research" "research=minecolonies:technology/knowtheend" "value=1"], type: "custom" }
+			]
+			x: 58.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false }
+			dependencies: ["06E100000000012B"]
+			icon: { id: "minecraft:purpur_block" }
+			id: "06E1000000000214"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003A3", item: { count: 1, id: "minecraft:purpur_block" }, count: 64L, type: "item" }
+				{ id: "06E10000000003A4", item: { count: 1, id: "minecraft:end_stone_bricks" }, count: 64L, type: "item" }
+			]
+			x: 56.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false }
+			dependencies: ["06E100000000012B"]
+			icon: { id: "minecraft:end_rod" }
+			id: "06E1000000000215"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000003A5", item: { count: 1, id: "minecraft:end_rod" }, count: 16L, type: "item" }
+			]
+			x: 58.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06E1000000000214"]
+			icon: { id: "minecraft:chorus_flower" }
+			id: "06E1000000000216"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000003A6", item: { count: 1, id: "minecraft:chorus_flower" }, count: 4L, type: "item" }
+			]
+			x: 58.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000001E1: false }
+			dependencies: ["06E100000000012B" "06E10000000001E1"]
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			id: "06E1000000000217"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003A7", icon: { id: "minecolonies:blockhutwarehouse" }, tags: ["ages_colony" "metric=building" "building=minecolonies:warehouse" "value=5"], type: "custom" }
+			]
+			x: 56.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000001FF: false }
+			dependencies: ["06E100000000012B" "06E10000000001FF"]
+			icon: { id: "sophisticatedstorage:controller" }
+			id: "06E1000000000218"
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000003A8", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }
+			]
+			x: 56.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false }
+			dependencies: ["06E100000000012B"]
+			icon: { id: "minecraft:smooth_stone_slab" }
+			id: "06E10000000004C7"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000004D5", item: { count: 1, id: "minecraft:smooth_stone_slab" }, count: 64L, type: "item" }
+				{ id: "06E10000000004D6", item: { count: 1, id: "minecraft:lantern" }, count: 16L, type: "item" }
+				{ id: "06E10000000004D7", item: { count: 1, id: "minecraft:white_bed" }, type: "item" }
+			]
+			x: 58.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false, 06E10000000004C6: false }
+			dependencies: ["06E100000000012B" "06E10000000004C6"]
+			icon: { id: "coloniescreate:blockhutdock" }
+			id: "06E1000000000555"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005F9", icon: { id: "coloniescreate:blockhutdock" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:dock" "value=1"], type: "custom" }
+				{ id: "06E10000000005FA", icon: { id: "coloniescreate:blockhuthorsestation" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:horsestation" "value=1"], type: "custom" }
+			]
+			x: 56.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false }
+			dependencies: ["06E100000000012C" "06E1000000000213"]
+			icon: { id: "minecolonies:chorus_bread" }
+			id: "06E100000000021A"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003AA", item: { count: 1, id: "minecolonies:chorus_bread" }, count: 8L, type: "item" }
+			]
+			x: 62.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000202: false }
+			dependencies: ["06E100000000012C" "06E1000000000202"]
+			icon: { id: "minecolonies:scroll_tp" }
+			id: "06E100000000021B"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003AB", item: { count: 1, id: "minecolonies:scroll_tp" }, count: 4L, type: "item" }
+				{ id: "06E10000000003AC", item: { count: 1, id: "minecolonies:scroll_area_tp" }, type: "item" }
+			]
+			x: 64.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000200: false }
+			dependencies: ["06E100000000012C" "06E1000000000200"]
+			icon: { id: "productivelib:upgrade_productivity" }
+			id: "06E100000000021C"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003AD", item: { count: 1, id: "productivelib:upgrade_productivity" }, type: "item" }
+			]
+			x: 62.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000211: false }
+			dependencies: ["06E1000000000211" "06E100000000021C"]
+			icon: { id: "modularbees:modular_centrifuge_core" }
+			id: "06E100000000021D"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000003AE", item: { count: 1, id: "modularbees:modular_centrifuge_core" }, type: "item" }
+			]
+			x: 64.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000207: false }
+			dependencies: ["06E100000000012C" "06E1000000000207"]
+			icon: { id: "minecolonies:blockhutmysticalsite" }
+			id: "06E100000000021E"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003AF", icon: { id: "minecolonies:blockhutmysticalsite" }, tags: ["ages_colony" "metric=building" "building=minecolonies:mysticalsite" "value=5"], type: "custom" }
+			]
+			x: 62.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000212: false }
+			dependencies: ["06E100000000012C" "06E1000000000212"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E100000000021F"
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000003B0", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=100"], type: "custom" }
+			]
+			x: 64.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false, 06E1000000000202: false }
+			dependencies: ["06E100000000012C" "06E1000000000202"]
+			icon: { id: "coloniescreate:blockhutelevator" }
+			id: "06E1000000000556"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005FB", icon: { id: "coloniescreate:blockhutelevator" }, tags: ["ages_colony" "metric=building" "building=coloniescreate:elevator" "value=1"], type: "custom" }
+			]
+			x: 62.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012C: false }
+			dependencies: ["06E100000000012C" "06E1000000000216"]
+			icon: { id: "cclogistics:purpur_ballast" }
+			id: "06E1000000000557"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005FC", icon: { id: "cclogistics:gray_ballast" }, observation_type: "block", timer: 20L, to_observe: "cclogistics:gray_ballast", type: "observation" }
+				{ id: "06E10000000005FD", icon: { id: "cclogistics:nether_ballast" }, observation_type: "block", timer: 20L, to_observe: "cclogistics:nether_ballast", type: "observation" }
+				{ id: "06E10000000005FE", icon: { id: "cclogistics:purpur_ballast" }, observation_type: "block", timer: 20L, to_observe: "cclogistics:purpur_ballast", type: "observation" }
+			]
+			x: 62.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000206: false }
+			dependencies: ["06E100000000012D" "06E1000000000206" "06E100000000021A"]
+			icon: { id: "minecolonies:golden_bread" }
+			id: "06E1000000000220"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000003B1", item: { count: 1, id: "minecolonies:golden_bread" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B2", item: { count: 1, id: "minecolonies:chorus_bread" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B3", item: { count: 1, id: "minecolonies:steak_dinner" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B4", item: { count: 1, id: "minecolonies:mushroom_pizza" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B5", item: { count: 1, id: "minecolonies:sushi_roll" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B6", item: { count: 1, id: "minecolonies:mintchoco_cheesecake" }, count: 4L, type: "item" }
+				{ id: "06E10000000003B7", item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }, type: "item" }
+				{ id: "06E10000000003B8", item: { count: 1, id: "farmersdelight:stuffed_pumpkin_block" }, type: "item" }
+				{ id: "06E10000000003B9", item: { count: 1, id: "farmersdelight:rice_roll_medley_block" }, type: "item" }
+			]
+			x: 68.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000203: false, 06E10000000001EA: false }
+			dependencies: ["06E100000000012D" "06E1000000000203" "06E10000000001EA"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "06E1000000000221"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003BA", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=building" "building=minecolonies:residence" "value=5"], type: "custom" }
+				{ id: "06E10000000003BB", icon: { id: "minecolonies:blockhutkitchen" }, tags: ["ages_colony" "metric=building" "building=minecolonies:kitchen" "value=5"], type: "custom" }
+				{ id: "06E10000000003BC", icon: { id: "minecolonies:blockhutsmeltery" }, tags: ["ages_colony" "metric=building" "building=minecolonies:smeltery" "value=5"], type: "custom" }
+				{ id: "06E10000000003BD", icon: { id: "minecolonies:blockhutdeliveryman" }, tags: ["ages_colony" "metric=building" "building=minecolonies:deliveryman" "value=5"], type: "custom" }
+			]
+			x: 68.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false }
+			dependencies: ["06E100000000012D" "06E100000000021C"]
+			icon: { id: "productivelib:upgrade_productivity_4" }
+			id: "06E1000000000222"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000003BE", item: { count: 1, id: "productivelib:upgrade_productivity_4" }, type: "item" }
+			]
+			x: 68.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false }
+			dependencies: ["06E100000000012D"]
+			icon: { id: "minecraft:bell" }
+			id: "06E1000000000223"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E10000000003BF", type: "checkmark" }
+			]
+			x: 70.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E10000000001FA: false }
+			dependencies: ["06E100000000012D" "06E100000000021F" "06E10000000001FA"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "06E1000000000224"
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E10000000003C0", icon: { id: "minecolonies:blockhutcitizen" }, tags: ["ages_colony" "metric=citizens" "value=120"], type: "custom" }
+			]
+			x: 68.0d
+			y: 4.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000202: false, 06E1000000000547: false }
+			dependencies: ["06E100000000012D" "06E1000000000202" "06E1000000000547"]
+			icon: { id: "minecolonies:blockhutfarmer" }
+			id: "06E1000000000558"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E10000000005FF", icon: { id: "minecolonies:blockhutfarmer" }, tags: ["ages_colony" "metric=building" "building=minecolonies:farmer" "value=5"], type: "custom" }
+				{ id: "06E1000000000600", icon: { id: "minecolonies:blockhutlumberjack" }, tags: ["ages_colony" "metric=building" "building=minecolonies:lumberjack" "value=5"], type: "custom" }
+				{ id: "06E1000000000601", icon: { id: "minecolonies:blockhutminer" }, tags: ["ages_colony" "metric=building" "building=minecolonies:miner" "value=5"], type: "custom" }
+				{ id: "06E1000000000602", icon: { id: "minecolonies:blockhutcowboy" }, tags: ["ages_colony" "metric=building" "building=minecolonies:cowboy" "value=5"], type: "custom" }
+			]
+			x: 68.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000206: false }
+			dependencies: ["06E100000000012D" "06E1000000000206"]
+			icon: { id: "farmersdelight:tomato_crate" }
+			id: "06E1000000000559"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E1000000000603", item: { count: 1, id: "farmersdelight:carrot_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000604", item: { count: 1, id: "farmersdelight:potato_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000605", item: { count: 1, id: "farmersdelight:beetroot_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000606", item: { count: 1, id: "farmersdelight:cabbage_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000607", item: { count: 1, id: "farmersdelight:tomato_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000608", item: { count: 1, id: "farmersdelight:onion_crate" }, count: 4L, type: "item" }
+				{ id: "06E1000000000609", item: { count: 1, id: "farmersdelight:rice_bag" }, count: 4L, type: "item" }
+			]
+			x: 68.0d
+			y: 10.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000548: false, 06E1000000000202: false }
+			dependencies: ["06E100000000012D" "06E1000000000548" "06E1000000000202"]
+			icon: { id: "minecolonies:blockhutschool" }
+			id: "06E100000000055A"
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000060A", icon: { id: "minecolonies:blockhutschool" }, tags: ["ages_colony" "metric=building" "building=minecolonies:school" "value=5"], type: "custom" }
+				{ id: "06E100000000060B", icon: { id: "minecolonies:blockhuthospital" }, tags: ["ages_colony" "metric=building" "building=minecolonies:hospital" "value=5"], type: "custom" }
+			]
+			x: 70.0d
+			y: 6.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000206: false }
+			dependencies: ["06E100000000012D" "06E1000000000206"]
+			icon: { id: "farmersdelight:pasta_with_meatballs" }
+			id: "06E100000000055B"
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=settlement" "points=40"]
+			tasks: [
+				{ id: "06E100000000060C", icon: { id: "farmersdelight:pasta_with_meatballs" }, advancement: "farmersdelight:main/master_chef", criterion: "", type: "advancement" }
+			]
+			x: 70.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012D: false, 06E1000000000550: false }
+			dependencies: ["06E100000000012D" "06E1000000000550"]
+			icon: { id: "minecraft:emerald_block" }
+			id: "06E100000000055C"
+			optional: true
+			tags: ["ages_points" "path=settlement" "points=20"]
+			tasks: [
+				{ id: "06E100000000060D", icon: { id: "minecraft:emerald_block" }, advancement: "trading_floor:happy_jeff", criterion: "", type: "advancement" }
+			]
+			x: 70.0d
+			y: 8.0d
 		}
 	]
 }

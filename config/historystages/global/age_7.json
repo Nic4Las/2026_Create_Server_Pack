@@ -1,0 +1,22 @@
+{
+  "display_name": "Age 7: The Long Reach",
+  "icon": "enderstorage:ender_chest",
+  "mode": "external",
+  "notify": false,
+  "items": [
+    { "id": "computercraft:wireless_modem_advanced", "unlock_actions": ["pickup", "loot"] },
+    { "id": "advancedperipherals:chunk_controller", "unlock_actions": ["pickup", "loot"] },
+    { "id": "railways:remote_lens", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createthrusters:entity_launcher", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:grapplin_whisk", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:deepshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:source_spawner", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:ritual_chunk_loading", "unlock_actions": ["pickup", "loot"] }
+  ],
+  "mods": [
+    "enderstorage",
+    "createendertransmission",
+    "create_hypertube",
+    "modularbees"
+  ]
+}

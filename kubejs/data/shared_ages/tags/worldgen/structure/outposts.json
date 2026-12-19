@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "id": "minecraft:pillager_outpost", "required": false },
+    "#ctov:pillager_outpost"
+  ]
+}

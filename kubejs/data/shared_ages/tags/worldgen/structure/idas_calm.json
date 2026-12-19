@@ -1,0 +1,24 @@
+{
+  "values": [
+    { "id": "idas:wizard_tower", "required": false },
+    { "id": "idas:enchantingtower", "required": false },
+    { "id": "idas:botanist", "required": false },
+    { "id": "idas:beekeepers_house", "required": false },
+    { "id": "idas:farmhouse", "required": false },
+    { "id": "idas:fishermans_lodge", "required": false },
+    { "id": "idas:hunters_cabin", "required": false },
+    { "id": "idas:the_log", "required": false },
+    { "id": "idas:cottage", "required": false },
+    { "id": "idas:mason_house", "required": false },
+    { "id": "idas:brickhouse", "required": false },
+    { "id": "idas:wacky_wares", "required": false },
+    { "id": "idas:pumpkin_cafe", "required": false },
+    { "id": "idas:redhorn_guild", "required": false },
+    { "id": "idas:winter_wagon", "required": false },
+    { "id": "idas:abandoned_vineyard", "required": false },
+    { "id": "idas:abandoned_lighthouse", "required": false },
+    { "id": "idas:hermits_hollow", "required": false },
+    { "id": "terralith:valley_lodge", "required": false },
+    { "id": "terralith:glacial_hut", "required": false }
+  ]
+}

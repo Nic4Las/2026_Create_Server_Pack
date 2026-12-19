@@ -1,151 +1,65 @@
 {
-  "display_name": "The End Age",
+  "display_name": "Open Skies: flight and teleport",
   "icon": "minecraft:elytra",
   "mode": "external",
   "notify": false,
-  "dimensions": [
-    "minecraft:the_end"
-  ],
   "items": [
-    {
-      "id": "minecraft:elytra",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "enderitemod:enderite_elytra",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "enderitemod:enderite_elytra_seperated",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "create_sa:andesite_jetpack_chestplate",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "create_sa:copper_jetpack_chestplate",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "create_sa:brass_jetpack_chestplate",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "create_sa:netherite_jetpack_chestplate",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "create_sa:curios_jetpack",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:ritual_flight",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:glyph_glide",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:belt_of_levitation",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:ritual_warping",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:warp_scroll",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_nouveau:stable_warp_scroll",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:glyph_recall",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:nexus_warp_scroll",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:exploration_warp_scroll",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:warp_index",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:stabilized_warp_index",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    },
-    {
-      "id": "ars_additions:warp_nexus",
-      "unlock_actions": [
-        "pickup",
-        "loot"
-      ]
-    }
-  ]
+    { "id": "minecraft:elytra", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:dried_ghast", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:white_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:orange_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:magenta_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:light_blue_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:yellow_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:lime_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:pink_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:gray_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:light_gray_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:cyan_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:purple_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:blue_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:brown_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:green_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:red_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecraft:black_harness", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:andesite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:copper_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:brass_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:netherite_jetpack_chestplate", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_sa:curios_jetpack", "unlock_actions": ["pickup", "loot"] },
+    { "id": "enderitemod:enderite_elytra", "unlock_actions": ["pickup", "loot"] },
+    { "id": "enderitemod:enderite_elytra_seperated", "unlock_actions": ["pickup", "loot"] },
+    { "id": "enderscape:mirror", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecolonies:scroll_tp", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecolonies:scroll_area_tp", "unlock_actions": ["pickup", "loot"] },
+    { "id": "minecolonies:chorus_bread", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:ritual_flight", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:glyph_glide", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:belt_of_levitation", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:jump_ring", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:thread_gliding", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_zero:staff_aetherwalk", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_zero:zero_gravity_effect", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:ritual_warping", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:warp_scroll", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:stable_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:portal", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:planarium", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:glyph_mark", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:glyph_recall", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:unstable_reliquary", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:nexus_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:exploration_warp_scroll", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:void_protection_charm", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_controle:scroll_holder", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_controle:warping_spell_prism", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_zero:staff_switcheroo", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_nouveau:caster_tome", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_elemental:air_caster_tome", "unlock_actions": ["pickup", "loot"] }
+  ],
+  "entities": {
+    "interactionlock": [
+      "minecraft:happy_ghast"
+    ]
+  }
 }

@@ -1,0 +1,730 @@
+{
+ "create:belt": {
+  "needs": [
+   "create:belt_connector",
+   "create:shaft"
+  ]
+ },
+ "create:brass_casing": {
+  "needs": [
+   "create:brass_casing"
+  ]
+ },
+ "create:copper_casing": {
+  "needs": [
+   "create:copper_casing"
+  ]
+ },
+ "create:conductor": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ],
+   "create:schedule"
+  ]
+ },
+ "create:contraption_actors": {
+  "needs": [
+   [
+    "create:mechanical_drill",
+    "create:mechanical_saw",
+    "create:mechanical_harvester"
+   ],
+   [
+    "create:mechanical_bearing",
+    "create:mechanical_piston",
+    "create:cart_assembler",
+    "create:rope_pulley",
+    "create:gantry_carriage"
+   ],
+   "create:super_glue"
+  ]
+ },
+ "create:crushing_wheel": {
+  "needs": [
+   "create:crushing_wheel"
+  ]
+ },
+ "create:deployer": {
+  "needs": [
+   "create:deployer"
+  ]
+ },
+ "create:display_board_0": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ],
+   "create:display_board",
+   "create:display_link"
+  ]
+ },
+ "create:display_link": {
+  "needs": [
+   "create:display_link"
+  ]
+ },
+ "create:diving_suit_lava": {
+  "needs": [
+   "create:netherite_diving_helmet",
+   "create:netherite_backtank",
+   "minecraft:netherite_leggings",
+   "create:netherite_diving_boots"
+  ]
+ },
+ "create:factory_gauge": {
+  "needs": [
+   "create:factory_gauge",
+   "create:packager",
+   "create:stock_link"
+  ]
+ },
+ "create:fan_processing": {
+  "needs": [
+   "create:encased_fan"
+  ]
+ },
+ "create:frogport": {
+  "needs": [
+   "create:package_frogport",
+   "create:chain_conveyor",
+   "create:packager"
+  ]
+ },
+ "create:long_train": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ]
+  ]
+ },
+ "create:long_travel": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ]
+  ]
+ },
+ "create:mechanical_arm": {
+  "needs": [
+   "create:mechanical_arm"
+  ]
+ },
+ "create:mechanical_mixer": {
+  "needs": [
+   "create:mechanical_mixer",
+   "create:basin"
+  ]
+ },
+ "create:packager": {
+  "needs": [
+   "create:packager"
+  ]
+ },
+ "create:spout": {
+  "needs": [
+   "create:spout"
+  ]
+ },
+ "create:steam_engine": {
+  "needs": [
+   "create:steam_engine",
+   "create:fluid_tank",
+   "create:shaft",
+   [
+    "create:blaze_burner",
+    "minecraft:campfire"
+   ]
+  ]
+ },
+ "create:steam_engine_maxed": {
+  "needs": [
+   "create:steam_engine",
+   "create:fluid_tank",
+   "create:mechanical_pump",
+   "create:blaze_burner",
+   "create:blaze_cake"
+  ]
+ },
+ "create:stock_ticker": {
+  "needs": [
+   "create:stock_ticker",
+   "create:stock_link",
+   "create:packager",
+   "create:red_seat"
+  ]
+ },
+ "create:track_crafting_factory": {
+  "needs": [
+   "create:mechanical_press",
+   "create:track"
+  ]
+ },
+ "create:track_signal": {
+  "needs": [
+   "create:track_signal",
+   "create:track"
+  ]
+ },
+ "create:train": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ]
+  ]
+ },
+ "create:train_casing_00": {
+  "needs": [
+   "create:railway_casing"
+  ]
+ },
+ "create:water_wheel": {
+  "needs": [
+   "create:water_wheel"
+  ]
+ },
+ "create_connected:kinetic_battery": {
+  "needs": [
+   "create_connected:kinetic_battery"
+  ]
+ },
+ "create_enchantment_industry:blazing_enchantment": {
+  "needs": [
+   "create_enchantment_industry:blaze_enchanter",
+   "fluid:create_enchantment_industry:experience"
+  ]
+ },
+ "create_enchantment_industry:experienced_recycler": {
+  "needs": [
+   "create_enchantment_industry:mechanical_grindstone"
+  ]
+ },
+ "create_enchantment_industry:transcendent_overclock": {
+  "needs": [
+   "create_enchantment_industry:blaze_enchanter",
+   "create_enchantment_industry:super_experience_block"
+  ]
+ },
+ "powergrid:electric_motor": {
+  "needs": [
+   "powergrid:electric_motor"
+  ]
+ },
+ "powergrid:transformer": {
+  "needs": [
+   "powergrid:transformer_core",
+   "powergrid:wire"
+  ]
+ },
+ "aeronautics:head_in_the_clouds": {
+  "needs": [
+   "aeronautics:white_envelope",
+   [
+    "aeronautics:adjustable_burner",
+    "aeronautics:steam_vent"
+   ],
+   "simulated:physics_assembler"
+  ]
+ },
+ "aeronautics:in_thrust_we_trust": {
+  "needs": [
+   "aeronautics:propeller_bearing",
+   "simulated:white_symmetric_sail"
+  ]
+ },
+ "aeronautics:now_available_in_pink": {
+  "needs": [
+   "aeronautics:pearlescent_levitite"
+  ]
+ },
+ "aeronautics:unidentified_floating_object": {
+  "needs": [
+   "aeronautics:levitite"
+  ]
+ },
+ "simulated:a_calculated_connection": {
+  "needs": [
+   "simulated:docking_connector"
+  ]
+ },
+ "simulated:can_we_get_much_higher": {
+  "needs": [
+   "simulated:altitude_sensor"
+  ],
+  "why": "height where the air ends; needs a flying machine"
+ },
+ "simulated:steamless_engine": {
+  "needs": [
+   [
+    "simulated:red_portable_engine",
+    "simulated:white_portable_engine"
+   ]
+  ]
+ },
+ "apotheosis:progression/haven": {
+  "needs": [
+   "affix:apotheosis:common"
+  ]
+ },
+ "apotheosis:progression/frontier": {
+  "needs": [
+   "affix:apotheosis:common"
+  ]
+ },
+ "apotheosis:progression/ascent": {
+  "needs": [
+   "affix:apotheosis:uncommon",
+   "dim:minecraft:overworld"
+  ],
+  "why": "also kill an Invader, a named monster of the Overworld"
+ },
+ "apotheosis:gateways/frontier": {
+  "needs": [
+   "gate:apotheosis:tiered/frontier"
+  ]
+ },
+ "apotheosis:gateways/pinnacle": {
+  "needs": [
+   "gate:apotheosis:tiered/pinnacle"
+  ]
+ },
+ "apothic_enchanting:30ench": {
+  "needs": [
+   "ench:30/0/0/-1/-1/-1"
+  ]
+ },
+ "apothic_enchanting:60ench": {
+  "needs": [
+   "ench:60/0/0/-1/-1/-1"
+  ]
+ },
+ "apothic_enchanting:80ench": {
+  "needs": [
+   "ench:80/0/0/-1/-1/-1"
+  ]
+ },
+ "apothic_enchanting:100ench": {
+  "needs": [
+   "ench:100/0/0/-1/-1/-1"
+  ]
+ },
+ "ars_nouveau:create_portal": {
+  "needs": [
+   "block:ars_nouveau:portal"
+  ]
+ },
+ "ars_nouveau:familiar": {
+  "needs": [
+   "ars_nouveau:ritual_binding",
+   "ars_nouveau:ritual_brazier",
+   [
+    "ars_nouveau:starbuncle_charm",
+    "ars_nouveau:whirlisprig_charm",
+    "ars_nouveau:wixie_charm"
+   ]
+  ]
+ },
+ "ars_nouveau:wixie_cook": {
+  "needs": [
+   "ars_nouveau:wixie_charm",
+   [
+    "minecraft:furnace",
+    "minecraft:cauldron"
+   ]
+  ]
+ },
+ "lootr:10loot": {
+  "needs": [
+   "dim:minecraft:overworld"
+  ]
+ },
+ "lootr:100loot": {
+  "needs": [
+   "dim:minecraft:overworld"
+  ]
+ },
+ "minecolonies:minecolonies/place_townhall": {
+  "needs": [
+   "minecolonies:blockhuttownhall"
+  ]
+ },
+ "minecraft:adventure/avoid_vibration": {
+  "needs": [
+   "dim:minecraft:overworld"
+  ],
+  "why": "sneak near a sculk sensor or the warden"
+ },
+ "minecraft:adventure/trade": {
+  "needs": [
+   "entity:minecraft:villager"
+  ]
+ },
+ "minecraft:nether/fast_travel": {
+  "needs": [
+   "dim:minecraft:overworld",
+   "dim:minecraft:the_nether"
+  ],
+  "why": "7000 blocks on the surface by way of the Nether"
+ },
+ "minecraft:end/enter_end_gateway": {
+  "needs": [
+   "dim:minecraft:the_end",
+   "entity:minecraft:ender_dragon"
+  ],
+  "why": "the gateway opens when the dragon dies"
+ },
+ "create:shifting_gears": {
+  "needs": [
+   "create:cogwheel",
+   "create:large_cogwheel"
+  ]
+ },
+ "create:stressometer": {
+  "needs": [
+   "create:stressometer"
+  ]
+ },
+ "create:funnel": {
+  "needs": [
+   "create:andesite_funnel"
+  ]
+ },
+ "create:chute": {
+  "needs": [
+   "create:chute"
+  ]
+ },
+ "create:mechanical_pump_0": {
+  "needs": [
+   "create:mechanical_pump"
+  ]
+ },
+ "create:glass_pipe": {
+  "needs": [
+   "create:fluid_pipe",
+   "create:wrench"
+  ]
+ },
+ "create:windmill": {
+  "needs": [
+   "create:windmill_bearing",
+   [
+    "create:white_sail",
+    "#minecraft:wool"
+   ]
+  ]
+ },
+ "create:windmill_maxed": {
+  "needs": [
+   "create:windmill_bearing",
+   [
+    "create:white_sail",
+    "#minecraft:wool"
+   ]
+  ]
+ },
+ "simulated:unpowered_steering": {
+  "needs": [
+   "simulated:steering_wheel"
+  ]
+ },
+ "simulated:i_declare_thee": {
+  "needs": [
+   "simulated:white_nameplate"
+  ]
+ },
+ "simulated:measure_once_build_twice": {
+  "needs": [
+   "simulated:contraption_diagram"
+  ]
+ },
+ "create:millstone": {
+  "needs": [
+   "create:millstone"
+  ]
+ },
+ "create:hose_pulley": {
+  "needs": [
+   "create:hose_pulley",
+   "create:mechanical_pump"
+  ]
+ },
+ "create:portable_storage_interface": {
+  "needs": [
+   "create:portable_storage_interface"
+  ]
+ },
+ "simulated:learning_the_ropes": {
+  "needs": [
+   "simulated:rope_connector",
+   "simulated:rope_coupling"
+  ]
+ },
+ "create:table_cloth_shop": {
+  "needs": [
+   "create:white_table_cloth",
+   "create:stock_ticker",
+   "entity:minecraft:villager"
+  ]
+ },
+ "create:linked_controller": {
+  "needs": [
+   "create:linked_controller",
+   "create:redstone_link"
+  ]
+ },
+ "create:package_chute_throw": {
+  "needs": [
+   "create:chute",
+   "create:packager"
+  ]
+ },
+ "create:fist_bump": {
+  "needs": [
+   "create:deployer"
+  ]
+ },
+ "create:steam_whistle": {
+  "needs": [
+   "create:steam_whistle",
+   "create:fluid_tank",
+   [
+    "create:blaze_burner",
+    "minecraft:campfire"
+   ]
+  ]
+ },
+ "create:speed_controller": {
+  "needs": [
+   "create:rotation_speed_controller"
+  ]
+ },
+ "create:train_whistle": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ],
+   "create:steam_whistle"
+  ]
+ },
+ "create:arm_blaze_burner": {
+  "needs": [
+   "create:mechanical_arm",
+   "create:blaze_burner"
+  ]
+ },
+ "create:train_portal": {
+  "needs": [
+   "create:track",
+   "create:track_station",
+   "create:railway_casing",
+   "create:controls",
+   [
+    "create:red_seat",
+    "create:white_seat"
+   ],
+   "dim:minecraft:the_nether"
+  ]
+ },
+ "simulated:i_paid_for_the_whole_typewriter": {
+  "needs": [
+   "simulated:linked_typewriter",
+   "create:redstone_link"
+  ]
+ },
+ "create_enchantment_industry:spirit_taking": {
+  "needs": [
+   "create_enchantment_industry:experience_hatch",
+   "create:fluid_tank"
+  ]
+ },
+ "create_enchantment_industry:copiable_mystery": {
+  "needs": [
+   "create_enchantment_industry:printer",
+   "fluid:create_enchantment_industry:experience"
+  ]
+ },
+ "create_enchantment_industry:sigil_forging": {
+  "needs": [
+   "create_enchantment_industry:blaze_enchanter",
+   "create_enchantment_industry:enchanting_template",
+   "fluid:create_enchantment_industry:experience"
+  ]
+ },
+ "create_enchantment_industry:sigil_casting": {
+  "needs": [
+   "create_enchantment_industry:blaze_forger",
+   "create_enchantment_industry:enchanting_template",
+   "fluid:create_enchantment_industry:experience"
+  ]
+ },
+ "simulated:get_a_grip": {
+  "needs": [
+   [
+    "simulated:iron_handle",
+    "simulated:copper_handle"
+   ]
+  ]
+ },
+ "aeronautics:song_of_the_sky": {
+  "needs": [
+   "aeronautics:music_disc_cloud_skipper"
+  ]
+ },
+ "create:pipe_organ": {
+  "needs": [
+   "create:steam_whistle",
+   "create:fluid_tank",
+   [
+    "create:blaze_burner",
+    "minecraft:campfire"
+   ]
+  ]
+ },
+ "create:musical_arm": {
+  "needs": [
+   "create:mechanical_arm",
+   "minecraft:jukebox",
+   "#c:music_discs"
+  ]
+ },
+ "farmersdelight:main/use_cutting_board": {
+  "needs": [
+   "farmersdelight:cutting_board",
+   "farmersdelight:flint_knife"
+  ]
+ },
+ "minecolonies:minecolonies/fulfill_request": {
+  "needs": [
+   "minecolonies:blockhutbuilder"
+  ]
+ },
+ "farmersdelight:main/harvest_ropelogged_tomato": {
+  "needs": [
+   "farmersdelight:tomato_seeds",
+   "farmersdelight:rope"
+  ]
+ },
+ "trading_floor:money_money_money": {
+  "needs": [
+   "trading_floor:trading_depot",
+   "entity:minecraft:villager"
+  ]
+ },
+ "trading_floor:drop_shipper": {
+  "needs": [
+   "trading_floor:trading_depot",
+   "entity:minecraft:villager"
+  ]
+ },
+ "trading_floor:happy_jeff": {
+  "needs": [
+   "trading_floor:trading_depot",
+   "entity:minecraft:villager"
+  ]
+ },
+ "create:diving_suit": {
+  "needs": [
+   "create:copper_diving_helmet",
+   "create:copper_backtank"
+  ]
+ },
+ "minecraft:husbandry/ride_a_boat_with_a_goat": {
+  "needs": [
+   "entity:minecraft:goat",
+   "#minecraft:boats"
+  ]
+ },
+ "enderscape:pull_item_with_attractor": {
+  "needs": [
+   "enderscape:magnia_attractor",
+   "enderscape:nebulite"
+  ]
+ },
+ "apotheosis:gateways/summit": {
+  "needs": [
+   "gate:apotheosis:tiered/summit"
+  ]
+ },
+ "ars_nouveau:prismatic": {
+  "needs": [
+   "ars_nouveau:spell_prism"
+  ]
+ },
+ "ars_nouveau:shrunk_starbuncle": {
+  "needs": [
+   "ars_nouveau:mob_jar",
+   "ars_nouveau:ritual_containment",
+   "ars_nouveau:ritual_brazier",
+   "entity:ars_nouveau:starbuncle"
+  ]
+ },
+ "ars_nouveau:summon_strider": {
+  "needs": [
+   "ars_nouveau:glyph_summon_steed",
+   "ars_elemental:lesser_fire_focus"
+  ]
+ },
+ "ars_nouveau:wixie_stoneworks": {
+  "needs": [
+   "ars_nouveau:wixie_charm",
+   "minecraft:stonecutter"
+  ]
+ },
+ "ars_additions:find_ruined_portal": {
+  "needs": [
+   "dim:minecraft:overworld"
+  ]
+ },
+ "ars_additions:create_ruined_portal": {
+  "needs": [
+   "ars_additions:exploration_warp_scroll",
+   "dim:minecraft:overworld"
+  ]
+ },
+ "apothic_enchanting:quanta50": {
+  "needs": [
+   "ench:0/50/0/-1/-1/-1"
+  ]
+ },
+ "apothic_enchanting:arcana50": {
+  "needs": [
+   "ench:0/0/50/-1/-1/-1"
+  ]
+ },
+ "apothic_enchanting:max_stats": {
+  "needs": [
+   "ench:100/100/100/-1/-1/-1"
+  ]
+ }
+}

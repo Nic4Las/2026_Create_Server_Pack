@@ -9,32 +9,193 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "minecraft:oak_sapling" }
+			hide_dependent_lines: true
+			icon: { id: "minecraft:campfire" }
 			id: "06E0000000000001"
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
-				{ id: "06E1000000000101", icon: { id: "minecraft:oak_sapling" }, tags: ["ages_task" "age=1" "kind=start"], type: "custom" }
+				{ id: "06E1000000000101", icon: { id: "minecraft:campfire" }, tags: ["ages_task" "age=1" "kind=start"], type: "custom" }
 			]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["06E0000000000001"]
-			icon: { id: "create:mechanical_crafter" }
+			hide_dependent_lines: true
+			icon: { id: "create:blaze_burner" }
 			id: "06E0000000000002"
+			rewards: [
+				{ id: "06E1000000000666", item: { count: 1, id: "paraglider:stamina_vessel" }, team_reward: false, type: "item" }
+			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
+			tags: ["ages_age" "age=2"]
 			tasks: [
 				{ id: "06E1000000000102", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=2" "kind=points"], type: "custom" }
 				{ id: "06E1000000000103", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=2" "kind=paths"], type: "custom" }
-				{ id: "06E1000000000104", icon: { id: "create:andesite_alloy" }, tags: ["ages_task" "age=2" "kind=donate:alloy"], type: "custom" }
-				{ id: "06E1000000000105", icon: { id: "minecraft:bread" }, tags: ["ages_task" "age=2" "kind=donate:bread"], type: "custom" }
-				{ id: "06E1000000000106", icon: { id: "minecraft:bone" }, tags: ["ages_task" "age=2" "kind=donate:bone"], type: "custom" }
-				{ id: "06E1000000000107", icon: { id: "minecraft:player_head" }, tags: ["ages_task" "age=2" "kind=contributors"], type: "custom" }
+				{ consume_items: true, count: 32L, id: "06E1000000000104", item: { count: 1, id: "create:andesite_alloy" }, tags: ["ages_donation" "age=2" "key=alloy"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E1000000000105", item: { count: 1, id: "minecraft:bread" }, tags: ["ages_donation" "age=2" "key=bread"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E1000000000284", item: { count: 1, id: "minecraft:leather" }, tags: ["ages_donation" "age=2" "key=leather"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E1000000000285", item: { count: 1, id: "ars_nouveau:source_gem" }, tags: ["ages_donation" "age=2" "key=source_gem"], type: "item" }
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E0000000000002"]
+			hide_dependent_lines: true
+			icon: { id: "create:precision_mechanism" }
+			id: "06E1000000000126"
+			rewards: [
+				{ id: "06E1000000000667", item: { count: 1, id: "paraglider:stamina_vessel" }, team_reward: false, type: "item" }
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=3"]
+			tasks: [
+				{ id: "06E1000000000286", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=3" "kind=points"], type: "custom" }
+				{ id: "06E1000000000287", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=3" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 64L, id: "06E1000000000288", item: { count: 1, id: "create:brass_ingot" }, tags: ["ages_donation" "age=3" "key=brass"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E1000000000289", item: { count: 1, id: "minecraft:honeycomb" }, tags: ["ages_donation" "age=3" "key=honeycomb"], type: "item" }
+				{ consume_items: true, count: 32L, id: "06E100000000028A", item: { count: 1, id: "minecraft:quartz" }, tags: ["ages_donation" "age=3" "key=quartz"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E10000000004C8", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, tags: ["ages_donation" "age=3" "key=magebloom"], type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E1000000000126"]
+			hide_dependent_lines: true
+			icon: { id: "createaddition:tesla_coil" }
+			id: "06E1000000000127"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=4"]
+			tasks: [
+				{ id: "06E100000000028C", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=4" "kind=points"], type: "custom" }
+				{ id: "06E100000000028D", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=4" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 8L, id: "06E100000000028E", item: { count: 1, id: "create:precision_mechanism" }, tags: ["ages_donation" "age=4" "key=precision"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E10000000004C9", item: { count: 1, id: "farmersdelight:vegetable_soup" }, tags: ["ages_donation" "age=4" "key=vegetable_soup"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E1000000000290", item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }, tags: ["ages_donation" "age=4" "key=scrap_metal"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E10000000004CA", item: { count: 1, id: "ars_nouveau:fire_essence" }, tags: ["ages_donation" "age=4" "key=fire_essence"], type: "item" }
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E1000000000127"]
+			hide_dependent_lines: true
+			icon: { id: "createoreexcavation:drilling_machine" }
+			id: "06E1000000000128"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=5"]
+			tasks: [
+				{ id: "06E1000000000292", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=5" "kind=points"], type: "custom" }
+				{ id: "06E1000000000293", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=5" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 16L, id: "06E1000000000294", item: { count: 1, id: "createaddition:electrum_ingot" }, tags: ["ages_donation" "age=5" "key=electrum"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E10000000004CB", item: { count: 1, id: "minecraft:pumpkin_pie" }, tags: ["ages_donation" "age=5" "key=pumpkin_pie"], type: "item" }
+				{ consume_items: true, count: 32L, id: "06E10000000004CC", item: { count: 1, id: "minecraft:kelp" }, tags: ["ages_donation" "age=5" "key=kelp"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E1000000000297", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, tags: ["ages_donation" "age=5" "key=manipulation"], type: "item" }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E1000000000128"]
+			hide_dependent_lines: true
+			icon: { id: "minecraft:netherite_ingot" }
+			id: "06E1000000000129"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=6"]
+			tasks: [
+				{ id: "06E1000000000298", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=6" "kind=points"], type: "custom" }
+				{ id: "06E1000000000299", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=6" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 32L, id: "06E1000000000586", item: { count: 1, id: "minecraft:redstone_block" }, tags: ["ages_donation" "age=6" "key=redstone"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E10000000004CE", item: { count: 1, id: "farmersdelight:beef_stew" }, tags: ["ages_donation" "age=6" "key=beef_stew"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E10000000004CF", item: { count: 1, id: "minecraft:emerald" }, tags: ["ages_donation" "age=6" "key=emerald"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E10000000004D0", item: { count: 1, id: "ars_nouveau:source_gem_block" }, tags: ["ages_donation" "age=6" "key=source_block"], type: "item" }
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E1000000000129"]
+			hide_dependent_lines: true
+			icon: { id: "enderstorage:ender_chest" }
+			id: "06E100000000012A"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=7"]
+			tasks: [
+				{ id: "06E100000000029E", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=7" "kind=points"], type: "custom" }
+				{ id: "06E100000000029F", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=7" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 32L, id: "06E10000000002A0", item: { count: 1, id: "createthrusters:blackstone_alloy" }, tags: ["ages_donation" "age=7" "key=blackstone_alloy"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E1000000000503", item: { count: 1, id: "farmersdelight:chicken_soup" }, tags: ["ages_donation" "age=7" "key=chicken_soup"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E10000000002A2", item: { count: 1, id: "minecraft:ancient_debris" }, tags: ["ages_donation" "age=7" "key=ancient_debris"], type: "item" }
+				{ consume_items: true, count: 32L, id: "06E10000000002A3", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, tags: ["ages_donation" "age=7" "key=magebloom"], type: "item" }
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E100000000012A"]
+			hide_dependent_lines: true
+			icon: { id: "minecraft:dragon_head" }
+			id: "06E100000000012B"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=8"]
+			tasks: [
+				{ id: "06E10000000002A4", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=8" "kind=points"], type: "custom" }
+				{ id: "06E10000000002A5", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=8" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 64L, id: "06E1000000000504", item: { count: 1, id: "create:track" }, tags: ["ages_donation" "age=8" "key=track"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E10000000002A8", item: { count: 1, id: "minecraft:golden_apple" }, tags: ["ages_donation" "age=8" "key=golden_apple"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E10000000002A6", item: { count: 1, id: "minecraft:ender_eye" }, tags: ["ages_donation" "age=8" "key=ender_eye"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E10000000002A9", item: { count: 1, id: "ars_nouveau:source_gem_block" }, tags: ["ages_donation" "age=8" "key=source_block"], type: "item" }
+			]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E100000000012B"]
+			hide_dependent_lines: true
+			icon: { id: "minecraft:elytra" }
+			id: "06E100000000012C"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=9"]
+			tasks: [
+				{ id: "06E10000000002AA", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=9" "kind=points"], type: "custom" }
+				{ id: "06E10000000002AB", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=9" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 64L, id: "06E10000000002AC", item: { count: 1, id: "aeronautics:end_stone_powder" }, tags: ["ages_donation" "age=9" "key=end_stone_powder"], type: "item" }
+				{ consume_items: true, count: 64L, id: "06E1000000000505", item: { count: 1, id: "minecraft:end_stone_bricks" }, tags: ["ages_donation" "age=9" "key=end_stone_bricks"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E1000000000506", item: { count: 1, id: "minecraft:spyglass" }, tags: ["ages_donation" "age=9" "key=spyglass"], type: "item" }
+				{ consume_items: true, count: 4L, id: "06E1000000000507", item: { count: 1, id: "ars_nouveau:source_jar" }, tags: ["ages_donation" "age=9" "key=source_jar"], type: "item" }
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E100000000012C"]
+			hide_dependent_lines: true
+			icon: { id: "minecraft:beacon" }
+			id: "06E100000000012D"
+			shape: "hexagon"
+			size: 2.0d
+			tags: ["ages_age" "age=10"]
+			tasks: [
+				{ id: "06E10000000002B0", icon: { id: "minecraft:experience_bottle" }, tags: ["ages_task" "age=10" "kind=points"], type: "custom" }
+				{ id: "06E10000000002B1", icon: { id: "minecraft:compass" }, tags: ["ages_task" "age=10" "kind=paths"], type: "custom" }
+				{ consume_items: true, count: 16L, id: "06E10000000002B2", item: { count: 1, id: "create_dragons_plus:levitite_fragile_fluid_tank" }, tags: ["ages_donation" "age=10" "key=levitite"], type: "item" }
+				{ consume_items: true, count: 8L, id: "06E1000000000508", item: { count: 1, id: "minecraft:cake" }, tags: ["ages_donation" "age=10" "key=cake"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E1000000000509", item: { count: 1, id: "minecraft:end_rod" }, tags: ["ages_donation" "age=10" "key=end_rod"], type: "item" }
+				{ consume_items: true, count: 16L, id: "06E100000000050A", item: { count: 1, id: "ars_nouveau:magelight_torch" }, tags: ["ages_donation" "age=10" "key=magelight"], type: "item" }
+			]
+			x: 27.0d
+			y: 0.0d
 		}
 	]
 }

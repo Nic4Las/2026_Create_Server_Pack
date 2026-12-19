@@ -1,0 +1,20 @@
+{
+  "display_name": "Age 8: Far Shore",
+  "icon": "minecraft:dragon_head",
+  "mode": "external",
+  "notify": false,
+  "items": [
+    { "id": "aeronautics:levitite", "unlock_actions": ["pickup", "loot"] },
+    { "id": "aeronautics:pearlescent_levitite", "unlock_actions": ["pickup", "loot"] },
+    { "id": "aeronautics:levitite_blend_bucket", "unlock_actions": ["pickup", "loot"] },
+    { "id": "apothic_enchanting:endshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"] },
+    { "id": "ars_additions:ender_source_jar", "unlock_actions": ["pickup", "loot"] }
+  ],
+  "recipes": [
+    "apotheosis:gateways/tiered/summit"
+  ],
+  "dimensions": [
+    "minecraft:the_end"
+  ]
+}

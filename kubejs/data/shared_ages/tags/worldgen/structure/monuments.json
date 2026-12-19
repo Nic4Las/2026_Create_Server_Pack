@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "id": "minecraft:monument", "required": false },
+    { "id": "nova_structures:trident_trial_monument", "required": false }
+  ]
+}

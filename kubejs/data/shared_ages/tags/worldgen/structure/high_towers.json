@@ -1,0 +1,7 @@
+{
+  "values": [
+    { "id": "dungeons_arise:thornborn_towers", "required": false },
+    { "id": "dungeons_arise:bandit_towers", "required": false },
+    { "id": "dungeons_arise:mechanical_nest", "required": false }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+ "_comment": "Recipe type -> what it needs besides the ingredients. needs: groups; one option of every group must be obtainable. '#tag' is an item tag. parser: a special reader in deadlock.py. tier 2: only counts for things that have no better source. skip: not used, with the reason. Other types are read generically.",
+ "types": {
+  "apotheosis:add_sockets": {
+   "skip": "changes an item the player already has"
+  },
+  "apotheosis:malice": {
+   "skip": "changes an item the player already has"
+  },
+  "apotheosis:potion_charm_crafting": {
+   "skip": "changes an item the player already has"
+  },
+  "apotheosis:purity_upgrade": {
+   "skip": "changes an item the player already has"
+  },
+  "apotheosis:reforging": {
+   "skip": "changes an item the player already has"
+  },
+  "apotheosis:salvaging": {
+   "needs": [
+    [
+     "apotheosis:salvaging_table"
+    ]
+   ],
+   "parser": "salvaging"
+  },
+  "apotheosis:sized_upgrade_recipe": {
+   "needs": [
+    [
+     "minecraft:smithing_table"
+    ]
+   ]
+  },
+  "apothic_enchanting:infusion": {
+   "needs": [
+    [
+     "minecraft:enchanting_table"
+    ]
+   ],
+   "parser": "infusion"
+  },
+  "apothic_enchanting:keep_nbt_infusion": {
+   "needs": [
+    [
+     "minecraft:enchanting_table"
+    ]
+   ],
+   "parser": "infusion"
+  },
+  "apothic_spawners:spawner_modifier": {
+   "skip": "makes no item"
+  },
+  "ars_additions:charm_charging": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_additions:locate_structure": {
+   "skip": "makes no item"
+  },
+  "ars_elemancy:armor_upgrade": {
+   "needs": [
+    [
+     "ars_nouveau:enchanting_apparatus"
+    ],
+    [
+     "ars_nouveau:arcane_core"
+    ],
+    [
+     "ars_nouveau:arcane_pedestal"
+    ],
+    [
+     "ars_nouveau:source_jar"
+    ]
+   ]
+  },
+  "ars_elemental:head_cut": {
+   "needs": [
+    [
+     "ars_nouveau:glyph_cut"
+    ]
+   ],
+   "parser": "head_cut",
+   "tier": 2
+  },
+  "ars_elemental:netherite_upgrade": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_elemental:set_horn": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:alakarkinos_conversion": {
+   "skip": "archaeology loot from sand, a bonus route"
+  },
+  "ars_nouveau:armor_upgrade": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:book_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "ars_nouveau:budding_conversion": {
+   "needs": [
+    [
+     "ars_nouveau:amethyst_golem_charm"
+    ]
+   ]
+  },
+  "ars_nouveau:caster_tome": {
+   "skip": "a list of written tomes for loot"
+  },
+  "ars_nouveau:crush": {
+   "needs": [
+    [
+     "ars_nouveau:glyph_crush"
+    ]
+   ],
+   "parser": "crush"
+  },
+  "ars_nouveau:dispel_entity": {
+   "skip": "in deadlock_sources.json"
+  },
+  "ars_nouveau:dye": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:enchanting_apparatus": {
+   "needs": [
+    [
+     "ars_nouveau:enchanting_apparatus"
+    ],
+    [
+     "ars_nouveau:arcane_core"
+    ],
+    [
+     "ars_nouveau:arcane_pedestal"
+    ],
+    [
+     "ars_nouveau:source_jar"
+    ]
+   ]
+  },
+  "ars_nouveau:enchantment": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:glyph": {
+   "needs": [
+    [
+     "ars_nouveau:scribes_table"
+    ]
+   ],
+   "parser": "glyph"
+  },
+  "ars_nouveau:imbuement": {
+   "needs": [
+    [
+     "ars_nouveau:imbuement_chamber"
+    ]
+   ]
+  },
+  "ars_nouveau:potion_flask": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:prestidigitation": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:reactive_enchantment": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:scry_ritual": {
+   "skip": "makes no item"
+  },
+  "ars_nouveau:spell_write": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_nouveau:summon_ritual": {
+   "skip": "makes no item"
+  },
+  "ars_zero:dye": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_zero:protection_upgrade": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_zero:staff_filial": {
+   "skip": "changes an item the player already has"
+  },
+  "ars_zero:staff_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "chipped:workbench": {
+   "needs": [
+    [
+     "chipped:alchemy_bench",
+     "chipped:botanist_workbench",
+     "chipped:carpenters_table",
+     "chipped:glassblower",
+     "chipped:loom_table",
+     "chipped:mason_table",
+     "chipped:tinkering_table"
+    ]
+   ],
+   "parser": "workbench"
+  },
+  "computercraft:impostor_shaped": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "computercraft:impostor_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "computercraft:printout": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "computercraft:transform_shaped": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "computercraft:transform_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "create:compacting": {
+   "needs": [
+    [
+     "create:mechanical_press"
+    ],
+    [
+     "create:basin"
+    ]
+   ]
+  },
+  "create:crushing": {
+   "needs": [
+    [
+     "create:crushing_wheel"
+    ]
+   ]
+  },
+  "create:cutting": {
+   "needs": [
+    [
+     "create:mechanical_saw"
+    ]
+   ]
+  },
+  "create:deploying": {
+   "needs": [
+    [
+     "create:deployer"
+    ]
+   ]
+  },
+  "create:emptying": {
+   "needs": [
+    [
+     "create:item_drain"
+    ]
+   ]
+  },
+  "create:filling": {
+   "needs": [
+    [
+     "create:spout"
+    ]
+   ]
+  },
+  "create:haunting": {
+   "needs": [
+    [
+     "create:encased_fan"
+    ],
+    [
+     "minecraft:soul_campfire",
+     "minecraft:soul_sand",
+     "minecraft:soul_soil",
+     "create_connected:fan_haunting_catalyst"
+    ]
+   ]
+  },
+  "create:item_application": {
+   "needs": []
+  },
+  "create:mechanical_crafting": {
+   "needs": [
+    [
+     "create:mechanical_crafter"
+    ]
+   ]
+  },
+  "create:milling": {
+   "needs": [
+    [
+     "create:millstone",
+     "create:crushing_wheel"
+    ]
+   ]
+  },
+  "create:mixing": {
+   "needs": [
+    [
+     "create:mechanical_mixer"
+    ],
+    [
+     "create:basin"
+    ]
+   ]
+  },
+  "create:pressing": {
+   "needs": [
+    [
+     "create:mechanical_press"
+    ]
+   ]
+  },
+  "create:sandpaper_polishing": {
+   "needs": [
+    [
+     "#create:sandpaper"
+    ]
+   ]
+  },
+  "create:sequenced_assembly": {
+   "needs": [],
+   "parser": "sequenced"
+  },
+  "create:splashing": {
+   "needs": [
+    [
+     "create:encased_fan"
+    ],
+    [
+     "fluid:minecraft:water"
+    ]
+   ]
+  },
+  "create_aquatic_ambitions:channeling": {
+   "needs": [
+    [
+     "create:encased_fan"
+    ],
+    [
+     "minecraft:conduit"
+    ]
+   ]
+  },
+  "create_dragons_plus:ending": {
+   "needs": [
+    [
+     "create:encased_fan"
+    ],
+    [
+     "fluid:create_dragons_plus:dragon_breath",
+     "create_connected:fan_ending_catalyst_dragons_breath",
+     "create_connected:fan_ending_catalyst_dragon_head"
+    ]
+   ]
+  },
+  "create_dragons_plus:freezing": {
+   "needs": [
+    [
+     "create:encased_fan"
+    ],
+    [
+     "minecraft:powder_snow_bucket",
+     "create_connected:fan_freezing_catalyst"
+    ]
+   ]
+  },
+  "create_enchantment_industry:grinding": {
+   "needs": [
+    [
+     "create_enchantment_industry:mechanical_grindstone"
+    ]
+   ]
+  },
+  "create_enchantment_industry:infusing": {
+   "needs": [
+    [
+     "create_enchantment_industry:infuser"
+    ]
+   ]
+  },
+  "create_mechanical_extruder:extruding": {
+   "needs": [
+    [
+     "create_mechanical_extruder:mechanical_extruder",
+     "create_mechanical_extruder:mechanical_brass_extruder"
+    ]
+   ],
+   "parser": "extruding"
+  },
+  "createaddition:charging": {
+   "needs": [
+    [
+     "createaddition:tesla_coil"
+    ]
+   ]
+  },
+  "createaddition:liquid_burning": {
+   "skip": "makes no item"
+  },
+  "createaddition:rolling": {
+   "needs": [
+    [
+     "createaddition:rolling_mill"
+    ]
+   ]
+  },
+  "createoreexcavation:drilling": {
+   "needs": [
+    [
+     "createoreexcavation:drilling_machine"
+    ]
+   ],
+   "parser": "drilling"
+  },
+  "createoreexcavation:extracting": {
+   "needs": [
+    [
+     "createoreexcavation:extractor"
+    ]
+   ],
+   "parser": "drilling"
+  },
+  "createoreexcavation:vein": {
+   "skip": "read by the drilling recipes"
+  },
+  "createthrusters:media_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "domum_ornamentum:architects_cutter": {
+   "needs": [
+    [
+     "domum_ornamentum:architectscutter"
+    ]
+   ],
+   "parser": "cutter"
+  },
+  "enderstorage:create_recipe": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "enderstorage:recolour_recipe": {
+   "skip": "changes an item the player already has"
+  },
+  "farmersdelight:cooking": {
+   "needs": [
+    [
+     "farmersdelight:cooking_pot"
+    ]
+   ]
+  },
+  "farmersdelight:cutting": {
+   "needs": [
+    [
+     "farmersdelight:cutting_board"
+    ]
+   ],
+   "parser": "cutting_board"
+  },
+  "framedblocks:frame": {
+   "needs": [
+    [
+     "framedblocks:framing_saw",
+     "framedblocks:powered_framing_saw"
+    ],
+    [
+     "framedblocks:framed_cube"
+    ]
+   ],
+   "parser": "frame"
+  },
+  "framedblocks:rotate_shape": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "gateways:gate_recipe": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ],
+   "parser": "gate"
+  },
+  "minecolonies:composting": {
+   "skip": "makes no item"
+  },
+  "minecolonies:zero_waste": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "minecraft:blasting": {
+   "needs": [
+    [
+     "minecraft:blast_furnace",
+     "create:encased_fan"
+    ]
+   ]
+  },
+  "minecraft:campfire_cooking": {
+   "needs": [
+    [
+     "minecraft:campfire"
+    ]
+   ]
+  },
+  "minecraft:crafting_shaped": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "minecraft:crafting_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "minecraft:crafting_transmute": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "minecraft:smelting": {
+   "needs": [
+    [
+     "minecraft:furnace",
+     "create:encased_fan"
+    ]
+   ]
+  },
+  "minecraft:smithing_transform": {
+   "needs": [
+    [
+     "minecraft:smithing_table"
+    ]
+   ]
+  },
+  "minecraft:smithing_trim": {
+   "skip": "changes an item the player already has"
+  },
+  "minecraft:smoking": {
+   "needs": [
+    [
+     "minecraft:smoker",
+     "create:encased_fan"
+    ]
+   ]
+  },
+  "minecraft:stonecutting": {
+   "needs": [
+    [
+     "minecraft:stonecutter",
+     "create:mechanical_saw"
+    ]
+   ]
+  },
+  "modularbees:overclocker_electrode": {
+   "skip": "makes no item"
+  },
+  "modularbees:treater_food": {
+   "skip": "makes no item"
+  },
+  "powergrid:boost_recipe": {
+   "skip": "changes an item the player already has"
+  },
+  "powergrid:magnetization": {
+   "needs": []
+  },
+  "productivebees:advanced_beehive": {
+   "needs": [
+    [
+     "#productivebees:advanced_beehives"
+    ]
+   ],
+   "parser": "bee_produce",
+   "tier": 2
+  },
+  "productivebees:bee_breeding": {
+   "needs": [],
+   "parser": "bee_breeding",
+   "tier": 2
+  },
+  "productivebees:bee_cage_bomb": {
+   "skip": "changes an item the player already has"
+  },
+  "productivebees:bee_conversion": {
+   "needs": [],
+   "parser": "bee_conversion",
+   "tier": 2
+  },
+  "productivebees:bee_fishing": {
+   "needs": [
+    [
+     "minecraft:fishing_rod"
+    ]
+   ],
+   "parser": "bee_fishing",
+   "tier": 2
+  },
+  "productivebees:bee_nbt_changer": {
+   "skip": "makes no item"
+  },
+  "productivebees:bee_spawning": {
+   "needs": [],
+   "parser": "bee_spawning",
+   "tier": 2
+  },
+  "productivebees:block_conversion": {
+   "skip": "a bonus route through bees"
+  },
+  "productivebees:bottler": {
+   "needs": [
+    [
+     "productivebees:bottler"
+    ]
+   ]
+  },
+  "productivebees:centrifuge": {
+   "needs": [
+    [
+     "productivebees:centrifuge",
+     "productivebees:powered_centrifuge",
+     "productivebees:heated_centrifuge"
+    ]
+   ],
+   "parser": "centrifuge",
+   "tier": 2
+  },
+  "productivebees:item_conversion": {
+   "needs": [],
+   "parser": "item_conversion",
+   "tier": 2
+  },
+  "quark:exclusion": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "quark:mixed_exclusion": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "quark:smithing_rune": {
+   "skip": "changes an item the player already has"
+  },
+  "sauce:armor_upgrade": {
+   "needs": [
+    [
+     "ars_nouveau:enchanting_apparatus"
+    ],
+    [
+     "ars_nouveau:arcane_core"
+    ],
+    [
+     "ars_nouveau:arcane_pedestal"
+    ],
+    [
+     "ars_nouveau:source_jar"
+    ]
+   ]
+  },
+  "sophisticatedbackpacks:backpack_dye": {
+   "skip": "changes an item the player already has"
+  },
+  "sophisticatedbackpacks:backpack_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedbackpacks:basic_backpack": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedbackpacks:sleeping_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedbackpacks:smithing_backpack_upgrade": {
+   "needs": [
+    [
+     "minecraft:smithing_table"
+    ]
+   ]
+  },
+  "sophisticatedcore:upgrade_next_tier": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:double_chest_tier_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:double_chest_tier_upgrade_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:generic_wood_storage": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:shulker_box_from_chest": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:shulker_box_from_vanilla_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:storage_tier_upgrade": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "sophisticatedstorage:storage_tier_upgrade_shapeless": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  },
+  "starbunclemania:fluid_sourcelink": {
+   "skip": "makes no item"
+  },
+  "supplementaries:safe": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ],
+   "parser": "safe"
+  },
+  "supplementaries:sus_crafting": {
+   "needs": [
+    [
+     "minecraft:crafting_table"
+    ]
+   ]
+  }
+ },
+ "heat": {
+  "heated": [
+   [
+    "create:blaze_burner",
+    "block:createaddition:liquid_blaze_burner"
+   ]
+  ],
+  "superheated": [
+   [
+    "create:blaze_burner"
+   ],
+   [
+    "create:blaze_cake"
+   ]
+  ]
+ },
+ "spell_books": {
+  "1": [
+   "ars_nouveau:novice_spell_book",
+   "ars_nouveau:apprentice_spell_book",
+   "ars_nouveau:archmage_spell_book"
+  ],
+  "2": [
+   "ars_nouveau:apprentice_spell_book",
+   "ars_nouveau:archmage_spell_book"
+  ],
+  "3": [
+   "ars_nouveau:archmage_spell_book"
+  ]
+ },
+ "glyph_tiers": {},
+ "conditions": [
+  {
+   "type": "create_dragons_plus:config_feature",
+   "where": {
+    "feature": "create_dragons_plus:fluid/fragile_fluid_tank"
+   },
+   "value": true,
+   "why": "config/create_dragons_plus-common.toml"
+  },
+  {
+   "type": "create_dragons_plus:config_feature",
+   "where": {
+    "feature": "create_dragons_plus:fluid/dragon_breath"
+   },
+   "value": true,
+   "why": "config/create_dragons_plus-common.toml"
+  },
+  {
+   "type": "create_dragons_plus:config_feature",
+   "where": {
+    "feature": "create_dragons_plus:item/blaze_upgrade_smithing_template"
+   },
+   "value": true,
+   "why": "false in the config, but modproperties in the mods.toml of Create: Enchantment Industry forces it on"
+  },
+  {
+   "type": "productivebees:bee_exists",
+   "where": {
+    "bee": "productivebees:draconic"
+   },
+   "value": true,
+   "why": "data/productivebees/productivebees has the bee"
+  },
+  {
+   "type": "productivebees:bee_exists",
+   "where": {
+    "bee": "productivebees:glowing"
+   },
+   "value": true,
+   "why": "data/productivebees/productivebees has the bee"
+  },
+  {
+   "type": "create_dragons_plus:config_feature",
+   "where": {
+    "feature": "create_dragons_plus:block/fluid_hatch"
+   },
+   "value": true,
+   "why": "config/create_dragons_plus-common.toml, also forced on by Create: Enchantment Industry"
+  }
+ ],
+ "workers": {
+  "alchemist": "minecolonies:blockhutalchemist",
+  "baker": "minecolonies:blockhutbaker",
+  "blacksmith": "minecolonies:blockhutblacksmith",
+  "chef": "minecolonies:blockhutkitchen",
+  "concretemixer": "minecolonies:blockhutconcretemixer",
+  "crusher": "minecolonies:blockhutcrusher",
+  "dyer": "minecolonies:blockhutdyer",
+  "enchanter": "minecolonies:blockhutenchanter",
+  "farmer": "minecolonies:blockhutfarmer",
+  "fletcher": "minecolonies:blockhutfletcher",
+  "lumberjack": "minecolonies:blockhutlumberjack",
+  "mechanic": "minecolonies:blockhutmechanic",
+  "sifter": "minecolonies:blockhutsifter",
+  "stonemason": "minecolonies:blockhutstonemason"
+ }
+}

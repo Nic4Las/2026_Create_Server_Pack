@@ -1,0 +1,7 @@
+{
+  "values": [
+    { "id": "nova_structures:piglin_donjon", "required": false },
+    { "id": "minecraft:bastion_remnant", "required": false },
+    { "id": "create_structures_arise:create_bastion", "required": false }
+  ]
+}

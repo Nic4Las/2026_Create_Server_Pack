@@ -1,0 +1,338 @@
+#Whether to log the dirt block on common setup
+logDirtBlock = true
+#A magic number
+# Default: 42
+# Range: > 0
+magicNumber = 42
+#What you want the introduction message to be for the magic number
+magicNumberIntroduction = "The magic number is... "
+#A list of items to log on common setup.
+items = ["minecraft:iron_ingot"]
+
+#Affects new chunks only. Smaller scales give finer detail. All distances in blocks.
+[carver]
+	#Keep aquifer barriers at the cut and seal exposed water. Never fill the void.
+	edgeAquifers = true
+	#Replace patches of plain dirt facing the void with rooted dirt in #minecraft:is_forest.
+	#Independent of edgeAquifers and wallThickness.
+	forestRootedDirt = true
+	#Use packed ice for surface water seals in every biome. False uses biome-specific blocks.
+	#Stone and deepslate below the surface are unchanged.
+	alwaysPackedIce = false
+	#Thickness of water seals in blocks, measured inward from the void.
+	# Default: 3
+	# Range: 1 ~ 8
+	wallThickness = 3
+	#Biome IDs or #tags at sea level. Exclude base terrain. Empty disables.
+	#Structure supports and proceduralIslands.oceanLand are independent.
+	biomeBlacklist = ["#minecraft:is_ocean"]
+	#Blocks over which islands taper to zero on approach to blacklisted biomes.
+	#Applies to both base carvers. Zero restores the abrupt boundary.
+	# Default: 48
+	# Range: 0 ~ 112
+	blacklistFade = 48
+	#Horizontal X/Z scale in blocks. Increase for wider gaps and larger main islands.
+	#Fine edge detail and procedural cluster spacing are controlled separately.
+	# Default: 180
+	# Range: 16 ~ 2048
+	scale = 260
+	#Base cutoff relative to sea level.
+	# Default: 20
+	# Range: -128 ~ 256
+	offset = 20
+	# Default: 96
+	# Range: 0 ~ 256
+	amplitude = 96
+	#Start bending the raw cutoff toward the ceiling at sea level plus this offset, before island elevation.
+	#Lower values widen gaps. Values below this threshold keep their original shape.
+	# Default: -12
+	# Range: -2048 ~ 2048
+	ceilingStartOffset = -40
+	#Blocks of raw cutoff height from the threshold to full removal. Smaller values steepen the rise. Zero disables it.
+	# Default: 48
+	# Range: 0 ~ 4096
+	ceilingRamp = 48
+	# Default: 22
+	# Range: 4 ~ 256
+	detailScale = 22
+	#Set to zero to disable the fine noise layer.
+	# Default: 7
+	# Range: 0 ~ 64
+	detailHeight = 7
+	#Skip terrain, surface and cave generation in chunks the carver would empty completely.
+	#The result is unchanged. Disable only to compare generation speed. No effect with heightmap.enabled.
+	skipVoidChunks = true
+
+	#Experimental base cut for new chunks. Replaces ordinary noise, detail and ceiling ramp.
+	#Biome exclusions, structure supports and extra islands still apply.
+	[carver.heightmap]
+		#Mirror solid terrain around sea level, ignoring water.
+		enabled = false
+		#1 mirrors exactly. 0 ignores relief. Larger values deepen mountain roots.
+		# Default: 1.0
+		# Range: 0.0 ~ 4.0
+		strength = 1.0
+		#Vertical shift after reflection. Negative values keep more terrain.
+		# Default: -10
+		# Range: -256 ~ 256
+		offset = -10
+		#Broad noise displacement in blocks. Zero leaves only the shifted reflection.
+		# Default: 60
+		# Range: 0 ~ 256
+		amplitude = 60
+		#Simplex scale in blocks. 220 gives roughly 100 blocks between successive extrema.
+		# Default: 220
+		# Range: 16 ~ 2048
+		scale = 220
+
+	#Group islands into continents separated by wide void. Lowers the cutoff in cores and lifts it
+	#toward the ceiling at their edges. No effect with heightmap.enabled.
+	[carver.continents]
+		enabled = true
+		#Horizontal noise scale in blocks. Continents and void regions span roughly this distance.
+		# Default: 2000
+		# Range: 128 ~ 16384
+		scale = 1500
+		#Approximate fraction of the world that is deep void. Those chunks skip terrain generation.
+		# Default: 0.45
+		# Range: 0.0 ~ 0.95
+		voidShare = 0.35
+		#Approximate fraction of the world between deep void and cores, where land breaks into smaller islands.
+		#Larger values widen the coasts. The remainder forms cores.
+		# Default: 0.25
+		# Range: 0.01 ~ 1.0
+		edgeShare = 0.4
+		#Blocks the raw cutoff is lowered in cores so neighboring islands merge.
+		# Default: 40
+		# Range: 0 ~ 256
+		coreDepth = 25
+		#Fraction of procedural clusters kept in deep void. Rises to 1 in cores.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		voidIslandChance = 0.15
+
+#Experimental Overworld density displacement. Restart after editing. Use a fresh world.
+[islandElevation]
+	enabled = true
+	#Horizontal noise scale in blocks. Larger values give broader height regions.
+	# Default: 384
+	# Range: 64 ~ 4096
+	scale = 384
+	#Negative offsets may put terrain below sea level.
+	# Default: 0
+	# Range: -256 ~ 256
+	minOffset = 0
+	#Requested offsets are limited by the actual noise and world height range.
+	# Default: 80
+	# Range: -256 ~ 256
+	maxOffset = 80
+	#Keep vanilla elevation in these sea-level biome IDs or #tags, including structure supports.
+	#Empty disables suppression. Independent of biomeBlacklist and procedural island heights.
+	suppressedBiomes = ["#minecraft:is_ocean", "#minecraft:is_river", "#minecraft:is_beach", "minecraft:stony_shore", "minecraft:swamp", "minecraft:mangrove_swamp"]
+	#Blocks over which random elevation returns outside protected biomes after a 4-block buffer.
+	# Default: 64
+	# Range: 4 ~ 112
+	biomeFade = 64
+
+#Keep small islands only where the normal cut would erase the whole column.
+#Surface Y is the target at the island center.
+[proceduralIslands]
+	enabled = true
+	#Allow procedural islands in #minecraft:is_ocean even when blacklisted.
+	#Give them an inland biome and dry surface. Structure supports keep their original terrain.
+	oceanLand = true
+	#Expected proposals per spacing squared are clusterChance times densityMultiplier.
+	# Default: 320
+	# Range: 64 ~ 4096
+	clusterSpacing = 320
+	#Poisson cluster density multiplier. Zero disables all procedural anchors.
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	clusterChance = 0.65
+	#Increase cluster attempts to compensate for terrain rejection. 1 restores the old rate.
+	# Default: 4.0
+	# Range: 0.0 ~ 16.0
+	densityMultiplier = 1.0
+	#Extra horizontal blocks of clear space around each procedural island.
+	#Zero still rejects footprints overlapping normal islands.
+	# Default: 12
+	# Range: 0 ~ 128
+	terrainClearance = 64
+	#Maximum horizontal distance from the main island center to a satellite center.
+	# Default: 96
+	# Range: 0 ~ 1024
+	clusterRadius = 96
+	#Allow procedural footprints to overlap by up to half the smaller radius.
+	#Overrides minIslandGap. Clearance from normal terrain is unchanged.
+	allowIslandOverlap = true
+	#Minimum gap between procedural footprints when allowIslandOverlap is false.
+	# Default: 6
+	# Range: 0 ~ 128
+	minIslandGap = 6
+	#Maximum difference in target Y between satellites and their main island.
+	# Default: 24
+	# Range: 0 ~ 256
+	satelliteHeightRange = 24
+	#Counts include the main island. Crowding, terrain and biome exclusions can reduce them.
+	# Default: 2
+	# Range: 1 ~ 24
+	minIslandsPerCluster = 2
+	# Default: 6
+	# Range: 1 ~ 24
+	maxIslandsPerCluster = 6
+	#Radii average two rolls to favor medium sizes. Satellites are capped at the center radius.
+	# Default: 8
+	# Range: 2 ~ 128
+	minIslandRadius = 8
+	# Default: 36
+	# Range: 2 ~ 128
+	maxIslandRadius = 36
+	# Default: 24
+	# Range: -2032 ~ 2031
+	minSurfaceY = 24
+	# Default: 144
+	# Range: -2032 ~ 2031
+	maxSurfaceY = 144
+	# Default: 12
+	# Range: 1 ~ 256
+	minThickness = 12
+	# Default: 48
+	# Range: 1 ~ 256
+	maxThickness = 48
+
+#Target cover above buried structures in the void, before relief and blending.
+#Structure starts and blocks through the structure roof stay at their original Y.
+[structureAnchors]
+	limitCover = true
+	#Normal structures with roofs below this Y retain a rounded slice of native rock.
+	#Set to -2032 to disable. Light structures and mineshafts keep their own profiles.
+	# Default: 0
+	# Range: -2032 ~ 2031
+	stoneRoofY = 0
+	# Default: 20
+	# Range: 1 ~ 256
+	minCover = 20
+	# Default: 60
+	# Range: 1 ~ 256
+	maxCover = 60
+	#Uncompressed blocks above the highest structure piece, included in cover.
+	# Default: 6
+	# Range: 0 ~ 64
+	structureBuffer = 6
+	#Minimum air gap above a detached structure pocket. Zero keeps continuous supports.
+	# Default: 12
+	# Range: 0 ~ 256
+	pocketGap = 12
+
+#Resample existing terrain above lowered structure and procedural anchors.
+[anchorCompression]
+	#Keep this many top layers at full thickness when space permits.
+	# Default: 5
+	# Range: 1 ~ 32
+	surfaceDepth = 5
+	#Blend into ordinary islands over this many blocks of cutoff above the original surface.
+	# Default: 32
+	# Range: 1 ~ 128
+	transition = 32
+	#Horizontal falloff in blocks near ordinary islands for lowered structures.
+	#Zero disables horizontal blending. Procedural islands keep their original profile.
+	# Default: 48
+	# Range: 0 ~ 128
+	structureBlendRadius = 48
+
+[structures]
+	# Default: 36
+	# Range: 4 ~ 256
+	noiseScale = 36
+	#Margin variation for structures and procedural islands. Zero disables edge noise.
+	# Default: 8
+	# Range: 0 ~ 32
+	edgeNoise = 8
+	#Variation in underside height. Zero disables depth noise.
+	# Default: 9
+	# Range: 0 ~ 48
+	depthNoise = 9
+	#Structure IDs using the light profile. Vanilla mineshafts always use their own profile.
+	lightIds = ["minecraft:trial_chambers"]
+	#Structure IDs with no support. Overrides lightIds.
+	ignoredIds = []
+	#Keep vanilla monster room floors even where the block below is air.
+	exposedDungeonFloors = true
+
+	[structures.normal]
+		#Full support beyond piece edges in blocks. Negative values expose edges.
+		# Default: 4
+		# Range: -64 ~ 24
+		margin = 4
+		#Blocks over which support blends into ordinary terrain.
+		# Default: 17
+		# Range: 1 ~ 48
+		fade = 17
+		#Nominal blocks beneath the piece before noise.
+		# Default: 12
+		# Range: 0 ~ 64
+		depth = 12
+		#Maximum blocks depth noise can expose inside the fully supported footprint.
+		# Default: 0
+		# Range: 0 ~ 32
+		exposure = 0
+		#Extra depth measured from local ground. Zero disables this constraint.
+		# Default: 24
+		# Range: 0 ~ 96
+		groundDepth = 24
+
+	[structures.light]
+		#Full support beyond piece edges in blocks. Negative values expose edges.
+		# Default: 0
+		# Range: -64 ~ 24
+		margin = 0
+		#Blocks over which support blends into ordinary terrain.
+		# Default: 7
+		# Range: 1 ~ 48
+		fade = 7
+		#Nominal blocks beneath the piece before noise.
+		# Default: 1
+		# Range: 0 ~ 64
+		depth = 1
+		#Maximum blocks depth noise can expose inside the fully supported footprint.
+		# Default: 3
+		# Range: 0 ~ 32
+		exposure = 3
+		#Extra depth measured from local ground. Zero disables this constraint.
+		# Default: 0
+		# Range: 0 ~ 96
+		groundDepth = 0
+
+	#Both vanilla mineshafts. No extra terrain when margin + fade + edgeNoise is zero or less.
+	[structures.mineshaft]
+		#Full support beyond piece edges in blocks. Negative values expose edges.
+		# Default: -3
+		# Range: -64 ~ 24
+		margin = -3
+		#Blocks over which support blends into ordinary terrain.
+		# Default: 7
+		# Range: 1 ~ 48
+		fade = 7
+		#Nominal blocks beneath the piece before noise.
+		# Default: 1
+		# Range: 0 ~ 64
+		depth = 1
+		#Maximum blocks depth noise can expose inside the fully supported footprint.
+		# Default: 3
+		# Range: 0 ~ 32
+		exposure = 3
+		#Extra depth measured from local ground. Zero disables this constraint.
+		# Default: 0
+		# Range: 0 ~ 96
+		groundDepth = 0
+
+#Random-spread structure sets in all dimensions. Restart the world after editing.
+[structureSpacing]
+	enabled = true
+	#Approximate distance multiplier for unlisted sets. 1 keeps vanilla placement.
+	# Default: 1.0
+	# Range: 1.0 ~ 1024.0
+	defaultMultiplier = 1.0
+	#Structure set ID=multiplier. 3 keeps about 1/9 of candidates. Last entry wins.
+	#Example: minecraft:villages=2.0. Use set IDs, not individual structure IDs.
+	multipliers = ["minecraft:mineshafts=3.0"]

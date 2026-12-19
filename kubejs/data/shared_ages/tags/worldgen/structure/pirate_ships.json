@@ -1,0 +1,14 @@
+{
+  "values": [
+    { "id": "dungeons_arise_seven_seas:corsair_corvette", "required": false },
+    { "id": "dungeons_arise_seven_seas:pirate_junk", "required": false },
+    { "id": "dungeons_arise_seven_seas:small_yacht", "required": false },
+    { "id": "dungeons_arise_seven_seas:unicorn_galleon", "required": false },
+    { "id": "dungeons_arise_seven_seas:victory_frigate", "required": false },
+    { "id": "dungeons_arise:undead_pirate_ship", "required": false },
+    { "id": "dungeons_arise:illager_galley", "required": false },
+    { "id": "dungeons_arise:illager_corsair", "required": false },
+    { "id": "supplementaries:galleon", "required": false },
+    { "id": "create_structures_arise:pillager_boat", "required": false }
+  ]
+}
