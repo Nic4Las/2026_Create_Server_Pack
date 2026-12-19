@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#nova_structures:taverns",
+    { "id": "idas:bearclaw_inn", "required": false },
+    { "id": "idas:treetop_tavern", "required": false },
+    { "id": "idas:tudor_pub", "required": false },
+    { "id": "dungeons_arise:greenwood_pub", "required": false }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "values": [
+    { "id": "nova_structures:lone_citadel", "required": false },
+    { "id": "nova_structures:stray_fort", "required": false },
+    { "id": "idas:frozen_crypt", "required": false }
+  ]
+}

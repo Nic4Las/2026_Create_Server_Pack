@@ -8,3 +8,9 @@ Thumbs.db
 *.mrpack
 *.zip
 build/
+__pycache__/
+
+# quest tool outputs that are not sources
+tools/quests/out/preview*.html
+tools/quests/out/preview*.svg
+tools/quests/__pycache__/

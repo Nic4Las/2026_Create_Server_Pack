@@ -1,0 +1,7 @@
+{
+  "values": [
+    { "id": "nova_structures:illager_camp", "required": false },
+    { "id": "dungeons_arise:illager_campsite", "required": false },
+    { "id": "idas:pillager_camp", "required": false }
+  ]
+}

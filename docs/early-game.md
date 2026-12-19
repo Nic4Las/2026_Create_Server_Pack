@@ -247,17 +247,14 @@ check.
 ## Building it
 
 Done: Paraglider with the wool recipe and the stamina settings, GraveStone's airship patch, the
-void grave script, Terralith.
+void grave script, Terralith, and the merge with the ten-Age quest path. Its quests no longer use Oh
+The Biomes We've Gone or Biomes O' Plenty.
 
-1. Merge the island work and `quests/full-path`. A trial merge showed one conflict, in `pack.toml`.
-2. Remove the Biomes O' Plenty entries from `tools/quests/spec/quests/adventure.json` and the
-   Oh The Biomes We've Gone structures from `tools/quests/spec/structure_tags.json`, then
-   refresh `docs/registry/`.
-3. Let the quest generator write "everyone" rewards. It cannot today.
-4. Script the meet-up and the detection for quests 2, 3, 4 and 8.
-5. Change the quests, rewards and texts. Run the generator and the deadlock check.
-6. Design and test the example balloon.
-7. Playtest the first two hours with the group, then tune stamina, points and times.
+1. Let the quest generator write "everyone" rewards. It cannot today.
+2. Script the meet-up and the detection for quests 2, 3, 4 and 8.
+3. Change the quests, rewards and texts. Run the generator and the deadlock check.
+4. Design and test the example balloon.
+5. Playtest the first two hours with the group, then tune stamina, points and times.
 
 Still to test in the game: gliding itself, and gliding from and onto an airship.
 

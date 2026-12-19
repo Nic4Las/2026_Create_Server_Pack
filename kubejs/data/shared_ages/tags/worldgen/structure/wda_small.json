@@ -1,0 +1,13 @@
+{
+  "values": [
+    { "id": "dungeons_arise:lighthouse", "required": false },
+    { "id": "dungeons_arise:fishing_hut", "required": false },
+    { "id": "dungeons_arise:wishing_well", "required": false },
+    { "id": "dungeons_arise:greenwood_pub", "required": false },
+    { "id": "dungeons_arise:merchant_campsite", "required": false },
+    { "id": "dungeons_arise:mushroom_house", "required": false },
+    { "id": "dungeons_arise:mushroom_village", "required": false },
+    { "id": "dungeons_arise:bathhouse", "required": false },
+    { "id": "dungeons_arise:small_blimp", "required": false }
+  ]
+}

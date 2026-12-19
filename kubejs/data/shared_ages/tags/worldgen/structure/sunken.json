@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:shipwreck",
+    "#minecraft:ocean_ruin",
+    { "id": "idas:sunken_ship/sunken_ship", "required": false },
+    { "id": "idas:sunken_ship/sunken_ship_coral", "required": false },
+    { "id": "idas:sunken_ship/sunken_ship_ruins", "required": false }
+  ]
+}

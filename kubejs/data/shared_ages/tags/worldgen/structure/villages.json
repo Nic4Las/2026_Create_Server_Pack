@@ -4,6 +4,7 @@
     { "id": "nova_structures:village_birch", "required": false },
     { "id": "nova_structures:village_jungle", "required": false },
     { "id": "nova_structures:village_swamp", "required": false },
+    "#terralith:fortified_villages",
     { "id": "create_structures_arise:createminiskyvillage", "required": false }
   ]
 }

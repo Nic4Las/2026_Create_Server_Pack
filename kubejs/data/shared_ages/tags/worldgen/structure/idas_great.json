@@ -1,0 +1,9 @@
+{
+  "values": [
+    { "id": "idas:labyrinth", "required": false },
+    { "id": "idas:desert_pyramid", "required": false },
+    { "id": "idas:tinkers_citadel", "required": false },
+    { "id": "idas:nexus", "required": false },
+    { "id": "idas:pillager_fortress", "required": false }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "id": "minecraft:mansion", "required": false },
+    { "id": "nova_structures:illager_manor", "required": false }
+  ]
+}
