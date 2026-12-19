@@ -88,28 +88,28 @@ items = ["minecraft:iron_ingot"]
 	#Group islands into continents separated by wide void. Lowers the cutoff in cores and lifts it
 	#toward the ceiling at their edges. No effect with heightmap.enabled.
 	[carver.continents]
-		enabled = false
+		enabled = true
 		#Horizontal noise scale in blocks. Continents and void regions span roughly this distance.
 		# Default: 2000
 		# Range: 128 ~ 16384
-		scale = 2000
+		scale = 1500
 		#Approximate fraction of the world that is deep void. Those chunks skip terrain generation.
 		# Default: 0.45
 		# Range: 0.0 ~ 0.95
-		voidShare = 0.45
+		voidShare = 0.35
 		#Approximate fraction of the world between deep void and cores, where land breaks into smaller islands.
 		#Larger values widen the coasts. The remainder forms cores.
 		# Default: 0.25
 		# Range: 0.01 ~ 1.0
-		edgeShare = 0.25
+		edgeShare = 0.4
 		#Blocks the raw cutoff is lowered in cores so neighboring islands merge.
 		# Default: 40
 		# Range: 0 ~ 256
-		coreDepth = 40
+		coreDepth = 25
 		#Fraction of procedural clusters kept in deep void. Rises to 1 in cores.
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		voidIslandChance = 0.1
+		voidIslandChance = 0.15
 
 #Experimental Overworld density displacement. Restart after editing. Use a fresh world.
 [islandElevation]
