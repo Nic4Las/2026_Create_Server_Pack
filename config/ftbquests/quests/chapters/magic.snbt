@@ -24,6 +24,9 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "ars_nouveau:imbuement_chamber" }
 			id: "06E100000000018D"
+			rewards: [
+				{ id: "06E1000000000690", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 4, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=20"]
@@ -62,6 +65,9 @@
 			dependencies: ["06E100000000018C"]
 			icon: { id: "ars_nouveau:scribes_table" }
 			id: "06E100000000018F"
+			rewards: [
+				{ id: "06E1000000000691", item: { count: 1, id: "minecraft:gold_nugget" }, count: 4, type: "item" }
+			]
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E1000000000448", item: { count: 1, id: "ars_nouveau:scribes_table" }, type: "item" }
@@ -74,6 +80,9 @@
 			dependencies: ["06E100000000018E"]
 			icon: { id: "ars_nouveau:enchanting_apparatus" }
 			id: "06E1000000000190"
+			rewards: [
+				{ id: "06E1000000000692", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 2, type: "item" }
+			]
 			tags: ["ages_points" "path=magic" "points=20"]
 			tasks: [
 				{ id: "06E100000000044A", item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }, type: "item" }
@@ -87,7 +96,7 @@
 			dependencies: ["06E1000000000190"]
 			icon: { id: "ars_nouveau:earth_essence" }
 			id: "06E1000000000191"
-			tags: ["ages_points" "path=magic" "points=20"]
+			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
 				{ id: "06E100000000044D", item: { count: 1, id: "ars_nouveau:earth_essence" }, type: "item" }
 				{ id: "06E100000000044E", item: { count: 1, id: "ars_nouveau:water_essence" }, type: "item" }
@@ -102,6 +111,9 @@
 			dependencies: ["06E100000000018E"]
 			icon: { id: "ars_nouveau:volcanic_sourcelink" }
 			id: "06E1000000000192"
+			rewards: [
+				{ id: "06E1000000000693", item: { count: 1, id: "ars_nouveau:source_berry_roll" }, count: 2, team_reward: false, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=magic" "points=40"]
@@ -119,7 +131,7 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:enchanting_table" }
 			id: "06E1000000000193"
-			tags: ["ages_points" "path=magic" "points=20"]
+			tags: ["ages_points" "path=magic" "points=40"]
 			tasks: [
 				{ id: "06E1000000000456", icon: { id: "minecraft:enchanting_table" }, advancement: "apothic_enchanting:30ench", criterion: "", type: "advancement" }
 			]
@@ -143,7 +155,7 @@
 			dependencies: ["06E1000000000191"]
 			icon: { id: "ars_nouveau:glyph_harvest" }
 			id: "06E1000000000520"
-			tags: ["ages_points" "path=magic" "points=20"]
+			tags: ["ages_points" "path=magic" "points=10"]
 			tasks: [
 				{ id: "06E1000000000627", item: { count: 1, id: "ars_nouveau:glyph_harvest" }, type: "item" }
 				{ id: "06E1000000000628", item: { count: 1, id: "ars_nouveau:glyph_pickup" }, type: "item" }

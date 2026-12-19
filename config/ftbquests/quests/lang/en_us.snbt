@@ -10,7 +10,7 @@
 		""
 		"Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r. Points are paid once, for the whole server."
 		""
-		"Pin the Age 2 quest. It opens at 200 points, with at least 30 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems."
+		"Pin the Age 2 quest. It opens at 240 points, with at least 40 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems."
 		""
 		"&aKeep:&r ordinary quest tasks only look into your inventory. You keep your items. The whole amount must be in one inventory."
 		"&6Give away:&r the shipment tasks of the Age quests take the items when you click them. Click only when you want to hand them in."
@@ -27,7 +27,7 @@
 		"&lGoal:&r fill every bar below, together with the whole server."
 		""
 		"&lHow to:&r"
-		"1. Finish quests in at least two different paths. A path counts once it has given 30 points."
+		"1. Finish quests in at least two different paths. A path counts once it has given 40 points."
 		"2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server."
 		""
 		"&eFirst invitation:&r build the portal together and pack the bags for the blaze hunt. The home crew sets up the mixer for brass while the others are away."
@@ -37,6 +37,8 @@
 		"- Settlement: Iron Backpack, Iron chests, barrels and tanks"
 		"- Adventure: The Nether"
 		"- Magic: Mage's Spell Book, Blaze rods for hellshelves"
+		""
+		"&aFor every player: 1 Stamina Vessel"
 	]
 	quest.06E0000000000002.quest_subtitle: "Pin this quest to follow it on your screen"
 	quest.06E0000000000002.title: "Age 2: Red Horizon"
@@ -48,6 +50,7 @@
 		"&7Andesite Alloy goes into almost every early Create machine. Make plenty."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 4 Iron Ingot"
 	]
 	quest.06E100000000010C.title: "&6Start here:&r Sturdier Rocks"
 	quest.06E100000000010D.quest_desc: [
@@ -56,6 +59,7 @@
 		"&lHow to:&r craft a Water Wheel from planks and a shaft. Place it so flowing water runs over or past its blades. Put a shaft on its axle to carry the rotation to machines."
 		""
 		"&bReward: 10 Age Points for the server"
+		"&aFor the shared chest (one claim): 4 Andesite Alloy"
 	]
 	quest.06E100000000010D.title: "Harnessed Hydraulics"
 	quest.06E100000000010E.quest_desc: [
@@ -63,9 +67,10 @@
 		""
 		"&lHow to:&r put a Depot on the ground and a Mechanical Press two blocks above it. Connect the press to your water wheel with shafts. Drop iron ingots on the depot and take the sheets."
 		""
-		"&7Already ticked? Press 8 sheets anyway for the shared repair chest: practice counts, even without points."
+		"&7Kelp is rare on the islands and every belt needs it. Plant the two fresh kelp in a pool at least two blocks deep: kelp grows in any still water."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 12 Dried Kelp, 2 Kelp"
 	]
 	quest.06E100000000010E.title: "Stamp the Tickets"
 	quest.06E100000000010F.quest_desc: [
@@ -85,14 +90,16 @@
 		"&lHow to:&r break tall grass to find wheat seeds. Hoe dirt next to water and plant them. Harvest when the wheat is golden and craft three wheat in a row into bread. A colony eats a lot, so make the field big."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 Bone Meal"
 	]
 	quest.06E1000000000114.title: "Feed the people"
 	quest.06E1000000000115.quest_desc: [
 		"&lGoal:&r craft a Supply Camp."
 		""
-		"&lHow to:&r craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand. Pick a plains or forest biome: some colony crops only grow in temperate biomes."
+		"&lHow to:&r craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the town will stand: pick the largest island near home, because the town needs a lot of flat ground. Plains and forest biomes suit most colony crops."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 10 Age Points for the server"
+		"&aFor the shared chest (one claim): 16 Torch"
 	]
 	quest.06E1000000000115.title: "Pack the wagon"
 	quest.06E1000000000116.quest_desc: [
@@ -101,6 +108,7 @@
 		"&lHow to:&r place the Supply Camp on flat land: right-click for a preview, move it with the arrows, then confirm. Take the Town Hall from the camp chest and place it the same way. Four citizens arrive. The owner then adds every player as Officer in the Town Hall, tab Permissions, so colony quests count for all."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 32 Oak Planks"
 	]
 	quest.06E1000000000116.title: "Found a town"
 	quest.06E1000000000117.quest_desc: [
@@ -123,9 +131,10 @@
 	quest.06E100000000011D.quest_desc: [
 		"&lGoal:&r visit any village."
 		""
-		"&lHow to:&r follow open ground or a river. Walk between the houses. Share the coordinates so the next visitor can trade."
+		"&lHow to:&r look for roofs from a high island, or ride the hot air of a campfire for a better view. Walk between the houses. Share the coordinates so the next visitor can trade."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 2 Emerald"
 	]
 	quest.06E100000000011D.title: "Find our neighbours"
 	quest.06E100000000011E.quest_desc: [
@@ -161,6 +170,8 @@
 		"- Settlement: Gold Backpack and gold chests, Precision Factory Hut, Logistics Controller"
 		"- Adventure: Structure Compass and OmniCompass"
 		"- Magic: Source Motor and Starbuncle Wheel, Drygmy Charm and Containment Jar, Tablets of Scrying, Burrowing and Locate Structure"
+		""
+		"&aFor every player: 1 Stamina Vessel"
 	]
 	quest.06E1000000000126.quest_subtitle: "Pin this quest to follow it on your screen"
 	quest.06E1000000000126.title: "Age 3: The Night Mail"
@@ -302,13 +313,16 @@
 	quest.06E100000000012D.quest_subtitle: "Pin this quest to follow it on your screen"
 	quest.06E100000000012D.title: "Age 10: Homecoming"
 	quest.06E100000000012E.quest_desc: [
-		"&lGoal:&r carry 8 Torches and walk 100 blocks."
+		"&lGoal:&r glide 30 blocks with your Paraglider in one go."
 		""
-		"&lHow to:&r craft torches from sticks and coal or charcoal (burn logs in a furnace). Walk 100 blocks without sprinting and place torches to mark the way back."
+		"&lHow to:&r claim the Paraglider from \"Home fire\" in the Settlement chapter. Jump off an edge with another island below you and hold the glider in your hand. Watch the stamina wheel: when it is empty, you fall. Start with a short hop to a near and lower island."
+		""
+		"&7Fell into the void? Your grave waits on the last solid ground you stood on."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 8 Torch"
 	]
-	quest.06E100000000012E.title: "&6Start here:&r Torch trail"
+	quest.06E100000000012E.title: "&6Start here:&r First leap"
 	quest.06E100000000012F.quest_desc: [
 		"&lGoal:&r make one trade with a villager."
 		""
@@ -330,11 +344,11 @@
 		""
 		"&lHow to:&r taverns stand alone near roads and in forests. Walk inside. Some have a cartographer who sells maps to dungeons, so bring some emeralds."
 		""
-		"&bReward: 10 Age Points for the server"
+		"&bReward: 20 Age Points for the server"
 	]
 	quest.06E1000000000131.title: "A pint at the tavern"
 	quest.06E1000000000132.quest_desc: [
-		"&lGoal:&r find a small landmark: a well, a firewatch tower, an old statue or a stone arch."
+		"&lGoal:&r find a small landmark: a well, a firewatch tower, an old statue or a pile of ruins."
 		""
 		"&lHow to:&r these small sites are everywhere. Look out for lone towers and old stone while you walk. Mark them on your map."
 		""
@@ -352,17 +366,17 @@
 	quest.06E1000000000134.quest_desc: [
 		"&lGoal:&r find a shipwreck."
 		""
-		"&lHow to:&r craft a boat and follow the coast. Wrecks lie on beaches, in shallow water and sometimes on dry land. Touch the hull. If it is under water, come up for air."
+		"&lHow to:&r wrecks lie on islands here: look for masts and a wooden hull from above. Touch the hull. The chests inside hold maps and supplies."
 		""
 		"&bReward: 10 Age Points for the server"
 	]
 	quest.06E1000000000134.title: "Shipwrecked"
 	quest.06E1000000000135.quest_desc: [
-		"&lGoal:&r as a group, find old ruins, a camp, a ruined portal and a mineshaft."
+		"&lGoal:&r find old ruins."
 		""
-		"&lHow to:&r split up and share maps. Ruins and camps are in forests and deserts. Ruined portals are bits of obsidian in the open. Mineshafts show as wooden beams in caves: bring torches and leave the cave spiders alone."
+		"&lHow to:&r ruins stand in forests, jungles and deserts. Look for broken walls from a high island and share the coordinates."
 		""
-		"&bReward: 40 Age Points for the server"
+		"&bReward: 10 Age Points for the server"
 	]
 	quest.06E1000000000135.title: "Ruins on the doorstep"
 	quest.06E1000000000136.quest_desc: [
@@ -1171,6 +1185,7 @@
 		"&lHow to:&r look for trees with bright coloured leaves: that is Archwood. Craft the chamber from six Archwood planks and two gold ingots. Put lapis or amethyst into it one at a time: it slowly turns each into a Source Gem. Make a second batch for the eight-gem shipment of Age 2."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 4 Lapis Lazuli"
 	]
 	quest.06E100000000018D.title: "&6Start here:&r First four Source Gems"
 	quest.06E100000000018E.quest_desc: [
@@ -1187,6 +1202,7 @@
 		"&lHow to:&r craft the table from Archwood Slabs, gold nuggets and Archwood Logs. Right-click it with your spell book, click Light and press Select. Throw a lantern and a torch onto the table. Scribing also costs a few levels of XP. Then build the spell Touch + Light and light up your mine stairs."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 4 Gold Nugget"
 	]
 	quest.06E100000000018F.title: "Light the stairs"
 	quest.06E1000000000190.quest_desc: [
@@ -1195,6 +1211,7 @@
 		"&lHow to:&r craft 8 Sourcestone from stone around a Source Gem. The Apparatus also needs a diamond and some gold. Place the Arcane Core and stack the Apparatus on it. Put the pedestals within three blocks, and a Source Jar with source next to it. For essences, move all three pedestals beside the Imbuement Chamber."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 2 Source Gem"
 	]
 	quest.06E1000000000190.title: "A workbench for spells"
 	quest.06E1000000000191.quest_desc: [
@@ -1202,7 +1219,7 @@
 		""
 		"&lHow to:&r place 3 Arcane Pedestals right next to the Imbuement Chamber and put the 3 items from EMI on them (Earth: iron ingot, seeds, dirt). Then put a Source Gem into the chamber. Each essence needs 2000 source, so keep full Source Jars next to the chamber."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 40 Age Points for the server"
 	]
 	quest.06E1000000000191.title: "Essence of everything"
 	quest.06E1000000000192.quest_desc: [
@@ -1213,6 +1230,7 @@
 		"&7Age 2 asks the server for 8 Source Gems. Collect them here."
 		""
 		"&bReward: 40 Age Points for the server"
+		"&aFor every player: 2 Source Berry Roll"
 	]
 	quest.06E1000000000192.title: "The source works"
 	quest.06E1000000000193.quest_desc: [
@@ -1220,7 +1238,7 @@
 		""
 		"&lHow to:&r craft an enchanting table and place bookshelves around it, one block away with air in between, like in vanilla. Apothic Enchanting shows three values at the table: Eterna sets the highest level, Quanta the luck, Arcana the number of enchantments. Add shelves until the table offers level 30. Bring lapis and 30 levels of XP."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 40 Age Points for the server"
 	]
 	quest.06E1000000000193.title: "The basics"
 	quest.06E1000000000194.quest_desc: [
@@ -1828,23 +1846,25 @@
 	]
 	quest.06E10000000001D8.title: "The final bookshelf"
 	quest.06E10000000001D9.quest_desc: [
-		"&lGoal:&r craft one Campfire."
+		"&lGoal:&r craft a Campfire and gather everyone around it."
 		""
-		"&lHow to:&r burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs. Place it at the meeting spot and post its coordinates in chat."
+		"&lHow to:&r burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs, and place it. Then everyone online in the Overworld stands within 12 blocks of it for 5 seconds. The screen shows who is missing. Players who have not moved for 2 minutes do not count."
 		""
-		"&7Next for the camp: a Flint Knife (flint and a stick) cuts grass for straw, and a White Sleeping Bag skips the night without moving your spawn. Press R on any item to see its recipe in EMI."
+		"&aEvery player claims a Paraglider here&r, also friends who join later. Hold it while you fall to glide. Lost it? 3 wool and 5 sticks make a new one."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 1 Paraglider"
 	]
-	quest.06E10000000001D9.title: "&6Start here:&r Mark home"
+	quest.06E10000000001D9.title: "&6Start here:&r Home fire"
 	quest.06E10000000001DA.quest_desc: [
-		"&lGoal:&r cut something on a Cutting Board, place a Cooking Pot and cook a Vegetable Soup."
+		"&lGoal:&r cut something on a Cutting Board, place a Cooking Pot and cook a Bone Broth."
 		""
-		"&lHow to:&r craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with a carrot or a cabbage, then with the knife. Place the pot on top of a Campfire or Stove. Put a carrot, a potato, a beetroot and a cabbage leaf into the pot with a bowl and wait. One player can chop while another cooks. Villages and wild crops give you the vegetables."
+		"&lHow to:&r craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with any food or log, then with the knife. Place the pot on top of a Campfire or Stove. Put a bone and a mushroom into the pot with a bowl and wait. One player can chop while another cooks."
 		""
 		"&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 1 Vegetable Soup"
 	]
 	quest.06E10000000001DA.title: "Pots and boards"
 	quest.06E10000000001DB.quest_desc: [
@@ -1861,6 +1881,7 @@
 		"&lHow to:&r craft a Build Tool (2 sticks and 1 stone) and a Builder's Hut. Place the hut with a right-click and confirm. Right-click the hut block and press Build. A citizen becomes the builder. He lists missing materials in the hut window: put them in the hut's chest, or open his request and press Fulfill."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 32 Cobblestone"
 	]
 	quest.06E10000000001DC.title: "Hire a builder"
 	quest.06E10000000001DD.quest_desc: [
@@ -1869,6 +1890,7 @@
 		"&lHow to:&r craft a Tavern hut (planks, a Build Tool and a barrel), place it and press Build at the hut block. The Tavern gives beds and brings visitors. Right-click a visitor to see what they want, and pay it to recruit them as a citizen."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 Bread"
 	]
 	quest.06E10000000001DD.title: "Last orders"
 	quest.06E10000000001DE.quest_desc: [
@@ -1877,6 +1899,7 @@
 		"&lHow to:&r every citizen needs a bed. Build Residences and recruit Tavern visitors. Give the new people jobs: a Farm, a Forester's Hut, a Fisher's Hut. Hungry citizens show a request: hand them bread or soup. The Town Hall window shows the count."
 		""
 		"&bReward: 40 Age Points for the server"
+		"&aFor every player: 4 Golden Carrot"
 	]
 	quest.06E10000000001DE.title: "A proper hamlet"
 	quest.06E10000000001DF.quest_desc: [
@@ -2509,6 +2532,7 @@
 		"&lHow to:&r craft belts from dried kelp. Use the belt on one shaft, then on a second shaft to link them. Put an Encased Fan blowing over the belt through water to wash, or through fire or lava to cook."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 4 Dried Kelp"
 	]
 	quest.06E1000000000225.title: "Kelp Drive"
 	quest.06E1000000000226.quest_desc: [
@@ -2517,6 +2541,7 @@
 		"&lHow to:&r put a Mechanical Bearing on a powered shaft. Glue a few blocks and a Mechanical Drill or Saw to its front with Super Glue. Click the bearing to start it. A cart assembler on rails works too."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 1 Super Glue"
 	]
 	quest.06E1000000000226.title: "Moving with Purpose"
 	quest.06E1000000000227.quest_desc: [
@@ -2525,6 +2550,7 @@
 		"&lHow to:&r use copper ingots on stripped logs to get Copper Casing. Craft a Spout and put it above a Depot. Pump water into the spout from a tank or a pump, and put empty bottles on the depot."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 Copper Ingot"
 	]
 	quest.06E1000000000227.title: "Sploosh: the Spout"
 	quest.06E1000000000228.quest_desc: [
@@ -2532,17 +2558,19 @@
 		""
 		"&lHow to:&r put a Packager on a chest and give it a redstone pulse to pack the items. Place two Chain Conveyors, power one and click both with chains to connect them. Click a conveyor with a Frogport and place it near a second chest. Set an address on the packager and the same one on the frog."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 40 Age Points for the server"
+		"&aFor the shared chest (one claim): 16 Cardboard"
 	]
 	quest.06E1000000000228.title: "Post Production"
 	quest.06E1000000000229.quest_desc: [
 		"&lGoal:&r fill a balloon envelope with hot air."
 		""
-		"&lHow to:&r craft a Physics Assembler and some Envelopes. Build a closed envelope dome over a small deck. Put a Hot Air Burner under the opening and feed it a coal block. Click the assembler and climb aboard."
+		"&lHow to:&r build a closed envelope dome over a small deck of light blocks. Put the Hot Air Burner on the deck under the opening and feed it a coal block. Place the Physics Assembler on the deck, click it and climb aboard. It does not rise? Remove heavy blocks or add more envelopes."
 		""
-		"&7Build it together: one player farms wool, one makes the burner, one builds the deck."
+		"&7Every player can claim a Stamina Vessel here. Use it: your glider stays up longer, for good."
 		""
-		"&bReward: 40 Age Points for the server"
+		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 1 Stamina Vessel"
 	]
 	quest.06E1000000000229.title: "Head in the Clouds"
 	quest.06E100000000022A.quest_desc: [
@@ -2550,7 +2578,8 @@
 		""
 		"&lHow to:&r make an Engine Assembly by cutting and pressing iron sheets, then craft a Portable Engine. Feed it coal or wood. Connect it to an Andesite Propeller or another machine with a shaft."
 		""
-		"&bReward: 10 Age Points for the server"
+		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 1 Block of Coal"
 	]
 	quest.06E100000000022A.title: "Steamless Engine"
 	quest.06E100000000022B.quest_desc: [
@@ -2565,6 +2594,8 @@
 		"&lGoal:&r make a Ballast Tank and a Submarine Propeller."
 		""
 		"&lHow to:&r craft the Ballast Tank from a fluid tank, iron sheets and andesite alloy. Craft the propeller from a Create propeller, an industrial iron block and a shaft. Build them into a sealed hull to dive and surface."
+		""
+		"&7The islands have no sea. Keep the parts for the ocean Age, or dive in a deep lake."
 		""
 		"&bReward: 10 Age Points for the server"
 	]
@@ -3645,7 +3676,7 @@
 		""
 		"&lHow to:&r Harvest: an Earth Essence and an iron hoe on the Scribe's Table. Item Pickup: 2 hoppers. Both cost some XP. Build the spell Touch + Harvest + Item Pickup and use it on a ripe field: the crops are replanted and go into your bag."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 10 Age Points for the server"
 	]
 	quest.06E1000000000520.title: "Farming by hand wave"
 	quest.06E1000000000521.quest_desc: [
@@ -3906,6 +3937,7 @@
 		"&lHow to:&r placing the Town Hall only founds the colony: the building itself must still be built. Right-click the Town Hall block and press Build. The builder needs a finished Builder's Hut first. Level 1 opens the first research, so do not skip it."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 Bread"
 	]
 	quest.06E100000000053D.title: "Cut the ribbon"
 	quest.06E100000000053E.quest_desc: [
@@ -3917,9 +3949,9 @@
 	]
 	quest.06E100000000053E.title: "Field work"
 	quest.06E100000000053F.quest_desc: [
-		"&lGoal:&r have a Forester's Hut and a Fisher's Hut at level 1."
+		"&lGoal:&r have a Forester's Hut at level 1."
 		""
-		"&lHow to:&r craft both huts (press R on them) and build them: the Forester's Hut near trees, the Fisher's Hut at a lake or river. The forester plants new trees by himself. Hand both workers a tool when they ask for one. Now logs and fish arrive without you."
+		"&lHow to:&r craft the hut (press R on it) and build it near trees. The forester plants new trees by himself. Hand him an axe when he asks for one. Now logs arrive without you. A Fisher's Hut works the same way if your island has a lake."
 		""
 		"&bReward: 20 Age Points for the server"
 	]
@@ -4197,15 +4229,16 @@
 		""
 		"&lHow to:&r let a large cogwheel turn a small one: the small one turns twice as fast. Put a Stressometer in the shaft line and look at it with your goggles. When the stress is over the limit, everything stops: add another water wheel."
 		""
-		"&bReward: 20 Age Points for the server"
+		"&bReward: 10 Age Points for the server"
 	]
 	quest.06E100000000055E.title: "Stress for Nerds"
 	quest.06E100000000055F.quest_desc: [
 		"&lGoal:&r run a Mechanical Mixer and make 16 Cardboard."
 		""
-		"&lHow to:&r craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four sugar cane, bamboo or saplings with a little water into pulp. Press the pulp into cardboard."
+		"&lHow to:&r craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four saplings, bamboo or sugar cane with a little water into pulp. Press the pulp into cardboard."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 Cardboard"
 	]
 	quest.06E100000000055F.title: "Pulp Fiction"
 	quest.06E1000000000560.quest_desc: [
@@ -4230,6 +4263,7 @@
 		"&lHow to:&r put a Windmill Bearing where it has room. Glue sails or wool to a frame on its front, at least 8 sail blocks. Click the bearing to start it. More sails give more power."
 		""
 		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 8 White Wool"
 	]
 	quest.06E1000000000562.title: "A Mild Breeze"
 	quest.06E1000000000563.quest_desc: [
@@ -4549,9 +4583,92 @@
 		"&7Opens in Age 9."
 	]
 	quest.06E1000000000585.title: "The Sky Takes Requests"
+	quest.06E100000000065D.quest_desc: [
+		"&lGoal:&r rise 5 blocks on the hot air above a campfire."
+		""
+		"&lHow to:&r place a lit campfire near the edge of your island. Jump over it and open the glider: the hot air lifts you. From up there you reach islands that were too far away before."
+		""
+		"&bReward: 10 Age Points for the server"
+		"&aFor every player: 4 Coal"
+	]
+	quest.06E100000000065D.title: "Launch pad"
+	quest.06E100000000065E.quest_desc: [
+		"&lGoal:&r as a server, set foot on three new places far from spawn."
+		""
+		"&lHow to:&r stand on solid ground at least 150 blocks from the world spawn. The three places must be 100 blocks apart from each other. Glide, climb and use launch pads. Everyone counts, so split up and report what you find."
+		""
+		"&bReward: 20 Age Points for the server"
+		"&aFor every player: 4 Bread"
+	]
+	quest.06E100000000065E.title: "Island hopper"
+	quest.06E100000000065F.quest_desc: [
+		"&lGoal:&r travel 200 blocks on an airship."
+		""
+		"&lHow to:&r load coal, food and a spare glider, then take off together. The distance counts from where you boarded, in a straight line. Aim for an island that no glider can reach."
+		""
+		"&7You can open Age 2 without this trip, but it is the biggest reward of Age 1."
+		""
+		"&bReward: 40 Age Points for the server"
+		"&aFor every player: 4 Golden Carrot"
+		"&aFor the shared chest (one claim): 4 Block of Coal"
+	]
+	quest.06E100000000065F.title: "Maiden voyage"
+	quest.06E1000000000660.quest_desc: [
+		"&lGoal:&r find a camp."
+		""
+		"&lHow to:&r camps stand in forests and deserts: look for tents and a fire. Some are empty, some are not, so go in with a friend."
+		""
+		"&bReward: 10 Age Points for the server"
+	]
+	quest.06E1000000000660.title: "Smoke on the horizon"
+	quest.06E1000000000661.quest_desc: [
+		"&lGoal:&r find a ruined portal."
+		""
+		"&lHow to:&r look for bits of obsidian, netherrack and a little gold. The chest often holds flint and steel. Take the obsidian home: you need it for Age 2."
+		""
+		"&bReward: 10 Age Points for the server"
+	]
+	quest.06E1000000000661.title: "Broken gate"
+	quest.06E1000000000662.quest_desc: [
+		"&lGoal:&r find a mineshaft."
+		""
+		"&lHow to:&r wooden beams stick out of the sides and the underside of an island. Glide in or dig from above. Bring torches and leave the cave spiders alone."
+		""
+		"&bReward: 10 Age Points for the server"
+	]
+	quest.06E1000000000662.title: "Old tunnels"
+	quest.06E1000000000663.quest_desc: [
+		"&lGoal:&r craft two Rope Connectors to link two islands."
+		""
+		"&lHow to:&r fly or glide first, then connect only the islands you visit every day. Place a Rope Connector on each side and link them with a Rope Coupling."
+		""
+		"&bReward: 10 Age Points for the server"
+		"&aFor the shared chest (one claim): 16 Rail"
+	]
+	quest.06E1000000000663.title: "Worth a bridge"
+	quest.06E1000000000664.quest_desc: [
+		"&lGoal:&r have 32 white Hot Air Envelopes."
+		""
+		"&lHow to:&r shear sheep for 16 white wool and cut 16 sticks. Two wool and two sticks in a checker pattern make 4 envelopes. Shear instead of killing, so the wool grows back, and breed the sheep with wheat."
+		""
+		"&7A good job for one player while another builds the burner and a third the deck."
+		""
+		"&bReward: 10 Age Points for the server"
+		"&aFor the shared chest (one claim): 2 Block of Coal"
+	]
+	quest.06E1000000000664.title: "Sewing circle"
+	quest.06E1000000000665.quest_desc: [
+		"&lGoal:&r craft a Physics Assembler and a Hot Air Burner."
+		""
+		"&lHow to:&r press R on both for the recipes. The Physics Assembler needs a lever, andesite alloy and andesite casing. It turns the blocks you built into a ship. The Hot Air Burner fills the envelope and burns coal."
+		""
+		"&bReward: 20 Age Points for the server"
+		"&aFor the shared chest (one claim): 16 Hot Air Envelope"
+	]
+	quest.06E1000000000665.title: "Light the burner"
 	task.06E1000000000101.title: "Age 1: First Smoke has begun"
 	task.06E1000000000102.title: "Server-wide Age Points"
-	task.06E1000000000103.title: "Paths that contributed 30+ points"
+	task.06E1000000000103.title: "Paths that contributed 40+ points"
 	task.06E1000000000104.title: "Hand in Andesite Alloy"
 	task.06E1000000000105.title: "Hand in Bread"
 	task.06E1000000000112.title: "Place a Town Hall"
@@ -4648,6 +4765,7 @@
 	task.06E100000000033A.title: "Experienced Recycler"
 	task.06E100000000033B.title: "Full Steam"
 	task.06E100000000033C.title: "Ambitious Endeavours"
+	task.06E1000000000347.title: "Everyone at the fire"
 	task.06E1000000000349.title: "Cut something on a Cutting Board"
 	task.06E100000000034A.title: "Place a Cooking Pot"
 	task.06E100000000034D.title: "Builder's Hut level 1"
@@ -4719,16 +4837,13 @@
 	task.06E10000000003BD.title: "Courier's Hut level 5"
 	task.06E10000000003BF.title: "We gave the tour"
 	task.06E10000000003C0.title: "120 citizens"
-	task.06E10000000003C9.title: "Walk 100 blocks"
+	task.06E10000000003C9.title: "Glide 30 blocks"
 	task.06E10000000003CB.title: "Trade with a villager"
 	task.06E10000000003CD.title: "Visit a tavern"
 	task.06E10000000003CE.title: "Find a small landmark"
 	task.06E10000000003CF.title: "Find a lost Create site"
 	task.06E10000000003D0.title: "Find a shipwreck"
 	task.06E10000000003D1.title: "Find old ruins"
-	task.06E10000000003D2.title: "Find a camp"
-	task.06E10000000003D3.title: "Find a ruined portal"
-	task.06E10000000003D4.title: "Find a mineshaft"
 	task.06E10000000003D5.title: "Get Crying Obsidian"
 	task.06E10000000003D6.title: "Visit an Incendium biome"
 	task.06E10000000003D8.title: "Find a fortress"
@@ -4924,7 +5039,6 @@
 	task.06E10000000005CB.title: "Town Hall level 1"
 	task.06E10000000005CC.title: "Farm level 1"
 	task.06E10000000005CD.title: "Forester's Hut level 1"
-	task.06E10000000005CE.title: "Fisher's Hut level 1"
 	task.06E10000000005CF.title: "Press Fulfill on a request"
 	task.06E10000000005D0.title: "Take honey over smoke"
 	task.06E10000000005D4.title: "Guard Tower level 1"
@@ -5023,4 +5137,10 @@
 	task.06E1000000000659.title: "Look at a standing Archwood Sign"
 	task.06E100000000065A.title: "Enchant at 100 / 100 / 100"
 	task.06E100000000065C.title: "The show is over"
+	task.06E1000000000685.title: "Rise 5 blocks above a campfire"
+	task.06E1000000000687.title: "Reach three places"
+	task.06E1000000000689.title: "Travel 200 blocks on a ship"
+	task.06E100000000068D.title: "Find a camp"
+	task.06E100000000068E.title: "Find a ruined portal"
+	task.06E100000000068F.title: "Find a mineshaft"
 }

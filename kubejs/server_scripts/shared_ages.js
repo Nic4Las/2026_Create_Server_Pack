@@ -5,7 +5,8 @@
 // "ages_task" on ledger tasks (plus "age=<n>" and "kind=<start|points|paths>"),
 // "ages_donation" on the native item tasks of the Age quests that take the items (plus "age=<n>" and "key=<key>"),
 // "ages_colony" on MineColonies tasks (plus "metric=<citizens|building|research>", "value=<n>",
-// "building=<namespace:id>" or "research=<namespace:branch/id>").
+// "building=<namespace:id>" or "research=<namespace:branch/id>"),
+// "ages_script" on tasks this script measures itself (plus "check=<gather|glide|updraft|places|voyage>", "value=<n>").
 // Rules: an Age opens when its points and paths goals are met and all its items are handed in.
 // A points quest pays the server once, for the first team that finishes it.
 
@@ -102,8 +103,8 @@ const agesTasksTagged = (tag) => {
   return out
 }
 const agesLedgerTasks = () => agesTasksTagged('ages_task')
-// Ledger tasks and colony tasks: every custom task this script drives.
-const agesCustomTasks = () => agesTasksTagged('ages_task').concat(agesTasksTagged('ages_colony'))
+// Every custom task this script drives.
+const agesCustomTasks = () => agesTasksTagged('ages_task').concat(agesTasksTagged('ages_colony'), agesTasksTagged('ages_script'))
 const agesProgress = (data, task) => Number(data['getProgress(dev.ftb.mods.ftbquests.quest.task.Task)'](task))
 
 // The native donation tasks of one Age: key -> task.
@@ -315,9 +316,162 @@ const agesAttachColony = (task) => {
   return true
 }
 
+// ---------- measured tasks: meet-up, gliding, far places, airship trips ----------
+// FTB Quests runs a check per online player, and only while the quest is open and unfinished.
+// What a check remembers between runs lives in memory, per player; only the places are saved.
+const AGES_OVERWORLD = 'minecraft:overworld'
+const AGES_FIRE_RANGE = 12 // blocks around the campfire
+const AGES_FIRE_TICKS = 100 // everyone stays this long
+const AGES_IDLE_TICKS = 2400 // players who did not move or look around for this long do not count
+const AGES_PLACE_FROM_SPAWN = 150
+const AGES_PLACE_APART = 100
+let agesTrack = {} // check name + player uuid -> what the check remembers
+let agesIdle = {} // player uuid -> { pose, since }
+let agesFire = { since: -1 }
+const agesNow = (server) => Number(server.getTickCount())
+const agesFlat = (ax, az, bx, bz) => Math.sqrt((ax - bx) * (ax - bx) + (az - bz) * (az - bz))
+const agesInOverworld = (player) => String(player.level.dimension) === AGES_OVERWORLD
+
+// The nearest lit campfire in range, or null. Campfires are block entities, so no block scan is needed.
+const agesNearestFire = (player) => {
+  let level = player.level
+  let best = null
+  let bestDist = AGES_FIRE_RANGE
+  let cx = Math.floor(player.getX() / 16)
+  let cz = Math.floor(player.getZ() / 16)
+  for (let x = cx - 1; x <= cx + 1; x++) {
+    for (let z = cz - 1; z <= cz + 1; z++) {
+      if (!level.hasChunk(x, z)) continue
+      level.getChunk(x, z).getBlockEntities().keySet().forEach((pos) => {
+        let d = Math.sqrt(player.distanceToSqr(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5))
+        if (d > bestDist) return
+        let state = String(level.getBlockState(pos))
+        if (state.indexOf('campfire') < 0 || state.indexOf('lit=true') < 0) return
+        best = { x: pos.getX() + 0.5, y: pos.getY() + 0.5, z: pos.getZ() + 0.5 }
+        bestDist = d
+      })
+    }
+  }
+  return best
+}
+// Players who must be at the fire: in the Overworld, not spectating, not idle.
+const agesActivePlayers = (server) => {
+  let now = agesNow(server)
+  let out = []
+  server.players.forEach((p) => {
+    let pose = [p.getX(), p.getY(), p.getZ(), p.getYaw(), p.getPitch()].map((n) => Number(n).toFixed(1)).join(' ')
+    let uuid = String(p.uuid)
+    if (!agesIdle[uuid] || agesIdle[uuid].pose !== pose) agesIdle[uuid] = { pose: pose, since: now }
+    if (now - agesIdle[uuid].since < AGES_IDLE_TICKS && agesInOverworld(p) && !p.isSpectator()) out.push(p)
+  })
+  return out
+}
+// The paraglider state id of a player, for example "paraglider:paragliding".
+const agesGlideState = (player) => String(Java.loadClass('tictim.paraglider.api.movement.Movement').get(player).state().id())
+// The airship (Sable sub-level) the player stands or sits on, or null.
+const agesShip = (player) => Java.loadClass('dev.ryanhcode.sable.Sable').HELPER['getTrackingOrVehicleSubLevel(net.minecraft.world.entity.Entity)'](player)
+
+// check name -> { every: ticks between runs, run: (player, max) => progress reached }
+const AGES_CHECKS = {
+  gather: { every: 20, run: (player, max) => {
+    let server = player.server
+    let active = agesActivePlayers(server)
+    let fire = agesInOverworld(player) ? agesNearestFire(player) : null
+    if (!fire) return 0
+    let here = active.filter((p) => p.distanceToSqr(fire.x, fire.y, fire.z) <= AGES_FIRE_RANGE * AGES_FIRE_RANGE)
+    let missing = active.filter((p) => here.indexOf(p) < 0).map((p) => String(p.username))
+    player.setStatusMessage(Text.gold(here.length + ' of ' + active.length + ' at the fire' +
+      (missing.length ? ' - missing: ' + missing.join(', ') : '')))
+    if (missing.length || !here.length) {
+      agesFire.since = -1
+      return 0
+    }
+    if (agesFire.since < 0) agesFire.since = agesNow(server)
+    return agesNow(server) - agesFire.since >= AGES_FIRE_TICKS ? max : 0
+  } },
+  // Blocks flown in one glide, from where the glider opened.
+  glide: { every: 5, run: (player, max) => {
+    let key = 'glide' + player.uuid
+    let state = agesGlideState(player)
+    if (state !== 'paraglider:paragliding' && state !== 'paraglider:ascending') {
+      delete agesTrack[key]
+      return 0
+    }
+    if (!agesTrack[key]) agesTrack[key] = { x: player.getX(), z: player.getZ() }
+    return agesFlat(agesTrack[key].x, agesTrack[key].z, player.getX(), player.getZ())
+  } },
+  // Blocks risen on hot air in one go.
+  updraft: { every: 2, run: (player, max) => {
+    let key = 'updraft' + player.uuid
+    if (agesGlideState(player) !== 'paraglider:ascending') {
+      delete agesTrack[key]
+      return 0
+    }
+    if (!agesTrack[key]) agesTrack[key] = { y: player.getY() }
+    return player.getY() - agesTrack[key].y
+  } },
+  // Places on solid ground, far from spawn and from each other, found by anyone.
+  places: { every: 20, run: (player, max) => {
+    let l = agesLoad(player.server)
+    if (!l.places) l.places = []
+    if (agesInOverworld(player) && player.onGround() && !player.isSpectator() && !agesShip(player)) {
+      let spawn = player.level.getSharedSpawnPos()
+      let x = Math.round(player.getX())
+      let z = Math.round(player.getZ())
+      if (agesFlat(x, z, spawn.getX(), spawn.getZ()) >= AGES_PLACE_FROM_SPAWN &&
+          l.places.length < max && l.places.every((p) => agesFlat(x, z, p[0], p[1]) >= AGES_PLACE_APART)) {
+        l.places.push([x, z])
+        agesSave(player.server, l)
+        player.server.players.forEach((p) => {
+          p.tell(Text.aqua(player.username + ' reached a new place at ' + x + ', ' + z + ' (' + l.places.length + ' of ' + max + ')'))
+        })
+      }
+    }
+    return l.places.length
+  } },
+  // How far the ship itself has moved since the player boarded it. Stepping off for 5 seconds starts over.
+  voyage: { every: 20, run: (player, max) => {
+    let key = 'voyage' + player.uuid
+    let now = agesNow(player.server)
+    let ship = agesShip(player)
+    if (!ship) {
+      if (agesTrack[key] && now - agesTrack[key].seen > 100) delete agesTrack[key]
+      return 0
+    }
+    let pos = ship.logicalPose().position()
+    let id = String(ship.getUniqueId())
+    if (!agesTrack[key] || agesTrack[key].id !== id) agesTrack[key] = { id: id, x: Number(pos.x()), z: Number(pos.z()) }
+    agesTrack[key].seen = now
+    return agesFlat(agesTrack[key].x, agesTrack[key].z, Number(pos.x()), Number(pos.z()))
+  } }
+}
+let agesCheckWarned = {}
+const agesAttachScript = (task) => {
+  let name = agesTag(task, 'check=')
+  let check = AGES_CHECKS[name]
+  let max = parseInt(agesTag(task, 'value='))
+  if (!check || !max) {
+    console.warn('[shared_ages] measured task ' + task + ' has wrong tags: ' + task.getTags())
+    return false
+  }
+  task.setMaxProgress(max)
+  task.setCheckTimer(check.every)
+  task.setCheck((data, player) => {
+    try {
+      let v = Math.min(max, Math.floor(check.run(player, max)))
+      if (v > Number(data.getProgress())) data.setProgress(v)
+    } catch (e) {
+      if (!agesCheckWarned[name]) console.warn('[shared_ages] check "' + name + '" failed: ' + e + ' (shown once)')
+      agesCheckWarned[name] = true
+    }
+  })
+  return true
+}
+
 // ---------- custom tasks in the book ----------
 const agesAttach = (task) => {
   if (task.getTags().contains('ages_colony')) return agesAttachColony(task)
+  if (task.getTags().contains('ages_script')) return agesAttachScript(task)
   if (!task.getTags().contains('ages_task')) return false
   let age = parseInt(agesTag(task, 'age='))
   let kind = agesTag(task, 'kind=')
@@ -346,7 +500,7 @@ FTBQuestsEvents.customTask((event) => { agesAttach(event.getTask()) })
 const agesReattach = () => {
   let n = 0
   agesCustomTasks().forEach((t) => { if (agesAttach(t)) n++ })
-  if (n > 0) console.info('[shared_ages] attached ' + n + ' ledger and colony tasks')
+  if (n > 0) console.info('[shared_ages] attached ' + n + ' custom tasks')
   return n
 }
 agesReattach()

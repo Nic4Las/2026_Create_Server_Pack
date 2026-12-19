@@ -25,6 +25,9 @@
 			hide_dependent_lines: true
 			icon: { id: "create:blaze_burner" }
 			id: "06E0000000000002"
+			rewards: [
+				{ id: "06E1000000000666", item: { count: 1, id: "paraglider:stamina_vessel" }, team_reward: false, type: "item" }
+			]
 			shape: "hexagon"
 			size: 2.0d
 			tags: ["ages_age" "age=2"]
@@ -44,6 +47,9 @@
 			hide_dependent_lines: true
 			icon: { id: "create:precision_mechanism" }
 			id: "06E1000000000126"
+			rewards: [
+				{ id: "06E1000000000667", item: { count: 1, id: "paraglider:stamina_vessel" }, team_reward: false, type: "item" }
+			]
 			shape: "hexagon"
 			size: 2.0d
 			tags: ["ages_age" "age=3"]

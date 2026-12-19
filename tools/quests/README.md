@@ -245,7 +245,7 @@ which quests share a row; it does not change ids.
 | `start` | no | `true` for the one "Start here" quest of the path. Adds "Start here:" to the title |
 | `size` | no | `"normal"` (default) or `"big"` (larger gear shape, for milestones and start quests) |
 | `optional` | no | `true`: the quest is marked optional in the book |
-| `rewards` | no | Extra item rewards: `[{ "type": "item", "item": id, "count": n }]`. One claim per team |
+| `rewards` | no | Item rewards: `[{ "type": "item", "item": id, "count": n, "for": "everyone" }]`. `"for": "everyone"` = every player claims it once, also later joiners. Without `for` it is one claim for the whole server. An Age in `ages.json` can have `rewards` too |
 | `x`, `y` | no | Fixed position in the chapter. Give both or neither. See [Layout](#layout) |
 
 **When a quest opens.** A quest opens when its Age has opened and all `deps` are done.
@@ -293,6 +293,7 @@ Every task can also have `title` (text shown instead of the default), `icon` (it
 | `checkmark` | none | The player clicks it | `{ "type": "checkmark", "title": "Read this" }` |
 | `observation` | `observe`, `target`, `ticks` (default 0) | The player looks at the target for `ticks` (20 = 1 s) | `{ "type": "observation", "observe": "block", "target": "create:water_wheel", "ticks": 40 }` |
 | `colony` | `metric`, then see below | A MineColonies colony the player belongs to reaches the goal | `{ "type": "colony", "metric": "citizens", "value": 25 }` |
+| `script` | `check`, `value` (optional), `title`, `icon` | `shared_ages.js` measures it, see below | `{ "type": "script", "check": "glide", "value": 30, "title": "Glide 30 blocks", "icon": "paraglider:paraglider" }` |
 
 `observe` is one of `block`, `block_tag`, `block_state`, `block_entity`, `block_entity_type`,
 `entity_type`, `entity_type_tag`.
@@ -336,6 +337,18 @@ Notes:
   strings; only its in-game editor limits new tags to a-z, 0-9 and `_`.
 - `colony.json` comes from the mod jars (see its `_comment`). Update it when MineColonies,
   Create&colonies or Colony Logistics update.
+
+#### Script tasks
+
+`check` is one of these. The code is `AGES_CHECKS` in `kubejs/server_scripts/shared_ages.js`.
+
+| Check | `value` | Done when |
+|---|---|---|
+| `gather` | 1 | Every active player in the Overworld is within 12 blocks of one lit campfire for 5 seconds |
+| `glide` | blocks (30) | Someone glides that far in one go |
+| `updraft` | blocks (5) | Someone rises that far on hot air with a glider |
+| `places` | number (3) | The server has stood on that many places, 150 blocks from spawn and 100 apart |
+| `voyage` | blocks (200) | An airship moves that far with someone on board |
 
 ### Example quest
 

@@ -6,15 +6,69 @@
       "age": 1,
       "start": true,
       "size": "big",
-      "title": "Torch trail",
-      "goal": "carry 8 Torches and walk 100 blocks.",
-      "howto": "craft torches from sticks and coal or charcoal (burn logs in a furnace). Walk 100 blocks without sprinting and place torches to mark the way back.",
+      "title": "First leap",
+      "goal": "glide 30 blocks with your Paraglider in one go.",
+      "howto": "claim the Paraglider from \"Home fire\" in the Settlement chapter. Jump off an edge with another island below you and hold the glider in your hand. Watch the stamina wheel: when it is empty, you fall. Start with a short hop to a near and lower island.",
+      "note": "&7Fell into the void? Your grave waits on the last solid ground you stood on.",
       "points": 20,
-      "icon": "minecraft:leather_boots",
-      "deps": [],
+      "icon": "paraglider:paraglider",
+      "deps": ["settlement.first_camp"],
       "tasks": [
-        { "type": "stat", "stat": "minecraft:walk_one_cm", "value": 10000, "title": "Walk 100 blocks", "icon": "minecraft:leather_boots" },
-        { "type": "item", "item": "minecraft:torch", "count": 8 }
+        { "type": "script", "check": "glide", "value": 30, "title": "Glide 30 blocks", "icon": "paraglider:paraglider" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:torch", "count": 8, "for": "everyone" }
+      ]
+    },
+    {
+      "key": "adventure.launch_pad",
+      "age": 1,
+      "title": "Launch pad",
+      "goal": "rise 5 blocks on the hot air above a campfire.",
+      "howto": "place a lit campfire near the edge of your island. Jump over it and open the glider: the hot air lifts you. From up there you reach islands that were too far away before.",
+      "points": 10,
+      "icon": "minecraft:campfire",
+      "deps": ["adventure.first_steps"],
+      "tasks": [
+        { "type": "script", "check": "updraft", "value": 5, "title": "Rise 5 blocks above a campfire", "icon": "minecraft:campfire" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:coal", "count": 4, "for": "everyone" }
+      ]
+    },
+    {
+      "key": "adventure.island_hopper",
+      "age": 1,
+      "title": "Island hopper",
+      "goal": "as a server, set foot on three new places far from spawn.",
+      "howto": "stand on solid ground at least 150 blocks from the world spawn. The three places must be 100 blocks apart from each other. Glide, climb and use launch pads. Everyone counts, so split up and report what you find.",
+      "points": 20,
+      "icon": "minecraft:filled_map",
+      "deps": ["adventure.launch_pad"],
+      "tasks": [
+        { "type": "script", "check": "places", "value": 3, "title": "Reach three places", "icon": "minecraft:filled_map" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bread", "count": 4, "for": "everyone" }
+      ]
+    },
+    {
+      "key": "adventure.maiden_voyage",
+      "age": 1,
+      "size": "big",
+      "title": "Maiden voyage",
+      "goal": "travel 200 blocks on an airship.",
+      "howto": "load coal, food and a spare glider, then take off together. The distance counts from where you boarded, in a straight line. Aim for an island that no glider can reach.",
+      "note": "&7You can open Age 2 without this trip, but it is the biggest reward of Age 1.",
+      "points": 40,
+      "icon": "aeronautics:white_envelope",
+      "deps": ["tech.first_balloon"],
+      "tasks": [
+        { "type": "script", "check": "voyage", "value": 200, "title": "Travel 200 blocks on a ship", "icon": "aeronautics:white_envelope" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:golden_carrot", "count": 4, "for": "everyone" },
+        { "type": "item", "item": "minecraft:coal_block", "count": 4 }
       ]
     },
     {
@@ -22,12 +76,15 @@
       "age": 1,
       "title": "Find our neighbours",
       "goal": "visit any village.",
-      "howto": "follow open ground or a river. Walk between the houses. Share the coordinates so the next visitor can trade.",
+      "howto": "look for roofs from a high island, or ride the hot air of a campfire for a better view. Walk between the houses. Share the coordinates so the next visitor can trade.",
       "points": 20,
       "icon": "minecraft:emerald",
       "deps": [],
       "tasks": [
         { "type": "structure", "structure": "#shared_ages:villages", "title": "Visit a village", "icon": "minecraft:emerald" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:emerald", "count": 2, "for": "everyone" }
       ]
     },
     {
@@ -62,7 +119,7 @@
       "title": "A pint at the tavern",
       "goal": "visit a tavern or an inn.",
       "howto": "taverns stand alone near roads and in forests. Walk inside. Some have a cartographer who sells maps to dungeons, so bring some emeralds.",
-      "points": 10,
+      "points": 20,
       "icon": "minecraft:barrel",
       "deps": [],
       "tasks": [
@@ -73,7 +130,7 @@
       "key": "adventure.landmarks",
       "age": 1,
       "title": "Little landmarks",
-      "goal": "find a small landmark: a well, a firewatch tower, an old statue or a stone arch.",
+      "goal": "find a small landmark: a well, a firewatch tower, an old statue or a pile of ruins.",
       "howto": "these small sites are everywhere. Look out for lone towers and old stone while you walk. Mark them on your map.",
       "points": 10,
       "icon": "minecraft:cobblestone_wall",
@@ -100,7 +157,7 @@
       "age": 1,
       "title": "Shipwrecked",
       "goal": "find a shipwreck.",
-      "howto": "craft a boat and follow the coast. Wrecks lie on beaches, in shallow water and sometimes on dry land. Touch the hull. If it is under water, come up for air.",
+      "howto": "wrecks lie on islands here: look for masts and a wooden hull from above. Touch the hull. The chests inside hold maps and supplies.",
       "points": 10,
       "icon": "minecraft:oak_boat",
       "deps": [],
@@ -111,17 +168,52 @@
     {
       "key": "adventure.doorstep",
       "age": 1,
-      "size": "big",
       "title": "Ruins on the doorstep",
-      "goal": "as a group, find old ruins, a camp, a ruined portal and a mineshaft.",
-      "howto": "split up and share maps. Ruins and camps are in forests and deserts. Ruined portals are bits of obsidian in the open. Mineshafts show as wooden beams in caves: bring torches and leave the cave spiders alone.",
-      "points": 40,
+      "goal": "find old ruins.",
+      "howto": "ruins stand in forests, jungles and deserts. Look for broken walls from a high island and share the coordinates.",
+      "points": 10,
       "icon": "minecraft:filled_map",
       "deps": [],
       "tasks": [
-        { "type": "structure", "structure": "#shared_ages:old_ruins", "title": "Find old ruins", "icon": "minecraft:mossy_cobblestone" },
-        { "type": "structure", "structure": "#shared_ages:camps", "title": "Find a camp", "icon": "minecraft:campfire" },
-        { "type": "structure", "structure": "#minecraft:ruined_portal", "title": "Find a ruined portal", "icon": "minecraft:crying_obsidian" },
+        { "type": "structure", "structure": "#shared_ages:old_ruins", "title": "Find old ruins", "icon": "minecraft:mossy_cobblestone" }
+      ]
+    },
+    {
+      "key": "adventure.camp",
+      "age": 1,
+      "title": "Smoke on the horizon",
+      "goal": "find a camp.",
+      "howto": "camps stand in forests and deserts: look for tents and a fire. Some are empty, some are not, so go in with a friend.",
+      "points": 10,
+      "icon": "minecraft:campfire",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#shared_ages:camps", "title": "Find a camp", "icon": "minecraft:campfire" }
+      ]
+    },
+    {
+      "key": "adventure.ruined_portal",
+      "age": 1,
+      "title": "Broken gate",
+      "goal": "find a ruined portal.",
+      "howto": "look for bits of obsidian, netherrack and a little gold. The chest often holds flint and steel. Take the obsidian home: you need it for Age 2.",
+      "points": 10,
+      "icon": "minecraft:crying_obsidian",
+      "deps": [],
+      "tasks": [
+        { "type": "structure", "structure": "#minecraft:ruined_portal", "title": "Find a ruined portal", "icon": "minecraft:crying_obsidian" }
+      ]
+    },
+    {
+      "key": "adventure.mineshaft",
+      "age": 1,
+      "title": "Old tunnels",
+      "goal": "find a mineshaft.",
+      "howto": "wooden beams stick out of the sides and the underside of an island. Glide in or dig from above. Bring torches and leave the cave spiders alone.",
+      "points": 10,
+      "icon": "minecraft:rail",
+      "deps": [],
+      "tasks": [
         { "type": "structure", "structure": "#minecraft:mineshaft", "title": "Find a mineshaft", "icon": "minecraft:rail" }
       ]
     },

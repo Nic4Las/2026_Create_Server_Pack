@@ -24,11 +24,15 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:campfire" }
 			id: "06E10000000001D9"
+			rewards: [
+				{ id: "06E1000000000679", item: { count: 1, id: "paraglider:paraglider" }, team_reward: false, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E1000000000346", item: { count: 1, id: "minecraft:campfire" }, type: "item" }
+				{ id: "06E1000000000347", icon: { id: "minecraft:campfire" }, tags: ["ages_script" "check=gather" "value=1"], type: "custom" }
 			]
 			x: 0.0d
 			y: 4.0d
@@ -38,6 +42,9 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "minecraft:bread" }
 			id: "06E1000000000114"
+			rewards: [
+				{ id: "06E100000000067A", item: { count: 1, id: "minecraft:bone_meal" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E1000000000110", item: { count: 1, id: "minecraft:bread" }, count: 16L, type: "item" }
@@ -50,11 +57,14 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "farmersdelight:cooking_pot" }
 			id: "06E10000000001DA"
+			rewards: [
+				{ id: "06E100000000067B", item: { count: 1, id: "farmersdelight:vegetable_soup" }, team_reward: false, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E1000000000349", icon: { id: "farmersdelight:cutting_board" }, advancement: "farmersdelight:main/use_cutting_board", criterion: "", type: "advancement" }
 				{ id: "06E100000000034A", icon: { id: "farmersdelight:cooking_pot" }, advancement: "farmersdelight:main/place_cooking_pot", criterion: "", type: "advancement" }
-				{ id: "06E100000000034B", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }
+				{ id: "06E100000000034B", item: { count: 1, id: "farmersdelight:bone_broth" }, type: "item" }
 			]
 			x: 0.0d
 			y: 6.0d
@@ -87,9 +97,27 @@
 		}
 		{
 			dependencies: ["06E10000000001D9"]
+			icon: { id: "simulated:rope_connector" }
+			id: "06E1000000000663"
+			optional: true
+			rewards: [
+				{ id: "06E100000000067D", item: { count: 1, id: "minecraft:rail" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=10"]
+			tasks: [
+				{ id: "06E100000000067C", item: { count: 1, id: "simulated:rope_connector" }, count: 2L, type: "item" }
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06E10000000001D9"]
 			icon: { id: "minecolonies:supplycampdeployer" }
 			id: "06E1000000000115"
-			tags: ["ages_points" "path=settlement" "points=20"]
+			rewards: [
+				{ id: "06E100000000067E", item: { count: 1, id: "minecraft:torch" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=settlement" "points=10"]
 			tasks: [
 				{ id: "06E1000000000111", item: { count: 1, id: "minecolonies:supplycampdeployer" }, type: "item" }
 			]
@@ -100,6 +128,9 @@
 			dependencies: ["06E1000000000115"]
 			icon: { id: "minecolonies:blockhuttownhall" }
 			id: "06E1000000000116"
+			rewards: [
+				{ id: "06E100000000067F", item: { count: 1, id: "minecraft:oak_planks" }, count: 32, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E1000000000112", icon: { id: "minecolonies:blockhuttownhall" }, advancement: "minecolonies:minecolonies/place_townhall", criterion: "", type: "advancement" }
@@ -111,6 +142,9 @@
 			dependencies: ["06E1000000000116"]
 			icon: { id: "minecolonies:blockhutbuilder" }
 			id: "06E10000000001DC"
+			rewards: [
+				{ id: "06E1000000000680", item: { count: 1, id: "minecraft:cobblestone" }, count: 32, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E100000000034D", icon: { id: "minecolonies:blockhutbuilder" }, tags: ["ages_colony" "metric=building" "building=minecolonies:builder" "value=1"], type: "custom" }
@@ -122,6 +156,9 @@
 			dependencies: ["06E10000000001DC"]
 			icon: { id: "minecolonies:blockhuttownhall" }
 			id: "06E100000000053D"
+			rewards: [
+				{ id: "06E1000000000681", item: { count: 1, id: "minecraft:bread" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E10000000005CB", icon: { id: "minecolonies:blockhuttownhall" }, tags: ["ages_colony" "metric=building" "building=minecolonies:townhall" "value=1"], type: "custom" }
@@ -149,10 +186,9 @@
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E10000000005CD", icon: { id: "minecolonies:blockhutlumberjack" }, tags: ["ages_colony" "metric=building" "building=minecolonies:lumberjack" "value=1"], type: "custom" }
-				{ id: "06E10000000005CE", icon: { id: "minecolonies:blockhutfisherman" }, tags: ["ages_colony" "metric=building" "building=minecolonies:fisherman" "value=1"], type: "custom" }
 			]
 			x: 8.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E10000000001DC"]
@@ -164,12 +200,15 @@
 				{ id: "06E10000000005CF", icon: { id: "minecolonies:resourcescroll" }, advancement: "minecolonies:minecolonies/fulfill_request", criterion: "", type: "advancement" }
 			]
 			x: 8.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E10000000001DC"]
 			icon: { id: "minecolonies:blockhuttavern" }
 			id: "06E10000000001DD"
+			rewards: [
+				{ id: "06E1000000000682", item: { count: 1, id: "minecraft:bread" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=settlement" "points=20"]
 			tasks: [
 				{ id: "06E100000000034E", icon: { id: "minecolonies:blockhuttavern" }, tags: ["ages_colony" "metric=building" "building=minecolonies:tavern" "value=1"], type: "custom" }
@@ -181,6 +220,9 @@
 			dependencies: ["06E10000000001DD"]
 			icon: { id: "minecolonies:blockhutcitizen" }
 			id: "06E10000000001DE"
+			rewards: [
+				{ id: "06E1000000000683", item: { count: 1, id: "minecraft:golden_carrot" }, count: 4, team_reward: false, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=settlement" "points=40"]

@@ -64,7 +64,10 @@ TASK_FIELDS = {
     'checkmark': (set(), set()),
     'observation': ({'observe', 'target'}, {'ticks'}),
     'colony': ({'metric'}, {'value', 'building', 'research'}),
+    'script': ({'check', 'title', 'icon'}, {'value'}),
 }
+# Script task: what shared_ages.js measures by itself, and the default value.
+SCRIPT_CHECKS = {'gather': 1, 'glide': 30, 'updraft': 5, 'places': 3, 'voyage': 200}
 # Colony task: fields per metric (required, allowed). The script reads the tags, see render_task.
 COLONY_METRICS = {
     'citizens': ({'value'}, set()),
@@ -76,9 +79,9 @@ COLONY_MAX_CITIZENS = 250  # MineColonies default maxcitizenpercolony
 TASK_COMMON = {'type', 'title', 'icon', 'key'}
 QUEST_REQUIRED = {'key', 'age', 'title', 'goal', 'howto', 'points', 'icon', 'deps', 'tasks'}
 QUEST_OPTIONAL = {'note', 'subtitle', 'size', 'optional', 'start', 'x', 'y', 'rewards'}
-AGE1_FIELDS = ({'n', 'name', 'icon', 'text'}, {'subtitle', 'summary', 'unlocks'})
+AGE1_FIELDS = ({'n', 'name', 'icon', 'text'}, {'subtitle', 'summary', 'unlocks', 'rewards'})
 AGE_FIELDS = ({'n', 'name', 'icon', 'stage', 'points', 'paths', 'minPathPoints',
-               'donations', 'summary', 'unlocks', 'locks'}, {'subtitle', 'text', 'alsoOpens', 'contributors'})
+               'donations', 'summary', 'unlocks', 'locks'}, {'subtitle', 'text', 'alsoOpens', 'contributors', 'rewards'})
 TEAM_DEFAULT = {'name': 'The Server', 'color': '#FFAA00'}
 COLOR_RE = re.compile(r'^#[0-9A-Fa-f]{6}$')
 
@@ -443,7 +446,8 @@ def build_model(spec, reg, rep):
             for j, s in enumerate(lst):
                 check_text(s, f'{where}.unlocks.{p}[{j}]', rep)
         age = {'n': i + 1, 'name': a['name'], 'icon': a['icon'], 'subtitle': a.get('subtitle'),
-               'summary': a.get('summary', ''), 'text': a.get('text', []), 'unlocks': unlocks}
+               'summary': a.get('summary', ''), 'text': a.get('text', []), 'unlocks': unlocks,
+               'rewards': check_rewards(a, where, rep, ids_check)}
         if not first:
             for p in path_ids:
                 if not unlocks.get(p):
@@ -689,6 +693,14 @@ def check_tasks(q, qw, rep, ids_check, custom_tags):
             t = check_colony_task(t, tw, rep, ids_check.reg)
             if t is None:
                 continue
+        elif ty == 'script':
+            if t['check'] not in SCRIPT_CHECKS:
+                rep.error(f'{tw}.check: must be one of {", ".join(SCRIPT_CHECKS)}')
+                continue
+            value = t.get('value', SCRIPT_CHECKS[t['check']])
+            if not check_int(value, tw + '.value', rep, 1):
+                continue
+            t = dict(t, _tags=['ages_script', f'check={t["check"]}', f'value={value}'], _title=t['title'], _max=value)
         out.append(dict(t, key=tkey))
     return out
 
@@ -774,7 +786,7 @@ def check_rewards(q, qw, rep, ids_check):
     out = []
     for i, r in enumerate(rewards):
         rw = f'{qw} reward {i + 1}'
-        if not check_fields(r, {'type', 'item'}, {'count'}, rw, rep):
+        if not check_fields(r, {'type', 'item'}, {'count', 'for'}, rw, rep):
             continue
         if r['type'] != 'item':
             rep.error(f'{rw}.type: only "item" rewards are supported')
@@ -783,7 +795,33 @@ def check_rewards(q, qw, rep, ids_check):
             ids_check.item(r['item'], rw + '.item')
         if 'count' in r:
             check_int(r['count'], rw + '.count', rep, 1)
+        if r.get('for', 'server') not in ('server', 'everyone'):
+            rep.error(f'{rw}.for: must be "server" (one claim, for the group) or "everyone" (one claim per player)')
         out.append(dict(r, key=f'r{i + 1}'))
+    return out
+
+
+def reward_lines(rewards, reg):
+    """The item rewards as lines of the quest text."""
+    lines = []
+    for who, label in (('everyone', '&aFor every player'), ('server', '&aFor the shared chest (one claim)')):
+        items = [f'{r.get("count", 1)} {item_name(r["item"], reg)}' for r in rewards if r.get('for', 'server') == who]
+        if items:
+            lines.append(f'{label}: {", ".join(items)}')
+    return lines
+
+
+def render_rewards(rewards, key, ids):
+    out = []
+    for r in rewards:
+        rr = {'id': ids.get(f'{key}#{r["key"]}'), 'item': {'count': 1, 'id': r['item']}}
+        if r.get('count', 1) > 1:
+            rr['count'] = r['count']
+        # Rewards are claimed once per team by default (data.snbt), and the server is one team.
+        if r.get('for') == 'everyone':
+            rr['team_reward'] = False
+        rr['type'] = 'item'
+        out.append(rr)
     return out
 
 
@@ -896,6 +934,10 @@ def check_locks_safety(model, reg, rep):
         for r in q['rewards']:
             bad(f'reward item "{r["item"]}"', lk.item(r['item']))
     for age in model['ages'][1:]:
+        for r in age['rewards']:
+            when, stage = lk.item(r['item'])
+            if when > age['n']:
+                rep.error(f'Age {age["n"]}: reward item "{r["item"]}" is locked until {age_label(when)} (stage "{stage}")')
         for k, d in age['donations'].items():
             when, stage = lk.item(d['item'])
             if when >= age['n']:
@@ -1382,13 +1424,14 @@ def age_desc(age, paths):
     return lines
 
 
-def quest_desc(q):
+def quest_desc(q, reg):
     lines = [f'&lGoal:&r {q["goal"]}', '', f'&lHow to:&r {q["howto"]}']
     if q['note']:
         lines += ['', q['note']]
     footer = []
     if q['points'] > 0:
         footer.append(f'&bReward: {q["points"]} Age Points for the server')
+    footer += reward_lines(q['rewards'], reg)
     if q['age'] > 1:
         footer.append(f'&7Opens in Age {q["age"]}.')
     if footer:
@@ -1428,8 +1471,8 @@ def render_task(t, tid):
         out['observation_type'] = t['observe']
         out['timer'] = L(t.get('ticks', 0))
         out['to_observe'] = t['target']
-    elif ty == 'colony':
-        # A custom task: shared_ages.js finds it by the "ages_colony" tag and sets its maximum and
+    elif ty in ('colony', 'script'):
+        # A custom task: shared_ages.js finds it by the "ages_colony" or "ages_script" tag and sets its maximum and
         # check. FTB Quests loads tags as plain strings; only its editor limits them to a-z0-9_.
         out['tags'] = list(t['_tags'])
         out['type'] = 'custom'
@@ -1483,11 +1526,13 @@ def render(model, reg, ids):
                     continue
                 quest['tasks'].append({'id': tid, 'icon': {'id': icon}, 'tags': ['ages_task', f'age={n}', f'kind={kind}'], 'type': 'custom'})
                 lang[f'task.{tid}.title'] = title
+        if a['rewards']:
+            quest['rewards'] = render_rewards(a['rewards'], f'age.{n}', ids)
         ladder.append(quest)
         lang[f'quest.{age_qid[n]}.title'] = a['name']
         lang[f'quest.{age_qid[n]}.quest_subtitle'] = a['subtitle'] or (
             'The journey starts here' if n == 1 else 'Pin this quest to follow it on your screen')
-        lang[f'quest.{age_qid[n]}.quest_desc'] = age_desc(a, paths)
+        lang[f'quest.{age_qid[n]}.quest_desc'] = age_desc(a, paths) + ([''] + reward_lines(a['rewards'], reg) if a['rewards'] else [])
     files['config/ftbquests/quests/chapters/ages.snbt'] = chapter_snbt(cid, 'ages', book['icon'], 0, ladder, [])
 
     # --- path chapters
@@ -1540,18 +1585,11 @@ def render(model, reg, ids):
                 elif t['type'] == 'colony':
                     lang[f'task.{tid}.title'] = t['_title']
             if q['rewards']:
-                entry['rewards'] = []
-                for r in q['rewards']:
-                    rid = ids.get(f'{q["key"]}#{r["key"]}')
-                    rr = {'id': rid, 'item': {'count': 1, 'id': r['item']}}
-                    if r.get('count', 1) > 1:
-                        rr['count'] = r['count']
-                    rr['type'] = 'item'
-                    entry['rewards'].append(rr)
+                entry['rewards'] = render_rewards(q['rewards'], q['key'], ids)
             out.append(entry)
             title = ('&6Start here:&r ' if q['start'] else '') + q['title']
             lang[f'quest.{qid[q["key"]]}.title'] = title
-            lang[f'quest.{qid[q["key"]]}.quest_desc'] = quest_desc(q)
+            lang[f'quest.{qid[q["key"]]}.quest_desc'] = quest_desc(q, reg)
             if q['subtitle']:
                 lang[f'quest.{qid[q["key"]]}.quest_subtitle'] = q['subtitle']
             plan_quests.append({
@@ -1562,7 +1600,7 @@ def render(model, reg, ids):
                 'hiddenLines': hidden,
                 'tasks': [dict({k: v for k, v in t.items() if k != 'key' and not k.startswith('_')}, id=tid,
                                **({'tags': t['_tags'], 'maxProgress': t['_max'], 'defaultTitle': t['_title']}
-                                  if t['type'] == 'colony' else {}))
+                                  if t['type'] in ('colony', 'script') else {}))
                           for t, tid in zip(q['tasks'], task_ids)],
                 'rewards': [{k: v for k, v in r.items() if k != 'key'} for r in q['rewards']],
                 'x': x, 'y': y, 'manualPosition': q['x'] is not None,

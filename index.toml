@@ -6,23 +6,23 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "0877bd4ae7751f08175eb941855daa357e1492611415b215a0b8d6d9ab349479"
+hash = "82ef110e009a8f93b8085fcd261f782a1aac9a17abf8428c1c75846d621ad302"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
-hash = "d1233c9a43ca8763f9235a502434b6a799fe4d8ecfda7de985ef55ff0a98fcde"
+hash = "b832a931574336e18adb79644089e293c6380a6a3a9c0c214da853973d11e4df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "2b0625028f2b13d9ece4e28a4dbaa51fc535cb7bbf81a9373588711fbd8c65d0"
+hash = "8f744130a6092b885f5000c68e4ae23399982e931976319621ea7e5f17db391b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
-hash = "5d7a8da89e017a36c00d8d2688d162fc6286785f783e7011c50461408748c01e"
+hash = "6eafd64ff10bb1f45b35261838e0fdc7680bde0709696348b9b9b04e019f00c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech.snbt"
-hash = "fb68a27af0cc60c973883529725226554db3e2a811f348957b6d893a6af03906"
+hash = "4d072c917fb838ff5d5fdfb8e61e1c5823bb0fe80dd9322c720ed1127b3b6a76"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e1a7849e82feb30f625092cc5f88f6bfffc0415fc9834030814c70f0cb061c23"
+hash = "82497785b2b54dd387e403393d4258a9c37755264deffb3a9fd77ce77888e2a2"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
@@ -82,11 +82,11 @@ hash = "3d8ab19d4fed9dae30949a0531b3296adf3a38c7eaac0991554c59157da64213"
 
 [[files]]
 file = "config/structureessentials.json"
-hash = "1e4a19429f5d98f9d3343880d72b8ee3fdb78745c485b6c25822b1fea3d91972"
+hash = "f5a790d8fab3d4b263ef62957c8f823d9aae7d164b2d423f43e1f3192f50574c"
 
 [[files]]
 file = "kubejs/config/shared_ages.json"
-hash = "78cdc742bad9d8017c99e32c662562c7b54e1a08ac85f12db1250325fa69c8dc"
+hash = "d9a89132d4069e8a46216ff94b5b1cdcdb53d517dfff78c8dbfe5afa33e90a99"
 
 [[files]]
 file = "kubejs/data/apotheosis/affixes/armor/attribute/unbound.json"
@@ -254,7 +254,7 @@ hash = "4dd17d541229af8d3f8937d1b39b6c52d14af7e31530a593c276083edce19853"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "d62083ba3c8f82be1c302342866d28e462e72deaacc8b166deb6d7178d3d25fd"
+hash = "d096f3fce27ae71b06441bcc3890bce474390b21617956a79f6337e4051b6426"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages_loot.js"

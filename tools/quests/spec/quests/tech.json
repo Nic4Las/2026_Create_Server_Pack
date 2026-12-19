@@ -14,7 +14,10 @@
       "icon": "create:andesite_alloy",
       "deps": [],
       "tasks": [
-        {"type": "item", "item": "create:andesite_alloy", "count": 16}
+        { "type": "item", "item": "create:andesite_alloy", "count": 16 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:iron_ingot", "count": 4 }
       ]
     },
     {
@@ -25,12 +28,13 @@
       "howto": "craft a Water Wheel from planks and a shaft. Place it so flowing water runs over or past its blades. Put a shaft on its axle to carry the rotation to machines.",
       "points": 10,
       "icon": "create:water_wheel",
-      "deps": [
-        "tech.andesite_alloy"
-      ],
+      "deps": ["tech.andesite_alloy"],
       "tasks": [
-        {"type": "item", "item": "create:water_wheel"},
-        {"type": "advancement", "advancement": "create:water_wheel", "title": "Power a Water Wheel", "icon": "create:water_wheel"}
+        { "type": "item", "item": "create:water_wheel" },
+        { "type": "advancement", "advancement": "create:water_wheel", "title": "Power a Water Wheel", "icon": "create:water_wheel" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "create:andesite_alloy", "count": 4 }
       ]
     },
     {
@@ -39,15 +43,17 @@
       "title": "Stamp the Tickets",
       "goal": "build a Mechanical Press and make 8 Iron Sheets.",
       "howto": "put a Depot on the ground and a Mechanical Press two blocks above it. Connect the press to your water wheel with shafts. Drop iron ingots on the depot and take the sheets.",
-      "note": "&7Already ticked? Press 8 sheets anyway for the shared repair chest: practice counts, even without points.",
+      "note": "&7Kelp is rare on the islands and every belt needs it. Plant the two fresh kelp in a pool at least two blocks deep: kelp grows in any still water.",
       "points": 20,
       "icon": "create:mechanical_press",
-      "deps": [
-        "tech.water_wheel"
-      ],
+      "deps": ["tech.water_wheel"],
       "tasks": [
-        {"type": "item", "item": "create:mechanical_press"},
-        {"type": "item", "item": "create:iron_sheet", "count": 8}
+        { "type": "item", "item": "create:mechanical_press" },
+        { "type": "item", "item": "create:iron_sheet", "count": 8 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:dried_kelp", "count": 12 },
+        { "type": "item", "item": "minecraft:kelp", "count": 2 }
       ]
     },
     {
@@ -58,12 +64,13 @@
       "howto": "craft belts from dried kelp. Use the belt on one shaft, then on a second shaft to link them. Put an Encased Fan blowing over the belt through water to wash, or through fire or lava to cook.",
       "points": 20,
       "icon": "create:belt_connector",
-      "deps": [
-        "tech.water_wheel"
-      ],
+      "deps": ["tech.mechanical_press"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:belt", "title": "Place a belt", "icon": "create:belt_connector"},
-        {"type": "advancement", "advancement": "create:fan_processing", "title": "Process items with a fan", "icon": "create:encased_fan"}
+        { "type": "advancement", "advancement": "create:belt", "title": "Place a belt", "icon": "create:belt_connector" },
+        { "type": "advancement", "advancement": "create:fan_processing", "title": "Process items with a fan", "icon": "create:encased_fan" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:dried_kelp", "count": 4 }
       ]
     },
     {
@@ -76,7 +83,44 @@
       "icon": "create:mechanical_drill",
       "deps": [],
       "tasks": [
-        {"type": "advancement", "advancement": "create:contraption_actors", "title": "Moving with Purpose", "icon": "create:mechanical_drill"}
+        { "type": "advancement", "advancement": "create:contraption_actors", "title": "Moving with Purpose", "icon": "create:mechanical_drill" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "create:super_glue" }
+      ]
+    },
+    {
+      "key": "tech.sewing_circle",
+      "age": 1,
+      "title": "Sewing circle",
+      "goal": "have 32 white Hot Air Envelopes.",
+      "howto": "shear sheep for 16 white wool and cut 16 sticks. Two wool and two sticks in a checker pattern make 4 envelopes. Shear instead of killing, so the wool grows back, and breed the sheep with wheat.",
+      "note": "&7A good job for one player while another builds the burner and a third the deck.",
+      "points": 10,
+      "icon": "aeronautics:white_envelope",
+      "deps": [],
+      "tasks": [
+        { "type": "item", "item": "aeronautics:white_envelope", "count": 32 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:coal_block", "count": 2 }
+      ]
+    },
+    {
+      "key": "tech.burner",
+      "age": 1,
+      "title": "Light the burner",
+      "goal": "craft a Physics Assembler and a Hot Air Burner.",
+      "howto": "press R on both for the recipes. The Physics Assembler needs a lever, andesite alloy and andesite casing. It turns the blocks you built into a ship. The Hot Air Burner fills the envelope and burns coal.",
+      "points": 20,
+      "icon": "aeronautics:adjustable_burner",
+      "deps": ["tech.sewing_circle"],
+      "tasks": [
+        { "type": "item", "item": "simulated:physics_assembler" },
+        { "type": "item", "item": "aeronautics:adjustable_burner" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "aeronautics:white_envelope", "count": 16 }
       ]
     },
     {
@@ -87,12 +131,13 @@
       "howto": "use copper ingots on stripped logs to get Copper Casing. Craft a Spout and put it above a Depot. Pump water into the spout from a tank or a pump, and put empty bottles on the depot.",
       "points": 20,
       "icon": "create:spout",
-      "deps": [
-        "tech.mechanical_press"
-      ],
+      "deps": ["tech.mechanical_press"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:copper_casing", "title": "The Copper Age", "icon": "create:copper_casing"},
-        {"type": "advancement", "advancement": "create:spout", "title": "Fill with a Spout", "icon": "create:spout"}
+        { "type": "advancement", "advancement": "create:copper_casing", "title": "The Copper Age", "icon": "create:copper_casing" },
+        { "type": "advancement", "advancement": "create:spout", "title": "Fill with a Spout", "icon": "create:spout" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:copper_ingot", "count": 8 }
       ]
     },
     {
@@ -101,15 +146,15 @@
       "title": "Post Production",
       "goal": "send a package with a Packager and catch it with a Frogport.",
       "howto": "put a Packager on a chest and give it a redstone pulse to pack the items. Place two Chain Conveyors, power one and click both with chains to connect them. Click a conveyor with a Frogport and place it near a second chest. Set an address on the packager and the same one on the frog.",
-      "points": 20,
+      "points": 40,
       "icon": "create:packager",
-      "deps": [
-        "tech.belts_and_fans",
-        "tech.mixer_and_cardboard"
-      ],
+      "deps": ["tech.belts_and_fans", "tech.mixer_and_cardboard"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:packager", "title": "Pack a package", "icon": "create:packager"},
-        {"type": "advancement", "advancement": "create:frogport", "title": "A frog catches a package", "icon": "create:package_frogport"}
+        { "type": "advancement", "advancement": "create:packager", "title": "Pack a package", "icon": "create:packager" },
+        { "type": "advancement", "advancement": "create:frogport", "title": "A frog catches a package", "icon": "create:package_frogport" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "create:cardboard", "count": 16 }
       ]
     },
     {
@@ -118,14 +163,17 @@
       "size": "big",
       "title": "Head in the Clouds",
       "goal": "fill a balloon envelope with hot air.",
-      "howto": "craft a Physics Assembler and some Envelopes. Build a closed envelope dome over a small deck. Put a Hot Air Burner under the opening and feed it a coal block. Click the assembler and climb aboard.",
-      "note": "&7Build it together: one player farms wool, one makes the burner, one builds the deck.",
-      "points": 40,
+      "howto": "build a closed envelope dome over a small deck of light blocks. Put the Hot Air Burner on the deck under the opening and feed it a coal block. Place the Physics Assembler on the deck, click it and climb aboard. It does not rise? Remove heavy blocks or add more envelopes.",
+      "note": "&7Every player can claim a Stamina Vessel here. Use it: your glider stays up longer, for good.",
+      "points": 20,
       "icon": "aeronautics:white_envelope",
-      "deps": [],
+      "deps": ["tech.burner"],
       "tasks": [
-        {"type": "advancement", "advancement": "simulated:applied_kinematics", "title": "Craft a Physics Assembler", "icon": "simulated:physics_assembler"},
-        {"type": "advancement", "advancement": "aeronautics:head_in_the_clouds", "title": "Fill an envelope with hot air", "icon": "aeronautics:adjustable_burner"}
+        { "type": "advancement", "advancement": "simulated:applied_kinematics", "title": "Craft a Physics Assembler", "icon": "simulated:physics_assembler" },
+        { "type": "advancement", "advancement": "aeronautics:head_in_the_clouds", "title": "Fill an envelope with hot air", "icon": "aeronautics:adjustable_burner" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "paraglider:stamina_vessel", "for": "everyone" }
       ]
     },
     {
@@ -134,13 +182,14 @@
       "title": "Steamless Engine",
       "goal": "power a ship part with a Portable Engine.",
       "howto": "make an Engine Assembly by cutting and pressing iron sheets, then craft a Portable Engine. Feed it coal or wood. Connect it to an Andesite Propeller or another machine with a shaft.",
-      "points": 10,
+      "points": 20,
       "icon": "simulated:red_portable_engine",
-      "deps": [
-        "tech.first_balloon"
-      ],
+      "deps": ["tech.first_balloon"],
       "tasks": [
-        {"type": "advancement", "advancement": "simulated:steamless_engine", "title": "Run a Portable Engine", "icon": "simulated:red_portable_engine"}
+        { "type": "advancement", "advancement": "simulated:steamless_engine", "title": "Run a Portable Engine", "icon": "simulated:red_portable_engine" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:coal_block" }
       ]
     },
     {
@@ -163,14 +212,14 @@
       "title": "Sink or Swim",
       "goal": "make a Ballast Tank and a Submarine Propeller.",
       "howto": "craft the Ballast Tank from a fluid tank, iron sheets and andesite alloy. Craft the propeller from a Create propeller, an industrial iron block and a shaft. Build them into a sealed hull to dive and surface.",
+      "note": "&7The islands have no sea. Keep the parts for the ocean Age, or dive in a deep lake.",
       "points": 10,
+      "optional": true,
       "icon": "create_submarine:ballast_tank",
-      "deps": [
-        "tech.copper_works"
-      ],
+      "deps": ["tech.copper_works"],
       "tasks": [
-        {"type": "item", "item": "create_submarine:ballast_tank"},
-        {"type": "item", "item": "create_submarine:submarine_propeller"}
+        { "type": "item", "item": "create_submarine:ballast_tank" },
+        { "type": "item", "item": "create_submarine:submarine_propeller" }
       ]
     },
     {
@@ -194,14 +243,12 @@
       "title": "Stress for Nerds",
       "goal": "change a speed with cogwheels and read the stress of your network.",
       "howto": "let a large cogwheel turn a small one: the small one turns twice as fast. Put a Stressometer in the shaft line and look at it with your goggles. When the stress is over the limit, everything stops: add another water wheel.",
-      "points": 20,
+      "points": 10,
       "icon": "create:stressometer",
-      "deps": [
-        "tech.goggles_and_wrench"
-      ],
+      "deps": ["tech.goggles_and_wrench"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:shifting_gears", "title": "Connect a large and a small cogwheel", "icon": "create:large_cogwheel"},
-        {"type": "advancement", "advancement": "create:stressometer", "title": "Read a Stressometer", "icon": "create:stressometer"}
+        { "type": "advancement", "advancement": "create:shifting_gears", "title": "Connect a large and a small cogwheel", "icon": "create:large_cogwheel" },
+        { "type": "advancement", "advancement": "create:stressometer", "title": "Read a Stressometer", "icon": "create:stressometer" }
       ]
     },
     {
@@ -209,15 +256,16 @@
       "age": 1,
       "title": "Pulp Fiction",
       "goal": "run a Mechanical Mixer and make 16 Cardboard.",
-      "howto": "craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four sugar cane, bamboo or saplings with a little water into pulp. Press the pulp into cardboard.",
+      "howto": "craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four saplings, bamboo or sugar cane with a little water into pulp. Press the pulp into cardboard.",
       "points": 20,
       "icon": "create:mechanical_mixer",
-      "deps": [
-        "tech.mechanical_press"
-      ],
+      "deps": ["tech.mechanical_press"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:mechanical_mixer", "title": "Mix in a basin", "icon": "create:mechanical_mixer"},
-        {"type": "item", "item": "create:cardboard", "count": 16}
+        { "type": "advancement", "advancement": "create:mechanical_mixer", "title": "Mix in a basin", "icon": "create:mechanical_mixer" },
+        { "type": "item", "item": "create:cardboard", "count": 16 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "create:cardboard", "count": 8 }
       ]
     },
     {
@@ -261,11 +309,12 @@
       "howto": "put a Windmill Bearing where it has room. Glue sails or wool to a frame on its front, at least 8 sail blocks. Click the bearing to start it. More sails give more power.",
       "points": 20,
       "icon": "create:windmill_bearing",
-      "deps": [
-        "tech.water_wheel"
-      ],
+      "deps": ["tech.water_wheel"],
       "tasks": [
-        {"type": "advancement", "advancement": "create:windmill", "title": "Start a windmill", "icon": "create:windmill_bearing"}
+        { "type": "advancement", "advancement": "create:windmill", "title": "Start a windmill", "icon": "create:windmill_bearing" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:white_wool", "count": 8 }
       ]
     },
     {

@@ -1,8 +1,7 @@
 # Early game concept: Age 1 on floating islands
 
-Status: agreed concept. The mods, glider settings and void graves are in the pack. The quests are
-not built yet. It changes Age 1 of the full quest path (branch
-`quests/full-path`) for the Sky Islands world. The general design is in
+Status: built, not yet playtested. "Today" and "now" in the tables below mean the quest path before
+this change. It changes Age 1 of the full quest path for the Sky Islands world. The general design is in
 [shared-ages.md](shared-ages.md).
 
 ## Summary
@@ -28,7 +27,7 @@ not built yet. It changes Age 1 of the full quest path (branch
 What already works: in the world checked, coal, copper, iron and zinc were common. Sheep were the
 most common farm animal, and cows were scarce (about 15). The balloon needs no brass.
 
-The numbers come from the last test world, before structures were made 1.5x rarer.
+The numbers come from the last test world, before structures were made 2x rarer.
 
 ## How to use the glider
 
@@ -246,16 +245,22 @@ check.
 
 ## Building it
 
-Done: Paraglider with the wool recipe and the stamina settings, GraveStone's airship patch, the
-void grave script, Terralith, and the merge with the ten-Age quest path. Its quests no longer use Oh
-The Biomes We've Gone or Biomes O' Plenty.
+Done: all mods and settings, the void grave script, the quests, rewards and points above, rewards
+for every player, and the script that measures quests 1-4 and 8 (`ages_script` tasks in
+`kubejs/server_scripts/shared_ages.js`, spec in `tools/quests/README.md`). The measuring was tested
+on a server without real players.
 
-1. Let the quest generator write "everyone" rewards. It cannot today.
-2. Script the meet-up and the detection for quests 2, 3, 4 and 8.
-3. Change the quests, rewards and texts. Run the generator and the deadlock check.
-4. Design and test the example balloon.
-5. Playtest the first two hours with the group, then tune stamina, points and times.
+Different from the plan:
 
-Still to test in the game: gliding itself, and gliding from and onto an airship.
+- The stamina reward is a Stamina Vessel that each player uses. It adds 200. Age 2 and Age 3 give one too.
+- The Kitchen quest asks for a Bone Broth (a bone and a mushroom).
+- The Submarine quest stays in Age 1, but is optional.
+
+Still open:
+
+1. Design and test the example balloon for "Light the burner". The quest only has general advice.
+2. Test in the game: gliding, the campfire launch pad, gliding from and onto an airship, the Maiden
+   voyage with a real balloon, and claiming a reward with two players.
+3. Playtest the first two hours with the group, then tune stamina, points and times.
 
 Age 2 gets the same check once Age 1 has been playtested.

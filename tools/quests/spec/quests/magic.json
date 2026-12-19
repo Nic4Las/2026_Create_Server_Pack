@@ -15,6 +15,9 @@
       "tasks": [
         { "type": "item", "item": "ars_nouveau:imbuement_chamber" },
         { "type": "item", "item": "ars_nouveau:source_gem", "count": 4 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:lapis_lazuli", "count": 4 }
       ]
     },
     {
@@ -57,6 +60,9 @@
       "tasks": [
         { "type": "item", "item": "ars_nouveau:scribes_table" },
         { "type": "item", "item": "ars_nouveau:glyph_light" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:gold_nugget", "count": 4 }
       ]
     },
     {
@@ -72,6 +78,9 @@
         { "type": "item", "item": "ars_nouveau:enchanting_apparatus" },
         { "type": "item", "item": "ars_nouveau:arcane_core" },
         { "type": "item", "item": "ars_nouveau:arcane_pedestal", "count": 3 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "ars_nouveau:source_gem", "count": 2 }
       ]
     },
     {
@@ -80,7 +89,7 @@
       "title": "Essence of everything",
       "goal": "imbue Earth, Water, Fire, Abjuration and Manipulation Essence.",
       "howto": "place 3 Arcane Pedestals right next to the Imbuement Chamber and put the 3 items from EMI on them (Earth: iron ingot, seeds, dirt). Then put a Source Gem into the chamber. Each essence needs 2000 source, so keep full Source Jars next to the chamber.",
-      "points": 20,
+      "points": 40,
       "icon": "ars_nouveau:earth_essence",
       "deps": ["magic.apparatus"],
       "tasks": [
@@ -107,6 +116,9 @@
         { "type": "item", "item": "ars_nouveau:agronomic_sourcelink" },
         { "type": "item", "item": "ars_nouveau:source_jar", "count": 4 },
         { "type": "item", "item": "ars_nouveau:source_gem", "count": 16 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "ars_nouveau:source_berry_roll", "count": 2, "for": "everyone" }
       ]
     },
     {
@@ -115,7 +127,7 @@
       "title": "The basics",
       "goal": "enchant an item at level 30.",
       "howto": "craft an enchanting table and place bookshelves around it, one block away with air in between, like in vanilla. Apothic Enchanting shows three values at the table: Eterna sets the highest level, Quanta the luck, Arcana the number of enchantments. Add shelves until the table offers level 30. Bring lapis and 30 levels of XP.",
-      "points": 20,
+      "points": 40,
       "icon": "minecraft:enchanting_table",
       "deps": [],
       "tasks": [
@@ -142,7 +154,7 @@
       "title": "Farming by hand wave",
       "goal": "scribe the Glyph of Harvest and the Glyph of Item Pickup.",
       "howto": "Harvest: an Earth Essence and an iron hoe on the Scribe's Table. Item Pickup: 2 hoppers. Both cost some XP. Build the spell Touch + Harvest + Item Pickup and use it on a ripe field: the crops are replanted and go into your bag.",
-      "points": 20,
+      "points": 10,
       "icon": "ars_nouveau:glyph_harvest",
       "deps": ["magic.essences"],
       "tasks": [

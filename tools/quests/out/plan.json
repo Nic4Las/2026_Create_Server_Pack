@@ -65,13 +65,14 @@
           "Source and the Enchanting Apparatus"
         ]
       },
+      "rewards": [],
       "id": "06E0000000000001",
       "description": [
         "The server moves through the Ages &etogether&r. We share &eone book&r: a tick means someone on the server did that quest. You can still open it and follow the steps.",
         "",
         "Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r. Points are paid once, for the whole server.",
         "",
-        "Pin the Age 2 quest. It opens at 200 points, with at least 30 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems.",
+        "Pin the Age 2 quest. It opens at 240 points, with at least 40 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems.",
         "",
         "&aKeep:&r ordinary quest tasks only look into your inventory. You keep your items. The whole amount must be in one inventory.",
         "&6Give away:&r the shipment tasks of the Age quests take the items when you click them. Click only when you want to hand them in.",
@@ -96,16 +97,16 @@
         },
         "pointsBeforeTotal": 0,
         "questsIn": {
-          "tech": 27,
-          "settlement": 14,
-          "adventure": 11,
+          "tech": 29,
+          "settlement": 15,
+          "adventure": 17,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 440,
+          "tech": 470,
           "settlement": 270,
-          "adventure": 170,
-          "magic": 220
+          "adventure": 250,
+          "magic": 250
         }
       }
     },
@@ -132,10 +133,18 @@
           "Blaze rods for hellshelves"
         ]
       },
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:stamina_vessel",
+          "for": "everyone",
+          "key": "r1"
+        }
+      ],
       "stage": "age_2",
-      "points": 200,
+      "points": 240,
       "paths": 2,
-      "minPathPoints": 30,
+      "minPathPoints": 40,
       "donations": {
         "alloy": {
           "item": "create:andesite_alloy",
@@ -163,7 +172,7 @@
         "&lGoal:&r fill every bar below, together with the whole server.",
         "",
         "&lHow to:&r",
-        "1. Finish quests in at least two different paths. A path counts once it has given 30 points.",
+        "1. Finish quests in at least two different paths. A path counts once it has given 40 points.",
         "2. Hand in the items: carry them, open the item below and press Submit, or just click it. The items are taken from your inventory. Everyone hands in for the whole server.",
         "",
         "&eFirst invitation:&r build the portal together and pack the bags for the blaze hunt. The home crew sets up the mixer for brass while the others are away.",
@@ -177,18 +186,18 @@
       "stats": {
         "age": 2,
         "questsBefore": {
-          "tech": 27,
-          "settlement": 14,
-          "adventure": 11,
+          "tech": 29,
+          "settlement": 15,
+          "adventure": 17,
           "magic": 11
         },
         "pointsBefore": {
-          "tech": 440,
+          "tech": 470,
           "settlement": 270,
-          "adventure": 170,
-          "magic": 220
+          "adventure": 250,
+          "magic": 250
         },
-        "pointsBeforeTotal": 1100,
+        "pointsBeforeTotal": 1240,
         "questsIn": {
           "tech": 17,
           "settlement": 13,
@@ -201,8 +210,8 @@
           "adventure": 210,
           "magic": 210
         },
-        "pointsDemanded": 200,
-        "share": 0.1818,
+        "pointsDemanded": 240,
+        "share": 0.1935,
         "pathsReachingMin": 4
       }
     },
@@ -232,6 +241,14 @@
           "Tablets of Scrying, Burrowing and Locate Structure"
         ]
       },
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:stamina_vessel",
+          "for": "everyone",
+          "key": "r1"
+        }
+      ],
       "stage": "age_3",
       "points": 460,
       "paths": 2,
@@ -278,18 +295,18 @@
       "stats": {
         "age": 3,
         "questsBefore": {
-          "tech": 44,
-          "settlement": 27,
-          "adventure": 22,
+          "tech": 46,
+          "settlement": 28,
+          "adventure": 28,
           "magic": 22
         },
         "pointsBefore": {
-          "tech": 750,
+          "tech": 780,
           "settlement": 520,
-          "adventure": 380,
-          "magic": 430
+          "adventure": 460,
+          "magic": 460
         },
-        "pointsBeforeTotal": 2080,
+        "pointsBeforeTotal": 2220,
         "questsIn": {
           "tech": 17,
           "settlement": 11,
@@ -303,7 +320,7 @@
           "magic": 210
         },
         "pointsDemanded": 460,
-        "share": 0.2212,
+        "share": 0.2072,
         "pathsReachingMin": 4
       }
     },
@@ -333,6 +350,7 @@
           "Glyph of Access Ender Inventory"
         ]
       },
+      "rewards": [],
       "stage": "age_4",
       "points": 790,
       "paths": 2,
@@ -380,18 +398,18 @@
       "stats": {
         "age": 4,
         "questsBefore": {
-          "tech": 61,
-          "settlement": 38,
-          "adventure": 34,
+          "tech": 63,
+          "settlement": 39,
+          "adventure": 40,
           "magic": 33
         },
         "pointsBefore": {
-          "tech": 1010,
+          "tech": 1040,
           "settlement": 760,
-          "adventure": 610,
-          "magic": 640
+          "adventure": 690,
+          "magic": 670
         },
-        "pointsBeforeTotal": 3020,
+        "pointsBeforeTotal": 3160,
         "questsIn": {
           "tech": 14,
           "settlement": 11,
@@ -405,7 +423,7 @@
           "magic": 230
         },
         "pointsDemanded": 790,
-        "share": 0.2616,
+        "share": 0.25,
         "pathsReachingMin": 4
       }
     },
@@ -432,6 +450,7 @@
           "Spell turrets"
         ]
       },
+      "rewards": [],
       "stage": "age_5",
       "points": 1200,
       "paths": 3,
@@ -479,18 +498,18 @@
       "stats": {
         "age": 5,
         "questsBefore": {
-          "tech": 75,
-          "settlement": 49,
-          "adventure": 48,
+          "tech": 77,
+          "settlement": 50,
+          "adventure": 54,
           "magic": 44
         },
         "pointsBefore": {
-          "tech": 1260,
+          "tech": 1290,
           "settlement": 1010,
-          "adventure": 850,
-          "magic": 870
+          "adventure": 930,
+          "magic": 900
         },
-        "pointsBeforeTotal": 3990,
+        "pointsBeforeTotal": 4130,
         "questsIn": {
           "tech": 15,
           "settlement": 14,
@@ -504,7 +523,7 @@
           "magic": 220
         },
         "pointsDemanded": 1200,
-        "share": 0.3008,
+        "share": 0.2906,
         "pathsReachingMin": 4
       }
     },
@@ -531,6 +550,7 @@
           "Air foci (need Wilden Wings)"
         ]
       },
+      "rewards": [],
       "stage": "age_6",
       "points": 1710,
       "paths": 3,
@@ -579,18 +599,18 @@
       "stats": {
         "age": 6,
         "questsBefore": {
-          "tech": 90,
-          "settlement": 63,
-          "adventure": 61,
+          "tech": 92,
+          "settlement": 64,
+          "adventure": 67,
           "magic": 55
         },
         "pointsBefore": {
-          "tech": 1560,
+          "tech": 1590,
           "settlement": 1300,
-          "adventure": 1090,
-          "magic": 1090
+          "adventure": 1170,
+          "magic": 1120
         },
-        "pointsBeforeTotal": 5040,
+        "pointsBeforeTotal": 5180,
         "questsIn": {
           "tech": 12,
           "settlement": 14,
@@ -604,7 +624,7 @@
           "magic": 220
         },
         "pointsDemanded": 1710,
-        "share": 0.3393,
+        "share": 0.3301,
         "pathsReachingMin": 4
       }
     },
@@ -634,6 +654,7 @@
           "Source Spawner"
         ]
       },
+      "rewards": [],
       "stage": "age_7",
       "points": 2310,
       "paths": 3,
@@ -679,18 +700,18 @@
       "stats": {
         "age": 7,
         "questsBefore": {
-          "tech": 102,
-          "settlement": 77,
-          "adventure": 74,
+          "tech": 104,
+          "settlement": 78,
+          "adventure": 80,
           "magic": 66
         },
         "pointsBefore": {
-          "tech": 1780,
+          "tech": 1810,
           "settlement": 1630,
-          "adventure": 1370,
-          "magic": 1310
+          "adventure": 1450,
+          "magic": 1340
         },
-        "pointsBeforeTotal": 6090,
+        "pointsBeforeTotal": 6230,
         "questsIn": {
           "tech": 11,
           "settlement": 10,
@@ -704,7 +725,7 @@
           "magic": 230
         },
         "pointsDemanded": 2310,
-        "share": 0.3793,
+        "share": 0.3708,
         "pathsReachingMin": 4
       }
     },
@@ -733,6 +754,7 @@
           "Brass Bookshelf"
         ]
       },
+      "rewards": [],
       "stage": "age_8",
       "points": 2960,
       "paths": 3,
@@ -785,18 +807,18 @@
       "stats": {
         "age": 8,
         "questsBefore": {
-          "tech": 113,
-          "settlement": 87,
-          "adventure": 88,
+          "tech": 115,
+          "settlement": 88,
+          "adventure": 94,
           "magic": 76
         },
         "pointsBefore": {
-          "tech": 1970,
+          "tech": 2000,
           "settlement": 1870,
-          "adventure": 1660,
-          "magic": 1540
+          "adventure": 1740,
+          "magic": 1570
         },
-        "pointsBeforeTotal": 7040,
+        "pointsBeforeTotal": 7180,
         "questsIn": {
           "tech": 10,
           "settlement": 8,
@@ -810,7 +832,7 @@
           "magic": 220
         },
         "pointsDemanded": 2960,
-        "share": 0.4205,
+        "share": 0.4123,
         "pathsReachingMin": 4
       }
     },
@@ -842,6 +864,7 @@
           "Caster Tomes"
         ]
       },
+      "rewards": [],
       "stage": "age_9",
       "points": 3530,
       "paths": 3,
@@ -890,18 +913,18 @@
       "stats": {
         "age": 9,
         "questsBefore": {
-          "tech": 123,
-          "settlement": 95,
-          "adventure": 101,
+          "tech": 125,
+          "settlement": 96,
+          "adventure": 107,
           "magic": 87
         },
         "pointsBefore": {
-          "tech": 2150,
+          "tech": 2180,
           "settlement": 2020,
-          "adventure": 1910,
-          "magic": 1760
+          "adventure": 1990,
+          "magic": 1790
         },
-        "pointsBeforeTotal": 7840,
+        "pointsBeforeTotal": 7980,
         "questsIn": {
           "tech": 9,
           "settlement": 8,
@@ -915,7 +938,7 @@
           "magic": 180
         },
         "pointsDemanded": 3530,
-        "share": 0.4503,
+        "share": 0.4424,
         "pathsReachingMin": 4
       }
     },
@@ -948,6 +971,7 @@
           "Focus of Elemancy"
         ]
       },
+      "rewards": [],
       "stage": "age_10",
       "points": 4130,
       "paths": 3,
@@ -996,18 +1020,18 @@
       "stats": {
         "age": 10,
         "questsBefore": {
-          "tech": 132,
-          "settlement": 103,
-          "adventure": 110,
+          "tech": 134,
+          "settlement": 104,
+          "adventure": 116,
           "magic": 96
         },
         "pointsBefore": {
-          "tech": 2330,
+          "tech": 2360,
           "settlement": 2220,
-          "adventure": 2120,
-          "magic": 1940
+          "adventure": 2200,
+          "magic": 1970
         },
-        "pointsBeforeTotal": 8610,
+        "pointsBeforeTotal": 8750,
         "questsIn": {
           "tech": 8,
           "settlement": 10,
@@ -1021,7 +1045,7 @@
           "magic": 200
         },
         "pointsDemanded": 4130,
-        "share": 0.4797,
+        "share": 0.472,
         "pathsReachingMin": 4
       }
     }
@@ -2890,7 +2914,13 @@
           "id": "06E1000000000108"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        }
+      ],
       "x": 0.0,
       "y": 6.0,
       "manualPosition": false
@@ -2931,7 +2961,13 @@
           "id": "06E10000000002BE"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:andesite_alloy",
+          "count": 4
+        }
+      ],
       "x": 2.0,
       "y": 6.0,
       "manualPosition": false
@@ -2944,7 +2980,7 @@
       "title": "Stamp the Tickets",
       "goal": "build a Mechanical Press and make 8 Iron Sheets.",
       "howto": "put a Depot on the ground and a Mechanical Press two blocks above it. Connect the press to your water wheel with shafts. Drop iron ingots on the depot and take the sheets.",
-      "note": "&7Already ticked? Press 8 sheets anyway for the shared repair chest: practice counts, even without points.",
+      "note": "&7Kelp is rare on the islands and every belt needs it. Plant the two fresh kelp in a pool at least two blocks deep: kelp grows in any still water.",
       "points": 20,
       "icon": "create:mechanical_press",
       "size": "normal",
@@ -2971,9 +3007,20 @@
           "id": "06E10000000002BF"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:dried_kelp",
+          "count": 12
+        },
+        {
+          "type": "item",
+          "item": "minecraft:kelp",
+          "count": 2
+        }
+      ],
       "x": 4.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -2991,10 +3038,10 @@
       "optional": false,
       "start": false,
       "deps": [
-        "tech.water_wheel"
+        "tech.mechanical_press"
       ],
       "dependencyIds": [
-        "06E100000000010D"
+        "06E100000000010E"
       ],
       "dependsOnAge": null,
       "hiddenLines": [],
@@ -3014,9 +3061,15 @@
           "id": "06E10000000002C1"
         }
       ],
-      "rewards": [],
-      "x": 4.0,
-      "y": 6.0,
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:dried_kelp",
+          "count": 4
+        }
+      ],
+      "x": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3050,8 +3103,99 @@
           "id": "06E10000000002C2"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:super_glue"
+        }
+      ],
       "x": 0.0,
+      "y": 0.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.sewing_circle",
+      "id": "06E1000000000664",
+      "path": "tech",
+      "age": 1,
+      "title": "Sewing circle",
+      "goal": "have 32 white Hot Air Envelopes.",
+      "howto": "shear sheep for 16 white wool and cut 16 sticks. Two wool and two sticks in a checker pattern make 4 envelopes. Shear instead of killing, so the wool grows back, and breed the sheep with wheat.",
+      "note": "&7A good job for one player while another builds the burner and a third the deck.",
+      "points": 10,
+      "icon": "aeronautics:white_envelope",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E0000000000001"
+      ],
+      "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "aeronautics:white_envelope",
+          "count": 32,
+          "id": "06E100000000066E"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:coal_block",
+          "count": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 10.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.burner",
+      "id": "06E1000000000665",
+      "path": "tech",
+      "age": 1,
+      "title": "Light the burner",
+      "goal": "craft a Physics Assembler and a Hot Air Burner.",
+      "howto": "press R on both for the recipes. The Physics Assembler needs a lever, andesite alloy and andesite casing. It turns the blocks you built into a ship. The Hot Air Burner fills the envelope and burns coal.",
+      "note": null,
+      "points": 20,
+      "icon": "aeronautics:adjustable_burner",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.sewing_circle"
+      ],
+      "dependencyIds": [
+        "06E1000000000664"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:physics_assembler",
+          "id": "06E1000000000670"
+        },
+        {
+          "type": "item",
+          "item": "aeronautics:adjustable_burner",
+          "id": "06E1000000000671"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "aeronautics:white_envelope",
+          "count": 16
+        }
+      ],
+      "x": 2.0,
       "y": 10.0,
       "manualPosition": false
     },
@@ -3093,9 +3237,15 @@
           "id": "06E10000000002C4"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        }
+      ],
       "x": 6.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -3107,7 +3257,7 @@
       "goal": "send a package with a Packager and catch it with a Frogport.",
       "howto": "put a Packager on a chest and give it a redstone pulse to pack the items. Place two Chain Conveyors, power one and click both with chains to connect them. Click a conveyor with a Frogport and place it near a second chest. Set an address on the packager and the same one on the frog.",
       "note": null,
-      "points": 20,
+      "points": 40,
       "icon": "create:packager",
       "size": "normal",
       "optional": false,
@@ -3138,7 +3288,13 @@
           "id": "06E10000000002C6"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:cardboard",
+          "count": 16
+        }
+      ],
       "x": 8.0,
       "y": 6.0,
       "manualPosition": false
@@ -3150,21 +3306,21 @@
       "age": 1,
       "title": "Head in the Clouds",
       "goal": "fill a balloon envelope with hot air.",
-      "howto": "craft a Physics Assembler and some Envelopes. Build a closed envelope dome over a small deck. Put a Hot Air Burner under the opening and feed it a coal block. Click the assembler and climb aboard.",
-      "note": "&7Build it together: one player farms wool, one makes the burner, one builds the deck.",
-      "points": 40,
+      "howto": "build a closed envelope dome over a small deck of light blocks. Put the Hot Air Burner on the deck under the opening and feed it a coal block. Place the Physics Assembler on the deck, click it and climb aboard. It does not rise? Remove heavy blocks or add more envelopes.",
+      "note": "&7Every player can claim a Stamina Vessel here. Use it: your glider stays up longer, for good.",
+      "points": 20,
       "icon": "aeronautics:white_envelope",
       "size": "big",
       "optional": false,
       "start": false,
-      "deps": [],
+      "deps": [
+        "tech.burner"
+      ],
       "dependencyIds": [
-        "06E0000000000001"
+        "06E1000000000665"
       ],
-      "dependsOnAge": 1,
-      "hiddenLines": [
-        "06E0000000000001"
-      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
           "type": "advancement",
@@ -3181,9 +3337,15 @@
           "id": "06E10000000002C8"
         }
       ],
-      "rewards": [],
-      "x": 0.0,
-      "y": 2.0,
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:stamina_vessel",
+          "for": "everyone"
+        }
+      ],
+      "x": 4.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -3195,7 +3357,7 @@
       "goal": "power a ship part with a Portable Engine.",
       "howto": "make an Engine Assembly by cutting and pressing iron sheets, then craft a Portable Engine. Feed it coal or wood. Connect it to an Andesite Propeller or another machine with a shaft.",
       "note": null,
-      "points": 10,
+      "points": 20,
       "icon": "simulated:red_portable_engine",
       "size": "normal",
       "optional": false,
@@ -3217,9 +3379,14 @@
           "id": "06E10000000002C9"
         }
       ],
-      "rewards": [],
-      "x": 2.0,
-      "y": 2.0,
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:coal_block"
+        }
+      ],
+      "x": 6.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3257,7 +3424,7 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
+      "x": 2.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -3269,11 +3436,11 @@
       "title": "Sink or Swim",
       "goal": "make a Ballast Tank and a Submarine Propeller.",
       "howto": "craft the Ballast Tank from a fluid tank, iron sheets and andesite alloy. Craft the propeller from a Create propeller, an industrial iron block and a shaft. Build them into a sealed hull to dive and surface.",
-      "note": null,
+      "note": "&7The islands have no sea. Keep the parts for the ocean Age, or dive in a deep lake.",
       "points": 10,
       "icon": "create_submarine:ballast_tank",
       "size": "normal",
-      "optional": false,
+      "optional": true,
       "start": false,
       "deps": [
         "tech.copper_works"
@@ -3297,7 +3464,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 4.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -3333,7 +3500,7 @@
       ],
       "rewards": [],
       "x": 6.0,
-      "y": 0.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -3345,7 +3512,7 @@
       "goal": "change a speed with cogwheels and read the stress of your network.",
       "howto": "let a large cogwheel turn a small one: the small one turns twice as fast. Put a Stressometer in the shaft line and look at it with your goggles. When the stress is over the limit, everything stops: add another water wheel.",
       "note": null,
-      "points": 20,
+      "points": 10,
       "icon": "create:stressometer",
       "size": "normal",
       "optional": false,
@@ -3376,7 +3543,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 0.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -3386,7 +3553,7 @@
       "age": 1,
       "title": "Pulp Fiction",
       "goal": "run a Mechanical Mixer and make 16 Cardboard.",
-      "howto": "craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four sugar cane, bamboo or saplings with a little water into pulp. Press the pulp into cardboard.",
+      "howto": "craft a Mechanical Mixer from andesite casing, a cogwheel and a whisk. Put it above a Basin with one empty block between them. Mix four saplings, bamboo or sugar cane with a little water into pulp. Press the pulp into cardboard.",
       "note": null,
       "points": 20,
       "icon": "create:mechanical_mixer",
@@ -3416,7 +3583,13 @@
           "id": "06E100000000058B"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:cardboard",
+          "count": 8
+        }
+      ],
       "x": 6.0,
       "y": 4.0,
       "manualPosition": false
@@ -3460,8 +3633,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 8.0,
+      "x": 8.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3506,7 +3679,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3540,9 +3713,15 @@
           "id": "06E1000000000590"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:white_wool",
+          "count": 8
+        }
+      ],
       "x": 4.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -3591,8 +3770,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 0.0,
+      "x": 6.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -3664,7 +3843,7 @@
       ],
       "rewards": [],
       "x": 10.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -3701,8 +3880,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 10.0,
+      "x": 10.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -3737,8 +3916,8 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
-      "y": 4.0,
+      "x": 8.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -3776,8 +3955,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 8.0,
+      "x": 10.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -3811,7 +3990,7 @@
       ],
       "rewards": [],
       "x": 10.0,
-      "y": 2.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -3847,7 +4026,7 @@
       ],
       "rewards": [],
       "x": 10.0,
-      "y": 4.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -3883,7 +4062,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 8.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -8218,10 +8397,10 @@
       "id": "06E10000000001D9",
       "path": "settlement",
       "age": 1,
-      "title": "&6Start here:&r Mark home",
-      "goal": "craft one Campfire.",
-      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs. Place it at the meeting spot and post its coordinates in chat.",
-      "note": "&7Next for the camp: a Flint Knife (flint and a stick) cuts grass for straw, and a White Sleeping Bag skips the night without moving your spawn. Press R on any item to see its recipe in EMI.",
+      "title": "&6Start here:&r Home fire",
+      "goal": "craft a Campfire and gather everyone around it.",
+      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs, and place it. Then everyone online in the Overworld stands within 12 blocks of it for 5 seconds. The screen shows who is missing. Players who have not moved for 2 minutes do not count.",
+      "note": "&aEvery player claims a Paraglider here&r, also friends who join later. Hold it while you fall to glide. Lost it? 3 wool and 5 sticks make a new one.",
       "points": 20,
       "icon": "minecraft:campfire",
       "size": "big",
@@ -8240,9 +8419,30 @@
           "type": "item",
           "item": "minecraft:campfire",
           "id": "06E1000000000346"
+        },
+        {
+          "type": "script",
+          "check": "gather",
+          "value": 1,
+          "title": "Everyone at the fire",
+          "icon": "minecraft:campfire",
+          "id": "06E1000000000347",
+          "tags": [
+            "ages_script",
+            "check=gather",
+            "value=1"
+          ],
+          "maxProgress": 1,
+          "defaultTitle": "Everyone at the fire"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:paraglider",
+          "for": "everyone"
+        }
+      ],
       "x": 0.0,
       "y": 4.0,
       "manualPosition": false
@@ -8277,7 +8477,13 @@
           "id": "06E1000000000110"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bone_meal",
+          "count": 8
+        }
+      ],
       "x": 10.0,
       "y": 10.0,
       "manualPosition": false
@@ -8288,8 +8494,8 @@
       "path": "settlement",
       "age": 1,
       "title": "Pots and boards",
-      "goal": "cut something on a Cutting Board, place a Cooking Pot and cook a Vegetable Soup.",
-      "howto": "craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with a carrot or a cabbage, then with the knife. Place the pot on top of a Campfire or Stove. Put a carrot, a potato, a beetroot and a cabbage leaf into the pot with a bowl and wait. One player can chop while another cooks. Villages and wild crops give you the vegetables.",
+      "goal": "cut something on a Cutting Board, place a Cooking Pot and cook a Bone Broth.",
+      "howto": "craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with any food or log, then with the knife. Place the pot on top of a Campfire or Stove. Put a bone and a mushroom into the pot with a bowl and wait. One player can chop while another cooks.",
       "note": "&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it.",
       "points": 20,
       "icon": "farmersdelight:cooking_pot",
@@ -8321,11 +8527,17 @@
         },
         {
           "type": "item",
-          "item": "farmersdelight:vegetable_soup",
+          "item": "farmersdelight:bone_broth",
           "id": "06E100000000034B"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "farmersdelight:vegetable_soup",
+          "for": "everyone"
+        }
+      ],
       "x": 0.0,
       "y": 6.0,
       "manualPosition": false
@@ -8409,15 +8621,56 @@
       "manualPosition": false
     },
     {
+      "key": "settlement.worth_a_bridge",
+      "id": "06E1000000000663",
+      "path": "settlement",
+      "age": 1,
+      "title": "Worth a bridge",
+      "goal": "craft two Rope Connectors to link two islands.",
+      "howto": "fly or glide first, then connect only the islands you visit every day. Place a Rope Connector on each side and link them with a Rope Coupling.",
+      "note": null,
+      "points": 10,
+      "icon": "simulated:rope_connector",
+      "size": "normal",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "settlement.first_camp"
+      ],
+      "dependencyIds": [
+        "06E10000000001D9"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:rope_connector",
+          "count": 2,
+          "id": "06E100000000067C"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:rail",
+          "count": 16
+        }
+      ],
+      "x": 2.0,
+      "y": 2.0,
+      "manualPosition": false
+    },
+    {
       "key": "settlement.supply_camp",
       "id": "06E1000000000115",
       "path": "settlement",
       "age": 1,
       "title": "Pack the wagon",
       "goal": "craft a Supply Camp.",
-      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand. Pick a plains or forest biome: some colony crops only grow in temperate biomes.",
+      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the town will stand: pick the largest island near home, because the town needs a lot of flat ground. Plains and forest biomes suit most colony crops.",
       "note": null,
-      "points": 20,
+      "points": 10,
       "icon": "minecolonies:supplycampdeployer",
       "size": "normal",
       "optional": false,
@@ -8437,7 +8690,13 @@
           "id": "06E1000000000111"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:torch",
+          "count": 16
+        }
+      ],
       "x": 2.0,
       "y": 4.0,
       "manualPosition": false
@@ -8473,7 +8732,13 @@
           "id": "06E1000000000112"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:oak_planks",
+          "count": 32
+        }
+      ],
       "x": 4.0,
       "y": 4.0,
       "manualPosition": false
@@ -8519,7 +8784,13 @@
           "defaultTitle": "Builder's Hut level 1"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:cobblestone",
+          "count": 32
+        }
+      ],
       "x": 6.0,
       "y": 6.0,
       "manualPosition": false
@@ -8565,7 +8836,13 @@
           "defaultTitle": "Town Hall level 1"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 8
+        }
+      ],
       "x": 8.0,
       "y": 6.0,
       "manualPosition": false
@@ -8622,8 +8899,8 @@
       "path": "settlement",
       "age": 1,
       "title": "Help wanted",
-      "goal": "have a Forester's Hut and a Fisher's Hut at level 1.",
-      "howto": "craft both huts (press R on them) and build them: the Forester's Hut near trees, the Fisher's Hut at a lake or river. The forester plants new trees by himself. Hand both workers a tool when they ask for one. Now logs and fish arrive without you.",
+      "goal": "have a Forester's Hut at level 1.",
+      "howto": "craft the hut (press R on it) and build it near trees. The forester plants new trees by himself. Hand him an axe when he asks for one. Now logs arrive without you. A Fisher's Hut works the same way if your island has a lake.",
       "note": null,
       "points": 20,
       "icon": "minecolonies:blockhutlumberjack",
@@ -8655,28 +8932,11 @@
           ],
           "maxProgress": 1,
           "defaultTitle": "Forester's Hut level 1"
-        },
-        {
-          "type": "colony",
-          "metric": "building",
-          "building": "fisherman",
-          "value": 1,
-          "title": "Fisher's Hut level 1",
-          "icon": "minecolonies:blockhutfisherman",
-          "id": "06E10000000005CE",
-          "tags": [
-            "ages_colony",
-            "metric=building",
-            "building=minecolonies:fisherman",
-            "value=1"
-          ],
-          "maxProgress": 1,
-          "defaultTitle": "Fisher's Hut level 1"
         }
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 4.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -8712,7 +8972,7 @@
       ],
       "rewards": [],
       "x": 8.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -8756,7 +9016,13 @@
           "defaultTitle": "Tavern level 1"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 8
+        }
+      ],
       "x": 8.0,
       "y": 8.0,
       "manualPosition": false
@@ -8800,7 +9066,14 @@
           "defaultTitle": "Colony: 10 citizens"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:golden_carrot",
+          "count": 4,
+          "for": "everyone"
+        }
+      ],
       "x": 10.0,
       "y": 8.0,
       "manualPosition": false
@@ -14078,41 +14351,207 @@
       "id": "06E100000000012E",
       "path": "adventure",
       "age": 1,
-      "title": "&6Start here:&r Torch trail",
-      "goal": "carry 8 Torches and walk 100 blocks.",
-      "howto": "craft torches from sticks and coal or charcoal (burn logs in a furnace). Walk 100 blocks without sprinting and place torches to mark the way back.",
-      "note": null,
+      "title": "&6Start here:&r First leap",
+      "goal": "glide 30 blocks with your Paraglider in one go.",
+      "howto": "claim the Paraglider from \"Home fire\" in the Settlement chapter. Jump off an edge with another island below you and hold the glider in your hand. Watch the stamina wheel: when it is empty, you fall. Start with a short hop to a near and lower island.",
+      "note": "&7Fell into the void? Your grave waits on the last solid ground you stood on.",
       "points": 20,
-      "icon": "minecraft:leather_boots",
+      "icon": "paraglider:paraglider",
       "size": "big",
       "optional": false,
       "start": true,
-      "deps": [],
+      "deps": [
+        "settlement.first_camp"
+      ],
       "dependencyIds": [
-        "06E0000000000001"
+        "06E10000000001D9"
       ],
-      "dependsOnAge": 1,
-      "hiddenLines": [
-        "06E0000000000001"
-      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
       "tasks": [
         {
-          "type": "stat",
-          "stat": "minecraft:walk_one_cm",
-          "value": 10000,
-          "title": "Walk 100 blocks",
-          "icon": "minecraft:leather_boots",
-          "id": "06E10000000003C9"
-        },
+          "type": "script",
+          "check": "glide",
+          "value": 30,
+          "title": "Glide 30 blocks",
+          "icon": "paraglider:paraglider",
+          "id": "06E10000000003C9",
+          "tags": [
+            "ages_script",
+            "check=glide",
+            "value=30"
+          ],
+          "maxProgress": 30,
+          "defaultTitle": "Glide 30 blocks"
+        }
+      ],
+      "rewards": [
         {
           "type": "item",
           "item": "minecraft:torch",
           "count": 8,
-          "id": "06E10000000003CA"
+          "for": "everyone"
         }
       ],
-      "rewards": [],
       "x": 0.0,
+      "y": 4.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.launch_pad",
+      "id": "06E100000000065D",
+      "path": "adventure",
+      "age": 1,
+      "title": "Launch pad",
+      "goal": "rise 5 blocks on the hot air above a campfire.",
+      "howto": "place a lit campfire near the edge of your island. Jump over it and open the glider: the hot air lifts you. From up there you reach islands that were too far away before.",
+      "note": null,
+      "points": 10,
+      "icon": "minecraft:campfire",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "adventure.first_steps"
+      ],
+      "dependencyIds": [
+        "06E100000000012E"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "script",
+          "check": "updraft",
+          "value": 5,
+          "title": "Rise 5 blocks above a campfire",
+          "icon": "minecraft:campfire",
+          "id": "06E1000000000685",
+          "tags": [
+            "ages_script",
+            "check=updraft",
+            "value=5"
+          ],
+          "maxProgress": 5,
+          "defaultTitle": "Rise 5 blocks above a campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:coal",
+          "count": 4,
+          "for": "everyone"
+        }
+      ],
+      "x": 2.0,
+      "y": 4.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.island_hopper",
+      "id": "06E100000000065E",
+      "path": "adventure",
+      "age": 1,
+      "title": "Island hopper",
+      "goal": "as a server, set foot on three new places far from spawn.",
+      "howto": "stand on solid ground at least 150 blocks from the world spawn. The three places must be 100 blocks apart from each other. Glide, climb and use launch pads. Everyone counts, so split up and report what you find.",
+      "note": null,
+      "points": 20,
+      "icon": "minecraft:filled_map",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "adventure.launch_pad"
+      ],
+      "dependencyIds": [
+        "06E100000000065D"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "script",
+          "check": "places",
+          "value": 3,
+          "title": "Reach three places",
+          "icon": "minecraft:filled_map",
+          "id": "06E1000000000687",
+          "tags": [
+            "ages_script",
+            "check=places",
+            "value=3"
+          ],
+          "maxProgress": 3,
+          "defaultTitle": "Reach three places"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 4,
+          "for": "everyone"
+        }
+      ],
+      "x": 4.0,
+      "y": 4.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.maiden_voyage",
+      "id": "06E100000000065F",
+      "path": "adventure",
+      "age": 1,
+      "title": "Maiden voyage",
+      "goal": "travel 200 blocks on an airship.",
+      "howto": "load coal, food and a spare glider, then take off together. The distance counts from where you boarded, in a straight line. Aim for an island that no glider can reach.",
+      "note": "&7You can open Age 2 without this trip, but it is the biggest reward of Age 1.",
+      "points": 40,
+      "icon": "aeronautics:white_envelope",
+      "size": "big",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.first_balloon"
+      ],
+      "dependencyIds": [
+        "06E1000000000229"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "script",
+          "check": "voyage",
+          "value": 200,
+          "title": "Travel 200 blocks on a ship",
+          "icon": "aeronautics:white_envelope",
+          "id": "06E1000000000689",
+          "tags": [
+            "ages_script",
+            "check=voyage",
+            "value=200"
+          ],
+          "maxProgress": 200,
+          "defaultTitle": "Travel 200 blocks on a ship"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:golden_carrot",
+          "count": 4,
+          "for": "everyone"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:coal_block",
+          "count": 4
+        }
+      ],
+      "x": 4.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -14123,7 +14562,7 @@
       "age": 1,
       "title": "Find our neighbours",
       "goal": "visit any village.",
-      "howto": "follow open ground or a river. Walk between the houses. Share the coordinates so the next visitor can trade.",
+      "howto": "look for roofs from a high island, or ride the hot air of a campfire for a better view. Walk between the houses. Share the coordinates so the next visitor can trade.",
       "note": null,
       "points": 20,
       "icon": "minecraft:emerald",
@@ -14147,9 +14586,16 @@
           "id": "06E1000000000119"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:emerald",
+          "count": 2,
+          "for": "everyone"
+        }
+      ],
       "x": 0.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14185,7 +14631,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14219,7 +14665,7 @@
       ],
       "rewards": [],
       "x": 2.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14231,7 +14677,7 @@
       "goal": "visit a tavern or an inn.",
       "howto": "taverns stand alone near roads and in forests. Walk inside. Some have a cartographer who sells maps to dungeons, so bring some emeralds.",
       "note": null,
-      "points": 10,
+      "points": 20,
       "icon": "minecraft:barrel",
       "size": "normal",
       "optional": false,
@@ -14254,8 +14700,8 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
-      "y": 2.0,
+      "x": 4.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -14264,7 +14710,7 @@
       "path": "adventure",
       "age": 1,
       "title": "Little landmarks",
-      "goal": "find a small landmark: a well, a firewatch tower, an old statue or a stone arch.",
+      "goal": "find a small landmark: a well, a firewatch tower, an old statue or a pile of ruins.",
       "howto": "these small sites are everywhere. Look out for lone towers and old stone while you walk. Mark them on your map.",
       "note": null,
       "points": 10,
@@ -14290,7 +14736,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 0.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -14326,7 +14772,7 @@
         }
       ],
       "rewards": [],
-      "x": 0.0,
+      "x": 4.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -14337,7 +14783,7 @@
       "age": 1,
       "title": "Shipwrecked",
       "goal": "find a shipwreck.",
-      "howto": "craft a boat and follow the coast. Wrecks lie on beaches, in shallow water and sometimes on dry land. Touch the hull. If it is under water, come up for air.",
+      "howto": "wrecks lie on islands here: look for masts and a wooden hull from above. Touch the hull. The chests inside hold maps and supplies.",
       "note": null,
       "points": 10,
       "icon": "minecraft:oak_boat",
@@ -14362,7 +14808,7 @@
         }
       ],
       "rewards": [],
-      "x": 2.0,
+      "x": 0.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -14372,12 +14818,12 @@
       "path": "adventure",
       "age": 1,
       "title": "Ruins on the doorstep",
-      "goal": "as a group, find old ruins, a camp, a ruined portal and a mineshaft.",
-      "howto": "split up and share maps. Ruins and camps are in forests and deserts. Ruined portals are bits of obsidian in the open. Mineshafts show as wooden beams in caves: bring torches and leave the cave spiders alone.",
+      "goal": "find old ruins.",
+      "howto": "ruins stand in forests, jungles and deserts. Look for broken walls from a high island and share the coordinates.",
       "note": null,
-      "points": 40,
+      "points": 10,
       "icon": "minecraft:filled_map",
-      "size": "big",
+      "size": "normal",
       "optional": false,
       "start": false,
       "deps": [],
@@ -14395,31 +14841,118 @@
           "title": "Find old ruins",
           "icon": "minecraft:mossy_cobblestone",
           "id": "06E10000000003D1"
-        },
+        }
+      ],
+      "rewards": [],
+      "x": 2.0,
+      "y": 8.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.camp",
+      "id": "06E1000000000660",
+      "path": "adventure",
+      "age": 1,
+      "title": "Smoke on the horizon",
+      "goal": "find a camp.",
+      "howto": "camps stand in forests and deserts: look for tents and a fire. Some are empty, some are not, so go in with a friend.",
+      "note": null,
+      "points": 10,
+      "icon": "minecraft:campfire",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E0000000000001"
+      ],
+      "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
+      "tasks": [
         {
           "type": "structure",
           "structure": "#shared_ages:camps",
           "title": "Find a camp",
           "icon": "minecraft:campfire",
-          "id": "06E10000000003D2"
-        },
+          "id": "06E100000000068D"
+        }
+      ],
+      "rewards": [],
+      "x": 4.0,
+      "y": 0.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.ruined_portal",
+      "id": "06E1000000000661",
+      "path": "adventure",
+      "age": 1,
+      "title": "Broken gate",
+      "goal": "find a ruined portal.",
+      "howto": "look for bits of obsidian, netherrack and a little gold. The chest often holds flint and steel. Take the obsidian home: you need it for Age 2.",
+      "note": null,
+      "points": 10,
+      "icon": "minecraft:crying_obsidian",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E0000000000001"
+      ],
+      "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
+      "tasks": [
         {
           "type": "structure",
           "structure": "#minecraft:ruined_portal",
           "title": "Find a ruined portal",
           "icon": "minecraft:crying_obsidian",
-          "id": "06E10000000003D3"
-        },
+          "id": "06E100000000068E"
+        }
+      ],
+      "rewards": [],
+      "x": 0.0,
+      "y": 0.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.mineshaft",
+      "id": "06E1000000000662",
+      "path": "adventure",
+      "age": 1,
+      "title": "Old tunnels",
+      "goal": "find a mineshaft.",
+      "howto": "wooden beams stick out of the sides and the underside of an island. Glide in or dig from above. Bring torches and leave the cave spiders alone.",
+      "note": null,
+      "points": 10,
+      "icon": "minecraft:rail",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E0000000000001"
+      ],
+      "dependsOnAge": 1,
+      "hiddenLines": [
+        "06E0000000000001"
+      ],
+      "tasks": [
         {
           "type": "structure",
           "structure": "#minecraft:mineshaft",
           "title": "Find a mineshaft",
           "icon": "minecraft:rail",
-          "id": "06E10000000003D4"
+          "id": "06E100000000068F"
         }
       ],
       "rewards": [],
-      "x": 0.0,
+      "x": 2.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -14525,7 +15058,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 8.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -14561,8 +15094,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 2.0,
+      "x": 8.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -14603,7 +15136,7 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
+      "x": 10.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -14639,8 +15172,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 2.0,
+      "x": 10.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -14675,7 +15208,7 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
+      "x": 10.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -14711,8 +15244,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 0.0,
+      "x": 10.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14747,8 +15280,8 @@
         }
       ],
       "rewards": [],
-      "x": 8.0,
-      "y": 8.0,
+      "x": 10.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -14783,7 +15316,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 8.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -14850,8 +15383,8 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
-      "y": 6.0,
+      "x": 8.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -14886,7 +15419,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 8.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -14922,7 +15455,7 @@
         }
       ],
       "rewards": [],
-      "x": 6.0,
+      "x": 8.0,
       "y": 10.0,
       "manualPosition": false
     },
@@ -14956,7 +15489,7 @@
         }
       ],
       "rewards": [],
-      "x": 12.0,
+      "x": 14.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -14992,7 +15525,7 @@
         }
       ],
       "rewards": [],
-      "x": 14.0,
+      "x": 16.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15028,7 +15561,7 @@
         }
       ],
       "rewards": [],
-      "x": 16.0,
+      "x": 18.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15064,7 +15597,7 @@
         }
       ],
       "rewards": [],
-      "x": 14.0,
+      "x": 16.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -15107,8 +15640,8 @@
         }
       ],
       "rewards": [],
-      "x": 12.0,
-      "y": 2.0,
+      "x": 14.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -15143,7 +15676,7 @@
         }
       ],
       "rewards": [],
-      "x": 16.0,
+      "x": 18.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -15179,8 +15712,8 @@
         }
       ],
       "rewards": [],
-      "x": 12.0,
-      "y": 0.0,
+      "x": 14.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -15213,7 +15746,7 @@
         }
       ],
       "rewards": [],
-      "x": 14.0,
+      "x": 16.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -15248,7 +15781,7 @@
         }
       ],
       "rewards": [],
-      "x": 16.0,
+      "x": 18.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -15305,8 +15838,8 @@
         }
       ],
       "rewards": [],
-      "x": 12.0,
-      "y": 6.0,
+      "x": 14.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -15344,8 +15877,8 @@
         }
       ],
       "rewards": [],
-      "x": 12.0,
-      "y": 8.0,
+      "x": 14.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -15380,7 +15913,7 @@
         }
       ],
       "rewards": [],
-      "x": 14.0,
+      "x": 16.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -15426,7 +15959,7 @@
         }
       ],
       "rewards": [],
-      "x": 20.0,
+      "x": 22.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15460,7 +15993,7 @@
         }
       ],
       "rewards": [],
-      "x": 22.0,
+      "x": 24.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15496,7 +16029,7 @@
         }
       ],
       "rewards": [],
-      "x": 22.0,
+      "x": 24.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -15532,7 +16065,7 @@
         }
       ],
       "rewards": [],
-      "x": 20.0,
+      "x": 22.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -15568,7 +16101,7 @@
         }
       ],
       "rewards": [],
-      "x": 22.0,
+      "x": 24.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -15604,7 +16137,7 @@
         }
       ],
       "rewards": [],
-      "x": 24.0,
+      "x": 26.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15638,7 +16171,7 @@
         }
       ],
       "rewards": [],
-      "x": 20.0,
+      "x": 22.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -15672,7 +16205,7 @@
         }
       ],
       "rewards": [],
-      "x": 22.0,
+      "x": 24.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -15708,7 +16241,7 @@
         }
       ],
       "rewards": [],
-      "x": 20.0,
+      "x": 22.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -15742,7 +16275,7 @@
         }
       ],
       "rewards": [],
-      "x": 24.0,
+      "x": 26.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -15778,7 +16311,7 @@
         }
       ],
       "rewards": [],
-      "x": 24.0,
+      "x": 26.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -15815,7 +16348,7 @@
         }
       ],
       "rewards": [],
-      "x": 24.0,
+      "x": 26.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -15852,7 +16385,7 @@
         }
       ],
       "rewards": [],
-      "x": 20.0,
+      "x": 22.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -15892,7 +16425,7 @@
         }
       ],
       "rewards": [],
-      "x": 22.0,
+      "x": 24.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -15963,7 +16496,7 @@
         }
       ],
       "rewards": [],
-      "x": 32.0,
+      "x": 34.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -15999,7 +16532,7 @@
         }
       ],
       "rewards": [],
-      "x": 32.0,
+      "x": 34.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16035,7 +16568,7 @@
         }
       ],
       "rewards": [],
-      "x": 28.0,
+      "x": 30.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -16071,7 +16604,7 @@
         }
       ],
       "rewards": [],
-      "x": 30.0,
+      "x": 32.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -16105,7 +16638,7 @@
         }
       ],
       "rewards": [],
-      "x": 30.0,
+      "x": 32.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16141,7 +16674,7 @@
         }
       ],
       "rewards": [],
-      "x": 28.0,
+      "x": 30.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16177,7 +16710,7 @@
         }
       ],
       "rewards": [],
-      "x": 32.0,
+      "x": 34.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16213,7 +16746,7 @@
         }
       ],
       "rewards": [],
-      "x": 28.0,
+      "x": 30.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -16251,7 +16784,7 @@
         }
       ],
       "rewards": [],
-      "x": 28.0,
+      "x": 30.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16287,7 +16820,7 @@
         }
       ],
       "rewards": [],
-      "x": 30.0,
+      "x": 32.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16323,7 +16856,7 @@
         }
       ],
       "rewards": [],
-      "x": 30.0,
+      "x": 32.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -16362,7 +16895,7 @@
         }
       ],
       "rewards": [],
-      "x": 28.0,
+      "x": 30.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -16396,7 +16929,7 @@
         }
       ],
       "rewards": [],
-      "x": 32.0,
+      "x": 34.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -16432,7 +16965,7 @@
         }
       ],
       "rewards": [],
-      "x": 36.0,
+      "x": 38.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -16489,7 +17022,7 @@
         }
       ],
       "rewards": [],
-      "x": 40.0,
+      "x": 42.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -16525,7 +17058,7 @@
         }
       ],
       "rewards": [],
-      "x": 40.0,
+      "x": 42.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16561,7 +17094,7 @@
         }
       ],
       "rewards": [],
-      "x": 36.0,
+      "x": 38.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16646,7 +17179,7 @@
         }
       ],
       "rewards": [],
-      "x": 40.0,
+      "x": 42.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16682,7 +17215,7 @@
         }
       ],
       "rewards": [],
-      "x": 36.0,
+      "x": 38.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -16718,7 +17251,7 @@
         }
       ],
       "rewards": [],
-      "x": 36.0,
+      "x": 38.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -16752,7 +17285,7 @@
         }
       ],
       "rewards": [],
-      "x": 38.0,
+      "x": 40.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -16788,7 +17321,7 @@
         }
       ],
       "rewards": [],
-      "x": 38.0,
+      "x": 40.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -16824,7 +17357,7 @@
         }
       ],
       "rewards": [],
-      "x": 38.0,
+      "x": 40.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16860,7 +17393,7 @@
         }
       ],
       "rewards": [],
-      "x": 38.0,
+      "x": 40.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -16894,7 +17427,7 @@
         }
       ],
       "rewards": [],
-      "x": 40.0,
+      "x": 42.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -16930,7 +17463,7 @@
         }
       ],
       "rewards": [],
-      "x": 36.0,
+      "x": 38.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -16966,7 +17499,7 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
+      "x": 46.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17001,7 +17534,7 @@
         }
       ],
       "rewards": [],
-      "x": 46.0,
+      "x": 48.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17037,7 +17570,7 @@
         }
       ],
       "rewards": [],
-      "x": 48.0,
+      "x": 50.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17073,7 +17606,7 @@
         }
       ],
       "rewards": [],
-      "x": 48.0,
+      "x": 50.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17109,7 +17642,7 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
+      "x": 46.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17145,7 +17678,7 @@
         }
       ],
       "rewards": [],
-      "x": 48.0,
+      "x": 50.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17181,7 +17714,7 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
+      "x": 46.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17215,7 +17748,7 @@
         }
       ],
       "rewards": [],
-      "x": 46.0,
+      "x": 48.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17249,7 +17782,7 @@
         }
       ],
       "rewards": [],
-      "x": 48.0,
+      "x": 50.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -17285,7 +17818,7 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
+      "x": 46.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -17341,7 +17874,7 @@
         }
       ],
       "rewards": [],
-      "x": 46.0,
+      "x": 48.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17377,7 +17910,7 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
+      "x": 46.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -17427,7 +17960,7 @@
         }
       ],
       "rewards": [],
-      "x": 46.0,
+      "x": 48.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -17463,7 +17996,7 @@
         }
       ],
       "rewards": [],
-      "x": 46.0,
+      "x": 48.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -17499,7 +18032,7 @@
         }
       ],
       "rewards": [],
-      "x": 52.0,
+      "x": 54.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17534,7 +18067,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17570,7 +18103,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17606,7 +18139,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -17642,7 +18175,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17720,7 +18253,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -17756,7 +18289,7 @@
         }
       ],
       "rewards": [],
-      "x": 54.0,
+      "x": 56.0,
       "y": 10.0,
       "manualPosition": false
     },
@@ -17792,7 +18325,7 @@
         }
       ],
       "rewards": [],
-      "x": 56.0,
+      "x": 58.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17828,7 +18361,7 @@
         }
       ],
       "rewards": [],
-      "x": 56.0,
+      "x": 58.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17864,7 +18397,7 @@
         }
       ],
       "rewards": [],
-      "x": 56.0,
+      "x": 58.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17900,7 +18433,7 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
+      "x": 60.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -17940,7 +18473,7 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
+      "x": 60.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -17976,7 +18509,7 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
+      "x": 60.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -18012,7 +18545,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 64.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -18048,7 +18581,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 64.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -18084,7 +18617,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 64.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -18120,7 +18653,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 64.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -18156,7 +18689,7 @@
         }
       ],
       "rewards": [],
-      "x": 64.0,
+      "x": 66.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -18192,7 +18725,7 @@
         }
       ],
       "rewards": [],
-      "x": 64.0,
+      "x": 66.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -18228,7 +18761,7 @@
         }
       ],
       "rewards": [],
-      "x": 64.0,
+      "x": 66.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -18264,7 +18797,7 @@
         }
       ],
       "rewards": [],
-      "x": 64.0,
+      "x": 66.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -18304,7 +18837,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 64.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -18403,7 +18936,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 70.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -18452,7 +18985,7 @@
         }
       ],
       "rewards": [],
-      "x": 70.0,
+      "x": 72.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -18488,7 +19021,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 70.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -18524,7 +19057,7 @@
         }
       ],
       "rewards": [],
-      "x": 70.0,
+      "x": 72.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -18560,7 +19093,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 70.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -18596,7 +19129,7 @@
         }
       ],
       "rewards": [],
-      "x": 70.0,
+      "x": 72.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -18632,7 +19165,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 70.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -18666,7 +19199,7 @@
         }
       ],
       "rewards": [],
-      "x": 70.0,
+      "x": 72.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -18705,7 +19238,13 @@
           "id": "06E1000000000446"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:lapis_lazuli",
+          "count": 4
+        }
+      ],
       "x": 0.0,
       "y": 4.0,
       "manualPosition": false
@@ -18818,7 +19357,13 @@
           "id": "06E1000000000449"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:gold_nugget",
+          "count": 4
+        }
+      ],
       "x": 2.0,
       "y": 6.0,
       "manualPosition": false
@@ -18863,7 +19408,13 @@
           "id": "06E100000000044C"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "ars_nouveau:source_gem",
+          "count": 2
+        }
+      ],
       "x": 4.0,
       "y": 0.0,
       "manualPosition": false
@@ -18877,7 +19428,7 @@
       "goal": "imbue Earth, Water, Fire, Abjuration and Manipulation Essence.",
       "howto": "place 3 Arcane Pedestals right next to the Imbuement Chamber and put the 3 items from EMI on them (Earth: iron ingot, seeds, dirt). Then put a Source Gem into the chamber. Each essence needs 2000 source, so keep full Source Jars next to the chamber.",
       "note": null,
-      "points": 20,
+      "points": 40,
       "icon": "ars_nouveau:earth_essence",
       "size": "normal",
       "optional": false,
@@ -18968,7 +19519,14 @@
           "id": "06E1000000000455"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "ars_nouveau:source_berry_roll",
+          "count": 2,
+          "for": "everyone"
+        }
+      ],
       "x": 4.0,
       "y": 4.0,
       "manualPosition": false
@@ -18982,7 +19540,7 @@
       "goal": "enchant an item at level 30.",
       "howto": "craft an enchanting table and place bookshelves around it, one block away with air in between, like in vanilla. Apothic Enchanting shows three values at the table: Eterna sets the highest level, Quanta the luck, Arcana the number of enchantments. Add shelves until the table offers level 30. Bring lapis and 30 levels of XP.",
       "note": null,
-      "points": 20,
+      "points": 40,
       "icon": "minecraft:enchanting_table",
       "size": "normal",
       "optional": false,
@@ -19059,7 +19617,7 @@
       "goal": "scribe the Glyph of Harvest and the Glyph of Item Pickup.",
       "howto": "Harvest: an Earth Essence and an iron hoe on the Scribe's Table. Item Pickup: 2 hoppers. Both cost some XP. Build the spell Touch + Harvest + Item Pickup and use it on a ripe field: the crops are replanted and go into your bag.",
       "note": null,
-      "points": 20,
+      "points": 10,
       "icon": "ars_nouveau:glyph_harvest",
       "size": "normal",
       "optional": false,
@@ -23226,80 +23784,80 @@
         "age": 1,
         "x": 0.0,
         "y": 0.0,
-        "columns": 2,
-        "linkX": 1.0,
+        "columns": 3,
+        "linkX": 2.0,
         "linkY": -2.5
       },
       {
         "age": 2,
-        "x": 6.0,
+        "x": 8.0,
         "y": 0.0,
         "columns": 2,
-        "linkX": 7.0,
+        "linkX": 9.0,
         "linkY": -2.5
       },
       {
         "age": 3,
-        "x": 12.0,
+        "x": 14.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 14.0,
+        "linkX": 16.0,
         "linkY": -2.5
       },
       {
         "age": 4,
-        "x": 20.0,
+        "x": 22.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 22.0,
+        "linkX": 24.0,
         "linkY": -2.5
       },
       {
         "age": 5,
-        "x": 28.0,
+        "x": 30.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 30.0,
+        "linkX": 32.0,
         "linkY": -2.5
       },
       {
         "age": 6,
-        "x": 36.0,
+        "x": 38.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 38.0,
+        "linkX": 40.0,
         "linkY": -2.5
       },
       {
         "age": 7,
-        "x": 44.0,
+        "x": 46.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 46.0,
+        "linkX": 48.0,
         "linkY": -2.5
       },
       {
         "age": 8,
-        "x": 52.0,
+        "x": 54.0,
         "y": 0.0,
         "columns": 4,
-        "linkX": 55.0,
+        "linkX": 57.0,
         "linkY": -2.5
       },
       {
         "age": 9,
-        "x": 62.0,
+        "x": 64.0,
         "y": 0.0,
         "columns": 2,
-        "linkX": 63.0,
+        "linkX": 65.0,
         "linkY": -2.5
       },
       {
         "age": 10,
-        "x": 68.0,
+        "x": 70.0,
         "y": 0.0,
         "columns": 2,
-        "linkX": 69.0,
+        "linkX": 71.0,
         "linkY": -2.5
       }
     ],

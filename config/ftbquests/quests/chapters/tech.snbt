@@ -24,6 +24,9 @@
 			dependencies: ["06E0000000000001"]
 			icon: { id: "create:andesite_alloy" }
 			id: "06E100000000010C"
+			rewards: [
+				{ id: "06E1000000000668", item: { count: 1, id: "minecraft:iron_ingot" }, count: 4, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
 			tags: ["ages_points" "path=tech" "points=20"]
@@ -37,6 +40,9 @@
 			dependencies: ["06E100000000010C"]
 			icon: { id: "create:water_wheel" }
 			id: "06E100000000010D"
+			rewards: [
+				{ id: "06E1000000000669", item: { count: 1, id: "create:andesite_alloy" }, count: 4, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=10"]
 			tasks: [
 				{ id: "06E1000000000109", item: { count: 1, id: "create:water_wheel" }, type: "item" }
@@ -49,55 +55,101 @@
 			dependencies: ["06E100000000010D"]
 			icon: { id: "create:mechanical_press" }
 			id: "06E100000000010E"
+			rewards: [
+				{ id: "06E100000000066A", item: { count: 1, id: "minecraft:dried_kelp" }, count: 12, type: "item" }
+				{ id: "06E100000000066B", item: { count: 1, id: "minecraft:kelp" }, count: 2, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E100000000010A", item: { count: 1, id: "create:mechanical_press" }, type: "item" }
 				{ id: "06E10000000002BF", item: { count: 1, id: "create:iron_sheet" }, count: 8L, type: "item" }
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["06E100000000010D"]
+			dependencies: ["06E100000000010E"]
 			icon: { id: "create:belt_connector" }
 			id: "06E1000000000225"
+			rewards: [
+				{ id: "06E100000000066C", item: { count: 1, id: "minecraft:dried_kelp" }, count: 4, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E10000000002C0", icon: { id: "create:belt_connector" }, advancement: "create:belt", criterion: "", type: "advancement" }
 				{ id: "06E10000000002C1", icon: { id: "create:encased_fan" }, advancement: "create:fan_processing", criterion: "", type: "advancement" }
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 6.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E0000000000001: false }
 			dependencies: ["06E0000000000001"]
 			icon: { id: "create:mechanical_drill" }
 			id: "06E1000000000226"
+			rewards: [
+				{ id: "06E100000000066D", item: { count: 1, id: "create:super_glue" }, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E10000000002C2", icon: { id: "create:mechanical_drill" }, advancement: "create:contraption_actors", criterion: "", type: "advancement" }
 			]
 			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: { 06E0000000000001: false }
+			dependencies: ["06E0000000000001"]
+			icon: { id: "aeronautics:white_envelope" }
+			id: "06E1000000000664"
+			rewards: [
+				{ id: "06E100000000066F", item: { count: 1, id: "minecraft:coal_block" }, count: 2, type: "item" }
+			]
+			tags: ["ages_points" "path=tech" "points=10"]
+			tasks: [
+				{ id: "06E100000000066E", item: { count: 1, id: "aeronautics:white_envelope" }, count: 32L, type: "item" }
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["06E1000000000664"]
+			icon: { id: "aeronautics:adjustable_burner" }
+			id: "06E1000000000665"
+			rewards: [
+				{ id: "06E1000000000672", item: { count: 1, id: "aeronautics:white_envelope" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E1000000000670", item: { count: 1, id: "simulated:physics_assembler" }, type: "item" }
+				{ id: "06E1000000000671", item: { count: 1, id: "aeronautics:adjustable_burner" }, type: "item" }
+			]
+			x: 2.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["06E100000000010E"]
 			icon: { id: "create:spout" }
 			id: "06E1000000000227"
+			rewards: [
+				{ id: "06E1000000000673", item: { count: 1, id: "minecraft:copper_ingot" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E10000000002C3", icon: { id: "create:copper_casing" }, advancement: "create:copper_casing", criterion: "", type: "advancement" }
 				{ id: "06E10000000002C4", icon: { id: "create:spout" }, advancement: "create:spout", criterion: "", type: "advancement" }
 			]
 			x: 6.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000225" "06E100000000055F"]
 			icon: { id: "create:packager" }
 			id: "06E1000000000228"
-			tags: ["ages_points" "path=tech" "points=20"]
+			rewards: [
+				{ id: "06E1000000000674", item: { count: 1, id: "create:cardboard" }, count: 16, type: "item" }
+			]
+			tags: ["ages_points" "path=tech" "points=40"]
 			tasks: [
 				{ id: "06E10000000002C5", icon: { id: "create:packager" }, advancement: "create:packager", criterion: "", type: "advancement" }
 				{ id: "06E10000000002C6", icon: { id: "create:package_frogport" }, advancement: "create:frogport", criterion: "", type: "advancement" }
@@ -106,30 +158,35 @@
 			y: 6.0d
 		}
 		{
-			dep_line_visibility: { 06E0000000000001: false }
-			dependencies: ["06E0000000000001"]
+			dependencies: ["06E1000000000665"]
 			icon: { id: "aeronautics:white_envelope" }
 			id: "06E1000000000229"
+			rewards: [
+				{ id: "06E1000000000675", item: { count: 1, id: "paraglider:stamina_vessel" }, team_reward: false, type: "item" }
+			]
 			shape: "gear"
 			size: 1.5d
-			tags: ["ages_points" "path=tech" "points=40"]
+			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E10000000002C7", icon: { id: "simulated:physics_assembler" }, advancement: "simulated:applied_kinematics", criterion: "", type: "advancement" }
 				{ id: "06E10000000002C8", icon: { id: "aeronautics:adjustable_burner" }, advancement: "aeronautics:head_in_the_clouds", criterion: "", type: "advancement" }
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 4.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E1000000000229"]
 			icon: { id: "simulated:red_portable_engine" }
 			id: "06E100000000022A"
-			tags: ["ages_points" "path=tech" "points=10"]
+			rewards: [
+				{ id: "06E1000000000676", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
+			]
+			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E10000000002C9", icon: { id: "simulated:red_portable_engine" }, advancement: "simulated:steamless_engine", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 6.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E0000000000001: false }
@@ -141,20 +198,21 @@
 				{ id: "06E10000000002CA", item: { count: 1, id: "computercraft:computer_normal" }, type: "item" }
 				{ id: "06E10000000002CB", item: { count: 1, id: "computercraft:turtle_normal" }, type: "item" }
 			]
-			x: 0.0d
+			x: 2.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000227"]
 			icon: { id: "create_submarine:ballast_tank" }
 			id: "06E100000000022C"
+			optional: true
 			tags: ["ages_points" "path=tech" "points=10"]
 			tasks: [
 				{ id: "06E10000000002CC", item: { count: 1, id: "create_submarine:ballast_tank" }, type: "item" }
 				{ id: "06E10000000002CD", item: { count: 1, id: "create_submarine:submarine_propeller" }, type: "item" }
 			]
 			x: 8.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E100000000010E"]
@@ -165,24 +223,27 @@
 				{ id: "06E1000000000587", icon: { id: "create:goggles" }, advancement: "create:wrench_goggles", criterion: "", type: "advancement" }
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000055D"]
 			icon: { id: "create:stressometer" }
 			id: "06E100000000055E"
-			tags: ["ages_points" "path=tech" "points=20"]
+			tags: ["ages_points" "path=tech" "points=10"]
 			tasks: [
 				{ id: "06E1000000000588", icon: { id: "create:large_cogwheel" }, advancement: "create:shifting_gears", criterion: "", type: "advancement" }
 				{ id: "06E1000000000589", icon: { id: "create:stressometer" }, advancement: "create:stressometer", criterion: "", type: "advancement" }
 			]
 			x: 8.0d
-			y: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E100000000010E"]
 			icon: { id: "create:mechanical_mixer" }
 			id: "06E100000000055F"
+			rewards: [
+				{ id: "06E1000000000677", item: { count: 1, id: "create:cardboard" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E100000000058A", icon: { id: "create:mechanical_mixer" }, advancement: "create:mechanical_mixer", criterion: "", type: "advancement" }
@@ -200,8 +261,8 @@
 				{ id: "06E100000000058C", icon: { id: "create:andesite_funnel" }, advancement: "create:funnel", criterion: "", type: "advancement" }
 				{ id: "06E100000000058D", icon: { id: "create:chute" }, advancement: "create:chute", criterion: "", type: "advancement" }
 			]
-			x: 6.0d
-			y: 8.0d
+			x: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000227" "06E100000000055D"]
@@ -213,18 +274,21 @@
 				{ id: "06E100000000058F", icon: { id: "create:fluid_pipe" }, advancement: "create:glass_pipe", criterion: "", type: "advancement" }
 			]
 			x: 8.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000010D"]
 			icon: { id: "create:windmill_bearing" }
 			id: "06E1000000000562"
+			rewards: [
+				{ id: "06E1000000000678", item: { count: 1, id: "minecraft:white_wool" }, count: 8, type: "item" }
+			]
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E1000000000590", icon: { id: "create:windmill_bearing" }, advancement: "create:windmill", criterion: "", type: "advancement" }
 			]
 			x: 4.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000229"]
@@ -236,8 +300,8 @@
 				{ id: "06E1000000000592", icon: { id: "simulated:white_nameplate" }, advancement: "simulated:i_declare_thee", criterion: "", type: "advancement" }
 				{ id: "06E1000000000593", icon: { id: "simulated:contraption_diagram" }, advancement: "simulated:measure_once_build_twice", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 6.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E100000000010D"]
@@ -261,7 +325,7 @@
 				{ id: "06E1000000000595", icon: { id: "create:hose_pulley" }, advancement: "create:hose_pulley", criterion: "", type: "advancement" }
 			]
 			x: 10.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000226" "06E1000000000560"]
@@ -272,8 +336,8 @@
 			tasks: [
 				{ id: "06E1000000000596", icon: { id: "create:portable_storage_interface" }, advancement: "create:portable_storage_interface", criterion: "", type: "advancement" }
 			]
-			x: 8.0d
-			y: 10.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000229"]
@@ -284,8 +348,8 @@
 			tasks: [
 				{ id: "06E1000000000597", icon: { id: "simulated:rope_connector" }, advancement: "simulated:learning_the_ropes", criterion: "", type: "advancement" }
 			]
-			x: 2.0d
-			y: 4.0d
+			x: 8.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000560"]
@@ -297,8 +361,8 @@
 				{ id: "06E1000000000598", item: { count: 1, id: "create:schematic_table" }, type: "item" }
 				{ id: "06E1000000000599", item: { count: 1, id: "create:schematicannon" }, type: "item" }
 			]
-			x: 8.0d
-			y: 8.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000055D"]
@@ -310,7 +374,7 @@
 				{ id: "06E100000000059A", item: { count: 1, id: "create:brown_toolbox" }, type: "item" }
 			]
 			x: 10.0d
-			y: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E1000000000228"]
@@ -322,7 +386,7 @@
 				{ id: "06E100000000059B", icon: { id: "create:white_table_cloth" }, advancement: "create:table_cloth_shop", criterion: "", type: "advancement" }
 			]
 			x: 10.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000226"]
@@ -334,7 +398,7 @@
 				{ id: "06E100000000059C", icon: { id: "create:linked_controller" }, advancement: "create:linked_controller", criterion: "", type: "advancement" }
 			]
 			x: 2.0d
-			y: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000228"]

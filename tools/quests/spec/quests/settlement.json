@@ -6,15 +6,19 @@
       "age": 1,
       "start": true,
       "size": "big",
-      "title": "Mark home",
-      "goal": "craft one Campfire.",
-      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs. Place it at the meeting spot and post its coordinates in chat.",
-      "note": "&7Next for the camp: a Flint Knife (flint and a stick) cuts grass for straw, and a White Sleeping Bag skips the night without moving your spawn. Press R on any item to see its recipe in EMI.",
+      "title": "Home fire",
+      "goal": "craft a Campfire and gather everyone around it.",
+      "howto": "burn a log in a furnace for charcoal. Craft the campfire from the charcoal, three sticks and three logs, and place it. Then everyone online in the Overworld stands within 12 blocks of it for 5 seconds. The screen shows who is missing. Players who have not moved for 2 minutes do not count.",
+      "note": "&aEvery player claims a Paraglider here&r, also friends who join later. Hold it while you fall to glide. Lost it? 3 wool and 5 sticks make a new one.",
       "points": 20,
       "icon": "minecraft:campfire",
       "deps": [],
       "tasks": [
-        { "type": "item", "item": "minecraft:campfire" }
+        { "type": "item", "item": "minecraft:campfire" },
+        { "type": "script", "check": "gather", "value": 1, "title": "Everyone at the fire", "icon": "minecraft:campfire" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "paraglider:paraglider", "for": "everyone" }
       ]
     },
     {
@@ -28,14 +32,17 @@
       "deps": [],
       "tasks": [
         { "type": "item", "item": "minecraft:bread", "count": 16 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 }
       ]
     },
     {
       "key": "settlement.kitchen",
       "age": 1,
       "title": "Pots and boards",
-      "goal": "cut something on a Cutting Board, place a Cooking Pot and cook a Vegetable Soup.",
-      "howto": "craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with a carrot or a cabbage, then with the knife. Place the pot on top of a Campfire or Stove. Put a carrot, a potato, a beetroot and a cabbage leaf into the pot with a bowl and wait. One player can chop while another cooks. Villages and wild crops give you the vegetables.",
+      "goal": "cut something on a Cutting Board, place a Cooking Pot and cook a Bone Broth.",
+      "howto": "craft a Cutting Board, a Flint Knife and a Cooking Pot (press R on them). Right-click the board with any food or log, then with the knife. Place the pot on top of a Campfire or Stove. Put a bone and a mushroom into the pot with a bowl and wait. One player can chop while another cooks.",
       "note": "&7Age 4 asks the server for 8 Vegetable Soups: one pot of practice pays for it.",
       "points": 20,
       "icon": "farmersdelight:cooking_pot",
@@ -43,7 +50,10 @@
       "tasks": [
         { "type": "advancement", "advancement": "farmersdelight:main/use_cutting_board", "title": "Cut something on a Cutting Board", "icon": "farmersdelight:cutting_board" },
         { "type": "advancement", "advancement": "farmersdelight:main/place_cooking_pot", "title": "Place a Cooking Pot", "icon": "farmersdelight:cooking_pot" },
-        { "type": "item", "item": "farmersdelight:vegetable_soup" }
+        { "type": "item", "item": "farmersdelight:bone_broth" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "farmersdelight:vegetable_soup", "for": "everyone" }
       ]
     },
     {
@@ -76,16 +86,36 @@
       ]
     },
     {
+      "key": "settlement.worth_a_bridge",
+      "age": 1,
+      "title": "Worth a bridge",
+      "goal": "craft two Rope Connectors to link two islands.",
+      "howto": "fly or glide first, then connect only the islands you visit every day. Place a Rope Connector on each side and link them with a Rope Coupling.",
+      "points": 10,
+      "optional": true,
+      "icon": "simulated:rope_connector",
+      "deps": ["settlement.first_camp"],
+      "tasks": [
+        { "type": "item", "item": "simulated:rope_connector", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:rail", "count": 16 }
+      ]
+    },
+    {
       "key": "settlement.supply_camp",
       "age": 1,
       "title": "Pack the wagon",
       "goal": "craft a Supply Camp.",
-      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the server's town will stand. Pick a plains or forest biome: some colony crops only grow in temperate biomes.",
-      "points": 20,
+      "howto": "craft it from chests (press R on the Supply Camp for the recipe). It is the start of the colony. Agree in chat where the town will stand: pick the largest island near home, because the town needs a lot of flat ground. Plains and forest biomes suit most colony crops.",
+      "points": 10,
       "icon": "minecolonies:supplycampdeployer",
       "deps": ["settlement.first_camp"],
       "tasks": [
         { "type": "item", "item": "minecolonies:supplycampdeployer" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:torch", "count": 16 }
       ]
     },
     {
@@ -99,6 +129,9 @@
       "deps": ["settlement.supply_camp"],
       "tasks": [
         { "type": "advancement", "advancement": "minecolonies:minecolonies/place_townhall", "title": "Place a Town Hall", "icon": "minecolonies:blockhuttownhall" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:oak_planks", "count": 32 }
       ]
     },
     {
@@ -112,6 +145,9 @@
       "deps": ["settlement.town_hall"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "builder", "value": 1, "title": "Builder's Hut level 1", "icon": "minecolonies:blockhutbuilder" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:cobblestone", "count": 32 }
       ]
     },
     {
@@ -125,6 +161,9 @@
       "deps": ["settlement.builder"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "townhall", "value": 1, "title": "Town Hall level 1", "icon": "minecolonies:blockhuttownhall" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bread", "count": 8 }
       ]
     },
     {
@@ -144,16 +183,15 @@
     {
       "key": "settlement.first_jobs",
       "age": 1,
-      "optional": true,
       "title": "Help wanted",
-      "goal": "have a Forester's Hut and a Fisher's Hut at level 1.",
-      "howto": "craft both huts (press R on them) and build them: the Forester's Hut near trees, the Fisher's Hut at a lake or river. The forester plants new trees by himself. Hand both workers a tool when they ask for one. Now logs and fish arrive without you.",
+      "goal": "have a Forester's Hut at level 1.",
+      "howto": "craft the hut (press R on it) and build it near trees. The forester plants new trees by himself. Hand him an axe when he asks for one. Now logs arrive without you. A Fisher's Hut works the same way if your island has a lake.",
       "points": 20,
+      "optional": true,
       "icon": "minecolonies:blockhutlumberjack",
       "deps": ["settlement.builder"],
       "tasks": [
-        { "type": "colony", "metric": "building", "building": "lumberjack", "value": 1, "title": "Forester's Hut level 1", "icon": "minecolonies:blockhutlumberjack" },
-        { "type": "colony", "metric": "building", "building": "fisherman", "value": 1, "title": "Fisher's Hut level 1", "icon": "minecolonies:blockhutfisherman" }
+        { "type": "colony", "metric": "building", "building": "lumberjack", "value": 1, "title": "Forester's Hut level 1", "icon": "minecolonies:blockhutlumberjack" }
       ]
     },
     {
@@ -181,6 +219,9 @@
       "deps": ["settlement.builder"],
       "tasks": [
         { "type": "colony", "metric": "building", "building": "tavern", "value": 1, "title": "Tavern level 1", "icon": "minecolonies:blockhuttavern" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bread", "count": 8 }
       ]
     },
     {
@@ -195,6 +236,9 @@
       "deps": ["settlement.tavern"],
       "tasks": [
         { "type": "colony", "metric": "citizens", "value": 10, "title": "10 citizens", "icon": "minecolonies:blockhutcitizen" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:golden_carrot", "count": 4, "for": "everyone" }
       ]
     },
     {

@@ -18,9 +18,9 @@
       ],
       "name": "Age 2: Red Horizon",
       "quest": "06E0000000000002",
-      "points": 200,
+      "points": 240,
       "paths": 2,
-      "minPathPoints": 30,
+      "minPathPoints": 40,
       "donations": {
         "alloy": {
           "item": "create:andesite_alloy",
