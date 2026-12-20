@@ -118,6 +118,10 @@ file = "kubejs/data/apotheosis/tier_augments/summit/max_eterna.json"
 hash = "e1b15ecef33d15c5139a624166e7803a26153799d6bfd8abe3c159c183d8f124"
 
 [[files]]
+file = "kubejs/data/paraglider/paraglider/wind_sources/campfire.json"
+hash = "48d3b024008d9be1dec83bd16ff01b429a997d908b296cf1956b2d64aa319d22"
+
+[[files]]
 file = "kubejs/data/paraglider/recipe/paraglider.json"
 hash = "cd409bbe5ca9272bffaf7cf780035f0a37ebc8a0e4b2125471ada98b8ea7a3f0"
 
