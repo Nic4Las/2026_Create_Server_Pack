@@ -5,6 +5,7 @@
   "notify": false,
   "items": [
     { "id": "create:precision_mechanism", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedbackpacks:gold_backpack", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedstorage:gold_chest", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedstorage:gold_barrel", "unlock_actions": ["pickup", "loot"] },

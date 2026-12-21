@@ -14,6 +14,8 @@
     { "id": "powergrid:basin_heater", "unlock_actions": ["pickup", "loot"] },
     { "id": "coloniescreate:blockhutbrassfactory", "unlock_actions": ["pickup", "loot"] },
     { "id": "trading_floor:trading_depot", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createthrusters:thruster", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createthrusters:small_thruster", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_nouveau:glyph_leap", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_nouveau:glyph_launch", "unlock_actions": ["pickup", "loot"] },

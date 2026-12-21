@@ -168,7 +168,7 @@
         "&eFirst invitation:&r send the first mail train. Load bread into a wagon and run it to a village on a schedule (Tech: Night Mail)."
       ],
       "unlocks": {
-        "tech": ["Precision Mechanism", "Trains", "Mechanical Arm"],
+        "tech": ["Precision Mechanism", "Trains", "Mechanical Arm", "Advanced Control Computer for ships"],
         "settlement": ["Gold Backpack and gold chests", "Precision Factory Hut", "Logistics Controller"],
         "adventure": ["Structure Compass and OmniCompass"],
         "magic": [
@@ -180,6 +180,7 @@
       "locks": {
         "items": [
           {"id": "create:precision_mechanism", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"]},
           {"id": "sophisticatedbackpacks:gold_backpack", "unlock_actions": ["pickup", "loot"]},
           {"id": "sophisticatedstorage:gold_chest", "unlock_actions": ["pickup", "loot"]},
           {"id": "sophisticatedstorage:gold_barrel", "unlock_actions": ["pickup", "loot"]},
@@ -225,7 +226,7 @@
         "&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys."
       ],
       "unlocks": {
-        "tech": ["Electric motors and alternators", "Tesla Coil and solar panels", "Basin Heater"],
+        "tech": ["Electric motors and alternators", "Thrusters", "Tesla Coil and solar panels", "Basin Heater"],
         "settlement": ["Brass Factory Hut", "Trading Depot"],
         "adventure": ["Powered Zipline", "Outing: the seas, with monuments, pirate ships and sunken ships"],
         "magic": [
@@ -246,6 +247,8 @@
           {"id": "powergrid:basin_heater", "unlock_actions": ["pickup", "loot"]},
           {"id": "coloniescreate:blockhutbrassfactory", "unlock_actions": ["pickup", "loot"]},
           {"id": "trading_floor:trading_depot", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:thruster", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createthrusters:small_thruster", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_nouveau:glyph_leap", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_nouveau:glyph_launch", "unlock_actions": ["pickup", "loot"]},
@@ -332,7 +335,7 @@
       ],
       "unlocks": {
         "tech": [
-          "Propulsion upgrades and Advanced Control Computer"
+          "Propulsion upgrades for Thrusters"
         ],
         "settlement": ["Nether Mine Hut", "Netherite Backpack and netherite chests"],
         "adventure": ["Gateways: Hellish Fortress and Endless Blaze"],
@@ -344,7 +347,6 @@
           {"id": "createthrusters:propulsion_upgrade_t2", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:propulsion_upgrade_t3", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:propulsion_upgrade_t4", "unlock_actions": ["pickup", "loot"]},
-          {"id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"]},
           {"id": "minecolonies:blockhutnetherworker", "unlock_actions": ["pickup", "loot"]},
           {"id": "sophisticatedbackpacks:netherite_backpack", "unlock_actions": ["pickup", "loot"]},
           {"id": "sophisticatedstorage:netherite_chest", "unlock_actions": ["pickup", "loot"]},

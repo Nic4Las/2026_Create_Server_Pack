@@ -199,13 +199,13 @@
         },
         "pointsBeforeTotal": 1240,
         "questsIn": {
-          "tech": 17,
+          "tech": 16,
           "settlement": 13,
           "adventure": 11,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 310,
+          "tech": 290,
           "settlement": 250,
           "adventure": 210,
           "magic": 210
@@ -225,7 +225,8 @@
         "tech": [
           "Precision Mechanism",
           "Trains",
-          "Mechanical Arm"
+          "Mechanical Arm",
+          "Advanced Control Computer for ships"
         ],
         "settlement": [
           "Gold Backpack and gold chests",
@@ -287,7 +288,7 @@
         "&eFirst invitation:&r send the first mail train. Load bread into a wagon and run it to a village on a schedule (Tech: Night Mail).",
         "",
         "&lUnlocks:&r",
-        "- Tech: Precision Mechanism, Trains, Mechanical Arm",
+        "- Tech: Precision Mechanism, Trains, Mechanical Arm, Advanced Control Computer for ships",
         "- Settlement: Gold Backpack and gold chests, Precision Factory Hut, Logistics Controller",
         "- Adventure: Structure Compass and OmniCompass",
         "- Magic: Source Motor and Starbuncle Wheel, Drygmy Charm and Containment Jar, Tablets of Scrying, Burrowing and Locate Structure"
@@ -295,32 +296,32 @@
       "stats": {
         "age": 3,
         "questsBefore": {
-          "tech": 46,
+          "tech": 45,
           "settlement": 28,
           "adventure": 28,
           "magic": 22
         },
         "pointsBefore": {
-          "tech": 780,
+          "tech": 760,
           "settlement": 520,
           "adventure": 460,
           "magic": 460
         },
-        "pointsBeforeTotal": 2220,
+        "pointsBeforeTotal": 2200,
         "questsIn": {
-          "tech": 17,
+          "tech": 20,
           "settlement": 11,
           "adventure": 12,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 260,
+          "tech": 330,
           "settlement": 240,
           "adventure": 230,
           "magic": 210
         },
         "pointsDemanded": 850,
-        "share": 0.3829,
+        "share": 0.3864,
         "pathsReachingMin": 4
       }
     },
@@ -333,6 +334,7 @@
       "unlocks": {
         "tech": [
           "Electric motors and alternators",
+          "Thrusters",
           "Tesla Coil and solar panels",
           "Basin Heater"
         ],
@@ -390,7 +392,7 @@
         "&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Electric motors and alternators, Tesla Coil and solar panels, Basin Heater",
+        "- Tech: Electric motors and alternators, Thrusters, Tesla Coil and solar panels, Basin Heater",
         "- Settlement: Brass Factory Hut, Trading Depot",
         "- Adventure: Powered Zipline, Outing: the seas, with monuments, pirate ships and sunken ships",
         "- Magic: Glyphs of Leap, Launch and Slowfall, Infused hellshelves and seashelves, Glyph of Access Ender Inventory"
@@ -398,32 +400,32 @@
       "stats": {
         "age": 4,
         "questsBefore": {
-          "tech": 63,
+          "tech": 65,
           "settlement": 39,
           "adventure": 40,
           "magic": 33
         },
         "pointsBefore": {
-          "tech": 1040,
+          "tech": 1090,
           "settlement": 760,
           "adventure": 690,
           "magic": 670
         },
-        "pointsBeforeTotal": 3160,
+        "pointsBeforeTotal": 3210,
         "questsIn": {
-          "tech": 14,
+          "tech": 15,
           "settlement": 11,
           "adventure": 14,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 250,
+          "tech": 270,
           "settlement": 250,
           "adventure": 240,
           "magic": 230
         },
         "pointsDemanded": 1400,
-        "share": 0.443,
+        "share": 0.4361,
         "pathsReachingMin": 4
       }
     },
@@ -498,18 +500,18 @@
       "stats": {
         "age": 5,
         "questsBefore": {
-          "tech": 77,
+          "tech": 80,
           "settlement": 50,
           "adventure": 54,
           "magic": 44
         },
         "pointsBefore": {
-          "tech": 1290,
+          "tech": 1360,
           "settlement": 1010,
           "adventure": 930,
           "magic": 900
         },
-        "pointsBeforeTotal": 4130,
+        "pointsBeforeTotal": 4200,
         "questsIn": {
           "tech": 15,
           "settlement": 14,
@@ -523,7 +525,7 @@
           "magic": 220
         },
         "pointsDemanded": 2000,
-        "share": 0.4843,
+        "share": 0.4762,
         "pathsReachingMin": 4
       }
     },
@@ -535,7 +537,7 @@
       "summary": "Netherite, the deep Nether and the Archmage's book.",
       "unlocks": {
         "tech": [
-          "Propulsion upgrades and Advanced Control Computer"
+          "Propulsion upgrades for Thrusters"
         ],
         "settlement": [
           "Nether Mine Hut",
@@ -591,7 +593,7 @@
         "&eFirst invitation:&r fly the flagship with its Advanced Control Computer to the Nether portal, then sit down together for the server feast.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Propulsion upgrades and Advanced Control Computer",
+        "- Tech: Propulsion upgrades for Thrusters",
         "- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests",
         "- Adventure: Gateways: Hellish Fortress and Endless Blaze",
         "- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
@@ -599,32 +601,32 @@
       "stats": {
         "age": 6,
         "questsBefore": {
-          "tech": 92,
+          "tech": 95,
           "settlement": 64,
           "adventure": 67,
           "magic": 55
         },
         "pointsBefore": {
-          "tech": 1590,
+          "tech": 1660,
           "settlement": 1300,
           "adventure": 1170,
           "magic": 1120
         },
-        "pointsBeforeTotal": 5180,
+        "pointsBeforeTotal": 5250,
         "questsIn": {
-          "tech": 12,
+          "tech": 9,
           "settlement": 14,
           "adventure": 13,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 220,
+          "tech": 150,
           "settlement": 330,
           "adventure": 280,
           "magic": 220
         },
         "pointsDemanded": 2700,
-        "share": 0.5212,
+        "share": 0.5143,
         "pathsReachingMin": 4
       }
     },
@@ -1316,6 +1318,13 @@
             ]
           },
           {
+            "id": "createthrusters:advanced_contraption_controller",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
             "id": "sophisticatedbackpacks:gold_backpack",
             "unlock_actions": [
               "pickup",
@@ -1551,6 +1560,20 @@
           },
           {
             "id": "trading_floor:trading_depot",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createthrusters:thruster",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createthrusters:small_thruster",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -1834,13 +1857,6 @@
           },
           {
             "id": "createthrusters:propulsion_upgrade_t4",
-            "unlock_actions": [
-              "pickup",
-              "loot"
-            ]
-          },
-          {
-            "id": "createthrusters:advanced_contraption_controller",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -4305,7 +4321,7 @@
       ],
       "rewards": [],
       "x": 18.0,
-      "y": 8.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4455,42 +4471,6 @@
       "manualPosition": false
     },
     {
-      "key": "tech.thruster",
-      "id": "06E1000000000235",
-      "path": "tech",
-      "age": 2,
-      "title": "Thruster? A Thruster",
-      "goal": "build a Thruster.",
-      "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Pipe in lava, bioethanol or another fuel and give it a redstone signal. It pushes a ship without propellers.",
-      "note": null,
-      "points": 20,
-      "icon": "createthrusters:thruster",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "tech.mechanical_crafter"
-      ],
-      "dependencyIds": [
-        "06E100000000010F"
-      ],
-      "dependsOnAge": null,
-      "hiddenLines": [],
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "createthrusters:thruster",
-          "title": "Thruster?",
-          "icon": "createthrusters:thruster",
-          "id": "06E10000000002DA"
-        }
-      ],
-      "rewards": [],
-      "x": 20.0,
-      "y": 6.0,
-      "manualPosition": false
-    },
-    {
       "key": "tech.storage_wall",
       "id": "06E1000000000236",
       "path": "tech",
@@ -4573,7 +4553,7 @@
       ],
       "rewards": [],
       "x": 18.0,
-      "y": 6.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -4616,7 +4596,7 @@
       ],
       "rewards": [],
       "x": 20.0,
-      "y": 8.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -4724,7 +4704,7 @@
       ],
       "rewards": [],
       "x": 20.0,
-      "y": 10.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -5110,7 +5090,7 @@
       ],
       "rewards": [],
       "x": 34.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5186,8 +5166,8 @@
         }
       ],
       "rewards": [],
-      "x": 26.0,
-      "y": 4.0,
+      "x": 34.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5420,6 +5400,151 @@
       "manualPosition": false
     },
     {
+      "key": "tech.blackstone_alloy",
+      "id": "06E100000000025A",
+      "path": "tech",
+      "age": 3,
+      "title": "Black Gold",
+      "goal": "make 16 Blackstone Alloy.",
+      "howto": "put blackstone, copper nuggets and lava in a Basin on a lit Blaze Burner and mix them.",
+      "note": null,
+      "points": 10,
+      "icon": "createthrusters:blackstone_alloy",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E1000000000126"
+      ],
+      "dependsOnAge": 3,
+      "hiddenLines": [
+        "06E1000000000126"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "createthrusters:blackstone_alloy",
+          "count": 16,
+          "id": "06E100000000030C"
+        }
+      ],
+      "rewards": [],
+      "x": 26.0,
+      "y": 8.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.computation_mechanism",
+      "id": "06E100000000025B",
+      "path": "tech",
+      "age": 3,
+      "title": "Silicon Valley",
+      "goal": "make a Computation Mechanism.",
+      "howto": "press blackstone alloy into sheets. Run a sheet through a sequenced line with Deployers that add electron tubes, cogwheels and copper nuggets.",
+      "note": null,
+      "points": 20,
+      "icon": "createthrusters:computation_mechanism",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.blackstone_alloy"
+      ],
+      "dependencyIds": [
+        "06E100000000025A"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "createthrusters:computation_mechanism",
+          "id": "06E100000000030D"
+        }
+      ],
+      "rewards": [],
+      "x": 28.0,
+      "y": 8.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.advanced_controller",
+      "id": "06E100000000025C",
+      "path": "tech",
+      "age": 3,
+      "title": "I've Seen This Before",
+      "goal": "build an Advanced Control Computer for the first big ship.",
+      "howto": "craft it on Mechanical Crafters from computation mechanisms, blackstone alloy and a Basic Control Computer. Put it on a ship and bind engines and burners with the Network Linker. Its node graph turns keys and sensors into ship controls.",
+      "note": "&7Two crews, one ship: one builds the computer, one builds the hull. Thrusters follow in Age 4; the autopilot of the Ship Control Module works best with them.",
+      "points": 40,
+      "icon": "createthrusters:advanced_contraption_controller",
+      "size": "big",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.computation_mechanism"
+      ],
+      "dependencyIds": [
+        "06E100000000025B"
+      ],
+      "dependsOnAge": null,
+      "hiddenLines": [],
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "createthrusters:advanced_contraption_controller",
+          "title": "I've seen this before",
+          "icon": "createthrusters:advanced_contraption_controller",
+          "id": "06E100000000030E"
+        }
+      ],
+      "rewards": [],
+      "x": 30.0,
+      "y": 8.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.thruster",
+      "id": "06E1000000000235",
+      "path": "tech",
+      "age": 4,
+      "title": "Thruster? A Thruster",
+      "goal": "build a Thruster.",
+      "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Pipe in lava, bioethanol or another fuel and give it a redstone signal. It pushes a ship without propellers.",
+      "note": null,
+      "points": 20,
+      "icon": "createthrusters:thruster",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.mechanical_crafter"
+      ],
+      "dependencyIds": [
+        "06E1000000000127",
+        "06E100000000010F"
+      ],
+      "dependsOnAge": 4,
+      "hiddenLines": [
+        "06E1000000000127",
+        "06E100000000010F"
+      ],
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "createthrusters:thruster",
+          "title": "Thruster?",
+          "icon": "createthrusters:thruster",
+          "id": "06E10000000002DA"
+        }
+      ],
+      "rewards": [],
+      "x": 38.0,
+      "y": 6.0,
+      "manualPosition": false
+    },
+    {
       "key": "tech.electrical_age",
       "id": "06E1000000000242",
       "path": "tech",
@@ -5452,7 +5577,7 @@
       ],
       "rewards": [],
       "x": 38.0,
-      "y": 6.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5610,8 +5735,8 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
-      "y": 4.0,
+      "x": 40.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -5650,7 +5775,7 @@
       ],
       "rewards": [],
       "x": 38.0,
-      "y": 4.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -5729,7 +5854,7 @@
       ],
       "rewards": [],
       "x": 42.0,
-      "y": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5791,7 +5916,7 @@
       ],
       "rewards": [],
       "x": 44.0,
-      "y": 0.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -5826,8 +5951,8 @@
         }
       ],
       "rewards": [],
-      "x": 40.0,
-      "y": 6.0,
+      "x": 44.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -5860,8 +5985,8 @@
         }
       ],
       "rewards": [],
-      "x": 44.0,
-      "y": 2.0,
+      "x": 38.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -5897,7 +6022,7 @@
       ],
       "rewards": [],
       "x": 42.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6556,7 +6681,7 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
+      "x": 58.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -6590,119 +6715,8 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
-      "y": 4.0,
-      "manualPosition": false
-    },
-    {
-      "key": "tech.blackstone_alloy",
-      "id": "06E100000000025A",
-      "path": "tech",
-      "age": 6,
-      "title": "Black Gold",
-      "goal": "make 16 Blackstone Alloy.",
-      "howto": "put blackstone, copper nuggets and lava in a Basin on a lit Blaze Burner and mix them.",
-      "note": null,
-      "points": 10,
-      "icon": "createthrusters:blackstone_alloy",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [],
-      "dependencyIds": [
-        "06E1000000000129"
-      ],
-      "dependsOnAge": 6,
-      "hiddenLines": [
-        "06E1000000000129"
-      ],
-      "tasks": [
-        {
-          "type": "item",
-          "item": "createthrusters:blackstone_alloy",
-          "count": 16,
-          "id": "06E100000000030C"
-        }
-      ],
-      "rewards": [],
-      "x": 58.0,
-      "y": 6.0,
-      "manualPosition": false
-    },
-    {
-      "key": "tech.computation_mechanism",
-      "id": "06E100000000025B",
-      "path": "tech",
-      "age": 6,
-      "title": "Silicon Valley",
-      "goal": "make a Computation Mechanism.",
-      "howto": "press blackstone alloy into sheets. Run a sheet through a sequenced line with Deployers that add electron tubes, cogwheels and copper nuggets.",
-      "note": null,
-      "points": 20,
-      "icon": "createthrusters:computation_mechanism",
-      "size": "normal",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "tech.blackstone_alloy"
-      ],
-      "dependencyIds": [
-        "06E100000000025A"
-      ],
-      "dependsOnAge": null,
-      "hiddenLines": [],
-      "tasks": [
-        {
-          "type": "item",
-          "item": "createthrusters:computation_mechanism",
-          "id": "06E100000000030D"
-        }
-      ],
-      "rewards": [],
       "x": 60.0,
-      "y": 6.0,
-      "manualPosition": false
-    },
-    {
-      "key": "tech.advanced_controller",
-      "id": "06E100000000025C",
-      "path": "tech",
-      "age": 6,
-      "title": "I've Seen This Before",
-      "goal": "build an Advanced Control Computer and 4 Thrusters for the flagship.",
-      "howto": "craft the computer from computation mechanisms. Put it on a ship with the thrusters. It holds the ship steady and can fly it to a set point.",
-      "note": "&7Two crews, one ship: one builds the computer, one builds the thrusters.",
-      "points": 40,
-      "icon": "createthrusters:advanced_contraption_controller",
-      "size": "big",
-      "optional": false,
-      "start": false,
-      "deps": [
-        "tech.computation_mechanism"
-      ],
-      "dependencyIds": [
-        "06E100000000025B"
-      ],
-      "dependsOnAge": null,
-      "hiddenLines": [],
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "createthrusters:advanced_contraption_controller",
-          "title": "I've seen this before",
-          "icon": "createthrusters:advanced_contraption_controller",
-          "id": "06E100000000030E"
-        },
-        {
-          "type": "item",
-          "item": "createthrusters:thruster",
-          "count": 4,
-          "id": "06E10000000004D2"
-        }
-      ],
-      "rewards": [],
-      "x": 62.0,
-      "y": 6.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6723,10 +6737,14 @@
         "tech.blackstone_alloy"
       ],
       "dependencyIds": [
+        "06E1000000000129",
         "06E100000000025A"
       ],
-      "dependsOnAge": null,
-      "hiddenLines": [],
+      "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E100000000025A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6735,8 +6753,8 @@
         }
       ],
       "rewards": [],
-      "x": 60.0,
-      "y": 4.0,
+      "x": 58.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6771,8 +6789,8 @@
         }
       ],
       "rewards": [],
-      "x": 62.0,
-      "y": 2.0,
+      "x": 60.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6813,7 +6831,7 @@
       ],
       "rewards": [],
       "x": 58.0,
-      "y": 2.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -6921,10 +6939,14 @@
         "tech.blackstone_alloy"
       ],
       "dependencyIds": [
+        "06E1000000000129",
         "06E100000000025A"
       ],
-      "dependsOnAge": null,
-      "hiddenLines": [],
+      "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129",
+        "06E100000000025A"
+      ],
       "tasks": [
         {
           "type": "item",
@@ -6934,7 +6956,7 @@
       ],
       "rewards": [],
       "x": 60.0,
-      "y": 8.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6969,7 +6991,7 @@
       ],
       "rewards": [],
       "x": 60.0,
-      "y": 10.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -7002,7 +7024,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7036,7 +7058,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 66.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7070,7 +7092,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7109,7 +7131,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 66.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7143,7 +7165,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -7205,7 +7227,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 66.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -7239,7 +7261,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -7273,7 +7295,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 66.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -7307,7 +7329,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -7346,7 +7368,7 @@
         }
       ],
       "rewards": [],
-      "x": 68.0,
+      "x": 66.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -7380,7 +7402,7 @@
         }
       ],
       "rewards": [],
-      "x": 66.0,
+      "x": 64.0,
       "y": 10.0,
       "manualPosition": false
     },
@@ -7415,7 +7437,7 @@
         }
       ],
       "rewards": [],
-      "x": 72.0,
+      "x": 70.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7451,7 +7473,7 @@
         }
       ],
       "rewards": [],
-      "x": 74.0,
+      "x": 72.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7487,7 +7509,7 @@
         }
       ],
       "rewards": [],
-      "x": 76.0,
+      "x": 74.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7521,7 +7543,7 @@
         }
       ],
       "rewards": [],
-      "x": 76.0,
+      "x": 74.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -7556,7 +7578,7 @@
         }
       ],
       "rewards": [],
-      "x": 78.0,
+      "x": 76.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -7591,7 +7613,7 @@
         }
       ],
       "rewards": [],
-      "x": 72.0,
+      "x": 70.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7625,7 +7647,7 @@
         }
       ],
       "rewards": [],
-      "x": 74.0,
+      "x": 72.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7661,7 +7683,7 @@
         }
       ],
       "rewards": [],
-      "x": 76.0,
+      "x": 74.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7695,7 +7717,7 @@
         }
       ],
       "rewards": [],
-      "x": 78.0,
+      "x": 76.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7735,7 +7757,7 @@
         }
       ],
       "rewards": [],
-      "x": 78.0,
+      "x": 76.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7769,7 +7791,7 @@
         }
       ],
       "rewards": [],
-      "x": 82.0,
+      "x": 80.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7803,7 +7825,7 @@
         }
       ],
       "rewards": [],
-      "x": 84.0,
+      "x": 82.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7837,7 +7859,7 @@
         }
       ],
       "rewards": [],
-      "x": 84.0,
+      "x": 82.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7876,7 +7898,7 @@
         }
       ],
       "rewards": [],
-      "x": 86.0,
+      "x": 84.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -7915,7 +7937,7 @@
         }
       ],
       "rewards": [],
-      "x": 82.0,
+      "x": 80.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -7951,7 +7973,7 @@
         }
       ],
       "rewards": [],
-      "x": 86.0,
+      "x": 84.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -7987,7 +8009,7 @@
         }
       ],
       "rewards": [],
-      "x": 86.0,
+      "x": 84.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -8050,7 +8072,7 @@
         }
       ],
       "rewards": [],
-      "x": 86.0,
+      "x": 84.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -8086,7 +8108,7 @@
         }
       ],
       "rewards": [],
-      "x": 84.0,
+      "x": 82.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -8120,7 +8142,7 @@
         }
       ],
       "rewards": [],
-      "x": 90.0,
+      "x": 88.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -8154,7 +8176,7 @@
         }
       ],
       "rewards": [],
-      "x": 92.0,
+      "x": 90.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -8188,7 +8210,7 @@
         }
       ],
       "rewards": [],
-      "x": 90.0,
+      "x": 88.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -8227,7 +8249,7 @@
         }
       ],
       "rewards": [],
-      "x": 90.0,
+      "x": 88.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -8263,7 +8285,7 @@
         }
       ],
       "rewards": [],
-      "x": 92.0,
+      "x": 90.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -8306,7 +8328,7 @@
         }
       ],
       "rewards": [],
-      "x": 90.0,
+      "x": 88.0,
       "y": 6.0,
       "manualPosition": false
     },
@@ -8354,7 +8376,7 @@
         }
       ],
       "rewards": [],
-      "x": 92.0,
+      "x": 90.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -8388,7 +8410,7 @@
         }
       ],
       "rewards": [],
-      "x": 92.0,
+      "x": 90.0,
       "y": 8.0,
       "manualPosition": false
     },
@@ -23660,40 +23682,40 @@
         "age": 6,
         "x": 58.0,
         "y": 0.0,
-        "columns": 3,
-        "linkX": 60.0,
+        "columns": 2,
+        "linkX": 59.0,
         "linkY": -2.5
       },
       {
         "age": 7,
-        "x": 66.0,
+        "x": 64.0,
         "y": 0.0,
         "columns": 2,
-        "linkX": 67.0,
+        "linkX": 65.0,
         "linkY": -2.5
       },
       {
         "age": 8,
-        "x": 72.0,
+        "x": 70.0,
         "y": 0.0,
         "columns": 4,
-        "linkX": 75.0,
+        "linkX": 73.0,
         "linkY": -2.5
       },
       {
         "age": 9,
-        "x": 82.0,
+        "x": 80.0,
         "y": 0.0,
         "columns": 3,
-        "linkX": 84.0,
+        "linkX": 82.0,
         "linkY": -2.5
       },
       {
         "age": 10,
-        "x": 90.0,
+        "x": 88.0,
         "y": 0.0,
         "columns": 2,
-        "linkX": 91.0,
+        "linkX": 89.0,
         "linkY": -2.5
       }
     ],

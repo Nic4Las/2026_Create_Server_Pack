@@ -622,7 +622,7 @@
     },
     {
       "key": "tech.thruster",
-      "age": 2,
+      "age": 4,
       "title": "Thruster? A Thruster",
       "goal": "build a Thruster.",
       "howto": "craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Pipe in lava, bioethanol or another fuel and give it a redstone signal. It pushes a ship without propellers.",
@@ -1485,7 +1485,7 @@
     },
     {
       "key": "tech.blackstone_alloy",
-      "age": 6,
+      "age": 3,
       "title": "Black Gold",
       "goal": "make 16 Blackstone Alloy.",
       "howto": "put blackstone, copper nuggets and lava in a Basin on a lit Blaze Burner and mix them.",
@@ -1498,7 +1498,7 @@
     },
     {
       "key": "tech.computation_mechanism",
-      "age": 6,
+      "age": 3,
       "title": "Silicon Valley",
       "goal": "make a Computation Mechanism.",
       "howto": "press blackstone alloy into sheets. Run a sheet through a sequenced line with Deployers that add electron tubes, cogwheels and copper nuggets.",
@@ -1513,20 +1513,19 @@
     },
     {
       "key": "tech.advanced_controller",
-      "age": 6,
+      "age": 3,
       "size": "big",
       "title": "I've Seen This Before",
-      "goal": "build an Advanced Control Computer and 4 Thrusters for the flagship.",
-      "howto": "craft the computer from computation mechanisms. Put it on a ship with the thrusters. It holds the ship steady and can fly it to a set point.",
-      "note": "&7Two crews, one ship: one builds the computer, one builds the thrusters.",
+      "goal": "build an Advanced Control Computer for the first big ship.",
+      "howto": "craft it on Mechanical Crafters from computation mechanisms, blackstone alloy and a Basic Control Computer. Put it on a ship and bind engines and burners with the Network Linker. Its node graph turns keys and sensors into ship controls.",
+      "note": "&7Two crews, one ship: one builds the computer, one builds the hull. Thrusters follow in Age 4; the autopilot of the Ship Control Module works best with them.",
       "points": 40,
       "icon": "createthrusters:advanced_contraption_controller",
       "deps": [
         "tech.computation_mechanism"
       ],
       "tasks": [
-        {"type": "advancement", "advancement": "createthrusters:advanced_contraption_controller", "title": "I've seen this before", "icon": "createthrusters:advanced_contraption_controller"},
-        {"type": "item", "item": "createthrusters:thruster", "count": 4}
+        {"type": "advancement", "advancement": "createthrusters:advanced_contraption_controller", "title": "I've seen this before", "icon": "createthrusters:advanced_contraption_controller"}
       ]
     },
     {

@@ -8,7 +8,6 @@
     { "id": "createthrusters:propulsion_upgrade_t2", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:propulsion_upgrade_t3", "unlock_actions": ["pickup", "loot"] },
     { "id": "createthrusters:propulsion_upgrade_t4", "unlock_actions": ["pickup", "loot"] },
-    { "id": "createthrusters:advanced_contraption_controller", "unlock_actions": ["pickup", "loot"] },
     { "id": "minecolonies:blockhutnetherworker", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedbackpacks:netherite_backpack", "unlock_actions": ["pickup", "loot"] },
     { "id": "sophisticatedstorage:netherite_chest", "unlock_actions": ["pickup", "loot"] },

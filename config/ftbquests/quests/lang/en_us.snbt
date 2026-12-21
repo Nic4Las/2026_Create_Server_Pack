@@ -166,7 +166,7 @@
 		"&eFirst invitation:&r send the first mail train. Load bread into a wagon and run it to a village on a schedule (Tech: Night Mail)."
 		""
 		"&lUnlocks:&r"
-		"- Tech: Precision Mechanism, Trains, Mechanical Arm"
+		"- Tech: Precision Mechanism, Trains, Mechanical Arm, Advanced Control Computer for ships"
 		"- Settlement: Gold Backpack and gold chests, Precision Factory Hut, Logistics Controller"
 		"- Adventure: Structure Compass and OmniCompass"
 		"- Magic: Source Motor and Starbuncle Wheel, Drygmy Charm and Containment Jar, Tablets of Scrying, Burrowing and Locate Structure"
@@ -187,7 +187,7 @@
 		"&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys."
 		""
 		"&lUnlocks:&r"
-		"- Tech: Electric motors and alternators, Tesla Coil and solar panels, Basin Heater"
+		"- Tech: Electric motors and alternators, Thrusters, Tesla Coil and solar panels, Basin Heater"
 		"- Settlement: Brass Factory Hut, Trading Depot"
 		"- Adventure: Powered Zipline, Outing: the seas, with monuments, pirate ships and sunken ships"
 		"- Magic: Glyphs of Leap, Launch and Slowfall, Infused hellshelves and seashelves, Glyph of Access Ender Inventory"
@@ -225,7 +225,7 @@
 		"&eFirst invitation:&r fly the flagship with its Advanced Control Computer to the Nether portal, then sit down together for the server feast."
 		""
 		"&lUnlocks:&r"
-		"- Tech: Propulsion upgrades and Advanced Control Computer"
+		"- Tech: Propulsion upgrades for Thrusters"
 		"- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests"
 		"- Adventure: Gateways: Hellish Fortress and Endless Blaze"
 		"- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
@@ -2680,7 +2680,7 @@
 		"&lHow to:&r craft it on Mechanical Crafters with an empty blaze burner and a fluid tank. Pipe in lava, bioethanol or another fuel and give it a redstone signal. It pushes a ship without propellers."
 		""
 		"&bReward: 20 Age Points for the server"
-		"&7Opens in Age 2."
+		"&7Opens in Age 4."
 	]
 	quest.06E1000000000235.title: "Thruster? A Thruster"
 	quest.06E1000000000236.quest_desc: [
@@ -3023,7 +3023,7 @@
 		"&lHow to:&r put blackstone, copper nuggets and lava in a Basin on a lit Blaze Burner and mix them."
 		""
 		"&bReward: 10 Age Points for the server"
-		"&7Opens in Age 6."
+		"&7Opens in Age 3."
 	]
 	quest.06E100000000025A.title: "Black Gold"
 	quest.06E100000000025B.quest_desc: [
@@ -3032,18 +3032,18 @@
 		"&lHow to:&r press blackstone alloy into sheets. Run a sheet through a sequenced line with Deployers that add electron tubes, cogwheels and copper nuggets."
 		""
 		"&bReward: 20 Age Points for the server"
-		"&7Opens in Age 6."
+		"&7Opens in Age 3."
 	]
 	quest.06E100000000025B.title: "Silicon Valley"
 	quest.06E100000000025C.quest_desc: [
-		"&lGoal:&r build an Advanced Control Computer and 4 Thrusters for the flagship."
+		"&lGoal:&r build an Advanced Control Computer for the first big ship."
 		""
-		"&lHow to:&r craft the computer from computation mechanisms. Put it on a ship with the thrusters. It holds the ship steady and can fly it to a set point."
+		"&lHow to:&r craft it on Mechanical Crafters from computation mechanisms, blackstone alloy and a Basic Control Computer. Put it on a ship and bind engines and burners with the Network Linker. Its node graph turns keys and sensors into ship controls."
 		""
-		"&7Two crews, one ship: one builds the computer, one builds the thrusters."
+		"&7Two crews, one ship: one builds the computer, one builds the hull. Thrusters follow in Age 4; the autopilot of the Ship Control Module works best with them."
 		""
 		"&bReward: 40 Age Points for the server"
-		"&7Opens in Age 6."
+		"&7Opens in Age 3."
 	]
 	quest.06E100000000025C.title: "I've Seen This Before"
 	quest.06E100000000025D.quest_desc: [

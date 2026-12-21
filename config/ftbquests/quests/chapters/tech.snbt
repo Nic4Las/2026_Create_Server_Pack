@@ -12,11 +12,11 @@
 		{ id: "06E10000000002B6", linked_quest: "06E1000000000126", shape: "hexagon", size: 1.5d, x: 30.0d, y: -2.5d }
 		{ id: "06E10000000002B7", linked_quest: "06E1000000000127", shape: "hexagon", size: 1.5d, x: 41.0d, y: -2.5d }
 		{ id: "06E10000000002B8", linked_quest: "06E1000000000128", shape: "hexagon", size: 1.5d, x: 51.0d, y: -2.5d }
-		{ id: "06E10000000002B9", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: 60.0d, y: -2.5d }
-		{ id: "06E10000000002BA", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: 67.0d, y: -2.5d }
-		{ id: "06E10000000002BB", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: 75.0d, y: -2.5d }
-		{ id: "06E10000000002BC", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: 84.0d, y: -2.5d }
-		{ id: "06E10000000002BD", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: 91.0d, y: -2.5d }
+		{ id: "06E10000000002B9", linked_quest: "06E1000000000129", shape: "hexagon", size: 1.5d, x: 59.0d, y: -2.5d }
+		{ id: "06E10000000002BA", linked_quest: "06E100000000012A", shape: "hexagon", size: 1.5d, x: 65.0d, y: -2.5d }
+		{ id: "06E10000000002BB", linked_quest: "06E100000000012B", shape: "hexagon", size: 1.5d, x: 73.0d, y: -2.5d }
+		{ id: "06E10000000002BC", linked_quest: "06E100000000012C", shape: "hexagon", size: 1.5d, x: 82.0d, y: -2.5d }
+		{ id: "06E10000000002BD", linked_quest: "06E100000000012D", shape: "hexagon", size: 1.5d, x: 89.0d, y: -2.5d }
 	]
 	quests: [
 		{
@@ -471,7 +471,7 @@
 				{ id: "06E10000000002D5", icon: { id: "create:deployer" }, advancement: "create:deployer", criterion: "", type: "advancement" }
 			]
 			x: 18.0d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E100000000010F"]
@@ -521,17 +521,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["06E100000000010F"]
-			icon: { id: "createthrusters:thruster" }
-			id: "06E1000000000235"
-			tags: ["ages_points" "path=tech" "points=20"]
-			tasks: [
-				{ id: "06E10000000002DA", icon: { id: "createthrusters:thruster" }, advancement: "createthrusters:thruster", criterion: "", type: "advancement" }
-			]
-			x: 20.0d
-			y: 6.0d
-		}
-		{
 			dep_line_visibility: { 06E0000000000002: false }
 			dependencies: ["06E0000000000002"]
 			icon: { id: "storagedrawers:controller" }
@@ -555,7 +544,7 @@
 				{ id: "06E10000000005A0", item: { count: 1, id: "create:attribute_filter" }, type: "item" }
 			]
 			x: 18.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000230"]
@@ -567,7 +556,7 @@
 				{ id: "06E10000000005A2", icon: { id: "simulated:gimbal_sensor" }, advancement: "simulated:the_definition_of_up", criterion: "", type: "advancement" }
 			]
 			x: 20.0d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000022D: false }
@@ -604,7 +593,7 @@
 				{ id: "06E10000000005A5", icon: { id: "create:deployer" }, advancement: "create:fist_bump", criterion: "", type: "advancement" }
 			]
 			x: 20.0d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000232"]
@@ -723,7 +712,7 @@
 				{ id: "06E10000000002E7", item: { count: 1, id: "createrailwaysnavigator:navigator" }, type: "item" }
 			]
 			x: 34.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000237"]
@@ -746,8 +735,8 @@
 				{ id: "06E10000000002E9", icon: { id: "simulated:navigation_table" }, advancement: "simulated:thataway", criterion: "", type: "advancement" }
 				{ id: "06E10000000002EA", item: { count: 1, id: "simulated_gauges:altitude_gauge" }, type: "item" }
 			]
-			x: 26.0d
-			y: 4.0d
+			x: 34.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000237"]
@@ -821,6 +810,54 @@
 			y: 0.0d
 		}
 		{
+			dep_line_visibility: { 06E1000000000126: false }
+			dependencies: ["06E1000000000126"]
+			icon: { id: "createthrusters:blackstone_alloy" }
+			id: "06E100000000025A"
+			tags: ["ages_points" "path=tech" "points=10"]
+			tasks: [
+				{ id: "06E100000000030C", item: { count: 1, id: "createthrusters:blackstone_alloy" }, count: 16L, type: "item" }
+			]
+			x: 26.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06E100000000025A"]
+			icon: { id: "createthrusters:computation_mechanism" }
+			id: "06E100000000025B"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E100000000030D", item: { count: 1, id: "createthrusters:computation_mechanism" }, type: "item" }
+			]
+			x: 28.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["06E100000000025B"]
+			icon: { id: "createthrusters:advanced_contraption_controller" }
+			id: "06E100000000025C"
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=tech" "points=40"]
+			tasks: [
+				{ id: "06E100000000030E", icon: { id: "createthrusters:advanced_contraption_controller" }, advancement: "createthrusters:advanced_contraption_controller", criterion: "", type: "advancement" }
+			]
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000127: false, 06E100000000010F: false }
+			dependencies: ["06E1000000000127" "06E100000000010F"]
+			icon: { id: "createthrusters:thruster" }
+			id: "06E1000000000235"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E10000000002DA", icon: { id: "createthrusters:thruster" }, advancement: "createthrusters:thruster", criterion: "", type: "advancement" }
+			]
+			x: 38.0d
+			y: 6.0d
+		}
+		{
 			dep_line_visibility: { 06E1000000000127: false }
 			dependencies: ["06E1000000000127"]
 			icon: { id: "powergrid:conductive_casing" }
@@ -830,7 +867,7 @@
 				{ id: "06E10000000002EC", icon: { id: "powergrid:conductive_casing" }, advancement: "powergrid:conductive_casing", criterion: "", type: "advancement" }
 			]
 			x: 38.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E1000000000242"]
@@ -877,8 +914,8 @@
 			tasks: [
 				{ id: "06E10000000002F3", icon: { id: "powergrid:solar_panel" }, advancement: "powergrid:solar_panel", criterion: "", type: "advancement" }
 			]
-			x: 44.0d
-			y: 4.0d
+			x: 40.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000127: false }
@@ -891,7 +928,7 @@
 				{ id: "06E10000000002F5", item: { count: 1, id: "createaddition:copper_spool" }, type: "item" }
 			]
 			x: 38.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000247"]
@@ -915,7 +952,7 @@
 				{ id: "06E10000000002F9", item: { count: 1, id: "createaddition:electrum_ingot" }, count: 8L, type: "item" }
 			]
 			x: 42.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000249"]
@@ -931,7 +968,7 @@
 				{ id: "06E10000000005B1", icon: { id: "createaddition:electric_motor" }, observation_type: "block", timer: 20L, to_observe: "createaddition:electric_motor", type: "observation" }
 			]
 			x: 44.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000127: false }
@@ -942,8 +979,8 @@
 			tasks: [
 				{ id: "06E10000000002FB", icon: { id: "create_connected:kinetic_battery" }, advancement: "create_connected:kinetic_battery", criterion: "", type: "advancement" }
 			]
-			x: 40.0d
-			y: 6.0d
+			x: 44.0d
+			y: 4.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000127: false }
@@ -954,8 +991,8 @@
 			tasks: [
 				{ id: "06E10000000002FC", item: { count: 1, id: "create_submarine:sonar" }, type: "item" }
 			]
-			x: 44.0d
-			y: 2.0d
+			x: 38.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E1000000000243" "06E1000000000247"]
@@ -966,7 +1003,7 @@
 				{ id: "06E10000000005B2", item: { count: 1, id: "powergrid:basin_heater" }, type: "item" }
 			]
 			x: 42.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000245"]
@@ -1180,7 +1217,7 @@
 			tasks: [
 				{ id: "06E100000000030A", icon: { id: "create:netherite_diving_helmet" }, advancement: "create:diving_suit_lava", criterion: "", type: "advancement" }
 			]
-			x: 62.0d
+			x: 58.0d
 			y: 4.0d
 		}
 		{
@@ -1192,56 +1229,20 @@
 			tasks: [
 				{ id: "06E100000000030B", item: { count: 1, id: "createoreexcavation:netherite_drill" }, type: "item" }
 			]
-			x: 58.0d
+			x: 60.0d
 			y: 4.0d
 		}
 		{
-			dep_line_visibility: { 06E1000000000129: false }
-			dependencies: ["06E1000000000129"]
-			icon: { id: "createthrusters:blackstone_alloy" }
-			id: "06E100000000025A"
-			tags: ["ages_points" "path=tech" "points=10"]
-			tasks: [
-				{ id: "06E100000000030C", item: { count: 1, id: "createthrusters:blackstone_alloy" }, count: 16L, type: "item" }
-			]
-			x: 58.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["06E100000000025A"]
-			icon: { id: "createthrusters:computation_mechanism" }
-			id: "06E100000000025B"
-			tags: ["ages_points" "path=tech" "points=20"]
-			tasks: [
-				{ id: "06E100000000030D", item: { count: 1, id: "createthrusters:computation_mechanism" }, type: "item" }
-			]
-			x: 60.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["06E100000000025B"]
-			icon: { id: "createthrusters:advanced_contraption_controller" }
-			id: "06E100000000025C"
-			shape: "gear"
-			size: 1.5d
-			tags: ["ages_points" "path=tech" "points=40"]
-			tasks: [
-				{ id: "06E100000000030E", icon: { id: "createthrusters:advanced_contraption_controller" }, advancement: "createthrusters:advanced_contraption_controller", criterion: "", type: "advancement" }
-				{ id: "06E10000000004D2", item: { count: 1, id: "createthrusters:thruster" }, count: 4L, type: "item" }
-			]
-			x: 62.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["06E100000000025A"]
+			dep_line_visibility: { 06E1000000000129: false, 06E100000000025A: false }
+			dependencies: ["06E1000000000129" "06E100000000025A"]
 			icon: { id: "createthrusters:propulsion_upgrade_t1" }
 			id: "06E100000000025D"
 			tags: ["ages_points" "path=tech" "points=20"]
 			tasks: [
 				{ id: "06E100000000030F", item: { count: 1, id: "createthrusters:propulsion_upgrade_t1" }, type: "item" }
 			]
-			x: 60.0d
-			y: 4.0d
+			x: 58.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000129: false }
@@ -1252,8 +1253,8 @@
 			tasks: [
 				{ id: "06E1000000000310", icon: { id: "createthrusters:physics_goggles" }, advancement: "createthrusters:physics_goggles", criterion: "", type: "advancement" }
 			]
-			x: 62.0d
-			y: 2.0d
+			x: 60.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000129: false }
@@ -1266,7 +1267,7 @@
 				{ id: "06E10000000005B9", icon: { id: "simulated:velocity_sensor" }, advancement: "simulated:speed_is_key", criterion: "", type: "advancement" }
 			]
 			x: 58.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000129: false }
@@ -1295,7 +1296,8 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["06E100000000025A"]
+			dep_line_visibility: { 06E1000000000129: false, 06E100000000025A: false }
+			dependencies: ["06E1000000000129" "06E100000000025A"]
 			icon: { id: "createthrusters:processing_upgrade_smelting_t1" }
 			id: "06E1000000000580"
 			optional: true
@@ -1304,7 +1306,7 @@
 				{ id: "06E10000000005BC", item: { count: 1, id: "createthrusters:processing_upgrade_smelting_t1" }, type: "item" }
 			]
 			x: 60.0d
-			y: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E1000000000262"]
@@ -1316,7 +1318,7 @@
 				{ id: "06E10000000005BD", item: { count: 1, id: "computercraft:monitor_advanced" }, count: 6L, type: "item" }
 			]
 			x: 60.0d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000012A: false }
@@ -1327,7 +1329,7 @@
 			tasks: [
 				{ id: "06E1000000000316", item: { count: 1, id: "enderstorage:ender_chest" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 4.0d
 		}
 		{
@@ -1338,7 +1340,7 @@
 			tasks: [
 				{ id: "06E1000000000317", item: { count: 1, id: "enderstorage:ender_tank" }, type: "item" }
 			]
-			x: 68.0d
+			x: 66.0d
 			y: 4.0d
 		}
 		{
@@ -1350,7 +1352,7 @@
 			tasks: [
 				{ id: "06E1000000000318", item: { count: 1, id: "createendertransmission:item_transmitter" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 6.0d
 		}
 		{
@@ -1362,7 +1364,7 @@
 				{ id: "06E1000000000319", item: { count: 1, id: "createendertransmission:fluid_transmitter" }, type: "item" }
 				{ id: "06E100000000031A", item: { count: 1, id: "createendertransmission:energy_transmitter" }, type: "item" }
 			]
-			x: 68.0d
+			x: 66.0d
 			y: 6.0d
 		}
 		{
@@ -1374,7 +1376,7 @@
 			tasks: [
 				{ id: "06E100000000031B", item: { count: 1, id: "create_hypertube:hypertube_entrance" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 2.0d
 		}
 		{
@@ -1390,7 +1392,7 @@
 				{ id: "06E10000000005BE", icon: { id: "create_hypertube:hypertube_junction" }, observation_type: "block", timer: 20L, to_observe: "create_hypertube:hypertube_junction", type: "observation" }
 				{ id: "06E10000000005BF", icon: { id: "create:track_station" }, observation_type: "block", timer: 20L, to_observe: "create:track_station", type: "observation" }
 			]
-			x: 68.0d
+			x: 66.0d
 			y: 2.0d
 		}
 		{
@@ -1402,7 +1404,7 @@
 			tasks: [
 				{ id: "06E100000000031E", item: { count: 1, id: "computercraft:wireless_modem_advanced" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 8.0d
 		}
 		{
@@ -1413,7 +1415,7 @@
 			tasks: [
 				{ id: "06E100000000031F", item: { count: 1, id: "advancedperipherals:chunk_controller" }, type: "item" }
 			]
-			x: 68.0d
+			x: 66.0d
 			y: 8.0d
 		}
 		{
@@ -1425,7 +1427,7 @@
 			tasks: [
 				{ id: "06E1000000000320", item: { count: 1, id: "railways:remote_lens" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 0.0d
 		}
 		{
@@ -1438,7 +1440,7 @@
 				{ id: "06E1000000000321", item: { count: 1, id: "createthrusters:entity_launcher" }, type: "item" }
 				{ id: "06E1000000000322", item: { count: 1, id: "createthrusters:powered_zipline" }, type: "item" }
 			]
-			x: 68.0d
+			x: 66.0d
 			y: 0.0d
 		}
 		{
@@ -1450,7 +1452,7 @@
 			tasks: [
 				{ id: "06E1000000000311", item: { count: 1, id: "create_sa:grapplin_whisk" }, type: "item" }
 			]
-			x: 66.0d
+			x: 64.0d
 			y: 10.0d
 		}
 		{
@@ -1462,7 +1464,7 @@
 			tasks: [
 				{ id: "06E1000000000324", item: { count: 1, id: "aeronautics:end_stone_powder" }, count: 64L, type: "item" }
 			]
-			x: 72.0d
+			x: 70.0d
 			y: 4.0d
 		}
 		{
@@ -1473,7 +1475,7 @@
 			tasks: [
 				{ id: "06E1000000000325", icon: { id: "aeronautics:levitite" }, advancement: "aeronautics:unidentified_floating_object", criterion: "", type: "advancement" }
 			]
-			x: 74.0d
+			x: 72.0d
 			y: 4.0d
 		}
 		{
@@ -1484,7 +1486,7 @@
 			tasks: [
 				{ id: "06E1000000000326", icon: { id: "aeronautics:pearlescent_levitite" }, advancement: "aeronautics:now_available_in_pink", criterion: "", type: "advancement" }
 			]
-			x: 76.0d
+			x: 74.0d
 			y: 4.0d
 		}
 		{
@@ -1495,7 +1497,7 @@
 			tasks: [
 				{ id: "06E1000000000327", item: { count: 1, id: "create_dragons_plus:levitite_fragile_fluid_tank" }, type: "item" }
 			]
-			x: 76.0d
+			x: 74.0d
 			y: 2.0d
 		}
 		{
@@ -1508,7 +1510,7 @@
 			tasks: [
 				{ id: "06E1000000000328", item: { count: 1, id: "create_dragons_plus:levitite_fragile_fluid_tank" }, count: 64L, type: "item" }
 			]
-			x: 78.0d
+			x: 76.0d
 			y: 2.0d
 		}
 		{
@@ -1520,7 +1522,7 @@
 			tasks: [
 				{ id: "06E1000000000329", item: { count: 1, id: "railways:track_ender" }, count: 64L, type: "item" }
 			]
-			x: 72.0d
+			x: 70.0d
 			y: 6.0d
 		}
 		{
@@ -1532,7 +1534,7 @@
 			tasks: [
 				{ id: "06E100000000032A", item: { count: 1, id: "createcasing:chorium_ingot" }, type: "item" }
 			]
-			x: 74.0d
+			x: 72.0d
 			y: 6.0d
 		}
 		{
@@ -1543,7 +1545,7 @@
 			tasks: [
 				{ id: "06E100000000032B", icon: { id: "simulated:altitude_sensor" }, advancement: "simulated:can_we_get_much_higher", criterion: "", type: "advancement" }
 			]
-			x: 76.0d
+			x: 74.0d
 			y: 6.0d
 		}
 		{
@@ -1556,7 +1558,7 @@
 			tasks: [
 				{ id: "06E100000000032C", item: { count: 1, id: "create_enchantment_industry:infused_dragon_breath_bucket" }, type: "item" }
 			]
-			x: 78.0d
+			x: 76.0d
 			y: 4.0d
 		}
 		{
@@ -1569,7 +1571,7 @@
 				{ id: "06E100000000032D", item: { count: 1, id: "create_mechanical_extruder:mechanical_brass_extruder" }, type: "item" }
 				{ id: "06E100000000032E", item: { count: 1, id: "minecraft:end_stone" }, count: 256L, type: "item" }
 			]
-			x: 78.0d
+			x: 76.0d
 			y: 6.0d
 		}
 		{
@@ -1581,7 +1583,7 @@
 			tasks: [
 				{ id: "06E100000000032F", item: { count: 1, id: "create_sa:copper_jetpack_chestplate" }, type: "item" }
 			]
-			x: 82.0d
+			x: 80.0d
 			y: 4.0d
 		}
 		{
@@ -1592,7 +1594,7 @@
 			tasks: [
 				{ id: "06E1000000000330", item: { count: 1, id: "create_sa:brass_jetpack_chestplate" }, type: "item" }
 			]
-			x: 84.0d
+			x: 82.0d
 			y: 4.0d
 		}
 		{
@@ -1603,7 +1605,7 @@
 			tasks: [
 				{ id: "06E1000000000331", item: { count: 1, id: "create_sa:large_fueling_tank" }, type: "item" }
 			]
-			x: 84.0d
+			x: 82.0d
 			y: 6.0d
 		}
 		{
@@ -1617,7 +1619,7 @@
 				{ id: "06E1000000000332", item: { count: 1, id: "create_sa:netherite_jetpack_chestplate" }, type: "item" }
 				{ id: "06E1000000000333", item: { count: 1, id: "create_sa:curios_jetpack" }, type: "item" }
 			]
-			x: 86.0d
+			x: 84.0d
 			y: 4.0d
 		}
 		{
@@ -1630,7 +1632,7 @@
 				{ id: "06E1000000000334", item: { count: 1, id: "create_sa:brass_drone_item" }, type: "item" }
 				{ id: "06E1000000000335", item: { count: 1, id: "create_sa:drone_controller" }, type: "item" }
 			]
-			x: 82.0d
+			x: 80.0d
 			y: 6.0d
 		}
 		{
@@ -1642,7 +1644,7 @@
 			tasks: [
 				{ id: "06E10000000005C0", icon: { id: "create_enchantment_industry:super_experience_block" }, advancement: "create_enchantment_industry:lightning_catalysis", criterion: "", type: "advancement" }
 			]
-			x: 86.0d
+			x: 84.0d
 			y: 0.0d
 		}
 		{
@@ -1655,7 +1657,7 @@
 			tasks: [
 				{ id: "06E10000000005C1", icon: { id: "create:windmill_bearing" }, advancement: "create:windmill_maxed", criterion: "", type: "advancement" }
 			]
-			x: 86.0d
+			x: 84.0d
 			y: 2.0d
 		}
 		{
@@ -1669,7 +1671,7 @@
 				{ id: "06E10000000005C4", icon: { id: "minecraft:target" }, observation_type: "block", timer: 20L, to_observe: "minecraft:target", type: "observation" }
 				{ id: "06E10000000005C5", icon: { id: "simulated:iron_handle" }, advancement: "simulated:get_a_grip", criterion: "", type: "advancement" }
 			]
-			x: 86.0d
+			x: 84.0d
 			y: 6.0d
 		}
 		{
@@ -1681,7 +1683,7 @@
 			tasks: [
 				{ id: "06E10000000005C6", icon: { id: "aeronautics:music_disc_cloud_skipper" }, advancement: "aeronautics:song_of_the_sky", criterion: "", type: "advancement" }
 			]
-			x: 84.0d
+			x: 82.0d
 			y: 2.0d
 		}
 		{
@@ -1694,7 +1696,7 @@
 			tasks: [
 				{ id: "06E1000000000336", item: { count: 1, id: "createendertransmission:chunk_loader" }, type: "item" }
 			]
-			x: 90.0d
+			x: 88.0d
 			y: 4.0d
 		}
 		{
@@ -1707,7 +1709,7 @@
 			tasks: [
 				{ id: "06E1000000000337", item: { count: 1, id: "advancedperipherals:overpowered_weak_automata_core" }, type: "item" }
 			]
-			x: 92.0d
+			x: 90.0d
 			y: 4.0d
 		}
 		{
@@ -1720,7 +1722,7 @@
 			tasks: [
 				{ id: "06E1000000000338", item: { count: 1, id: "create_enchantment_industry:affix_augmentor" }, type: "item" }
 			]
-			x: 90.0d
+			x: 88.0d
 			y: 8.0d
 		}
 		{
@@ -1732,7 +1734,7 @@
 			tasks: [
 				{ id: "06E1000000000339", icon: { id: "create_enchantment_industry:super_enchanting_template" }, advancement: "create_enchantment_industry:transcendent_overclock", criterion: "", type: "advancement" }
 			]
-			x: 90.0d
+			x: 88.0d
 			y: 0.0d
 		}
 		{
@@ -1745,7 +1747,7 @@
 			tasks: [
 				{ id: "06E100000000033A", icon: { id: "create_enchantment_industry:mechanical_grindstone" }, advancement: "create_enchantment_industry:experienced_recycler", criterion: "", type: "advancement" }
 			]
-			x: 92.0d
+			x: 90.0d
 			y: 6.0d
 		}
 		{
@@ -1760,7 +1762,7 @@
 				{ id: "06E100000000033B", icon: { id: "create:steam_engine" }, advancement: "create:steam_engine_maxed", criterion: "", type: "advancement" }
 				{ id: "06E100000000033C", icon: { id: "create:controls" }, advancement: "create:long_train", criterion: "", type: "advancement" }
 			]
-			x: 90.0d
+			x: 88.0d
 			y: 6.0d
 		}
 		{
@@ -1776,7 +1778,7 @@
 				{ id: "06E10000000005C7", icon: { id: "create:steam_whistle" }, advancement: "create:pipe_organ", criterion: "", type: "advancement" }
 				{ id: "06E10000000005C8", icon: { id: "minecraft:jukebox" }, advancement: "create:musical_arm", criterion: "", type: "advancement" }
 			]
-			x: 92.0d
+			x: 90.0d
 			y: 2.0d
 		}
 		{
@@ -1788,7 +1790,7 @@
 			tasks: [
 				{ id: "06E1000000000312", item: { count: 1, id: "create_enchantment_industry:brass_affix_template" }, type: "item" }
 			]
-			x: 92.0d
+			x: 90.0d
 			y: 8.0d
 		}
 	]
