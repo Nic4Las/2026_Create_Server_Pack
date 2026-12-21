@@ -18,7 +18,7 @@
       ],
       "name": "Age 2: Red Horizon",
       "quest": "06E0000000000002",
-      "points": 240,
+      "points": 400,
       "paths": 2,
       "minPathPoints": 40,
       "donations": {
@@ -47,7 +47,7 @@
       ],
       "name": "Age 3: The Night Mail",
       "quest": "06E1000000000126",
-      "points": 460,
+      "points": 850,
       "paths": 2,
       "minPathPoints": 60,
       "donations": {
@@ -76,7 +76,7 @@
       ],
       "name": "Age 4: Live Wires",
       "quest": "06E1000000000127",
-      "points": 790,
+      "points": 1400,
       "paths": 2,
       "minPathPoints": 110,
       "donations": {
@@ -105,7 +105,7 @@
       ],
       "name": "Age 5: Deep Drill",
       "quest": "06E1000000000128",
-      "points": 1200,
+      "points": 2000,
       "paths": 3,
       "minPathPoints": 160,
       "donations": {
@@ -134,7 +134,7 @@
       ],
       "name": "Age 6: Deep Fire",
       "quest": "06E1000000000129",
-      "points": 1710,
+      "points": 2700,
       "paths": 3,
       "minPathPoints": 220,
       "donations": {
@@ -163,7 +163,7 @@
       ],
       "name": "Age 7: The Long Reach",
       "quest": "06E100000000012A",
-      "points": 2310,
+      "points": 3400,
       "paths": 3,
       "minPathPoints": 300,
       "donations": {
@@ -192,7 +192,7 @@
       ],
       "name": "Age 8: Far Shore",
       "quest": "06E100000000012B",
-      "points": 2960,
+      "points": 4100,
       "paths": 3,
       "minPathPoints": 390,
       "donations": {
@@ -222,7 +222,7 @@
       ],
       "name": "Age 9: Open Skies",
       "quest": "06E100000000012C",
-      "points": 3530,
+      "points": 4700,
       "paths": 3,
       "minPathPoints": 460,
       "donations": {
@@ -251,7 +251,7 @@
       ],
       "name": "Age 10: Homecoming",
       "quest": "06E100000000012D",
-      "points": 4130,
+      "points": 5300,
       "paths": 3,
       "minPathPoints": 530,
       "donations": {

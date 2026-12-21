@@ -72,7 +72,7 @@
         "",
         "Quests in the four path chapters (Tech, Settlement, Adventure, Magic) give &bAge Points&r. Points are paid once, for the whole server.",
         "",
-        "Pin the Age 2 quest. It opens at 240 points, with at least 40 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems.",
+        "Pin the Age 2 quest. It opens at 400 points, with at least 40 each in two paths, and four shipments: 32 Andesite Alloy, 16 Bread, 8 Leather and 8 Source Gems.",
         "",
         "&aKeep:&r ordinary quest tasks only look into your inventory. You keep your items. The whole amount must be in one inventory.",
         "&6Give away:&r the shipment tasks of the Age quests take the items when you click them. Click only when you want to hand them in.",
@@ -142,7 +142,7 @@
         }
       ],
       "stage": "age_2",
-      "points": 240,
+      "points": 400,
       "paths": 2,
       "minPathPoints": 40,
       "donations": {
@@ -210,8 +210,8 @@
           "adventure": 210,
           "magic": 210
         },
-        "pointsDemanded": 240,
-        "share": 0.1935,
+        "pointsDemanded": 400,
+        "share": 0.3226,
         "pathsReachingMin": 4
       }
     },
@@ -250,7 +250,7 @@
         }
       ],
       "stage": "age_3",
-      "points": 460,
+      "points": 850,
       "paths": 2,
       "minPathPoints": 60,
       "donations": {
@@ -319,8 +319,8 @@
           "adventure": 230,
           "magic": 210
         },
-        "pointsDemanded": 460,
-        "share": 0.2072,
+        "pointsDemanded": 850,
+        "share": 0.3829,
         "pathsReachingMin": 4
       }
     },
@@ -352,7 +352,7 @@
       },
       "rewards": [],
       "stage": "age_4",
-      "points": 790,
+      "points": 1400,
       "paths": 2,
       "minPathPoints": 110,
       "donations": {
@@ -422,8 +422,8 @@
           "adventure": 240,
           "magic": 230
         },
-        "pointsDemanded": 790,
-        "share": 0.25,
+        "pointsDemanded": 1400,
+        "share": 0.443,
         "pathsReachingMin": 4
       }
     },
@@ -452,7 +452,7 @@
       },
       "rewards": [],
       "stage": "age_5",
-      "points": 1200,
+      "points": 2000,
       "paths": 3,
       "minPathPoints": 160,
       "donations": {
@@ -522,8 +522,8 @@
           "adventure": 240,
           "magic": 220
         },
-        "pointsDemanded": 1200,
-        "share": 0.2906,
+        "pointsDemanded": 2000,
+        "share": 0.4843,
         "pathsReachingMin": 4
       }
     },
@@ -552,7 +552,7 @@
       },
       "rewards": [],
       "stage": "age_6",
-      "points": 1710,
+      "points": 2700,
       "paths": 3,
       "minPathPoints": 220,
       "donations": {
@@ -623,8 +623,8 @@
           "adventure": 280,
           "magic": 220
         },
-        "pointsDemanded": 1710,
-        "share": 0.3301,
+        "pointsDemanded": 2700,
+        "share": 0.5212,
         "pathsReachingMin": 4
       }
     },
@@ -656,7 +656,7 @@
       },
       "rewards": [],
       "stage": "age_7",
-      "points": 2310,
+      "points": 3400,
       "paths": 3,
       "minPathPoints": 300,
       "donations": {
@@ -724,8 +724,8 @@
           "adventure": 290,
           "magic": 230
         },
-        "pointsDemanded": 2310,
-        "share": 0.3708,
+        "pointsDemanded": 3400,
+        "share": 0.5457,
         "pathsReachingMin": 4
       }
     },
@@ -756,7 +756,7 @@
       },
       "rewards": [],
       "stage": "age_8",
-      "points": 2960,
+      "points": 4100,
       "paths": 3,
       "minPathPoints": 390,
       "donations": {
@@ -831,8 +831,8 @@
           "adventure": 250,
           "magic": 220
         },
-        "pointsDemanded": 2960,
-        "share": 0.4123,
+        "pointsDemanded": 4100,
+        "share": 0.571,
         "pathsReachingMin": 4
       }
     },
@@ -866,7 +866,7 @@
       },
       "rewards": [],
       "stage": "age_9",
-      "points": 3530,
+      "points": 4700,
       "paths": 3,
       "minPathPoints": 460,
       "donations": {
@@ -937,8 +937,8 @@
           "adventure": 210,
           "magic": 180
         },
-        "pointsDemanded": 3530,
-        "share": 0.4424,
+        "pointsDemanded": 4700,
+        "share": 0.589,
         "pathsReachingMin": 4
       }
     },
@@ -973,7 +973,7 @@
       },
       "rewards": [],
       "stage": "age_10",
-      "points": 4130,
+      "points": 5300,
       "paths": 3,
       "minPathPoints": 530,
       "donations": {
@@ -1044,8 +1044,8 @@
           "adventure": 190,
           "magic": 200
         },
-        "pointsDemanded": 4130,
-        "share": 0.472,
+        "pointsDemanded": 5300,
+        "share": 0.6057,
         "pathsReachingMin": 4
       }
     }

@@ -35,7 +35,7 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "82497785b2b54dd387e403393d4258a9c37755264deffb3a9fd77ce77888e2a2"
+hash = "6d40358421cb283cfbd14aacf59eea94a5932a40636d69c2db6df28819db96e0"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
@@ -79,7 +79,7 @@ hash = "3a818b2950c7ddd26735657b53d749a653a288e1583f8dc62a5435b51113fa80"
 
 [[files]]
 file = "config/paraglider-server.toml"
-hash = "ec91579229d3b6eee5671c1e5b801efb8ef0c7695aac23d4e512128ffa159985"
+hash = "69863d9a59944c5b999732df70de8f16dde1f5a8f5a9d0200ab6deba23728b9e"
 
 [[files]]
 file = "config/sky_carver-common.toml"
@@ -91,7 +91,7 @@ hash = "f5a790d8fab3d4b263ef62957c8f823d9aae7d164b2d423f43e1f3192f50574c"
 
 [[files]]
 file = "kubejs/config/shared_ages.json"
-hash = "d9a89132d4069e8a46216ff94b5b1cdcdb53d517dfff78c8dbfe5afa33e90a99"
+hash = "ae480ebb57544e2cfcc78b517c80143f4a47e775d6eb0405c7243d116decedf1"
 
 [[files]]
 file = "kubejs/data/apotheosis/affixes/armor/attribute/unbound.json"
