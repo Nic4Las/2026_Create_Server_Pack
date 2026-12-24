@@ -83,7 +83,7 @@ hash = "69863d9a59944c5b999732df70de8f16dde1f5a8f5a9d0200ab6deba23728b9e"
 
 [[files]]
 file = "config/sky_carver-common.toml"
-hash = "b48328dd2c07d54412e21b6613d159797fc5cdd3fca24739ec983478fab9a664"
+hash = "fa0c5c25e910baf241eec18a09b21d0ffd956116d303f326b59e3f5d3f293204"
 
 [[files]]
 file = "config/structureessentials.json"

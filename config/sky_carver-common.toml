@@ -24,7 +24,7 @@
 	#Fine edge detail and procedural cluster spacing are controlled separately.
 	# Default: 180
 	# Range: 16 ~ 2048
-	scale = 260
+	scale = 780
 	#Base cutoff relative to sea level.
 	# Default: 20
 	# Range: -128 ~ 256
@@ -84,7 +84,7 @@
 		#Horizontal noise scale in blocks. Continents and void regions span roughly this distance.
 		# Default: 2000
 		# Range: 128 ~ 16384
-		scale = 1500
+		scale = 3750
 		#Approximate fraction of the world that is deep void. Those chunks skip terrain generation.
 		# Default: 0.45
 		# Range: 0.0 ~ 0.95
@@ -109,7 +109,7 @@
 	#Horizontal noise scale in blocks. Larger values give broader height regions.
 	# Default: 384
 	# Range: 64 ~ 4096
-	scale = 384
+	scale = 1152
 	#Negative offsets may put terrain below sea level.
 	# Default: 0
 	# Range: -256 ~ 256
