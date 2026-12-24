@@ -1,14 +1,3 @@
-#Whether to log the dirt block on common setup
-logDirtBlock = true
-#A magic number
-# Default: 42
-# Range: > 0
-magicNumber = 42
-#What you want the introduction message to be for the magic number
-magicNumberIntroduction = "The magic number is... "
-#A list of items to log on common setup.
-items = ["minecraft:iron_ingot"]
-
 #Affects new chunks only. Smaller scales give finer detail. All distances in blocks.
 [carver]
 	#Keep aquifer barriers at the cut and seal exposed water. Never fill the void.
@@ -23,7 +12,7 @@ items = ["minecraft:iron_ingot"]
 	# Default: 3
 	# Range: 1 ~ 8
 	wallThickness = 3
-	#Biome IDs or #tags at sea level. Exclude base terrain. Empty disables.
+	#Surface biome IDs or #tags. Exclude base terrain. Empty disables.
 	#Structure supports and proceduralIslands.oceanLand are independent.
 	biomeBlacklist = ["#minecraft:is_ocean"]
 	#Blocks over which islands taper to zero on approach to blacklisted biomes.
@@ -62,6 +51,9 @@ items = ["minecraft:iron_ingot"]
 	#Skip terrain, surface and cave generation in chunks the carver would empty completely.
 	#The result is unchanged. Disable only to compare generation speed. No effect with heightmap.enabled.
 	skipVoidChunks = true
+	#Store sky_carver:void in carved space of new chunks. Biome searches such as /locate and
+	#biome compasses then skip biomes the carver removed. They also miss structure and procedural islands.
+	voidBiome = true
 
 	#Experimental base cut for new chunks. Replaces ordinary noise, detail and ceiling ramp.
 	#Biome exclusions, structure supports and extra islands still apply.
@@ -126,13 +118,14 @@ items = ["minecraft:iron_ingot"]
 	# Default: 80
 	# Range: -256 ~ 256
 	maxOffset = 80
-	#Keep vanilla elevation in these sea-level biome IDs or #tags, including structure supports.
+	#Keep vanilla elevation in these surface biome IDs or #tags, including structure supports.
+	#Varying elevation tilts terrain, so list biomes that should stay flat.
 	#Empty disables suppression. Independent of biomeBlacklist and procedural island heights.
-	suppressedBiomes = ["#minecraft:is_ocean", "#minecraft:is_river", "#minecraft:is_beach", "minecraft:stony_shore", "minecraft:swamp", "minecraft:mangrove_swamp"]
+	suppressedBiomes = ["#minecraft:is_ocean", "#minecraft:is_river", "#minecraft:is_beach", "minecraft:stony_shore", "minecraft:swamp", "minecraft:mangrove_swamp", "#c:is_plains", "minecraft:snowy_plains", "minecraft:savanna", "minecraft:desert"]
 	#Blocks over which random elevation returns outside protected biomes after a 4-block buffer.
 	# Default: 64
 	# Range: 4 ~ 112
-	biomeFade = 64
+	biomeFade = 112
 
 #Keep small islands only where the normal cut would erase the whole column.
 #Surface Y is the target at the island center.

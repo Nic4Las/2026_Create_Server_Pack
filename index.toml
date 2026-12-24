@@ -83,7 +83,7 @@ hash = "69863d9a59944c5b999732df70de8f16dde1f5a8f5a9d0200ab6deba23728b9e"
 
 [[files]]
 file = "config/sky_carver-common.toml"
-hash = "3d8ab19d4fed9dae30949a0531b3296adf3a38c7eaac0991554c59157da64213"
+hash = "b48328dd2c07d54412e21b6613d159797fc5cdd3fca24739ec983478fab9a664"
 
 [[files]]
 file = "config/structureessentials.json"
@@ -1159,7 +1159,7 @@ metafile = true
 
 [[files]]
 file = "mods/sky_carver-1.0-SNAPSHOT.jar"
-hash = "183cebd18d64836894f9d3e912361682aa32c24fdc0005c7e37c4c935b8e5980"
+hash = "0bbd66e29fee27d34dfb9330bf4a8d87f50ba5c2057df365bd90a5f58f818147"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
