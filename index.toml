@@ -274,6 +274,10 @@ file = "kubejs/server_scripts/void_graves.js"
 hash = "3f351ae27b050830216e04214cbe7bc836bc2b07b7d897db44bf2b0799601b42"
 
 [[files]]
+file = "kubejs/startup_scripts/structure_jockey_fix.js"
+hash = "c47b7fffcfee0626450e458c689f564ea56eb9676d9a2ac97e366f1030df0490"
+
+[[files]]
 file = "mods/absolute-kinematics.pw.toml"
 hash = "8c2d4c4611c6a9936af4fb747ae945eb53d024a8b584c415f52bdbf4a49e5119"
 metafile = true
