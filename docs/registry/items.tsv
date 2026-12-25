@@ -11464,6 +11464,7 @@ createthrusters:blackstone_casing	Blackstone Casing
 createthrusters:blackstone_pipe	Blackstone Pipe
 createthrusters:blackstone_sheet	Blackstone Sheet
 createthrusters:camera	Camera
+createthrusters:cassette	Cassette
 createthrusters:celebration_thruster	1M Celebration Thruster
 createthrusters:claw	Claw
 createthrusters:computation_mechanism	Computation Mechanism
@@ -11479,6 +11480,7 @@ createthrusters:creative_rcs_thruster	Creative RCS Thruster
 createthrusters:custom_mannequin	Custom Mannequin
 createthrusters:diagnostic_tablet	Smart Tablet
 createthrusters:double_button	Double Button
+createthrusters:ender_link	Ender Link
 createthrusters:entity_launcher	Entity Launcher
 createthrusters:fuel_oxidizer	Fuel Oxidizer
 createthrusters:gyroscope_link	Advanced Data Link
@@ -11507,6 +11509,7 @@ createthrusters:music_disc_dregs_daggers	Music Disc
 createthrusters:music_disc_kinetic_currency	Music Disc
 createthrusters:music_disc_twisted_alive	Music Disc
 createthrusters:music_disc_unplug_the_earth	Music Disc
+createthrusters:network_linker	Network Linker
 createthrusters:oxidized_creative_blaze_cake	Creative Oxidized Fuel
 createthrusters:oxidized_solid_fuel	Oxidized Solid Fuel
 createthrusters:physics_gantry_belt_wheel	Belt Wheel

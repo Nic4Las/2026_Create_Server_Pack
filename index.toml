@@ -521,7 +521,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-thrusters-and-things.pw.toml"
-hash = "ccc39bdff8334401a1af912c31a461dffbbd0ef447c5503dd80b2a172f44182a"
+hash = "2ee4958dfca35d3ec686e15069c716d5121f848f6213d15bcd082c8d76cf634f"
 metafile = true
 
 [[files]]
@@ -1056,7 +1056,7 @@ metafile = true
 
 [[files]]
 file = "mods/magnesium-extras.pw.toml"
-hash = "9e20ff0454399a43dadcb01f3acd2ffd7f5392a9d371b6a1f0a30a14deba5d7a"
+hash = "ecd10cd0e26d6800758c2c586bce19a97f64c20f5cbb450f37fa7e76af5e467b"
 metafile = true
 
 [[files]]
@@ -1240,7 +1240,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
-hash = "5f2780d18719931a2d2063c3faf95c8fac740516a6993e3a7686f191992f0b55"
+hash = "f4cd2c72653d8fa9c1dfc215b629a5c70e0be7e4870ff3bbd87093af56aec970"
 metafile = true
 
 [[files]]
