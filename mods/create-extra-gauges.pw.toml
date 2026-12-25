@@ -1,13 +1,13 @@
 name = "Create: Extra Gauges"
-filename = "extra_gauges-2.2.0.jar"
+filename = "extra_gauges-2.5.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fe16fe8793ddb74de259d554fa357bf5b3eb39bd"
+hash = "28f2fda9682d980398f38d5339a0505ef05a7a0a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9859888
+file-id = 10583264
 project-id = 1263228

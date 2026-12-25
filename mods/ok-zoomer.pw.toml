@@ -1,12 +1,13 @@
-filename = 'ok_zoomer-neo-10.0.0-beta.13.jar'
-name = 'Ok Zoomer'
-side = 'client'
+name = "Ok Zoomer - It's Zoom!"
+filename = "ok_zoomer-neo-10.0.0-beta.15.jar"
+side = "client"
 
 [download]
-hash = 'bf38fe686628eca79cc1b33c6e60a1eb765c6b39'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "5369f0e28e93230d04c026cb31ef4d364799ad77"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 7676612
+file-id = 10342721
 project-id = 354047

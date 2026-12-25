@@ -1,12 +1,13 @@
-filename = 'cloth-config-15.0.140-neoforge.jar'
-name = 'Cloth Config API (Fabric/Forge/NeoForge)'
-side = 'both'
+name = "Cloth Config API (Fabric/Forge/NeoForge)"
+filename = "cloth-config-15.0.166-neoforge.jar"
+side = "both"
 
 [download]
-hash = 'c3e5733ba4503b102589a026000fd5ce0212f6f2'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28"
+mode = "metadata:curseforge"
 
+[update]
 [update.curseforge]
-file-id = 5729127
+file-id = 10271212
 project-id = 348521

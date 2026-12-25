@@ -1,13 +1,13 @@
 name = "Create: Loconautics"
-filename = "loconautics-0.1.4BETA.jar"
+filename = "loconautics-0.1.5BETA.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d79a687e210fa889a62d5b282ad4e48604d9732d"
+hash = "faee1b1be2404976b6cc5857432afa0a2752cd97"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9821427
+file-id = 10582721
 project-id = 1793084
