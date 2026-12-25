@@ -24,4 +24,5 @@ Notes:
 - Every Compat (`everycomp:`) and some Supplementaries items show a raw translation key instead of a name. Their names are generated at runtime on the client and are not in any jar.
 - These advancements failed to load on the server and are therefore missing: `minecraft:wander_add_map`, `dungeons_arise:find_thornborn_towers`, `dungeons_arise:find_fishing_hut`, `minecraft:give_quest_trader_trade`.
 - Edited on 2026-12-19 without a new dump: ids of Oh The Biomes We've Gone, Biomes O' Plenty and Create O' Plenty removed, biomes and structures of Terralith added from its jar. Items of the mods added that day (such as Paragliders) are still missing.
+- Added on 2026-12-25 from a dump on a separate test server, without a full new dump: items and blocks of Aeronautics: Simulated Copycats, CC: Material Checklist Peripheral, Create Cobblestone, Aeroworks, Tweaked Controllers, Bits 'n' Bobs (with Azimuth and Struts), Diesel Generators and Transmission & Linkage.
 - Run the dump again after mods are added, removed or updated.

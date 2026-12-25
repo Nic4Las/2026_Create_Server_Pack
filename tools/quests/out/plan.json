@@ -334,6 +334,7 @@
       "unlocks": {
         "tech": [
           "Electric motors and alternators",
+          "Diesel engines",
           "Thrusters",
           "Tesla Coil and solar panels",
           "Basin Heater"
@@ -392,7 +393,7 @@
         "&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Electric motors and alternators, Thrusters, Tesla Coil and solar panels, Basin Heater",
+        "- Tech: Electric motors and alternators, Diesel engines, Thrusters, Tesla Coil and solar panels, Basin Heater",
         "- Settlement: Brass Factory Hut, Trading Depot",
         "- Adventure: Powered Zipline, Outing: the seas, with monuments, pirate ships and sunken ships",
         "- Magic: Glyphs of Leap, Launch and Slowfall, Infused hellshelves and seashelves, Glyph of Access Ender Inventory"
@@ -438,6 +439,7 @@
       "unlocks": {
         "tech": [
           "Drilling Machine and Fluid Well Extractor",
+          "Pumpjacks and oil distillation",
           "Blaze Enchanter, Blaze Forger and Infuser"
         ],
         "settlement": [
@@ -492,7 +494,7 @@
         "&eFirst invitation:&r strike the first vein. Send the rig's first load to town, let the scouts mark the way to the mine, and set up spell turrets at the pithead.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Drilling Machine and Fluid Well Extractor, Blaze Enchanter, Blaze Forger and Infuser",
+        "- Tech: Drilling Machine and Fluid Well Extractor, Pumpjacks and oil distillation, Blaze Enchanter, Blaze Forger and Infuser",
         "- Settlement: Diamond Backpack and diamond chests, Foremen's Hut",
         "- Adventure: Gateways (Gate Pearls), Heavy Core for the Mace",
         "- Magic: Spell turrets"
@@ -740,6 +742,7 @@
       "unlocks": {
         "tech": [
           "Levitite for floating ships",
+          "Levitite, weightless and super-light copycats",
           "End stone for Ender track"
         ],
         "settlement": [
@@ -801,7 +804,7 @@
         "&6No dragon needed:&r the outer islands with chorus and the End biomes start about 1000 blocks from the main island. Bridge out, or bring the parts of a small airship and fly. The dragon fight is an optional server event.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Levitite for floating ships, End stone for Ender track",
+        "- Tech: Levitite for floating ships, Levitite, weightless and super-light copycats, End stone for Ender track",
         "- Settlement: End stone and purpur for building, Chorus fruit for Knowledge of the End",
         "- Adventure: The End, Summit Gateways",
         "- Magic: Endshelves, Ender Source Jar, Brass Bookshelf"
@@ -1587,6 +1590,27 @@
             ]
           },
           {
+            "id": "createdieselgenerators:diesel_engine",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:large_diesel_engine",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:huge_diesel_engine",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
             "id": "ars_nouveau:glyph_leap",
             "unlock_actions": [
               "pickup",
@@ -1647,6 +1671,41 @@
           },
           {
             "id": "createoreexcavation:extractor",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:pumpjack_bearing",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:pumpjack_crank",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:pumpjack_head",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:pumpjack_hole",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "createdieselgenerators:distillation_controller",
             "unlock_actions": [
               "pickup",
               "loot"
@@ -2170,6 +2229,69 @@
           },
           {
             "id": "aeronautics:pearlescent_levitite",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:levitite_copycat",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:levitite_copycat_slab",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:levitite_copycat_stairs",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:weightless_copycat",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:weightless_copycat_slab",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:weightless_copycat_stairs",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:super_light_copycat",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:super_light_copycat_slab",
+            "unlock_actions": [
+              "pickup",
+              "loot"
+            ]
+          },
+          {
+            "id": "sim_copycats:super_light_copycat_stairs",
             "unlock_actions": [
               "pickup",
               "loot"

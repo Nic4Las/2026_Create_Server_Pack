@@ -1,6 +1,8 @@
 absolute_kinematics	2
 advancedperipherals	33
 aeronautics	46
+aeronautics_utility_objects	12
+aeroworks	42
 amendments	2
 apotheosis	49
 apothic_enchanting	52
@@ -15,7 +17,9 @@ ars_technica	34
 ars_trinkets	2
 ars_zero	129
 arsomega	8
+azimuth	1
 bellsandwhistles	36
+bits_n_bobs	111
 buildinggadgets2	8
 ccbr	3
 cclogistics	45
@@ -37,10 +41,13 @@ create_hypertube	8
 create_mechanical_extruder	2
 create_sa	80
 create_submarine	25
+create_tweaked_controllers	1
 createaddition	48
 createcasing	748
+createcobblestone	1
 createcompression	669
 createdeco	402
+createdieselgenerators	60
 createendertransmission	4
 createlazytick	1
 createoreexcavation	11
@@ -88,6 +95,7 @@ productivelib	17
 quark	825
 railways	1556
 sauce	9
+sim_copycats	37
 simulated	86
 simulated_gauges	4
 sliceanddice	4

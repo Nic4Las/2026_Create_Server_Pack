@@ -79,6 +79,60 @@ aeronautics:white_envelope_encased_shaft	White Envelope Encased Shaft
 aeronautics:wooden_propeller	Wooden Propeller
 aeronautics:yellow_envelope	Yellow Hot Air Envelope
 aeronautics:yellow_envelope_encased_shaft	Yellow Envelope Encased Shaft
+aeronautics_utility_objects:brass_hydraulic_hinge_head	Brass Hydraulic Hinge Head
+aeronautics_utility_objects:brass_universal_joint	Universal Joint Head
+aeronautics_utility_objects:creative_hydraulic_rod	Creative Pneumatic Rod
+aeronautics_utility_objects:damping_stress_bearing	Kinetic Conversion Bearing
+aeronautics_utility_objects:giant_hydraulic_rod	Giant Hydraulic Rod
+aeronautics_utility_objects:hydraulic_connection_head	Pneumatic Connection Head
+aeronautics_utility_objects:hydraulic_hinge_head	Andesite Hydraulic Hinge Head
+aeronautics_utility_objects:hydraulic_regulator	Pneumatic Regulator
+aeronautics_utility_objects:hydraulic_rod	Pneumatic Rod
+aeronautics_utility_objects:universal_joint	Legacy Universal Joint Head
+aeronautics_utility_objects:universal_joint_rod	Brass Universal Joint Rod
+aeronautics_utility_objects:universal_joint_rod2	Andesite Universal Joint Rod
+aeroworks:black_wheel_module	Black Wheel Module
+aeroworks:blue_wheel_module	Blue Wheel Module
+aeroworks:brown_wheel_module	Brown Wheel Module
+aeroworks:button_keypad_module	Button Keypad
+aeroworks:button_module	Button Module
+aeroworks:button_panel_module	Button Panel Module
+aeroworks:control_desk	Control Desk
+aeroworks:control_stand	Control Stand
+aeroworks:copper_button_keypad_module	Copper Button Keypad
+aeroworks:copper_button_module	Copper Button Module
+aeroworks:copper_button_panel_module	Copper Button Panel Module
+aeroworks:copper_joystick_module	Copper Joystick Module
+aeroworks:copper_lever_module	Copper Lever Module
+aeroworks:copper_pedal_module	Copper Pedal Module
+aeroworks:copper_throttle_quadrant_module	Copper Throttle Quadrant
+aeroworks:copper_wheel_module	Copper Wheel Module
+aeroworks:copper_yoke_module	Copper Yoke Module
+aeroworks:copycat_control_desk	Copycat Control Desk
+aeroworks:copycat_control_stand	Copycat Control Stand
+aeroworks:cyan_wheel_module	Cyan Wheel Module
+aeroworks:gray_wheel_module	Gray Wheel Module
+aeroworks:green_wheel_module	Green Wheel Module
+aeroworks:gyroscope	Gyroscope
+aeroworks:joystick	Joystick
+aeroworks:joystick_module	Joystick Module
+aeroworks:lever_module	Lever Module
+aeroworks:light_blue_wheel_module	Light Blue Wheel Module
+aeroworks:light_gray_wheel_module	Light Gray Wheel Module
+aeroworks:lime_wheel_module	Lime Wheel Module
+aeroworks:magenta_wheel_module	Magenta Wheel Module
+aeroworks:mechanical_servo	Mechanical Servo
+aeroworks:orange_wheel_module	Orange Wheel Module
+aeroworks:pedal_module	Pedal Module
+aeroworks:pink_wheel_module	Pink Wheel Module
+aeroworks:purple_wheel_module	Purple Wheel Module
+aeroworks:red_wheel_module	Red Wheel Module
+aeroworks:stepper_servo	Stepper Servo
+aeroworks:throttle_quadrant_module	Throttle Quadrant
+aeroworks:wheel_module	Wheel Module
+aeroworks:white_wheel_module	White Wheel Module
+aeroworks:yellow_wheel_module	Yellow Wheel Module
+aeroworks:yoke_module	Yoke Module
 amendments:dragon_charge	Dragon Charge
 amendments:dye_bottle	Dye Bottle
 apotheosis:arcane_sands	Arcane Sands
@@ -1144,6 +1198,7 @@ arsomega:glyph_propagate_overhead	Glyph of Propagate Overhead
 arsomega:glyph_propagate_projectile	Glyph of Propagate Projectile
 arsomega:glyph_propagate_self	Glyph of Propagate Self
 arsomega:glyph_propagate_underfoot	Glyph of Propagate Underfoot
+azimuth:ponder_coordinate	Ponder Coordinate
 bellsandwhistles:andesite_bogie_steps	Andesite Steps
 bellsandwhistles:andesite_door_step	Andesite Door Step
 bellsandwhistles:andesite_grab_rails	Andesite Grab Bars
@@ -1180,6 +1235,117 @@ bellsandwhistles:polished_scoria_pilot	Polished Scoria Pilot
 bellsandwhistles:polished_tuff_pilot	Polished Tuff Pilot
 bellsandwhistles:polished_veridium_pilot	Polished Veridium Pilot
 bellsandwhistles:station_platform	Station Platform
+bits_n_bobs:andesite_encased_flanged_cogwheel	Andesite Encased Flanged Cogwheel
+bits_n_bobs:andesite_encased_large_flanged_cogwheel	Andesite Encased Large Flanged Cogwheel
+bits_n_bobs:andesite_encased_piston_extension_pole	Andesite Encased Piston Extension Pole
+bits_n_bobs:andesite_tile_slab	Andesite Tile Slab
+bits_n_bobs:andesite_tile_stairs	Andesite Tile Stairs
+bits_n_bobs:andesite_tile_wall	Andesite Tile Wall
+bits_n_bobs:andesite_tiles	Andesite Tiles
+bits_n_bobs:asurine_tile_slab	Asurine Tile Slab
+bits_n_bobs:asurine_tile_stairs	Asurine Tile Stairs
+bits_n_bobs:asurine_tile_wall	Asurine Tile Wall
+bits_n_bobs:asurine_tiles	Asurine Tiles
+bits_n_bobs:black_chair	Black Chair
+bits_n_bobs:blue_chair	Blue Chair
+bits_n_bobs:brass_encased_flanged_cogwheel	Brass Encased Flanged Cogwheel
+bits_n_bobs:brass_encased_large_flanged_cogwheel	Brass Encased Large Flanged Cogwheel
+bits_n_bobs:brass_encased_piston_extension_pole	Brass Encased Piston Extension Pole
+bits_n_bobs:brass_lamp	Brass Lamp
+bits_n_bobs:brown_chair	Brown Chair
+bits_n_bobs:cable_girder_strut	Cable Girder Strut
+bits_n_bobs:calcite_tile_slab	Calcite Tile Slab
+bits_n_bobs:calcite_tile_stairs	Calcite Tile Stairs
+bits_n_bobs:calcite_tile_wall	Calcite Tile Wall
+bits_n_bobs:calcite_tiles	Calcite Tiles
+bits_n_bobs:chain_pulley	Chain Pulley
+bits_n_bobs:cogwheel_chain_carriage	Cogwheel Chain Carriage
+bits_n_bobs:crimsite_tile_slab	Crimsite Tile Slab
+bits_n_bobs:crimsite_tile_stairs	Crimsite Tile Stairs
+bits_n_bobs:crimsite_tile_wall	Crimsite Tile Wall
+bits_n_bobs:crimsite_tiles	Crimsite Tiles
+bits_n_bobs:cyan_chair	Cyan Chair
+bits_n_bobs:deepslate_tile_slab	Deepslate Tile Slab
+bits_n_bobs:deepslate_tile_stairs	Deepslate Tile Stairs
+bits_n_bobs:deepslate_tile_wall	Deepslate Tile Wall
+bits_n_bobs:deepslate_tiles	Deepslate Tiles
+bits_n_bobs:diorite_tile_slab	Diorite Tile Slab
+bits_n_bobs:diorite_tile_stairs	Diorite Tile Stairs
+bits_n_bobs:diorite_tile_wall	Diorite Tile Wall
+bits_n_bobs:diorite_tiles	Diorite Tiles
+bits_n_bobs:dripstone_tile_slab	Dripstone Tile Slab
+bits_n_bobs:dripstone_tile_stairs	Dripstone Tile Stairs
+bits_n_bobs:dripstone_tile_wall	Dripstone Tile Wall
+bits_n_bobs:dripstone_tiles	Dripstone Tiles
+bits_n_bobs:flywheel_bearing	Flywheel Bearing
+bits_n_bobs:gigantic_cogwheel	Gigantic Cogwheel
+bits_n_bobs:girder_strut	Girder Strut
+bits_n_bobs:granite_tile_slab	Granite Tile Slab
+bits_n_bobs:granite_tile_stairs	Granite Tile Stairs
+bits_n_bobs:granite_tile_wall	Granite Tile Wall
+bits_n_bobs:granite_tiles	Granite Tiles
+bits_n_bobs:gray_chair	Gray Chair
+bits_n_bobs:green_chair	Green Chair
+bits_n_bobs:headlamp	Headlamp
+bits_n_bobs:industrial_grating	Industrial Grating
+bits_n_bobs:industrial_grating_panel	Industrial Grating Panel
+bits_n_bobs:industrial_iron_encased_cogwheel	Industrial Iron Encased Cogwheel
+bits_n_bobs:industrial_iron_encased_flanged_cogwheel	Industrial Iron Encased Flanged Cogwheel
+bits_n_bobs:industrial_iron_encased_large_cogwheel	Industrial Iron Encased Large Cogwheel
+bits_n_bobs:industrial_iron_encased_large_flanged_cogwheel	Industrial Iron Encased Large Flanged Cogwheel
+bits_n_bobs:industrial_iron_encased_piston_extension_pole	Industrial Iron Encased Piston Extension Pole
+bits_n_bobs:industrial_iron_encased_shaft	Industrial Iron Encased Shaft
+bits_n_bobs:industrial_truss	Metal Truss
+bits_n_bobs:large_flanged_cogwheel	Large Flanged Cogwheel
+bits_n_bobs:large_nixie_tube	Large Nixie Tube
+bits_n_bobs:light_blue_chair	Light Blue Chair
+bits_n_bobs:light_gray_chair	Light Gray Chair
+bits_n_bobs:lightbulb	Lightbulb
+bits_n_bobs:lime_chair	Lime Chair
+bits_n_bobs:limestone_tile_slab	Limestone Tile Slab
+bits_n_bobs:limestone_tile_stairs	Limestone Tile Stairs
+bits_n_bobs:limestone_tile_wall	Limestone Tile Wall
+bits_n_bobs:limestone_tiles	Limestone Tiles
+bits_n_bobs:magenta_chair	Magenta Chair
+bits_n_bobs:nixie_board	Nixie Board
+bits_n_bobs:ochrum_tile_slab	Ochrum Tile Slab
+bits_n_bobs:ochrum_tile_stairs	Ochrum Tile Stairs
+bits_n_bobs:ochrum_tile_wall	Ochrum Tile Wall
+bits_n_bobs:ochrum_tiles	Ochrum Tiles
+bits_n_bobs:orange_chair	Orange Chair
+bits_n_bobs:pink_chair	Pink Chair
+bits_n_bobs:purple_chair	Purple Chair
+bits_n_bobs:red_chair	Red Chair
+bits_n_bobs:scorchia_tile_slab	Scorchia Tile Slab
+bits_n_bobs:scorchia_tile_stairs	Scorchia Tile Stairs
+bits_n_bobs:scorchia_tile_wall	Scorchia Tile Wall
+bits_n_bobs:scorchia_tiles	Scorchia Tiles
+bits_n_bobs:scoria_tile_slab	Scoria Tile Slab
+bits_n_bobs:scoria_tile_stairs	Scoria Tile Stairs
+bits_n_bobs:scoria_tile_wall	Scoria Tile Wall
+bits_n_bobs:scoria_tiles	Scoria Tiles
+bits_n_bobs:small_flanged_cogwheel	Flanged Cogwheel
+bits_n_bobs:test_rope	Test Rope
+bits_n_bobs:throttle_lever	Throttle Lever
+bits_n_bobs:tuff_tile_slab	Tuff Tile Slab
+bits_n_bobs:tuff_tile_stairs	Tuff Tile Stairs
+bits_n_bobs:tuff_tile_wall	Tuff Tile Wall
+bits_n_bobs:tuff_tiles	Tuff Tiles
+bits_n_bobs:veridium_tile_slab	Veridium Tile Slab
+bits_n_bobs:veridium_tile_stairs	Veridium Tile Stairs
+bits_n_bobs:veridium_tile_wall	Veridium Tile Wall
+bits_n_bobs:veridium_tiles	Veridium Tiles
+bits_n_bobs:weathered_girder_strut	Weathered Girder Strut
+bits_n_bobs:weathered_iron_encased_cogwheel	Weathered Iron Encased Cogwheel
+bits_n_bobs:weathered_iron_encased_flanged_cogwheel	Weathered Iron Encased Flanged Cogwheel
+bits_n_bobs:weathered_iron_encased_large_cogwheel	Weathered Iron Encased Large Cogwheel
+bits_n_bobs:weathered_iron_encased_large_flanged_cogwheel	Weathered Iron Encased Large Flanged Cogwheel
+bits_n_bobs:weathered_iron_encased_piston_extension_pole	Weathered Iron Encased Piston Extension Pole
+bits_n_bobs:weathered_iron_encased_shaft	Weathered Iron Encased Shaft
+bits_n_bobs:weathered_metal_bracket	Weathered Metal Bracket
+bits_n_bobs:weathered_metal_girder	Weathered Metal Girder
+bits_n_bobs:white_chair	White Chair
+bits_n_bobs:yellow_chair	Yellow Chair
 buildinggadgets2:gadget_building	Building Gadget
 buildinggadgets2:gadget_copy_paste	Copy Paste Gadget
 buildinggadgets2:gadget_cut_paste	Cut Paste Gadget
@@ -9322,6 +9488,7 @@ create_submarine:steel_cable	Steel Cable
 create_submarine:submarine_propeller	Submarine Propeller
 create_submarine:underwater_mine	Underwater Mine
 create_submarine:water_thruster	Water Thruster
+create_tweaked_controllers:tweaked_linked_controller	Tweaked Linked Controller
 createaddition:alternator	Alternator
 createaddition:barbed_wire	Barbed Wire
 createaddition:bioethanol_bucket	Bucket of Biofuel
@@ -10118,6 +10285,7 @@ createcasing:zinc_spout	Zinc Spout
 createcasing:zinc_steam_engine	Zinc Steam Engine
 createcasing:zinc_steam_whistle	Zinc Steam Whistle
 createcasing:zinc_valve_handle	Zinc Valve Handle
+createcobblestone:mechanical_generator	Mechanical Generator
 createcompression:compressed_acacia_log_1x	Compressed Acacia Log (1x)
 createcompression:compressed_acacia_log_2x	Compressed Acacia Log (2x)
 createcompression:compressed_acacia_log_3x	Compressed Acacia Log (3x)
@@ -11189,6 +11357,66 @@ createdeco:zinc_support_wedge	Zinc Support Wedge
 createdeco:zinc_trapdoor	Zinc Trapdoor
 createdeco:zinc_window	Zinc Window
 createdeco:zinc_window_pane	Zinc Window Pane
+createdieselgenerators:andesite_girder	Andesite Girder
+createdieselgenerators:andesite_girder_strut	Andesite Girder Strut
+createdieselgenerators:asphalt_block	Asphalt Block
+createdieselgenerators:asphalt_slab	Asphalt Slab
+createdieselgenerators:asphalt_stairs	Asphalt Stairs
+createdieselgenerators:basin_lid	Basin Lid
+createdieselgenerators:biodiesel_bucket	Biodiesel Bucket
+createdieselgenerators:black_cement_bucket	Black Cement Bucket
+createdieselgenerators:blue_cement_bucket	Blue Cement Bucket
+createdieselgenerators:brown_cement_bucket	Brown Cement Bucket
+createdieselgenerators:bulk_fermenter	Bulk Fermenter
+createdieselgenerators:burner	Burner
+createdieselgenerators:canister	Canister
+createdieselgenerators:chemical_sprayer	Chemical Sprayer
+createdieselgenerators:chemical_sprayer_lighter	Chemical Sprayer With Lighter
+createdieselgenerators:chemical_turret	Chemical Turret
+createdieselgenerators:chip_wood_beam	Chip Wood Beam
+createdieselgenerators:chip_wood_block	Chip Wood Block
+createdieselgenerators:chip_wood_slab	Chip Wood Slab
+createdieselgenerators:chip_wood_stairs	Chip Wood Stairs
+createdieselgenerators:crude_oil_bucket	Crude Oil Bucket
+createdieselgenerators:cyan_cement_bucket	Cyan Cement Bucket
+createdieselgenerators:diesel_bucket	Diesel Bucket
+createdieselgenerators:diesel_engine	Diesel Engine
+createdieselgenerators:distillation_controller	Distillation Controller
+createdieselgenerators:engine_piston	Engine Piston
+createdieselgenerators:engine_silencer	Engine Silencer
+createdieselgenerators:engine_turbocharger	Engine Turbocharger
+createdieselgenerators:entity_filter	Entity Filter
+createdieselgenerators:ethanol_bucket	Ethanol Bucket
+createdieselgenerators:gasoline_bucket	Gasoline Bucket
+createdieselgenerators:gray_cement_bucket	Gray Cement Bucket
+createdieselgenerators:green_cement_bucket	Green Cement Bucket
+createdieselgenerators:hammer	Hammer
+createdieselgenerators:huge_diesel_engine	Huge Diesel Engine
+createdieselgenerators:kelp_handle	Kelp Handle
+createdieselgenerators:large_diesel_engine	Modular Diesel Engine
+createdieselgenerators:light_blue_cement_bucket	Light Blue Cement Bucket
+createdieselgenerators:light_gray_cement_bucket	Light Gray Cement Bucket
+createdieselgenerators:lighter	Lighter
+createdieselgenerators:lime_cement_bucket	Lime Cement Bucket
+createdieselgenerators:magenta_cement_bucket	Magenta Cement Bucket
+createdieselgenerators:mold	Mold
+createdieselgenerators:oil_barrel	Oil Barrel
+createdieselgenerators:oil_scanner	Oil Scanner
+createdieselgenerators:orange_cement_bucket	Orange Cement Bucket
+createdieselgenerators:pink_cement_bucket	Pink Cement Bucket
+createdieselgenerators:plant_oil_bucket	Plant Oil Bucket
+createdieselgenerators:pumpjack_bearing	Pumpjack Bearing
+createdieselgenerators:pumpjack_crank	Pumpjack Crank
+createdieselgenerators:pumpjack_head	Pumpjack Head
+createdieselgenerators:pumpjack_hole	Pumpjack Hole
+createdieselgenerators:purple_cement_bucket	Purple Cement Bucket
+createdieselgenerators:red_cement_bucket	Red Cement Bucket
+createdieselgenerators:sheet_metal_panel	Sheet Metal Panel
+createdieselgenerators:track_layers_bag	Track Layer's Bag
+createdieselgenerators:white_cement_bucket	White Cement Bucket
+createdieselgenerators:wire_cutters	Wire Cutters
+createdieselgenerators:wood_chip	Wood Chip
+createdieselgenerators:yellow_cement_bucket	Yellow Cement Bucket
 createendertransmission:chunk_loader	Chunk Loader
 createendertransmission:energy_transmitter	Energy Transmitter
 createendertransmission:fluid_transmitter	Fluid Transmitter
@@ -21795,6 +22023,43 @@ sauce:source_jar_core	Source Jar Core
 sauce:source_jar_frame	Source Jar Frame
 sauce:source_jar_valve	Source Jar Valve
 sauce:supreme_experience_gem	Supreme Experience Gem
+sim_copycats:absurdly_heavy_copycat	Absurdly Heavy Copycat
+sim_copycats:absurdly_heavy_copycat_slab	Absurdly Heavy Copycat Slab
+sim_copycats:absurdly_heavy_copycat_stairs	Absurdly Heavy Copycat Stairs
+sim_copycats:bouncy_copycat	Bouncy Copycat
+sim_copycats:bouncy_copycat_slab	Bouncy Copycat Slab
+sim_copycats:bouncy_copycat_stairs	Bouncy Copycat Stairs
+sim_copycats:envelope_copycat	Envelope Copycat
+sim_copycats:fragile_copycat	Fragile Copycat
+sim_copycats:fragile_copycat_slab	Fragile Copycat Slab
+sim_copycats:fragile_copycat_stairs	Fragile Copycat Stairs
+sim_copycats:heavy_copycat	Heavy Copycat
+sim_copycats:heavy_copycat_slab	Heavy Copycat Slab
+sim_copycats:heavy_copycat_stairs	Heavy Copycat Stairs
+sim_copycats:levitite_copycat	Levitite Copycat
+sim_copycats:levitite_copycat_slab	Levitite Copycat Slab
+sim_copycats:levitite_copycat_stairs	Levitite Copycat Stairs
+sim_copycats:light_copycat	Light Copycat
+sim_copycats:light_copycat_slab	Light Copycat Slab
+sim_copycats:light_copycat_stairs	Light Copycat Stairs
+sim_copycats:normal_copycat	Normal Copycat
+sim_copycats:normal_copycat_slab	Normal Copycat Slab
+sim_copycats:normal_copycat_stairs	Normal Copycat Stairs
+sim_copycats:slippery_copycat	Slippery Copycat
+sim_copycats:slippery_copycat_slab	Slippery Copycat Slab
+sim_copycats:slippery_copycat_stairs	Slippery Copycat Stairs
+sim_copycats:sticky_copycat	Sticky Copycat
+sim_copycats:sticky_copycat_slab	Sticky Copycat Slab
+sim_copycats:sticky_copycat_stairs	Sticky Copycat Stairs
+sim_copycats:super_heavy_copycat	Super Heavy Copycat
+sim_copycats:super_heavy_copycat_slab	Super Heavy Copycat Slab
+sim_copycats:super_heavy_copycat_stairs	Super Heavy Copycat Stairs
+sim_copycats:super_light_copycat	Super Light Copycat
+sim_copycats:super_light_copycat_slab	Super Light Copycat Slab
+sim_copycats:super_light_copycat_stairs	Super Light Copycat Stairs
+sim_copycats:weightless_copycat	Weightless Copycat
+sim_copycats:weightless_copycat_slab	Weightless Copycat Slab
+sim_copycats:weightless_copycat_stairs	Weightless Copycat Stairs
 simulated:altitude_sensor	Altitude Sensor
 simulated:analog_transmission	Analog Transmission
 simulated:auger_cog	Auger Cogwheel

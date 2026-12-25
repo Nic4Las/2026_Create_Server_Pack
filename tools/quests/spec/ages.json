@@ -226,7 +226,7 @@
         "&eFirst invitation:&r open a salvage market at the new harbour. Divers bring finds from the sunken ships, the submarine crew fits a Sonar, and the enchanter buys."
       ],
       "unlocks": {
-        "tech": ["Electric motors and alternators", "Thrusters", "Tesla Coil and solar panels", "Basin Heater"],
+        "tech": ["Electric motors and alternators", "Diesel engines", "Thrusters", "Tesla Coil and solar panels", "Basin Heater"],
         "settlement": ["Brass Factory Hut", "Trading Depot"],
         "adventure": ["Powered Zipline", "Outing: the seas, with monuments, pirate ships and sunken ships"],
         "magic": [
@@ -250,6 +250,9 @@
           {"id": "createthrusters:thruster", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:small_thruster", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:powered_zipline", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:diesel_engine", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:large_diesel_engine", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:huge_diesel_engine", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_nouveau:glyph_leap", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_nouveau:glyph_launch", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_nouveau:glyph_slowfall", "unlock_actions": ["pickup", "loot"]},
@@ -278,7 +281,7 @@
         "&eFirst invitation:&r strike the first vein. Send the rig's first load to town, let the scouts mark the way to the mine, and set up spell turrets at the pithead."
       ],
       "unlocks": {
-        "tech": ["Drilling Machine and Fluid Well Extractor", "Blaze Enchanter, Blaze Forger and Infuser"],
+        "tech": ["Drilling Machine and Fluid Well Extractor", "Pumpjacks and oil distillation", "Blaze Enchanter, Blaze Forger and Infuser"],
         "settlement": ["Diamond Backpack and diamond chests", "Foremen's Hut"],
         "adventure": ["Gateways (Gate Pearls)", "Heavy Core for the Mace"],
         "magic": ["Spell turrets"]
@@ -287,6 +290,11 @@
         "items": [
           {"id": "createoreexcavation:drilling_machine", "unlock_actions": ["pickup", "loot"]},
           {"id": "createoreexcavation:extractor", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:pumpjack_bearing", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:pumpjack_crank", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:pumpjack_head", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:pumpjack_hole", "unlock_actions": ["pickup", "loot"]},
+          {"id": "createdieselgenerators:distillation_controller", "unlock_actions": ["pickup", "loot"]},
           {"id": "create_enchantment_industry:blaze_enchanter", "unlock_actions": ["pickup", "loot"]},
           {"id": "create_enchantment_industry:classic_blaze_enchanter", "unlock_actions": ["pickup", "loot"]},
           {"id": "create_enchantment_industry:blaze_forger", "unlock_actions": ["pickup", "loot"]},
@@ -442,7 +450,7 @@
         "&6No dragon needed:&r the outer islands with chorus and the End biomes start about 1000 blocks from the main island. Bridge out, or bring the parts of a small airship and fly. The dragon fight is an optional server event."
       ],
       "unlocks": {
-        "tech": ["Levitite for floating ships", "End stone for Ender track"],
+        "tech": ["Levitite for floating ships", "Levitite, weightless and super-light copycats", "End stone for Ender track"],
         "settlement": ["End stone and purpur for building", "Chorus fruit for Knowledge of the End"],
         "adventure": ["The End", "Summit Gateways"],
         "magic": ["Endshelves", "Ender Source Jar", "Brass Bookshelf"]
@@ -452,6 +460,15 @@
         "items": [
           {"id": "aeronautics:levitite", "unlock_actions": ["pickup", "loot"]},
           {"id": "aeronautics:pearlescent_levitite", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:levitite_copycat", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:levitite_copycat_slab", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:levitite_copycat_stairs", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:weightless_copycat", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:weightless_copycat_slab", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:weightless_copycat_stairs", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:super_light_copycat", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:super_light_copycat_slab", "unlock_actions": ["pickup", "loot"]},
+          {"id": "sim_copycats:super_light_copycat_stairs", "unlock_actions": ["pickup", "loot"]},
           {"id": "aeronautics:levitite_blend_bucket", "unlock_actions": ["pickup", "loot"]},
           {"id": "apothic_enchanting:endshelf", "unlock_actions": ["pickup", "loot"]},
           {"id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"]},

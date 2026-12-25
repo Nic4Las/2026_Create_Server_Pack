@@ -6,6 +6,10 @@ hash = "7385d1b3b2594b0d9f0b94c572166059e54db58d3cf44984afa288aac1d0bdaa"
 preserve = true
 
 [[files]]
+file = "config/entityculling.json"
+hash = "809f1550703c16a2cd2a69be90de067ee2e056313d209ef39929b03c63494f43"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
@@ -35,7 +39,7 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6c27aa37cb982943bc9c3bfa8836a335f0d83d4359d8fca11d8f4c597119afa0"
+hash = "bb596cc38114a2330162fa19138ac576ccc01d38282feb65428f47cfdc51fdb9"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
@@ -51,11 +55,11 @@ hash = "cefc5c5b00508f8340c88b219ffb09bbd26248183cd38c7fad585a4047f1cc0c"
 
 [[files]]
 file = "config/historystages/global/age_4.json"
-hash = "4ae2fdcf850e3068095294d6f9c76b127d814157f9516fa0ced4206613ca09a5"
+hash = "b8e1c794f66908495d37853c82dbad9d52a67917af9afc36e467598d04ddde2b"
 
 [[files]]
 file = "config/historystages/global/age_5.json"
-hash = "b3865fdc052c9b7cafa6fee73dc22f9705cd2428c4b0ab170ca47bc84cf54d62"
+hash = "f8a309cde2588d5fd1fafaf6ed465b0802a69528f99266611b2595a030209ace"
 
 [[files]]
 file = "config/historystages/global/age_6.json"
@@ -67,7 +71,7 @@ hash = "427661b44d8eac39a462a9e82d6cd687b46706393aadaa9ca7c0b042b99e803a"
 
 [[files]]
 file = "config/historystages/global/age_8.json"
-hash = "dc2c78e891a4adcd510fc32dc25a6dfbd75cb0c955ab9e252cea10680c4d93eb"
+hash = "13aac3c849e68f683efeaa2b73bc4e85fd93c399b89dc6aa8bd02f264b5fec54"
 
 [[files]]
 file = "config/historystages/global/age_9.json"
@@ -116,6 +120,14 @@ hash = "70a66cd60c96c638e3effd2053fb3431dbcb1c510375398f335f917ccd0092d6"
 [[files]]
 file = "kubejs/data/apotheosis/tier_augments/summit/max_eterna.json"
 hash = "e1b15ecef33d15c5139a624166e7803a26153799d6bfd8abe3c159c183d8f124"
+
+[[files]]
+file = "kubejs/data/createdieselgenerators/tags/block/oil_deposit.json"
+hash = "a4b338a6a2c64cc8062f8ed237f8a2f2707dc28143f8a3b355ced02fbbd07673"
+
+[[files]]
+file = "kubejs/data/createdieselgenerators/tags/worldgen/biome/oil_biomes.json"
+hash = "cbc15ff72eb647da987448e0d43eff6effd36b8eeefb8a5f804ace759036452c"
 
 [[files]]
 file = "kubejs/data/paraglider/paraglider/wind_sources/campfire.json"
@@ -293,6 +305,11 @@ hash = "73576662287c48ef64866be14445a6e8b52829a1da6e65800d0917f813206220"
 metafile = true
 
 [[files]]
+file = "mods/aeronautics-simulated-copycats.pw.toml"
+hash = "72178d0bc088bdffccef757a1ba84d84c3fc5b4a077e9e47b37a84acc2150392"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "927b5b9a261de8473d23dd3668d412743264f8d22689154e72e22e631179abc4"
 metafile = true
@@ -383,6 +400,11 @@ hash = "38bddea8d550568799dd7f208c0bbe10280de3e456016a0d59aa20de112a2345"
 metafile = true
 
 [[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "b57781f292afbad67aa4dddaa6a13f170301a488bd9d3e93d82158381fe98349"
+metafile = true
+
+[[files]]
 file = "mods/badpackets.pw.toml"
 hash = "5b0d09f55fc8985e37fb2bf1c06c2f3c96e51d6ec7790f74fd76fa491ebf6fde"
 metafile = true
@@ -420,6 +442,11 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
+metafile = true
+
+[[files]]
+file = "mods/cc-create-material-checklist-peripheral.pw.toml"
+hash = "38c61ee9f4c33cac63b412685a3d3825bab66922836a7e331d5791606105ce66"
 metafile = true
 
 [[files]]
@@ -498,8 +525,18 @@ hash = "ccc39bdff8334401a1af912c31a461dffbbd0ef447c5503dd80b2a172f44182a"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-transmission-linkage.pw.toml"
+hash = "60a1ce7ac8bb16432b736696cf9aaa507b31542c3dac4c5f81ea136052e06e46"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "5ddab0e915885b59d2dc2dc1dc0b232c3e70ea9bbe30dc76c47b217808306607"
 metafile = true
 
 [[files]]
@@ -513,8 +550,18 @@ hash = "fd81f1cbb5764f7192ec97ddd6c24104cfd986627be8b862641ce2df92bac232"
 metafile = true
 
 [[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "613a7fa70e1f16ef4325fcc01b5e383a1d4676dcf967a85be81a6b6fada5f46e"
+metafile = true
+
+[[files]]
 file = "mods/create-ccbr.pw.toml"
 hash = "c4c513aea9433b96ff7e1b33db29914020c43786e5d3fd7b79829b2c098bf7e9"
+metafile = true
+
+[[files]]
+file = "mods/create-cobblestone.pw.toml"
+hash = "06196970c8a28544798a5bb278743e3637724d94548f4e1876ed4edf3d7baf47"
 metafile = true
 
 [[files]]
@@ -550,6 +597,11 @@ metafile = true
 [[files]]
 file = "mods/create-design-n-decor.pw.toml"
 hash = "1c4ef917261df03afd366b0c34307ee0fa06374b52b8e88378ce7205ab58d4e1"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "73a0218394869c104175e19faf62cf88e844f5f4b52db542ac74538430cdd7ae"
 metafile = true
 
 [[files]]
@@ -625,6 +677,11 @@ metafile = true
 [[files]]
 file = "mods/create-trading-floor.pw.toml"
 hash = "ba68379d2684af6a141b17e280216a21be0c05a928ee6714b4e415754c42087e"
+metafile = true
+
+[[files]]
+file = "mods/create-tweaked-controllers.pw.toml"
+hash = "ace252b6b7f35f95dd486c4c38125be1ab4e5dd0edc30c7c665411f739c971f7"
 metafile = true
 
 [[files]]
@@ -1128,6 +1185,16 @@ hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
+file = "mods/sable-chunk-guard.pw.toml"
+hash = "9b61a9e8a7354f506313af2d456a6285eeb6c8cc8ae2d79d0b693a9163904d78"
+metafile = true
+
+[[files]]
+file = "mods/sable-sure-footing.pw.toml"
+hash = "27baa699ff025d9c84da6019dd2899c2e8f429395b16b0e109d11f535add22b7"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
 metafile = true
@@ -1234,6 +1301,11 @@ metafile = true
 [[files]]
 file = "mods/structurize.pw.toml"
 hash = "c6ad34bdaea0616bc1ee3040b455e934233945accc9bba3c4ba28d5197376f0c"
+metafile = true
+
+[[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "be50160d9d37a186eaf955f39f22a4e1a3d76fb4e61c63aaca25fd5ab2124f9e"
 metafile = true
 
 [[files]]

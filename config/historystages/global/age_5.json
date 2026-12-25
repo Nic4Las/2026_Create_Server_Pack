@@ -6,6 +6,11 @@
   "items": [
     { "id": "createoreexcavation:drilling_machine", "unlock_actions": ["pickup", "loot"] },
     { "id": "createoreexcavation:extractor", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createdieselgenerators:pumpjack_bearing", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createdieselgenerators:pumpjack_crank", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createdieselgenerators:pumpjack_head", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createdieselgenerators:pumpjack_hole", "unlock_actions": ["pickup", "loot"] },
+    { "id": "createdieselgenerators:distillation_controller", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:blaze_enchanter", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:classic_blaze_enchanter", "unlock_actions": ["pickup", "loot"] },
     { "id": "create_enchantment_industry:blaze_forger", "unlock_actions": ["pickup", "loot"] },
