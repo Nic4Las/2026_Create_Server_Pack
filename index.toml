@@ -1262,7 +1262,7 @@ metafile = true
 
 [[files]]
 file = "mods/sky_carver-1.0-SNAPSHOT.jar"
-hash = "0bbd66e29fee27d34dfb9330bf4a8d87f50ba5c2057df365bd90a5f58f818147"
+hash = "666f854e52249e31e232abbfbb4401c28089447ffbbda16f508aed52e9df675e"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
