@@ -155,6 +155,14 @@ const agesRemind = (player, l) => {
   player.tell(text.append(Text.gold('. Hand them in in the Ages chapter of the quest book.')))
 }
 
+// Set a task, and complete it if it is full. FTB Quests only completes a task when its value changes
+// while the quest before it is done. A goal that was full before that would stay open for good.
+const agesSetTask = (data, task, value) => {
+  data.setProgress(task, value)
+  if (value < Number(task.getMaxProgress()) || data.isCompleted(task)) return
+  if (data.areDependenciesComplete(task.getQuest())) data.markTaskCompleted(task)
+}
+
 // Write the ledger into every team's book, offline teams included. The items of Ages that are
 // already open count as handed in for every team, so a player outside the server team sees them done.
 const agesPush = (server) => {
@@ -166,12 +174,12 @@ const agesPush = (server) => {
     let kind = agesTag(task, 'kind=')
     if (kind !== 'start' && (!AGES[age] || AGES_LEDGER_KINDS.indexOf(kind) < 0)) return
     let v = agesValue(l, age, kind).value
-    file.getAllTeamData().forEach((data) => data.setProgress(task, v))
+    file.getAllTeamData().forEach((data) => agesSetTask(data, task, v))
   })
   agesTasksTagged('ages_donation').forEach((task) => {
     if (parseInt(agesTag(task, 'age=')) > l.age) return
     let max = Number(task.getMaxProgress())
-    file.getAllTeamData().forEach((data) => { if (agesProgress(data, task) < max) data.setProgress(task, max) })
+    file.getAllTeamData().forEach((data) => agesSetTask(data, task, max))
   })
 }
 const agesPin = (player, age) => {

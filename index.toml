@@ -6,6 +6,14 @@ hash = "7385d1b3b2594b0d9f0b94c572166059e54db58d3cf44984afa288aac1d0bdaa"
 preserve = true
 
 [[files]]
+file = "config/create_high_seas-server.toml"
+hash = "36f438a0dc86a8a31ed835325ed1f1da1fc934b7d9a4be047378da7d1682dc71"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "49b5a86117baa7e4d6c7ea53d49c1a876f86a4d2194769854702e14486eb4717"
+
+[[files]]
 file = "config/entityculling.json"
 hash = "809f1550703c16a2cd2a69be90de067ee2e056313d209ef39929b03c63494f43"
 
@@ -120,6 +128,30 @@ hash = "70a66cd60c96c638e3effd2053fb3431dbcb1c510375398f335f917ccd0092d6"
 [[files]]
 file = "kubejs/data/apotheosis/tier_augments/summit/max_eterna.json"
 hash = "e1b15ecef33d15c5139a624166e7803a26153799d6bfd8abe3c159c183d8f124"
+
+[[files]]
+file = "kubejs/data/create_server_26/dimension_physics/overworld.json"
+hash = "21488b086475b38d7b4e91b353680070c1464495ed975ff6b15e9580410a53fc"
+
+[[files]]
+file = "kubejs/data/create_server_26/physics_block_properties/leaves.json"
+hash = "5f4805d0715aab6bf4e6655b9c6c52fb2afb0b06bdce9b10f0a61809b78eb823"
+
+[[files]]
+file = "kubejs/data/create_ultimate_factory/recipe/crushing_netherite.json"
+hash = "fca158b837287438bbb186478883fe924270db11ef09d1b63429b5fc8c17c3d7"
+
+[[files]]
+file = "kubejs/data/createcobblestone/generator_types/cobbled_deepslate.json"
+hash = "650861bdedc61ca37738db5e62a2637a5e980d465bd36fb65e085b419e559200"
+
+[[files]]
+file = "kubejs/data/createcobblestone/generator_types/deepslate.json"
+hash = "239873909f45d9b1bf2a73ca30dc57e04c4cb6820b7a39480b450fb59bf0b9a0"
+
+[[files]]
+file = "kubejs/data/createcobblestone/generator_types/dirt.json"
+hash = "19823e59ba18443c93c7199a7849a1149fd4e9fe79ccf80ec05678d0e543ec52"
 
 [[files]]
 file = "kubejs/data/createdieselgenerators/tags/block/oil_deposit.json"
@@ -274,8 +306,12 @@ file = "kubejs/data/shared_ages/tags/worldgen/structure/wonders.json"
 hash = "4dd17d541229af8d3f8937d1b39b6c52d14af7e31530a593c276083edce19853"
 
 [[files]]
+file = "kubejs/server_scripts/recipe_tweaks.js"
+hash = "a6eaa77e089d2e77ad8a80cd1e9d13aaec45c5d0090987f13c6a4c36379cd032"
+
+[[files]]
 file = "kubejs/server_scripts/shared_ages.js"
-hash = "d096f3fce27ae71b06441bcc3890bce474390b21617956a79f6337e4051b6426"
+hash = "78101b2d1ee318f0f8e68879709421bab385df1fe425f8e7bd3a784ae2dacf3b"
 
 [[files]]
 file = "kubejs/server_scripts/shared_ages_loot.js"
