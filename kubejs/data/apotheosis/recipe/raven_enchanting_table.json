@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_enchanting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "A": {
+      "type": "apotheosis:gem",
+      "gems": [
+        "apotheosis:overworld/royalty"
+      ],
+      "purity": "perfect"
+    },
+    "G": {
+      "item": "apotheosis:godforged_pearl"
+    },
+    "O": {
+      "tag": "c:obsidians"
+    },
+    "P": {
+      "item": "apothic_enchanting:apothic_enchanting_table"
+    },
+    "H": {
+      "item": "apothic_enchanting:infused_hellshelf"
+    },
+    "S": {
+      "item": "apothic_enchanting:infused_seashelf"
+    }
+  },
+  "pattern": [
+    " A ",
+    "GPG",
+    "HOS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:raven_enchanting_table"
+  }
+}

@@ -102,6 +102,10 @@ file = "config/structureessentials.json"
 hash = "f5a790d8fab3d4b263ef62957c8f823d9aae7d164b2d423f43e1f3192f50574c"
 
 [[files]]
+file = "kubejs/assets/apothic_enchanting/lang/en_us.json"
+hash = "ebd27b1c2dad6891bad9b228ba6085c3cef24530bbc9b8034543abc62dec0c75"
+
+[[files]]
 file = "kubejs/config/shared_ages.json"
 hash = "ae480ebb57544e2cfcc78b517c80143f4a47e775d6eb0405c7243d116decedf1"
 
@@ -112,6 +116,10 @@ hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
 [[files]]
 file = "kubejs/data/apotheosis/affixes/armor/attribute/winged.json"
 hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
+
+[[files]]
+file = "kubejs/data/apotheosis/recipe/raven_enchanting_table.json"
+hash = "2f3d52d5daf925455fc2e0368d4dcfd32ab0a58225b20c25b64e926a53059002"
 
 [[files]]
 file = "kubejs/data/apotheosis/tier_augments/ascent/max_eterna.json"
@@ -304,6 +312,10 @@ hash = "6bd212915252c1c3229fa403605472b02a0308c0e05d9f3116ba6b2cd4e06c9d"
 [[files]]
 file = "kubejs/data/shared_ages/tags/worldgen/structure/wonders.json"
 hash = "4dd17d541229af8d3f8937d1b39b6c52d14af7e31530a593c276083edce19853"
+
+[[files]]
+file = "kubejs/server_scripts/eterna_cap.js"
+hash = "b8033bc898e8fa38869bb7adecd63a22004d41c96c5b9ce131dc6fc04f7ab045"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_tweaks.js"
