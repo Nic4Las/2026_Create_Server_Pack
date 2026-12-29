@@ -1,0 +1,13 @@
+name = "Create: Factory Controller"
+filename = "createfactorycontroller-1.3.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VR3MrvE2/versions/lGkcVc5A/createfactorycontroller-1.3.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "9c7c95810603889ea7dc23398cb3035c8dd4e72148febd8e962dbf3b0bbe83b9d255663544973c5d975226457e1efde46f50782e8fa4e48f440bc49787a9658a"
+
+[update]
+[update.modrinth]
+mod-id = "VR3MrvE2"
+version = "lGkcVc5A"

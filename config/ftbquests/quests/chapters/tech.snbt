@@ -1039,7 +1039,7 @@
 				{ id: "06E10000000002FD", item: { count: 1, id: "createoreexcavation:vein_finder" }, type: "item" }
 			]
 			x: 48.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E100000000024D"]
@@ -1086,7 +1086,7 @@
 				{ id: "06E1000000000302", item: { count: 1, id: "createoreexcavation:extractor" }, type: "item" }
 			]
 			x: 54.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false }
@@ -1145,7 +1145,7 @@
 				{ id: "06E1000000000308", icon: { id: "create:factory_gauge" }, advancement: "create:factory_gauge", criterion: "", type: "advancement" }
 			]
 			x: 48.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E1000000000256"]
@@ -1158,7 +1158,7 @@
 				{ id: "06E1000000000309", icon: { id: "create:mechanical_press" }, advancement: "create:track_crafting_factory", criterion: "", type: "advancement" }
 			]
 			x: 50.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000023A: false }
@@ -1206,6 +1206,20 @@
 				{ id: "06E10000000005B8", item: { count: 1, id: "createoreexcavation:vein_atlas" }, type: "item" }
 			]
 			x: 50.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false }
+			dependencies: ["06E1000000000129" "06E1000000000256"]
+			icon: { id: "create_mobile_packages:robo_bee" }
+			id: "06E1000000000694"
+			tags: ["ages_points" "path=tech" "points=20"]
+			tasks: [
+				{ id: "06E1000000000695", item: { count: 1, id: "create_mobile_packages:robo_bee" }, type: "item" }
+				{ id: "06E1000000000696", item: { count: 1, id: "create_mobile_packages:bee_port" }, type: "item" }
+				{ id: "06E1000000000697", item: { count: 1, id: "create_mobile_packages:portable_stock_ticker" }, type: "item" }
+			]
+			x: 58.0d
 			y: 0.0d
 		}
 		{
@@ -1217,7 +1231,7 @@
 			tasks: [
 				{ id: "06E100000000030A", icon: { id: "create:netherite_diving_helmet" }, advancement: "create:diving_suit_lava", criterion: "", type: "advancement" }
 			]
-			x: 58.0d
+			x: 60.0d
 			y: 4.0d
 		}
 		{
@@ -1229,7 +1243,7 @@
 			tasks: [
 				{ id: "06E100000000030B", item: { count: 1, id: "createoreexcavation:netherite_drill" }, type: "item" }
 			]
-			x: 60.0d
+			x: 58.0d
 			y: 4.0d
 		}
 		{
@@ -1266,8 +1280,8 @@
 				{ id: "06E1000000000313", item: { count: 1, id: "create_avionics:avionics_controller" }, type: "item" }
 				{ id: "06E10000000005B9", icon: { id: "simulated:velocity_sensor" }, advancement: "simulated:speed_is_key", criterion: "", type: "advancement" }
 			]
-			x: 58.0d
-			y: 6.0d
+			x: 60.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000129: false }
@@ -1293,7 +1307,7 @@
 				{ id: "06E10000000005BB", icon: { id: "create_enchantment_industry:blaze_forger" }, advancement: "create_enchantment_industry:sigil_casting", criterion: "", type: "advancement" }
 			]
 			x: 58.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000129: false, 06E100000000025A: false }
@@ -1305,8 +1319,8 @@
 			tasks: [
 				{ id: "06E10000000005BC", item: { count: 1, id: "createthrusters:processing_upgrade_smelting_t1" }, type: "item" }
 			]
-			x: 60.0d
-			y: 2.0d
+			x: 58.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["06E1000000000262"]

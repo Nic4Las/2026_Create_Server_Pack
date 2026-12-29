@@ -39,7 +39,7 @@ hash = "6eafd64ff10bb1f45b35261838e0fdc7680bde0709696348b9b9b04e019f00c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech.snbt"
-hash = "a5afd84cdea9314aefea3e611c63d769d73a665abe5b159c347fbde4f6112309"
+hash = "62f500aae88522918ac57420752b6e9198defcc323179dc81435dc5fdd1ebefa"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -47,7 +47,7 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bb596cc38114a2330162fa19138ac576ccc01d38282feb65428f47cfdc51fdb9"
+hash = "7971efb2e3ef52527c1ce25c9463e054138f7d9a796160254c96c52ea9ee8c43"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
@@ -71,7 +71,7 @@ hash = "f8a309cde2588d5fd1fafaf6ed465b0802a69528f99266611b2595a030209ace"
 
 [[files]]
 file = "config/historystages/global/age_6.json"
-hash = "7ca3a48358f981a0c190f6dbb1e94b17111a3ca57b1adac02a1578078b8bf9f5"
+hash = "ac3fefa182542184cedea316a2afd0effb2d8e7ee551a61d0e8a68dd0d143585"
 
 [[files]]
 file = "config/historystages/global/age_7.json"
@@ -683,6 +683,11 @@ hash = "1f7b2df6676cfed1cfe57b729f5120b436d8e838ecfe8fa084dfbe3081a31914"
 metafile = true
 
 [[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
+metafile = true
+
+[[files]]
 file = "mods/create-liquid-fuel.pw.toml"
 hash = "2ae50d393e9a19b96d6941270333e1016210151e3aad6ecf3693b51275f4e59d"
 metafile = true
@@ -690,6 +695,11 @@ metafile = true
 [[files]]
 file = "mods/create-mechanical-extruder.pw.toml"
 hash = "dd9ffc834ec8790d53e41c0ab6e784158158b69a78ffe4beea719d6b9e493cb8"
+metafile = true
+
+[[files]]
+file = "mods/create-mobile-packages.pw.toml"
+hash = "f341b8307a3a9efd08d777fb4e572351ca0dac96a280efbd6ecb0e838420f905"
 metafile = true
 
 [[files]]
@@ -745,6 +755,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
+metafile = true
+
+[[files]]
+file = "mods/createfluidlogistic.pw.toml"
+hash = "f28b9eab124bcd1557942ffaf22a0ef23aafa697a5245c529f283af39d543aa3"
 metafile = true
 
 [[files]]

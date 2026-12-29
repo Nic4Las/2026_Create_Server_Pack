@@ -9383,6 +9383,10 @@ create_hypertube:tube_scanner_attachment	Tube Scanner Attachment
 create_hypertube:tube_scanner_unfinished	Unfinished Tube Scanner
 create_mechanical_extruder:mechanical_brass_extruder	Mechanical Brass Extruder
 create_mechanical_extruder:mechanical_extruder	Mechanical Extruder
+create_mobile_packages:bee_port	Robo Bee Port
+create_mobile_packages:mobile_packager	Mobile Packager
+create_mobile_packages:portable_stock_ticker	Portable Stock Ticker
+create_mobile_packages:robo_bee	Robo Bee
 create_sa:andesite_exoskeleton_chestplate	Andesite Exoskeleton
 create_sa:andesite_jetpack_chestplate	Andesite Jetpack
 create_sa:blazing_axe	Blazing Axe
@@ -11421,7 +11425,17 @@ createendertransmission:chunk_loader	Chunk Loader
 createendertransmission:energy_transmitter	Energy Transmitter
 createendertransmission:fluid_transmitter	Fluid Transmitter
 createendertransmission:item_transmitter	Item Transmitter
+createfactorycontroller:arithmetic_tube	Arithmetic Tube
+createfactorycontroller:arrangement_marker	Custom Arrangement
+createfactorycontroller:controller_remote	Remote Controller Terminal
+createfactorycontroller:cut_amethyst	Cut Amethyst
+createfactorycontroller:factory_controller	Factory Controller
+createfactorycontroller:fluid_filter	Fluid Filter
+createfactorycontroller:production_pattern	Add new production task
+createfactorycontroller:stock_key	Stock Key
 createlazytick:clock	Lazytick Clock
+createlogisticscontrol:filter_link	Filter Link
+createlogisticscontrol:filter_manifest	Filter Manifest
 createoreexcavation:diamond_drill	Diamond Drill
 createoreexcavation:drill	Iron Drill
 createoreexcavation:drilling_machine	Drilling Machine
@@ -15420,6 +15434,40 @@ farmersdelight:wild_tomatoes	Tomato Shrub
 farmersdelight:wooden_basket	Basket
 farmersdelight:yellow_canvas_sign	Yellow Canvas Sign
 farmersdelight:yellow_hanging_canvas_sign	Yellow Hanging Canvas Sign
+fluidlogistics:compressed_storage_tank	Compressed Storage Tank
+fluidlogistics:copper_basin	Copper Basin
+fluidlogistics:copper_basket	Copper Basket
+fluidlogistics:copper_bucket	Copper Bucket
+fluidlogistics:copper_frogport	Copper Frogport
+fluidlogistics:copper_schematicannon	Copper Schematicannon
+fluidlogistics:empty_fluid_schematic	Empty Fluid Schematic
+fluidlogistics:empty_snow_golem_freezer	Empty Snow Golem Freezer
+fluidlogistics:faucet	Faucet
+fluidlogistics:flow_meter	Flow Meter
+fluidlogistics:fluid_factory_gauge	Fluid Factory Gauge
+fluidlogistics:fluid_hatch	Fluid Hatch
+fluidlogistics:fluid_inventory_access_port	Fluid Inventory Access Port
+fluidlogistics:fluid_package	Fluid Package
+fluidlogistics:fluid_packager	Fluid Packager
+fluidlogistics:fluid_pump	Fluid Pump
+fluidlogistics:fluid_repackager	Unpackager
+fluidlogistics:fluid_schematic	Fluid Schematic
+fluidlogistics:fluid_transporter	Fluid Transporter
+fluidlogistics:hand_pointer	Hand Pointer
+fluidlogistics:horizontal_multi_fluid_tank	Horizontal Multi-Fluid Tank
+fluidlogistics:infinite_fluid_tank	Infinite Fluid Tank
+fluidlogistics:mechanical_fluid_gun	Mechanical Fluid Gun
+fluidlogistics:multi_fluid_access_port	Multi-Fluid Access Port
+fluidlogistics:multi_fluid_tank	Multi-Fluid Tank
+fluidlogistics:oscillating_steam_engine	Oscillating Steam Engine
+fluidlogistics:package_list_filter	Package List Filter
+fluidlogistics:phantom_chain	Phantom Chain
+fluidlogistics:potato_server	Potato Server
+fluidlogistics:redstone_fluid_valve	Redstone Fluid Valve
+fluidlogistics:smart_faucet	Smart Faucet
+fluidlogistics:smart_hopper	Smart Hopper
+fluidlogistics:snow_golem_freezer	Snow Golem Freezer
+fluidlogistics:water_containing_copper_casing	Waterlogged Copper Leaf Casing
 framedblocks:framed_activator_rail_slope	Framed Activator Rail Slope
 framedblocks:framed_adj_double_copycat_panel	Framed Adjustable Double Copycat Panel
 framedblocks:framed_adj_double_copycat_slab	Framed Adjustable Double Copycat Slab

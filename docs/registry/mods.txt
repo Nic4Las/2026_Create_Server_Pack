@@ -39,6 +39,7 @@ create_enchantment_industry	34
 create_high_seas	9
 create_hypertube	8
 create_mechanical_extruder	2
+create_mobile_packages	4
 create_sa	80
 create_submarine	25
 create_tweaked_controllers	1
@@ -49,7 +50,9 @@ createcompression	669
 createdeco	402
 createdieselgenerators	60
 createendertransmission	4
+createfactorycontroller	8
 createlazytick	1
+createlogisticscontrol	2
 createoreexcavation	11
 createrailwaysnavigator	10
 createthrusters	124
@@ -64,6 +67,7 @@ escalated	2
 everycomp	11047
 extra_gauges	14
 farmersdelight	185
+fluidlogistics	34
 framedblocks	214
 ftblibrary	1
 ftbquests	13

@@ -539,7 +539,8 @@
       "summary": "Netherite, the deep Nether and the Archmage's book.",
       "unlocks": {
         "tech": [
-          "Propulsion upgrades for Thrusters"
+          "Propulsion upgrades for Thrusters",
+          "Robo Bees, Bee Ports and the Portable Stock Ticker"
         ],
         "settlement": [
           "Nether Mine Hut",
@@ -595,7 +596,7 @@
         "&eFirst invitation:&r fly the flagship with its Advanced Control Computer to the Nether portal, then sit down together for the server feast.",
         "",
         "&lUnlocks:&r",
-        "- Tech: Propulsion upgrades for Thrusters",
+        "- Tech: Propulsion upgrades for Thrusters, Robo Bees, Bee Ports and the Portable Stock Ticker",
         "- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests",
         "- Adventure: Gateways: Hellish Fortress and Endless Blaze",
         "- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
@@ -616,13 +617,13 @@
         },
         "pointsBeforeTotal": 5250,
         "questsIn": {
-          "tech": 9,
+          "tech": 10,
           "settlement": 14,
           "adventure": 13,
           "magic": 11
         },
         "pointsIn": {
-          "tech": 150,
+          "tech": 170,
           "settlement": 330,
           "adventure": 280,
           "magic": 220
@@ -704,18 +705,18 @@
       "stats": {
         "age": 7,
         "questsBefore": {
-          "tech": 104,
+          "tech": 105,
           "settlement": 78,
           "adventure": 80,
           "magic": 66
         },
         "pointsBefore": {
-          "tech": 1810,
+          "tech": 1830,
           "settlement": 1630,
           "adventure": 1450,
           "magic": 1340
         },
-        "pointsBeforeTotal": 6230,
+        "pointsBeforeTotal": 6250,
         "questsIn": {
           "tech": 11,
           "settlement": 10,
@@ -729,7 +730,7 @@
           "magic": 230
         },
         "pointsDemanded": 3400,
-        "share": 0.5457,
+        "share": 0.544,
         "pathsReachingMin": 4
       }
     },
@@ -812,18 +813,18 @@
       "stats": {
         "age": 8,
         "questsBefore": {
-          "tech": 115,
+          "tech": 116,
           "settlement": 88,
           "adventure": 94,
           "magic": 76
         },
         "pointsBefore": {
-          "tech": 2000,
+          "tech": 2020,
           "settlement": 1870,
           "adventure": 1740,
           "magic": 1570
         },
-        "pointsBeforeTotal": 7180,
+        "pointsBeforeTotal": 7200,
         "questsIn": {
           "tech": 10,
           "settlement": 8,
@@ -837,7 +838,7 @@
           "magic": 220
         },
         "pointsDemanded": 4100,
-        "share": 0.571,
+        "share": 0.5694,
         "pathsReachingMin": 4
       }
     },
@@ -918,18 +919,18 @@
       "stats": {
         "age": 9,
         "questsBefore": {
-          "tech": 125,
+          "tech": 126,
           "settlement": 96,
           "adventure": 107,
           "magic": 87
         },
         "pointsBefore": {
-          "tech": 2180,
+          "tech": 2200,
           "settlement": 2020,
           "adventure": 1990,
           "magic": 1790
         },
-        "pointsBeforeTotal": 7980,
+        "pointsBeforeTotal": 8000,
         "questsIn": {
           "tech": 9,
           "settlement": 8,
@@ -943,7 +944,7 @@
           "magic": 180
         },
         "pointsDemanded": 4700,
-        "share": 0.589,
+        "share": 0.5875,
         "pathsReachingMin": 4
       }
     },
@@ -1025,18 +1026,18 @@
       "stats": {
         "age": 10,
         "questsBefore": {
-          "tech": 134,
+          "tech": 135,
           "settlement": 104,
           "adventure": 116,
           "magic": 96
         },
         "pointsBefore": {
-          "tech": 2360,
+          "tech": 2380,
           "settlement": 2220,
           "adventure": 2200,
           "magic": 1970
         },
-        "pointsBeforeTotal": 8750,
+        "pointsBeforeTotal": 8770,
         "questsIn": {
           "tech": 8,
           "settlement": 10,
@@ -1050,7 +1051,7 @@
           "magic": 200
         },
         "pointsDemanded": 5300,
-        "share": 0.6057,
+        "share": 0.6043,
         "pathsReachingMin": 4
       }
     }
@@ -1892,6 +1893,9 @@
       "icon": "minecraft:netherite_ingot",
       "opensInAge": 6,
       "locks": {
+        "mods": [
+          "create_mobile_packages"
+        ],
         "items": [
           {
             "id": "createthrusters:propulsion_upgrade_t1",
@@ -6253,7 +6257,7 @@
       ],
       "rewards": [],
       "x": 48.0,
-      "y": 2.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -6394,7 +6398,7 @@
       ],
       "rewards": [],
       "x": 54.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -6586,7 +6590,7 @@
       ],
       "rewards": [],
       "x": 48.0,
-      "y": 4.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6622,7 +6626,7 @@
       ],
       "rewards": [],
       "x": 50.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -6768,6 +6772,53 @@
       ],
       "rewards": [],
       "x": 50.0,
+      "y": 2.0,
+      "manualPosition": false
+    },
+    {
+      "key": "tech.bee_mail",
+      "id": "06E1000000000694",
+      "path": "tech",
+      "age": 6,
+      "title": "Bee Mail",
+      "goal": "make a Robo Bee, a Bee Port and a Portable Stock Ticker.",
+      "howto": "place the Bee Port next to a chest and put the Robo Bee inside. Link the port and the Portable Stock Ticker to your Stock Link network. Order from anywhere near your base: the bee flies the package to you.",
+      "note": null,
+      "points": 20,
+      "icon": "create_mobile_packages:robo_bee",
+      "size": "normal",
+      "optional": false,
+      "start": false,
+      "deps": [
+        "tech.high_logistics"
+      ],
+      "dependencyIds": [
+        "06E1000000000129",
+        "06E1000000000256"
+      ],
+      "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "create_mobile_packages:robo_bee",
+          "id": "06E1000000000695"
+        },
+        {
+          "type": "item",
+          "item": "create_mobile_packages:bee_port",
+          "id": "06E1000000000696"
+        },
+        {
+          "type": "item",
+          "item": "create_mobile_packages:portable_stock_ticker",
+          "id": "06E1000000000697"
+        }
+      ],
+      "rewards": [],
+      "x": 58.0,
       "y": 0.0,
       "manualPosition": false
     },
@@ -6803,7 +6854,7 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
+      "x": 60.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -6837,7 +6888,7 @@
         }
       ],
       "rewards": [],
-      "x": 60.0,
+      "x": 58.0,
       "y": 4.0,
       "manualPosition": false
     },
@@ -6952,8 +7003,8 @@
         }
       ],
       "rewards": [],
-      "x": 58.0,
-      "y": 6.0,
+      "x": 60.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -7040,7 +7091,7 @@
       ],
       "rewards": [],
       "x": 58.0,
-      "y": 10.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -7077,8 +7128,8 @@
         }
       ],
       "rewards": [],
-      "x": 60.0,
-      "y": 2.0,
+      "x": 58.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {

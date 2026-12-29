@@ -39,6 +39,9 @@
     { "id": "ars_elemancy:silt_essence", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_elemancy:tempest_essence", "unlock_actions": ["pickup", "loot"] }
   ],
+  "mods": [
+    "create_mobile_packages"
+  ],
   "recipes": [
     "gateways:hellish_fortress",
     "gateways:endless/blaze"

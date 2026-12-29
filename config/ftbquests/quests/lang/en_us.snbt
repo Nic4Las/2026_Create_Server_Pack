@@ -225,7 +225,7 @@
 		"&eFirst invitation:&r fly the flagship with its Advanced Control Computer to the Nether portal, then sit down together for the server feast."
 		""
 		"&lUnlocks:&r"
-		"- Tech: Propulsion upgrades for Thrusters"
+		"- Tech: Propulsion upgrades for Thrusters, Robo Bees, Bee Ports and the Portable Stock Ticker"
 		"- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests"
 		"- Adventure: Gateways: Hellish Fortress and Endless Blaze"
 		"- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
@@ -4666,6 +4666,15 @@
 		"&aFor the shared chest (one claim): 16 Hot Air Envelope"
 	]
 	quest.06E1000000000665.title: "Light the burner"
+	quest.06E1000000000694.quest_desc: [
+		"&lGoal:&r make a Robo Bee, a Bee Port and a Portable Stock Ticker."
+		""
+		"&lHow to:&r place the Bee Port next to a chest and put the Robo Bee inside. Link the port and the Portable Stock Ticker to your Stock Link network. Order from anywhere near your base: the bee flies the package to you."
+		""
+		"&bReward: 20 Age Points for the server"
+		"&7Opens in Age 6."
+	]
+	quest.06E1000000000694.title: "Bee Mail"
 	task.06E1000000000101.title: "Age 1: First Smoke has begun"
 	task.06E1000000000102.title: "Server-wide Age Points"
 	task.06E1000000000103.title: "Paths that contributed 40+ points"

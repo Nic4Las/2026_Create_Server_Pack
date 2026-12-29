@@ -343,13 +343,15 @@
       ],
       "unlocks": {
         "tech": [
-          "Propulsion upgrades for Thrusters"
+          "Propulsion upgrades for Thrusters",
+          "Robo Bees, Bee Ports and the Portable Stock Ticker"
         ],
         "settlement": ["Nether Mine Hut", "Netherite Backpack and netherite chests"],
         "adventure": ["Gateways: Hellish Fortress and Endless Blaze"],
         "magic": ["Elemancy dual essences", "Glyphs of Blink and Exchange (need the Archmage book)", "Air foci (need Wilden Wings)"]
       },
       "locks": {
+        "mods": ["create_mobile_packages"],
         "items": [
           {"id": "createthrusters:propulsion_upgrade_t1", "unlock_actions": ["pickup", "loot"]},
           {"id": "createthrusters:propulsion_upgrade_t2", "unlock_actions": ["pickup", "loot"]},

@@ -1458,6 +1458,21 @@
       ]
     },
     {
+      "key": "tech.bee_mail",
+      "age": 6,
+      "title": "Bee Mail",
+      "goal": "make a Robo Bee, a Bee Port and a Portable Stock Ticker.",
+      "howto": "place the Bee Port next to a chest and put the Robo Bee inside. Link the port and the Portable Stock Ticker to your Stock Link network. Order from anywhere near your base: the bee flies the package to you.",
+      "points": 20,
+      "icon": "create_mobile_packages:robo_bee",
+      "deps": ["tech.high_logistics"],
+      "tasks": [
+        {"type": "item", "item": "create_mobile_packages:robo_bee"},
+        {"type": "item", "item": "create_mobile_packages:bee_port"},
+        {"type": "item", "item": "create_mobile_packages:portable_stock_ticker"}
+      ]
+    },
+    {
       "key": "tech.lava_suit",
       "age": 6,
       "title": "Swimming with the Striders",

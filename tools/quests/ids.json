@@ -1431,5 +1431,9 @@
   "magic.imbuement#r1": "06E1000000000690",
   "magic.scribe#r1": "06E1000000000691",
   "magic.apparatus#r1": "06E1000000000692",
-  "magic.source_works#r1": "06E1000000000693"
+  "magic.source_works#r1": "06E1000000000693",
+  "tech.bee_mail": "06E1000000000694",
+  "tech.bee_mail#1": "06E1000000000695",
+  "tech.bee_mail#2": "06E1000000000696",
+  "tech.bee_mail#3": "06E1000000000697"
 }
