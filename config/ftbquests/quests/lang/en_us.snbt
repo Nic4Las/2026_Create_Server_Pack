@@ -227,7 +227,7 @@
 		"&lUnlocks:&r"
 		"- Tech: Propulsion upgrades for Thrusters, Robo Bees, Bee Ports and the Portable Stock Ticker"
 		"- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests"
-		"- Adventure: Gateways: Hellish Fortress and Endless Blaze"
+		"- Adventure: Gateways: Hellish Fortress, Endless Blaze and Summit"
 		"- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
 	]
 	quest.06E1000000000129.quest_subtitle: "Pin this quest to follow it on your screen"
@@ -269,7 +269,7 @@
 		"&lUnlocks:&r"
 		"- Tech: Levitite for floating ships, Levitite, weightless and super-light copycats, End stone for Ender track"
 		"- Settlement: End stone and purpur for building, Chorus fruit for Knowledge of the End"
-		"- Adventure: The End, Summit Gateways"
+		"- Adventure: The End, Pinnacle Gateways"
 		"- Magic: Endshelves, Ender Source Jar, Brass Bookshelf"
 	]
 	quest.06E100000000012B.quest_subtitle: "Pin this quest to follow it on your screen"
@@ -307,7 +307,7 @@
 		"&lUnlocks:&r"
 		"- Tech: Celebration Thruster, Chunk Loader, Overpowered automata cores, Affix Augmentor, affix templates and Blaze Composer, Everlasting and Inception upgrades"
 		"- Settlement: Productivity Omega upgrade (needs Nether Stars), Capstone group projects"
-		"- Adventure: Pinnacle Gateways, Capstone trophies"
+		"- Adventure: Capstone trophies"
 		"- Magic: Warp Nexus and warp indexes, Library of Alexandria, Draconic Endshelf, Focus of Elemancy"
 	]
 	quest.06E100000000012D.quest_subtitle: "Pin this quest to follow it on your screen"
@@ -1154,10 +1154,10 @@
 	quest.06E100000000018A.quest_desc: [
 		"&lGoal:&r as a group, complete a Pinnacle Gateway."
 		""
-		"&lHow to:&r craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it the last server event."
+		"&lHow to:&r craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop, and Infused Breath, made from Dragon's Breath at 80 Eterna. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it an event for the whole group."
 		""
 		"&bReward: 40 Age Points for the server"
-		"&7Opens in Age 10."
+		"&7Opens in Age 8."
 	]
 	quest.06E100000000018A.title: "Pinnacle gate"
 	quest.06E100000000018B.quest_desc: [
@@ -3642,7 +3642,7 @@
 		"&lHow to:&r craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group."
 		""
 		"&bReward: 40 Age Points for the server"
-		"&7Opens in Age 9."
+		"&7Opens in Age 6."
 	]
 	quest.06E100000000051C.title: "Reach the summit"
 	quest.06E100000000051D.quest_desc: [

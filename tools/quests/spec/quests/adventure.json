@@ -1117,6 +1117,21 @@
         { "type": "structure", "structure": "#shared_ages:nether_builds", "title": "Find a strange building", "icon": "create:fluid_tank" }
       ]
     },
+    {
+      "key": "adventure.summit_gate",
+      "age": 6,
+      "optional": true,
+      "size": "big",
+      "title": "Reach the summit",
+      "goal": "as a group, complete a Summit Gateway.",
+      "howto": "craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group.",
+      "points": 40,
+      "icon": "gateways:gate_pearl",
+      "deps": ["adventure.gateway"],
+      "tasks": [
+        { "type": "advancement", "advancement": "apotheosis:gateways/summit", "title": "Complete a Summit Gateway", "icon": "gateways:gate_pearl" }
+      ]
+    },
 
     {
       "key": "adventure.follow_eye",
@@ -1497,6 +1512,21 @@
         { "type": "advancement", "advancement": "enderscape:pull_item_with_attractor", "title": "Pull an item with the attractor", "icon": "enderscape:magnia_attractor" }
       ]
     },
+    {
+      "key": "adventure.pinnacle_gate",
+      "age": 8,
+      "optional": true,
+      "size": "big",
+      "title": "Pinnacle gate",
+      "goal": "as a group, complete a Pinnacle Gateway.",
+      "howto": "craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop, and Infused Breath, made from Dragon's Breath at 80 Eterna. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it an event for the whole group.",
+      "points": 40,
+      "icon": "gateways:gate_pearl",
+      "deps": [],
+      "tasks": [
+        { "type": "advancement", "advancement": "apotheosis:gateways/pinnacle", "title": "Complete a Pinnacle Gateway", "icon": "gateways:gate_pearl" }
+      ]
+    },
 
     {
       "key": "adventure.end_city",
@@ -1606,21 +1636,6 @@
         { "type": "structure", "structure": "nova_structures:end_ship", "title": "Find an End ship", "icon": "minecraft:purpur_pillar" }
       ]
     },
-    {
-      "key": "adventure.summit_gate",
-      "age": 9,
-      "optional": true,
-      "size": "big",
-      "title": "Reach the summit",
-      "goal": "as a group, complete a Summit Gateway.",
-      "howto": "craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group.",
-      "points": 40,
-      "icon": "gateways:gate_pearl",
-      "deps": ["adventure.gateway"],
-      "tasks": [
-        { "type": "advancement", "advancement": "apotheosis:gateways/summit", "title": "Complete a Summit Gateway", "icon": "gateways:gate_pearl" }
-      ]
-    },
 
     {
       "key": "adventure.wanderer",
@@ -1713,21 +1728,6 @@
       "deps": [],
       "tasks": [
         { "type": "advancement", "advancement": "minecraft:adventure/play_jukebox_in_meadows", "title": "Play a disc in a meadow", "icon": "minecraft:jukebox" }
-      ]
-    },
-    {
-      "key": "adventure.pinnacle_gate",
-      "age": 10,
-      "optional": true,
-      "size": "big",
-      "title": "Pinnacle gate",
-      "goal": "as a group, complete a Pinnacle Gateway.",
-      "howto": "craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it the last server event.",
-      "points": 40,
-      "icon": "gateways:gate_pearl",
-      "deps": [],
-      "tasks": [
-        { "type": "advancement", "advancement": "apotheosis:gateways/pinnacle", "title": "Complete a Pinnacle Gateway", "icon": "gateways:gate_pearl" }
       ]
     },
     {

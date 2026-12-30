@@ -718,8 +718,8 @@
 			tasks: [
 				{ id: "06E10000000003FE", icon: { id: "minecraft:dark_oak_log" }, structure: "#shared_ages:mansions", type: "structure" }
 			]
-			x: 34.0d
-			y: 6.0d
+			x: 30.0d
+			y: 10.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false }
@@ -731,7 +731,7 @@
 				{ id: "06E10000000003FF", icon: { id: "minecraft:sculk" }, structure: "minecraft:ancient_city", type: "structure" }
 			]
 			x: 30.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000156"]
@@ -742,7 +742,7 @@
 				{ id: "06E1000000000400", icon: { id: "minecraft:sculk_sensor" }, advancement: "minecraft:adventure/avoid_vibration", criterion: "", type: "advancement" }
 			]
 			x: 32.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["06E1000000000156"]
@@ -753,7 +753,7 @@
 				{ id: "06E1000000000401", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 			]
 			x: 32.0d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false }
@@ -765,7 +765,7 @@
 				{ id: "06E1000000000402", icon: { id: "minecraft:packed_ice" }, structure: "#shared_ages:frozen_forts", type: "structure" }
 			]
 			x: 30.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false }
@@ -777,7 +777,7 @@
 				{ id: "06E1000000000403", icon: { id: "minecraft:bookshelf" }, advancement: "idas:archmages_tower", criterion: "", type: "advancement" }
 			]
 			x: 34.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false }
@@ -789,7 +789,7 @@
 				{ id: "06E1000000000404", icon: { id: "minecraft:iron_chestplate" }, advancement: "apotheosis:progression/frontier", criterion: "", type: "advancement" }
 			]
 			x: 30.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false, 06E1000000000146: false }
@@ -800,7 +800,7 @@
 			tasks: [
 				{ id: "06E1000000000614", item: { count: 1, id: "apotheosis:simple_reforging_table" }, type: "item" }
 			]
-			x: 30.0d
+			x: 32.0d
 			y: 2.0d
 		}
 		{
@@ -813,8 +813,8 @@
 			tasks: [
 				{ id: "06E1000000000406", icon: { id: "minecraft:iron_axe" }, structure: "#shared_ages:dungeon_medium", type: "structure" }
 			]
-			x: 32.0d
-			y: 6.0d
+			x: 34.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06E100000000015B"]
@@ -826,7 +826,7 @@
 				{ id: "06E1000000000407", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/frontier", criterion: "", type: "advancement" }
 			]
 			x: 32.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dep_line_visibility: { 06E1000000000128: false, 06E1000000000146: false }
@@ -1023,6 +1023,21 @@
 			]
 			x: 38.0d
 			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E1000000000129: false }
+			dependencies: ["06E1000000000129" "06E100000000015E"]
+			icon: { id: "gateways:gate_pearl" }
+			id: "06E100000000051C"
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=adventure" "points=40"]
+			tasks: [
+				{ id: "06E1000000000622", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/summit", criterion: "", type: "advancement" }
+			]
+			x: 38.0d
+			y: 10.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000012A: false }
@@ -1333,7 +1348,7 @@
 				{ id: "06E100000000061E", icon: { id: "minecraft:filled_map" }, structure: "#shared_ages:wonders", type: "structure" }
 			]
 			x: 60.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000012B: false, 06E100000000050F: false }
@@ -1345,8 +1360,8 @@
 			tasks: [
 				{ id: "06E100000000061F", icon: { id: "minecraft:pitcher_pod" }, advancement: "minecraft:husbandry/plant_any_sniffer_seed", criterion: "", type: "advancement" }
 			]
-			x: 60.0d
-			y: 6.0d
+			x: 54.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["06E100000000017D"]
@@ -1359,6 +1374,21 @@
 			]
 			x: 60.0d
 			y: 2.0d
+		}
+		{
+			dep_line_visibility: { 06E100000000012B: false }
+			dependencies: ["06E100000000012B"]
+			icon: { id: "gateways:gate_pearl" }
+			id: "06E100000000018A"
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tags: ["ages_points" "path=adventure" "points=40"]
+			tasks: [
+				{ id: "06E1000000000436", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/pinnacle", criterion: "", type: "advancement" }
+			]
+			x: 60.0d
+			y: 4.0d
 		}
 		{
 			dep_line_visibility: { 06E100000000012C: false }
@@ -1458,21 +1488,6 @@
 			y: 6.0d
 		}
 		{
-			dep_line_visibility: { 06E100000000012C: false, 06E100000000015E: false }
-			dependencies: ["06E100000000012C" "06E100000000015E"]
-			icon: { id: "gateways:gate_pearl" }
-			id: "06E100000000051C"
-			optional: true
-			shape: "gear"
-			size: 1.5d
-			tags: ["ages_points" "path=adventure" "points=40"]
-			tasks: [
-				{ id: "06E1000000000622", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/summit", criterion: "", type: "advancement" }
-			]
-			x: 64.0d
-			y: 0.0d
-		}
-		{
 			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:filled_map" }
@@ -1562,21 +1577,6 @@
 		{
 			dep_line_visibility: { 06E100000000012D: false }
 			dependencies: ["06E100000000012D"]
-			icon: { id: "gateways:gate_pearl" }
-			id: "06E100000000018A"
-			optional: true
-			shape: "gear"
-			size: 1.5d
-			tags: ["ages_points" "path=adventure" "points=40"]
-			tasks: [
-				{ id: "06E1000000000436", icon: { id: "gateways:gate_pearl" }, advancement: "apotheosis:gateways/pinnacle", criterion: "", type: "advancement" }
-			]
-			x: 70.0d
-			y: 8.0d
-		}
-		{
-			dep_line_visibility: { 06E100000000012D: false }
-			dependencies: ["06E100000000012D"]
 			icon: { id: "minecraft:item_frame" }
 			id: "06E100000000018B"
 			optional: true
@@ -1584,7 +1584,7 @@
 			tasks: [
 				{ id: "06E1000000000437", type: "checkmark" }
 			]
-			x: 72.0d
+			x: 70.0d
 			y: 8.0d
 		}
 	]

@@ -23,8 +23,5 @@
     { "id": "apothic_enchanting:ender_library", "unlock_actions": ["pickup", "loot"] },
     { "id": "apothic_enchanting:draconic_endshelf", "unlock_actions": ["pickup", "loot"] },
     { "id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"] }
-  ],
-  "recipes": [
-    "apotheosis:gateways/tiered/pinnacle"
   ]
 }

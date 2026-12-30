@@ -347,7 +347,7 @@
           "Robo Bees, Bee Ports and the Portable Stock Ticker"
         ],
         "settlement": ["Nether Mine Hut", "Netherite Backpack and netherite chests"],
-        "adventure": ["Gateways: Hellish Fortress and Endless Blaze"],
+        "adventure": ["Gateways: Hellish Fortress, Endless Blaze and Summit"],
         "magic": ["Elemancy dual essences", "Glyphs of Blink and Exchange (need the Archmage book)", "Air foci (need Wilden Wings)"]
       },
       "locks": {
@@ -388,7 +388,7 @@
           {"id": "ars_elemancy:silt_essence", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_elemancy:tempest_essence", "unlock_actions": ["pickup", "loot"]}
         ],
-        "recipes": ["gateways:hellish_fortress", "gateways:endless/blaze"]
+        "recipes": ["gateways:hellish_fortress", "gateways:endless/blaze", "apotheosis:gateways/tiered/summit"]
       }
     },
     {
@@ -454,7 +454,7 @@
       "unlocks": {
         "tech": ["Levitite for floating ships", "Levitite, weightless and super-light copycats", "End stone for Ender track"],
         "settlement": ["End stone and purpur for building", "Chorus fruit for Knowledge of the End"],
-        "adventure": ["The End", "Summit Gateways"],
+        "adventure": ["The End", "Pinnacle Gateways"],
         "magic": ["Endshelves", "Ender Source Jar", "Brass Bookshelf"]
       },
       "locks": {
@@ -476,7 +476,7 @@
           {"id": "create_enchantment_industry:brass_bookshelf", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_additions:ender_source_jar", "unlock_actions": ["pickup", "loot"]}
         ],
-        "recipes": ["apotheosis:gateways/tiered/summit"]
+        "recipes": ["apotheosis:gateways/tiered/pinnacle"]
       }
     },
     {
@@ -533,7 +533,7 @@
       "unlocks": {
         "tech": ["Celebration Thruster", "Chunk Loader", "Overpowered automata cores", "Affix Augmentor, affix templates and Blaze Composer", "Everlasting and Inception upgrades"],
         "settlement": ["Productivity Omega upgrade (needs Nether Stars)", "Capstone group projects"],
-        "adventure": ["Pinnacle Gateways", "Capstone trophies"],
+        "adventure": ["Capstone trophies"],
         "magic": ["Warp Nexus and warp indexes", "Library of Alexandria", "Draconic Endshelf", "Focus of Elemancy"]
       },
       "locks": {
@@ -557,8 +557,7 @@
           {"id": "apothic_enchanting:ender_library", "unlock_actions": ["pickup", "loot"]},
           {"id": "apothic_enchanting:draconic_endshelf", "unlock_actions": ["pickup", "loot"]},
           {"id": "ars_elemancy:elemancer_focus", "unlock_actions": ["pickup", "loot"]}
-        ],
-        "recipes": ["apotheosis:gateways/tiered/pinnacle"]
+        ]
       }
     }
   ]

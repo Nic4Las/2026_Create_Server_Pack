@@ -547,7 +547,7 @@
           "Netherite Backpack and netherite chests"
         ],
         "adventure": [
-          "Gateways: Hellish Fortress and Endless Blaze"
+          "Gateways: Hellish Fortress, Endless Blaze and Summit"
         ],
         "magic": [
           "Elemancy dual essences",
@@ -598,7 +598,7 @@
         "&lUnlocks:&r",
         "- Tech: Propulsion upgrades for Thrusters, Robo Bees, Bee Ports and the Portable Stock Ticker",
         "- Settlement: Nether Mine Hut, Netherite Backpack and netherite chests",
-        "- Adventure: Gateways: Hellish Fortress and Endless Blaze",
+        "- Adventure: Gateways: Hellish Fortress, Endless Blaze and Summit",
         "- Magic: Elemancy dual essences, Glyphs of Blink and Exchange (need the Archmage book), Air foci (need Wilden Wings)"
       ],
       "stats": {
@@ -619,13 +619,13 @@
         "questsIn": {
           "tech": 10,
           "settlement": 14,
-          "adventure": 13,
+          "adventure": 14,
           "magic": 11
         },
         "pointsIn": {
           "tech": 170,
           "settlement": 330,
-          "adventure": 280,
+          "adventure": 320,
           "magic": 220
         },
         "pointsDemanded": 2700,
@@ -707,16 +707,16 @@
         "questsBefore": {
           "tech": 105,
           "settlement": 78,
-          "adventure": 80,
+          "adventure": 81,
           "magic": 66
         },
         "pointsBefore": {
           "tech": 1830,
           "settlement": 1630,
-          "adventure": 1450,
+          "adventure": 1490,
           "magic": 1340
         },
-        "pointsBeforeTotal": 6250,
+        "pointsBeforeTotal": 6290,
         "questsIn": {
           "tech": 11,
           "settlement": 10,
@@ -730,7 +730,7 @@
           "magic": 230
         },
         "pointsDemanded": 3400,
-        "share": 0.544,
+        "share": 0.5405,
         "pathsReachingMin": 4
       }
     },
@@ -752,7 +752,7 @@
         ],
         "adventure": [
           "The End",
-          "Summit Gateways"
+          "Pinnacle Gateways"
         ],
         "magic": [
           "Endshelves",
@@ -807,7 +807,7 @@
         "&lUnlocks:&r",
         "- Tech: Levitite for floating ships, Levitite, weightless and super-light copycats, End stone for Ender track",
         "- Settlement: End stone and purpur for building, Chorus fruit for Knowledge of the End",
-        "- Adventure: The End, Summit Gateways",
+        "- Adventure: The End, Pinnacle Gateways",
         "- Magic: Endshelves, Ender Source Jar, Brass Bookshelf"
       ],
       "stats": {
@@ -815,30 +815,30 @@
         "questsBefore": {
           "tech": 116,
           "settlement": 88,
-          "adventure": 94,
+          "adventure": 95,
           "magic": 76
         },
         "pointsBefore": {
           "tech": 2020,
           "settlement": 1870,
-          "adventure": 1740,
+          "adventure": 1780,
           "magic": 1570
         },
-        "pointsBeforeTotal": 7200,
+        "pointsBeforeTotal": 7240,
         "questsIn": {
           "tech": 10,
           "settlement": 8,
-          "adventure": 13,
+          "adventure": 14,
           "magic": 11
         },
         "pointsIn": {
           "tech": 180,
           "settlement": 150,
-          "adventure": 250,
+          "adventure": 290,
           "magic": 220
         },
         "pointsDemanded": 4100,
-        "share": 0.5694,
+        "share": 0.5663,
         "pathsReachingMin": 4
       }
     },
@@ -921,30 +921,30 @@
         "questsBefore": {
           "tech": 126,
           "settlement": 96,
-          "adventure": 107,
+          "adventure": 109,
           "magic": 87
         },
         "pointsBefore": {
           "tech": 2200,
           "settlement": 2020,
-          "adventure": 1990,
+          "adventure": 2070,
           "magic": 1790
         },
-        "pointsBeforeTotal": 8000,
+        "pointsBeforeTotal": 8080,
         "questsIn": {
           "tech": 9,
           "settlement": 8,
-          "adventure": 9,
+          "adventure": 8,
           "magic": 9
         },
         "pointsIn": {
           "tech": 180,
           "settlement": 200,
-          "adventure": 210,
+          "adventure": 170,
           "magic": 180
         },
         "pointsDemanded": 4700,
-        "share": 0.5875,
+        "share": 0.5817,
         "pathsReachingMin": 4
       }
     },
@@ -967,7 +967,6 @@
           "Capstone group projects"
         ],
         "adventure": [
-          "Pinnacle Gateways",
           "Capstone trophies"
         ],
         "magic": [
@@ -1020,7 +1019,7 @@
         "&lUnlocks:&r",
         "- Tech: Celebration Thruster, Chunk Loader, Overpowered automata cores, Affix Augmentor, affix templates and Blaze Composer, Everlasting and Inception upgrades",
         "- Settlement: Productivity Omega upgrade (needs Nether Stars), Capstone group projects",
-        "- Adventure: Pinnacle Gateways, Capstone trophies",
+        "- Adventure: Capstone trophies",
         "- Magic: Warp Nexus and warp indexes, Library of Alexandria, Draconic Endshelf, Focus of Elemancy"
       ],
       "stats": {
@@ -1028,30 +1027,30 @@
         "questsBefore": {
           "tech": 135,
           "settlement": 104,
-          "adventure": 116,
+          "adventure": 117,
           "magic": 96
         },
         "pointsBefore": {
           "tech": 2380,
           "settlement": 2220,
-          "adventure": 2200,
+          "adventure": 2240,
           "magic": 1970
         },
-        "pointsBeforeTotal": 8770,
+        "pointsBeforeTotal": 8810,
         "questsIn": {
           "tech": 8,
           "settlement": 10,
-          "adventure": 8,
+          "adventure": 7,
           "magic": 9
         },
         "pointsIn": {
           "tech": 200,
           "settlement": 250,
-          "adventure": 190,
+          "adventure": 150,
           "magic": 200
         },
         "pointsDemanded": 5300,
-        "share": 0.6043,
+        "share": 0.6016,
         "pathsReachingMin": 4
       }
     }
@@ -1197,9 +1196,6 @@
               "loot"
             ]
           }
-        ],
-        "recipes": [
-          "apotheosis:gateways/tiered/pinnacle"
         ]
       }
     },
@@ -2138,7 +2134,8 @@
         ],
         "recipes": [
           "gateways:hellish_fortress",
-          "gateways:endless/blaze"
+          "gateways:endless/blaze",
+          "apotheosis:gateways/tiered/summit"
         ]
       }
     },
@@ -2331,7 +2328,7 @@
           }
         ],
         "recipes": [
-          "apotheosis:gateways/tiered/summit"
+          "apotheosis:gateways/tiered/pinnacle"
         ]
       }
     },
@@ -16727,8 +16724,8 @@
         }
       ],
       "rewards": [],
-      "x": 34.0,
-      "y": 6.0,
+      "x": 30.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -16764,7 +16761,7 @@
       ],
       "rewards": [],
       "x": 30.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16800,7 +16797,7 @@
       ],
       "rewards": [],
       "x": 32.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -16834,7 +16831,7 @@
       ],
       "rewards": [],
       "x": 32.0,
-      "y": 2.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -16870,7 +16867,7 @@
       ],
       "rewards": [],
       "x": 30.0,
-      "y": 6.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -16906,7 +16903,7 @@
       ],
       "rewards": [],
       "x": 34.0,
-      "y": 2.0,
+      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -16942,7 +16939,7 @@
       ],
       "rewards": [],
       "x": 30.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -16979,7 +16976,7 @@
         }
       ],
       "rewards": [],
-      "x": 30.0,
+      "x": 32.0,
       "y": 2.0,
       "manualPosition": false
     },
@@ -17015,8 +17012,8 @@
         }
       ],
       "rewards": [],
-      "x": 32.0,
-      "y": 6.0,
+      "x": 34.0,
+      "y": 2.0,
       "manualPosition": false
     },
     {
@@ -17052,7 +17049,7 @@
       ],
       "rewards": [],
       "x": 32.0,
-      "y": 0.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -17660,6 +17657,45 @@
       "rewards": [],
       "x": 38.0,
       "y": 2.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.summit_gate",
+      "id": "06E100000000051C",
+      "path": "adventure",
+      "age": 6,
+      "title": "Reach the summit",
+      "goal": "as a group, complete a Summit Gateway.",
+      "howto": "craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group.",
+      "note": null,
+      "points": 40,
+      "icon": "gateways:gate_pearl",
+      "size": "big",
+      "optional": true,
+      "start": false,
+      "deps": [
+        "adventure.gateway"
+      ],
+      "dependencyIds": [
+        "06E1000000000129",
+        "06E100000000015E"
+      ],
+      "dependsOnAge": 6,
+      "hiddenLines": [
+        "06E1000000000129"
+      ],
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "apotheosis:gateways/summit",
+          "title": "Complete a Summit Gateway",
+          "icon": "gateways:gate_pearl",
+          "id": "06E1000000000622"
+        }
+      ],
+      "rewards": [],
+      "x": 38.0,
+      "y": 10.0,
       "manualPosition": false
     },
     {
@@ -18629,7 +18665,7 @@
       ],
       "rewards": [],
       "x": 60.0,
-      "y": 4.0,
+      "y": 6.0,
       "manualPosition": false
     },
     {
@@ -18668,8 +18704,8 @@
         }
       ],
       "rewards": [],
-      "x": 60.0,
-      "y": 6.0,
+      "x": 54.0,
+      "y": 8.0,
       "manualPosition": false
     },
     {
@@ -18706,6 +18742,42 @@
       "rewards": [],
       "x": 60.0,
       "y": 2.0,
+      "manualPosition": false
+    },
+    {
+      "key": "adventure.pinnacle_gate",
+      "id": "06E100000000018A",
+      "path": "adventure",
+      "age": 8,
+      "title": "Pinnacle gate",
+      "goal": "as a group, complete a Pinnacle Gateway.",
+      "howto": "craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop, and Infused Breath, made from Dragon's Breath at 80 Eterna. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it an event for the whole group.",
+      "note": null,
+      "points": 40,
+      "icon": "gateways:gate_pearl",
+      "size": "big",
+      "optional": true,
+      "start": false,
+      "deps": [],
+      "dependencyIds": [
+        "06E100000000012B"
+      ],
+      "dependsOnAge": 8,
+      "hiddenLines": [
+        "06E100000000012B"
+      ],
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "apotheosis:gateways/pinnacle",
+          "title": "Complete a Pinnacle Gateway",
+          "icon": "gateways:gate_pearl",
+          "id": "06E1000000000436"
+        }
+      ],
+      "rewards": [],
+      "x": 60.0,
+      "y": 4.0,
       "manualPosition": false
     },
     {
@@ -18994,46 +19066,6 @@
       "rewards": [],
       "x": 66.0,
       "y": 6.0,
-      "manualPosition": false
-    },
-    {
-      "key": "adventure.summit_gate",
-      "id": "06E100000000051C",
-      "path": "adventure",
-      "age": 9,
-      "title": "Reach the summit",
-      "goal": "as a group, complete a Summit Gateway.",
-      "howto": "craft the Summit gate pearl from 2 blaze powder, a ghast tear, 2 arcane sands, an Eye of Ender and 3 Gem Dust. Arcane sands come from salvaging purple-named gear. Waves of strong monsters come out. Make it an event for the whole group.",
-      "note": null,
-      "points": 40,
-      "icon": "gateways:gate_pearl",
-      "size": "big",
-      "optional": true,
-      "start": false,
-      "deps": [
-        "adventure.gateway"
-      ],
-      "dependencyIds": [
-        "06E100000000012C",
-        "06E100000000015E"
-      ],
-      "dependsOnAge": 9,
-      "hiddenLines": [
-        "06E100000000012C",
-        "06E100000000015E"
-      ],
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "apotheosis:gateways/summit",
-          "title": "Complete a Summit Gateway",
-          "icon": "gateways:gate_pearl",
-          "id": "06E1000000000622"
-        }
-      ],
-      "rewards": [],
-      "x": 64.0,
-      "y": 0.0,
       "manualPosition": false
     },
     {
@@ -19329,42 +19361,6 @@
       "manualPosition": false
     },
     {
-      "key": "adventure.pinnacle_gate",
-      "id": "06E100000000018A",
-      "path": "adventure",
-      "age": 10,
-      "title": "Pinnacle gate",
-      "goal": "as a group, complete a Pinnacle Gateway.",
-      "howto": "craft the Pinnacle gate pearl. It needs a Sigil of Malice, which only Apotheosis bosses drop. Build an arena with walls and light. Bring your best gear, totems and golden apples. Make it the last server event.",
-      "note": null,
-      "points": 40,
-      "icon": "gateways:gate_pearl",
-      "size": "big",
-      "optional": true,
-      "start": false,
-      "deps": [],
-      "dependencyIds": [
-        "06E100000000012D"
-      ],
-      "dependsOnAge": 10,
-      "hiddenLines": [
-        "06E100000000012D"
-      ],
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "apotheosis:gateways/pinnacle",
-          "title": "Complete a Pinnacle Gateway",
-          "icon": "gateways:gate_pearl",
-          "id": "06E1000000000436"
-        }
-      ],
-      "rewards": [],
-      "x": 70.0,
-      "y": 8.0,
-      "manualPosition": false
-    },
-    {
       "key": "adventure.trophy_wall",
       "id": "06E100000000018B",
       "path": "adventure",
@@ -19394,7 +19390,7 @@
         }
       ],
       "rewards": [],
-      "x": 72.0,
+      "x": 70.0,
       "y": 8.0,
       "manualPosition": false
     },

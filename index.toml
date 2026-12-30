@@ -23,7 +23,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventure.snbt"
-hash = "82ef110e009a8f93b8085fcd261f782a1aac9a17abf8428c1c75846d621ad302"
+hash = "699719190ffe80795c493af2834bcadc33ba89be0acfffb6cdc3a53bc2a4926c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ages.snbt"
@@ -47,11 +47,11 @@ hash = "dc1606250f001dca6f7bc1cb06af2654359c9982d11dda9cac62d8652d2fd59f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7971efb2e3ef52527c1ce25c9463e054138f7d9a796160254c96c52ea9ee8c43"
+hash = "210bea501fc6db8ee69519e0a067cb862e73d4bdb47fb9b4c393b788d316ef0c"
 
 [[files]]
 file = "config/historystages/global/age_10.json"
-hash = "3ebca47e31288b0f021bfbe80e3b2dff716ed77bab9706814c8b5e5c82ff826b"
+hash = "344d65b19c3f24975629054f0d6dbaa56342ac901f914df204279146107febfe"
 
 [[files]]
 file = "config/historystages/global/age_2.json"
@@ -71,7 +71,7 @@ hash = "f8a309cde2588d5fd1fafaf6ed465b0802a69528f99266611b2595a030209ace"
 
 [[files]]
 file = "config/historystages/global/age_6.json"
-hash = "ac3fefa182542184cedea316a2afd0effb2d8e7ee551a61d0e8a68dd0d143585"
+hash = "b193cea0ef529626127c7d7743a2f9f17d9594a54ebe0c7e96f6508fd2d90e60"
 
 [[files]]
 file = "config/historystages/global/age_7.json"
@@ -79,7 +79,7 @@ hash = "427661b44d8eac39a462a9e82d6cd687b46706393aadaa9ca7c0b042b99e803a"
 
 [[files]]
 file = "config/historystages/global/age_8.json"
-hash = "13aac3c849e68f683efeaa2b73bc4e85fd93c399b89dc6aa8bd02f264b5fec54"
+hash = "5de90348222cad3e2f7fde7f982652844e5d22d800039a54c60da42887b68899"
 
 [[files]]
 file = "config/historystages/global/age_9.json"

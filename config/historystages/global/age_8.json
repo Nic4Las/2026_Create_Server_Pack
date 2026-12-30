@@ -21,7 +21,7 @@
     { "id": "ars_additions:ender_source_jar", "unlock_actions": ["pickup", "loot"] }
   ],
   "recipes": [
-    "apotheosis:gateways/tiered/summit"
+    "apotheosis:gateways/tiered/pinnacle"
   ],
   "dimensions": [
     "minecraft:the_end"
